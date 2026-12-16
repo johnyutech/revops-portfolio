@@ -302,7 +302,7 @@ def check_mess(d) -> None:
           f"{max((AS_OF - o['last_activity_date']).days for o in stale)} days ago)")
 
 
-def check_hubspot() -> None:
+def check_hubspot(d) -> None:
     section("9. HubSpot sync")
     from hubspot import HubSpot  # local module
     hs = HubSpot(require_env("HUBSPOT_TOKEN"))
@@ -311,8 +311,11 @@ def check_hubspot() -> None:
     for obj, plural in [("company", "companies"), ("contact", "contacts"), ("deal", "deals"), ("ticket", "tickets")]:
         n = hs.count_with_property(plural, "supabase_id")
         check(n == expected[obj], f"HubSpot {plural} with a supabase_id", f"{n} found, {expected[obj]} expected")
-    checked, linked = hs.sample_deal_company_links(5)
-    check(checked > 0 and linked == checked, "sample deals are associated with their company", f"{linked}/{checked}")
+    account_of = {o["id"]: o["account_id"] for o in d["opportunities"]}
+    sample = hs.sample_deals_with_companies(5)
+    linked = sum(account_of.get(deal) in companies for deal, companies in sample)
+    check(bool(sample) and linked == len(sample), "sampled deals are linked to the right company",
+          f"{linked}/{len(sample)}")
 
 
 def main() -> None:
@@ -326,7 +329,7 @@ def main() -> None:
                check_seasonality, check_churn, check_mess):
         fn(d)
     if not args.no_hubspot and has_env("HUBSPOT_TOKEN"):
-        check_hubspot()
+        check_hubspot(d)
     elif not args.no_hubspot:
         print("\n(HubSpot checks skipped: HUBSPOT_TOKEN not set)")
     passed = sum(RESULTS)

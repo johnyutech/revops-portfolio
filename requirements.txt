@@ -1,0 +1,5 @@
+faker==33.1.0
+numpy>=2.0
+psycopg[binary]>=3.2
+requests>=2.32
+python-dotenv>=1.0

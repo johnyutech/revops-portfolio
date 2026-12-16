@@ -282,7 +282,7 @@ class NameFactory:
         for _ in range(200):
             style = rng.random()
             stem = (NAME_PREFIXES[rng.integers(len(NAME_PREFIXES))] if style < 0.45
-                    else fake.last_name() if style < 0.8 else fake.city().split()[0])
+                    else fake.last_name() if style < 0.8 else f"{fake.last_name()} & {fake.last_name()}")
             name = f"{stem} {suffixes[rng.integers(len(suffixes))]}"
             if rng.random() < 0.3:
                 name += [" Inc.", " LLC", " Co.", " Group"][rng.integers(4)]

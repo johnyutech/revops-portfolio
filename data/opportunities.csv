@@ -1,501 +1,501 @@
 id,account_id,primary_contact_id,owner_id,name,stage,amount,tier,segment,source,created_date,close_date,last_activity_date,is_closed,is_won,loss_reason
-opp_0001,acc_0189,con_00598,tm_01,Port Alarm & Monitoring - Starter (15 seats),Closed Lost,6600,Starter,SMB,Outbound,2024-12-01,2024-12-17,2024-12-17,true,false,No Decision / Status Quo
-opp_0002,acc_0193,con_00603,tm_08,Pioneer Mechanical - Growth (76 seats),Closed Lost,41900,Growth,Enterprise,Inbound Web,2024-12-03,2024-12-12,2024-12-12,true,false,
-opp_0003,acc_0190,con_00579,tm_04,Hodges Plumbing & HVAC - Growth (114 seats),Closed Won,73800,Growth,Mid-Market,Inbound Web,2024-12-03,2025-02-09,2025-02-09,true,true,
-opp_0004,acc_0183,con_00576,tm_05,Olson Network Services - Scale (396 seats),Closed Lost,287800,Scale,Mid-Market,Paid,2024-12-03,2025-01-02,2025-01-02,true,false,Missing Feature
-opp_0005,acc_0181,con_00643,tm_02,Harborview Network Services - Growth (81 seats),Closed Lost,47400,Growth,SMB,Event,2024-12-04,2024-12-20,2024-12-20,true,false,Lost to Competitor
-opp_0006,acc_0177,con_00596,tm_03,Northgate Network Services Inc. - Starter (22 seats),Closed Won,9300,Starter,SMB,Partner,2024-12-07,2024-12-24,2024-12-24,true,true,
-opp_0007,acc_0184,con_00590,tm_05,Ryanshire Alarm & Monitoring - Growth (59 seats),Closed Lost,32700,Growth,Mid-Market,Outbound,2024-12-08,2025-01-14,2025-01-14,true,false,Price
-opp_0008,acc_0196,con_00615,tm_01,Lakeshore Property Maintenance - Starter (18 seats),Closed Lost,8200,Starter,SMB,Outbound,2024-12-09,2024-12-20,2024-12-20,true,false,No Decision / Status Quo
-opp_0009,acc_0205,con_00618,tm_04,Silva Building Services - Growth (76 seats),Closed Won,47900,Growth,Mid-Market,Partner,2024-12-11,2025-02-03,2025-02-03,true,true,
-opp_0010,acc_0187,con_00624,tm_01,Stonebridge Security - Starter (15 seats),Closed Lost,6700,Starter,SMB,Inbound Web,2024-12-11,2024-12-18,2024-12-18,true,false,Champion Left
-opp_0011,acc_0178,con_00605,tm_04,Brown Plumbing & HVAC - Growth (93 seats),Closed Won,56600,Growth,Mid-Market,Paid,2024-12-12,2025-02-02,2025-02-02,true,true,
-opp_0012,acc_0366,con_00594,tm_04,Hall Comfort Systems - Scale (372 seats),Closed Lost,306200,Scale,Mid-Market,Event,2024-12-12,2025-02-01,2025-02-01,true,false,Missing Feature
-opp_0013,acc_0195,con_00645,tm_02,Wendyland Lift Services - Growth (54 seats),Closed Lost,35000,Growth,SMB,Partner,2024-12-14,2024-12-26,2024-12-26,true,false,Price
-opp_0014,acc_0202,con_00613,tm_06,Lakeshore Power Services - Starter (20 seats),Closed Lost,9000,Starter,Mid-Market,Outbound,2024-12-20,2025-01-15,2025-01-15,true,false,Price
-opp_0015,acc_0182,con_00641,tm_03,Humphrey Plumbing & HVAC Group - Starter (15 seats),Closed Won,6200,Starter,SMB,Paid,2024-12-21,2024-12-25,2024-12-25,true,true,
-opp_0016,acc_0186,con_00593,tm_04,Benitez Comfort Systems - Growth (94 seats),Closed Won,58900,Growth,Mid-Market,Inbound Web,2024-12-23,2025-02-28,2025-02-28,true,true,
-opp_0017,acc_0311,con_00633,tm_05,Martinez Elevator - Scale (406 seats),Closed Lost,335200,Scale,Mid-Market,Inbound Web,2024-12-25,2025-03-24,2025-03-24,true,false,Price
-opp_0018,acc_0203,con_00657,tm_05,Westbrook Clinical Engineering - Growth (80 seats),Closed Lost,51800,Growth,Mid-Market,Inbound Web,2024-12-26,2025-02-21,2025-02-21,true,false,No Decision / Status Quo
-opp_0019,acc_0188,con_00635,tm_03,Stonebridge Plumbing & HVAC - Growth (66 seats),Closed Lost,41500,Growth,SMB,Paid,2024-12-27,2025-01-20,2025-01-20,true,false,No Decision / Status Quo
-opp_0020,acc_0206,con_00619,tm_03,New Energy Services Group - Starter (20 seats),Closed Lost,7900,Starter,SMB,Inbound Web,2024-12-29,2025-02-01,2025-02-01,true,false,No Decision / Status Quo
-opp_0021,acc_0210,con_00620,tm_07,Allied Communications - Scale (314 seats),Closed Lost,248900,Scale,Enterprise,Outbound,2024-12-30,2025-03-08,2025-03-08,true,false,No Decision / Status Quo
-opp_0022,acc_0453,con_00644,tm_03,Northgate Alarm & Monitoring - Starter (20 seats),Closed Lost,9000,Starter,SMB,Outbound,2025-01-01,2025-01-24,2025-01-24,true,false,No Decision / Status Quo
-opp_0023,acc_0208,con_00669,tm_06,Taylorport Fire & Safety - Growth (95 seats),Closed Lost,55100,Growth,Mid-Market,Inbound Web,2025-01-03,2025-04-13,2025-04-13,true,false,Timing / Budget
-opp_0024,acc_0197,con_00614,tm_08,Patriot Medical Systems Service - Scale (406 seats),Closed Lost,283000,Scale,Enterprise,Paid,2025-01-04,2025-03-30,2025-03-30,true,false,No Decision / Status Quo
-opp_0025,acc_0191,con_00637,tm_08,Dennis Climate Services - Scale (189 seats),Closed Lost,135800,Scale,Enterprise,Paid,2025-01-05,2025-04-14,2025-04-14,true,false,Lost to Competitor
-opp_0026,acc_0198,con_00604,tm_02,Rivera Fire & Safety LLC - Growth (70 seats),Closed Lost,40000,Growth,SMB,Event,2025-01-07,2025-02-14,2025-02-14,true,false,Lost to Competitor
-opp_0027,acc_0199,con_00687,tm_06,Lewis Comfort Systems Co. - Starter (21 seats),Closed Lost,9900,Starter,Mid-Market,Outbound,2025-01-08,2025-05-26,2025-05-26,true,false,No Decision / Status Quo
-opp_0028,acc_0204,con_00630,tm_05,Allied Fiber Services - Growth (103 seats),Closed Lost,63600,Growth,Mid-Market,Outbound,2025-01-08,2025-03-02,2025-03-02,true,false,No Decision / Status Quo
-opp_0029,acc_0201,con_00636,tm_07,Patriot Facility Services - Scale (229 seats),Closed Won,186400,Scale,Enterprise,Outbound,2025-01-10,2025-07-24,2025-07-24,true,true,
-opp_0030,acc_0218,con_00625,tm_03,Cedar Utility Services - Starter (14 seats),Closed Lost,6100,Starter,SMB,Outbound,2025-01-10,2025-01-23,2025-01-23,true,false,No Decision / Status Quo
-opp_0031,acc_0224,con_00682,tm_08,Coastal Plumbing & HVAC LLC - Scale (463 seats),Closed Lost,325500,Scale,Enterprise,Inbound Web,2025-01-12,2025-06-09,2025-06-09,true,false,No Decision / Status Quo
-opp_0032,acc_0213,con_00652,tm_05,Barrera Fire & Safety - Growth (93 seats),Closed Lost,58600,Growth,Mid-Market,Paid,2025-01-12,2025-05-07,2025-05-07,true,false,Price
-opp_0033,acc_0215,con_00658,tm_06,Granite Comfort Systems Group - Growth (84 seats),Closed Lost,53300,Growth,Mid-Market,Outbound,2025-01-13,2025-03-25,2025-03-25,true,false,No Decision / Status Quo
-opp_0034,acc_0214,con_00711,tm_01,Allied Climate Services - Starter (20 seats),Closed Lost,9500,Starter,SMB,Outbound,2025-01-13,2025-02-21,2025-02-21,true,false,
-opp_0035,acc_0220,con_00705,tm_01,Pinecrest Line Contractors - Starter (22 seats),Closed Lost,9600,Starter,SMB,Inbound Web,2025-01-14,2025-02-02,2025-02-02,true,false,Timing / Budget
-opp_0036,acc_0207,con_00668,tm_02,Frontier Elevator - Starter (27 seats),Closed Lost,12300,Starter,SMB,Outbound,2025-01-16,2025-02-03,2025-02-03,true,false,No Decision / Status Quo
-opp_0037,acc_0221,con_00685,tm_08,Robertborough Network Services Co. - Scale (307 seats),Closed Lost,216300,Scale,Enterprise,Inbound Web,2025-01-17,2025-04-26,2025-04-26,true,false,No Decision / Status Quo
-opp_0038,acc_0200,con_00617,tm_04,Davis Network Services - Growth (48 seats),Closed Won,30900,Growth,Mid-Market,Inbound Web,2025-01-17,2025-03-08,2025-03-08,true,true,
-opp_0039,acc_0209,con_00724,tm_04,Cedar Security - Growth (117 seats),Closed Lost,73000,Growth,Mid-Market,Inbound Web,2025-01-17,2025-03-02,2025-03-02,true,false,Lost to Competitor
-opp_0040,acc_0217,con_00665,tm_02,Keith Property Maintenance Co. - Starter (18 seats),Closed Lost,8200,Starter,SMB,Outbound,2025-01-17,2025-02-01,2025-02-01,true,false,Timing / Budget
-opp_0041,acc_0185,con_00622,tm_06,West Energy Services - Growth (107 seats),Closed Won,65900,Growth,Mid-Market,Inbound Web,2025-01-20,2025-03-10,2025-03-10,true,true,
-opp_0042,acc_0219,con_00639,tm_02,Johnson Security Co. - Starter (20 seats),Closed Lost,8700,Starter,SMB,Paid,2025-01-20,2025-01-29,2025-01-29,true,false,No Decision / Status Quo
-opp_0043,acc_0192,con_00676,tm_03,Copperfield Clinical Engineering - Starter (18 seats),Closed Won,7400,Starter,SMB,Inbound Web,2025-01-26,2025-02-27,2025-02-27,true,true,
-opp_0044,acc_0216,con_00720,tm_02,New Mechanical - Growth (70 seats),Closed Lost,38600,Growth,SMB,Event,2025-01-27,2025-04-10,2025-04-10,true,false,Lost to Competitor
-opp_0045,acc_0227,con_00688,tm_01,Bates Elevator - Starter (19 seats),Closed Won,8600,Starter,SMB,Outbound,2025-02-02,2025-03-15,2025-03-15,true,true,
-opp_0046,acc_0233,con_00694,tm_01,Combs Power Services - Starter (20 seats),Closed Lost,8900,Starter,SMB,Inbound Web,2025-02-02,2025-02-23,2025-02-23,true,false,
-opp_0047,acc_0232,con_00734,tm_06,Keystone Security - Growth (82 seats),Closed Lost,49400,Growth,Mid-Market,Inbound Web,2025-02-04,2025-04-07,2025-04-07,true,false,Lost to Competitor
-opp_0048,acc_0225,con_00674,tm_02,Redline Fiber Services - Growth (53 seats),Closed Lost,34100,Growth,SMB,Paid,2025-02-05,2025-02-27,2025-02-27,true,false,Lost to Competitor
-opp_0049,acc_0234,con_00699,tm_02,Garcia Comfort Systems - Starter (16 seats),Closed Lost,7600,Starter,SMB,Outbound,2025-02-07,2025-02-26,2025-02-26,true,false,Price
-opp_0050,acc_0222,con_00745,tm_04,East Communications LLC - Growth (94 seats),Closed Lost,59700,Growth,Mid-Market,Outbound,2025-02-08,2025-03-21,2025-03-21,true,false,No Decision / Status Quo
-opp_0051,acc_0334,con_00693,tm_02,Riverbend Property Maintenance - Starter (27 seats),Closed Lost,11700,Starter,SMB,Event,2025-02-09,2025-03-11,2025-03-11,true,false,Timing / Budget
-opp_0052,acc_0244,con_00726,tm_05,Prairie Clinical Engineering - Growth (54 seats),Closed Lost,32000,Growth,Mid-Market,Inbound Web,2025-02-10,2025-03-02,2025-03-02,true,false,Price
-opp_0053,acc_0223,con_00714,tm_06,Prairie Plumbing & HVAC - Growth (72 seats),Closed Lost,45100,Growth,Mid-Market,Event,2025-02-10,2025-03-26,2025-03-26,true,false,Missing Feature
-opp_0054,acc_0231,con_00680,tm_03,Oakridge Integrated Security - Starter (18 seats),Closed Lost,7800,Starter,SMB,Inbound Web,2025-02-12,2025-02-27,2025-02-27,true,false,Lost to Competitor
-opp_0055,acc_0235,con_00721,tm_06,Duke Utility Services - Growth (95 seats),Closed Lost,58500,Growth,Mid-Market,Outbound,2025-02-13,2025-04-02,2025-04-02,true,false,Timing / Budget
-opp_0056,acc_0229,con_00766,tm_03,Williams Climate Services - Starter (12 seats),Closed Lost,5700,Starter,SMB,Inbound Web,2025-02-13,2025-03-19,2025-03-19,true,false,No Decision / Status Quo
-opp_0057,acc_0296,con_00710,tm_07,Joshuaberg Plumbing & HVAC - Growth (110 seats),Closed Lost,68400,Growth,Enterprise,Partner,2025-02-14,2025-03-14,2025-03-14,true,false,Lost to Competitor
-opp_0058,acc_0194,con_00683,tm_03,Garcia Network Services - Starter (27 seats),Closed Won,11800,Starter,SMB,Partner,2025-02-16,2025-03-05,2025-03-05,true,true,
-opp_0059,acc_0248,con_00690,tm_07,Manning Facility Services Co. - Scale (319 seats),Closed Won,232700,Scale,Enterprise,Paid,2025-02-18,2025-05-18,2025-05-18,true,true,
-opp_0060,acc_0245,con_00786,tm_02,New Comfort Systems LLC - Starter (27 seats),Closed Lost,11900,Starter,SMB,Paid,2025-02-20,2025-03-22,2025-03-22,true,false,Timing / Budget
-opp_0061,acc_0243,con_00719,tm_02,Granite Energy Services - Starter (16 seats),Closed Lost,6500,Starter,SMB,Paid,2025-02-21,2025-03-26,2025-03-26,true,false,Price
-opp_0062,acc_0247,con_00759,tm_07,Pioneer Communications Inc. - Scale (202 seats),Closed Lost,157500,Scale,Enterprise,Partner,2025-02-24,2025-07-10,2025-07-10,true,false,No Decision / Status Quo
-opp_0063,acc_0239,con_00790,tm_04,Westbrook Climate Services - Growth (76 seats),Closed Lost,46900,Growth,Mid-Market,Paid,2025-02-24,2025-04-03,2025-04-03,true,false,
-opp_0064,acc_0252,con_00746,tm_01,Lake Building Services - Growth (76 seats),Closed Lost,47700,Growth,SMB,Event,2025-02-25,2025-03-14,2025-03-14,true,false,Lost to Competitor
-opp_0065,acc_0246,con_00800,tm_04,Evans Utility Services - Growth (80 seats),Closed Lost,51200,Growth,Mid-Market,Outbound,2025-02-27,2025-04-16,2025-04-16,true,false,No Decision / Status Quo
-opp_0066,acc_0211,con_00707,tm_04,Riverbend Heating & Air - Growth (119 seats),Closed Won,72000,Growth,Mid-Market,Inbound Web,2025-03-01,2025-05-22,2025-05-22,true,true,
-opp_0067,acc_0228,con_00784,tm_07,Greer Building Services - Growth (54 seats),Closed Lost,31600,Growth,Enterprise,Partner,2025-03-02,2025-04-29,2025-04-29,true,false,Timing / Budget
-opp_0068,acc_0226,con_00730,tm_04,West Security - Growth (124 seats),Closed Won,75700,Growth,Mid-Market,Inbound Web,2025-03-03,2025-04-09,2025-04-09,true,true,
-opp_0069,acc_0240,con_00712,tm_03,Brightpath Property Maintenance - Starter (33 seats),Closed Lost,15100,Starter,SMB,Inbound Web,2025-03-05,2025-03-24,2025-03-24,true,false,Lost to Competitor
-opp_0070,acc_0236,con_00743,tm_07,Mcintosh Property Maintenance Group - Scale (341 seats),Closed Lost,282400,Scale,Enterprise,Outbound,2025-03-08,2025-05-09,2025-05-09,true,false,No Decision / Status Quo
-opp_0071,acc_0183,con_00576,tm_05,Olson Network Services - Growth (62 seats),Closed Lost,35800,Growth,Mid-Market,Inbound Web,2025-03-08,2025-05-25,2025-05-25,true,false,Price
-opp_0072,acc_0249,con_00801,tm_04,Granite Property Maintenance - Growth (72 seats),Closed Won,47400,Growth,Mid-Market,Inbound Web,2025-03-09,2025-05-17,2025-05-17,true,true,
-opp_0073,acc_0241,con_00738,tm_03,Evergreen Comfort Systems - Starter (24 seats),Closed Lost,9900,Starter,SMB,Partner,2025-03-10,2025-03-28,2025-03-28,true,false,No Decision / Status Quo
-opp_0074,acc_0250,con_00733,tm_03,Keystone Integrated Security Inc. - Starter (14 seats),Closed Lost,6000,Starter,SMB,Outbound,2025-03-16,2025-04-02,2025-04-02,true,false,Price
-opp_0075,acc_0230,con_00822,tm_02,Escobar Mechanical Co. - Starter (24 seats),Closed Won,9800,Starter,SMB,Inbound Web,2025-03-18,2025-04-08,2025-04-08,true,true,
-opp_0076,acc_0497,con_00768,tm_04,Ewing Integrated Security - Growth (76 seats),Closed Lost,46100,Growth,Mid-Market,Inbound Web,2025-03-23,2025-06-05,2025-06-05,true,false,Champion Left
-opp_0077,acc_0191,con_00637,tm_07,Dennis Climate Services - Scale (223 seats),Closed Lost,165200,Scale,Enterprise,Outbound,2025-03-24,2025-08-04,2025-08-04,true,false,No Decision / Status Quo
-opp_0078,acc_0260,con_00785,tm_06,Hill Heating & Air - Growth (65 seats),Closed Lost,40600,Growth,Mid-Market,Partner,2025-03-25,2025-04-24,2025-04-24,true,false,Lost to Competitor
-opp_0079,acc_0212,con_00762,tm_05,Patriot Mechanical - Growth (83 seats),Closed Won,45600,Growth,Mid-Market,Outbound,2025-03-25,2025-04-19,2025-04-19,true,true,
-opp_0080,acc_0255,con_00821,tm_07,Watson Clinical Engineering Group - Scale (280 seats),Closed Lost,196200,Scale,Enterprise,Event,2025-03-26,2025-07-24,2025-07-24,true,false,Lost to Competitor
-opp_0081,acc_0183,con_00576,tm_04,Olson Network Services - Growth (58 seats),Closed Lost,35500,Growth,Mid-Market,Paid,2025-03-28,2025-06-04,2025-06-04,true,false,No Decision / Status Quo
-opp_0082,acc_0256,con_00760,tm_05,Scott Alarm & Monitoring - Growth (102 seats),Closed Lost,57900,Growth,Mid-Market,Outbound,2025-03-28,2025-06-13,2025-06-13,true,false,Lost to Competitor
-opp_0083,acc_0199,con_00687,tm_06,Lewis Comfort Systems Co. - Growth (50 seats),Closed Lost,30900,Growth,Mid-Market,Event,2025-03-30,2025-04-25,2025-04-25,true,false,Price
-opp_0084,acc_0242,con_00783,tm_02,Gray Property Maintenance - Starter (16 seats),Closed Won,7500,Starter,SMB,Inbound Web,2025-03-30,2025-05-13,2025-05-13,true,true,
-opp_0085,acc_0199,con_00687,tm_05,Lewis Comfort Systems Co. - Growth (65 seats),Closed Lost,38800,Growth,Mid-Market,Event,2025-03-31,2025-07-08,2025-07-08,true,false,No Decision / Status Quo
-opp_0086,acc_0264,con_00830,tm_02,Leach Climate Services Co. - Starter (15 seats),Closed Lost,6500,Starter,SMB,Outbound,2025-04-01,2025-04-13,2025-04-13,true,false,Lost to Competitor
-opp_0087,acc_0334,con_00693,tm_02,Riverbend Property Maintenance - Starter (19 seats),Closed Lost,8000,Starter,SMB,Outbound,2025-04-01,2025-04-23,2025-04-23,true,false,No Decision / Status Quo
-opp_0088,acc_0258,con_00770,tm_03,Port Communications - Growth (61 seats),Closed Won,35400,Growth,SMB,Paid,2025-04-02,2025-05-06,2025-05-06,true,true,
-opp_0089,acc_0357,con_00793,tm_06,Brown Lift Services - Growth (62 seats),Closed Lost,39600,Growth,Mid-Market,Partner,2025-04-05,2025-05-12,2025-05-12,true,false,No Decision / Status Quo
-opp_0090,acc_0198,con_00604,tm_02,Rivera Fire & Safety LLC - Starter (20 seats),Closed Lost,8200,Starter,SMB,Paid,2025-04-05,2025-04-12,2025-04-12,true,false,Price
-opp_0091,acc_0259,con_00817,tm_01,Duncan Integrated Security - Starter (26 seats),Closed Won,11200,Starter,SMB,Inbound Web,2025-04-05,2025-05-02,2025-05-02,true,true,
-opp_0092,acc_0189,con_00598,tm_02,Port Alarm & Monitoring - Starter (21 seats),Closed Lost,8700,Starter,SMB,Inbound Web,2025-04-11,2025-05-01,2025-05-01,true,false,Lost to Competitor
-opp_0093,acc_0270,con_00833,tm_02,Carlson Medical Systems Service - Growth (55 seats),Closed Lost,35700,Growth,SMB,Event,2025-04-11,2025-05-03,2025-05-03,true,false,Timing / Budget
-opp_0094,acc_0237,con_00792,tm_04,Stonebridge Fire & Safety - Growth (78 seats),Closed Won,47800,Growth,Mid-Market,Outbound,2025-04-12,2025-06-12,2025-06-12,true,true,
-opp_0095,acc_0275,con_00852,tm_02,Silverline Facility Services - Starter (12 seats),Closed Lost,4800,Starter,SMB,Outbound,2025-04-12,2025-05-15,2025-05-15,true,false,No Decision / Status Quo
-opp_0096,acc_0269,con_00851,tm_06,Wood Plumbing & HVAC - Growth (67 seats),Closed Lost,43200,Growth,Mid-Market,Event,2025-04-15,2025-06-18,2025-06-18,true,false,
-opp_0097,acc_0274,con_00798,tm_03,Woods Communications - Starter (15 seats),Closed Lost,6300,Starter,SMB,Inbound Web,2025-04-17,2025-05-17,2025-05-17,true,false,No Decision / Status Quo
-opp_0098,acc_0272,con_00816,tm_08,Frontier Property Maintenance Co. - Growth (62 seats),Closed Lost,37100,Growth,Enterprise,Partner,2025-04-19,2025-08-25,2025-08-25,true,false,Timing / Budget
-opp_0099,acc_0261,con_00872,tm_03,Wood Elevator - Starter (26 seats),Closed Lost,11800,Starter,SMB,Outbound,2025-04-20,2025-05-05,2025-05-05,true,false,
-opp_0100,acc_0202,con_00613,tm_05,Lakeshore Power Services - Scale (258 seats),Closed Lost,198100,Scale,Mid-Market,Partner,2025-04-23,2025-06-01,2025-06-01,true,false,Missing Feature
-opp_0101,acc_0202,con_00613,tm_05,Lakeshore Power Services - Growth (95 seats),Closed Lost,61300,Growth,Mid-Market,Inbound Web,2025-04-25,2025-07-20,2025-07-20,true,false,
-opp_0102,acc_0279,con_00879,tm_04,United Security - Starter (21 seats),Closed Won,9400,Starter,Mid-Market,Paid,2025-04-26,2025-06-25,2025-06-25,true,true,
-opp_0103,acc_0207,con_00668,tm_02,Frontier Elevator - Starter (13 seats),Closed Lost,5600,Starter,SMB,Partner,2025-04-27,2025-05-14,2025-05-14,true,false,
-opp_0104,acc_0238,con_00813,tm_03,Rivers Facilities Group - Growth (76 seats),Closed Won,43500,Growth,SMB,Inbound Web,2025-04-28,2025-06-03,2025-06-03,true,true,
-opp_0105,acc_0262,con_00804,tm_08,Jones Plumbing & HVAC - Scale (467 seats),Closed Won,346300,Scale,Enterprise,Partner,2025-04-30,2025-06-25,2025-06-25,true,true,
-opp_0106,acc_0277,con_00823,tm_06,North Plumbing & HVAC LLC - Growth (96 seats),Closed Lost,57500,Growth,Mid-Market,Paid,2025-05-04,2025-06-09,2025-06-09,true,false,Timing / Budget
-opp_0107,acc_0388,con_00873,tm_01,Brightpath Medical Systems Service - Starter (27 seats),Closed Lost,12400,Starter,SMB,Outbound,2025-05-04,2025-05-18,2025-05-18,true,false,Price
-opp_0108,acc_0251,con_00828,tm_05,Granite Building Services - Growth (102 seats),Closed Won,66700,Growth,Mid-Market,Inbound Web,2025-05-05,2025-06-28,2025-06-28,true,true,
-opp_0109,acc_0257,con_00854,tm_01,Frontier Energy Services - Starter (17 seats),Closed Won,7500,Starter,SMB,Partner,2025-05-05,2025-05-27,2025-05-27,true,true,
-opp_0110,acc_0266,con_00845,tm_01,Prairie Building Services Group - Starter (23 seats),Closed Lost,10900,Starter,SMB,Outbound,2025-05-05,2025-06-24,2025-06-24,true,false,Price
-opp_0111,acc_0254,con_00864,tm_01,Foster Building Services LLC - Growth (74 seats),Closed Won,42400,Growth,SMB,Partner,2025-05-05,2025-05-12,2025-05-12,true,true,
-opp_0112,acc_0253,con_00868,tm_08,Pinecrest Comfort Systems - Scale (335 seats),Closed Won,276400,Scale,Enterprise,Outbound,2025-05-08,2025-08-08,2025-08-08,true,true,
-opp_0113,acc_0263,con_00893,tm_06,Oakridge Lift Services - Growth (98 seats),Closed Lost,60900,Growth,Mid-Market,Outbound,2025-05-09,2025-06-09,2025-06-09,true,false,Champion Left
-opp_0114,acc_0281,con_00882,tm_08,Murphy Comfort Systems - Scale (481 seats),Closed Won,402500,Scale,Enterprise,Partner,2025-05-10,2025-09-03,2025-09-03,true,true,
-opp_0115,acc_0207,con_00668,tm_02,Frontier Elevator - Starter (11 seats),Closed Lost,4800,Starter,SMB,Outbound,2025-05-12,2025-06-21,2025-06-21,true,false,Lost to Competitor
-opp_0116,acc_0271,con_00837,tm_07,Lake Facility Services Inc. - Scale (308 seats),Closed Lost,226600,Scale,Enterprise,Partner,2025-05-15,2025-07-01,2025-07-01,true,false,Champion Left
-opp_0117,acc_0265,con_00849,tm_02,Esparza Heating & Air - Starter (16 seats),Closed Lost,7000,Starter,SMB,Event,2025-05-15,2025-06-14,2025-06-14,true,false,Lost to Competitor
-opp_0118,acc_0280,con_00896,tm_04,West Medical Systems Service - Growth (59 seats),Closed Lost,37700,Growth,Mid-Market,Inbound Web,2025-05-18,2025-06-22,2025-06-22,true,false,
-opp_0119,acc_0291,con_00831,tm_03,Lakeshore Heating & Air - Starter (21 seats),Closed Lost,8900,Starter,SMB,Outbound,2025-05-19,2025-07-30,2025-07-30,true,false,
-opp_0120,acc_0267,con_00910,tm_08,Ironwood Mechanical - Scale (313 seats),Closed Won,239200,Scale,Enterprise,Event,2025-05-20,2025-11-05,2025-11-05,true,true,
-opp_0121,acc_0288,con_00908,tm_02,Allied Mechanical - Starter (16 seats),Closed Lost,7200,Starter,SMB,Outbound,2025-05-21,2025-06-15,2025-06-15,true,false,No Decision / Status Quo
-opp_0122,acc_0285,con_00878,tm_03,Lopez Integrated Security - Starter (24 seats),Closed Won,9900,Starter,SMB,Partner,2025-05-21,2025-06-05,2025-06-05,true,true,
-opp_0123,acc_0295,con_00928,tm_03,Stonebridge Fiber Services - Starter (22 seats),Closed Lost,9800,Starter,SMB,Paid,2025-05-22,2025-06-25,2025-06-25,true,false,Champion Left
-opp_0124,acc_0273,con_00834,tm_02,Miller Comfort Systems - Starter (24 seats),Closed Lost,10500,Starter,SMB,Outbound,2025-05-23,2025-06-23,2025-06-23,true,false,Lost to Competitor
-opp_0125,acc_0283,con_00890,tm_03,Pioneer Building Services - Growth (84 seats),Closed Lost,51100,Growth,SMB,Inbound Web,2025-05-24,2025-06-14,2025-06-14,true,false,No Decision / Status Quo
-opp_0126,acc_0385,con_00858,tm_01,Frontier Communications - Starter (17 seats),Closed Lost,7400,Starter,SMB,Outbound,2025-05-29,2025-06-19,2025-06-19,true,false,Missing Feature
-opp_0127,acc_0220,con_00705,tm_02,Pinecrest Line Contractors - Starter (19 seats),Closed Lost,8600,Starter,SMB,Paid,2025-05-30,2025-06-09,2025-06-09,true,false,No Decision / Status Quo
-opp_0128,acc_0184,con_00590,tm_06,Ryanshire Alarm & Monitoring - Growth (59 seats),Closed Lost,32800,Growth,Mid-Market,Partner,2025-05-31,2025-06-14,2025-06-14,true,false,Champion Left
-opp_0129,acc_0191,con_00637,tm_08,Dennis Climate Services - Scale (451 seats),Closed Lost,344900,Scale,Enterprise,Outbound,2025-06-01,2025-10-20,2025-10-20,true,false,No Decision / Status Quo
-opp_0130,acc_0297,con_00885,tm_01,Hodge Property Maintenance - Starter (14 seats),Closed Won,6000,Starter,SMB,Event,2025-06-01,2025-06-20,2025-06-20,true,true,
-opp_0131,acc_0292,con_00940,tm_01,Cedar Line Contractors Group - Starter (29 seats),Closed Lost,13200,Starter,SMB,Event,2025-06-01,2025-06-29,2025-06-29,true,false,Missing Feature
-opp_0132,acc_0294,con_00877,tm_03,Westbrook Alarm & Monitoring Inc. - Growth (89 seats),Closed Won,57900,Growth,SMB,Outbound,2025-06-01,2025-06-28,2025-06-28,true,true,
-opp_0133,acc_0293,con_00876,tm_04,Hayden Telecom Contractors - Growth (78 seats),Closed Lost,48700,Growth,Mid-Market,Partner,2025-06-04,2025-07-02,2025-07-02,true,false,Lost to Competitor
-opp_0134,acc_0303,con_00853,tm_03,Northgate Network Services Group - Starter (28 seats),Closed Lost,13000,Starter,SMB,Outbound,2025-06-04,2025-06-21,2025-06-21,true,false,Timing / Budget
-opp_0135,acc_0268,con_00936,tm_04,East Power Services Co. - Starter (33 seats),Closed Won,14600,Starter,Mid-Market,Inbound Web,2025-06-06,2025-08-31,2025-08-31,true,true,
-opp_0136,acc_0282,con_00964,tm_04,Riverbend Comfort Systems Co. - Starter (27 seats),Closed Lost,12700,Starter,Mid-Market,Partner,2025-06-08,2025-07-22,2025-07-22,true,false,
-opp_0137,acc_0416,con_00918,tm_05,Redline Facilities Group - Growth (66 seats),Closed Lost,39000,Growth,Mid-Market,Inbound Web,2025-06-08,2025-07-19,2025-07-19,true,false,No Decision / Status Quo
-opp_0138,acc_0300,con_00945,tm_04,Gutierrez Biomedical Group - Growth (72 seats),Closed Lost,45100,Growth,Mid-Market,Paid,2025-06-08,2025-09-17,2025-09-17,true,false,Price
-opp_0139,acc_0276,con_00959,tm_05,Davis Telecom Contractors - Growth (93 seats),Closed Won,61100,Growth,Mid-Market,Outbound,2025-06-09,2025-08-09,2025-08-09,true,true,
-opp_0140,acc_0278,con_00968,tm_03,Oakridge Communications - Starter (13 seats),Closed Won,5700,Starter,SMB,Paid,2025-06-09,2025-07-05,2025-07-05,true,true,
-opp_0141,acc_0289,con_00953,tm_04,Bluewater Network Services LLC - Growth (101 seats),Closed Lost,61200,Growth,Mid-Market,Inbound Web,2025-06-12,2025-07-09,2025-07-09,true,false,Lost to Competitor
-opp_0142,acc_0290,con_00929,tm_05,East Security - Growth (106 seats),Closed Lost,68800,Growth,Mid-Market,Outbound,2025-06-14,2025-07-14,2025-07-14,true,false,Champion Left
-opp_0143,acc_0286,con_00977,tm_03,Copperfield Biomedical - Starter (15 seats),Closed Won,7100,Starter,SMB,Partner,2025-06-15,2025-07-02,2025-07-02,true,true,
-opp_0144,acc_0225,con_00674,tm_01,Redline Fiber Services - Starter (22 seats),Closed Lost,10500,Starter,SMB,Paid,2025-06-16,2025-07-22,2025-07-22,true,false,Lost to Competitor
-opp_0145,acc_0287,con_00942,tm_03,Lopez Network Services - Starter (11 seats),Closed Lost,5000,Starter,SMB,Inbound Web,2025-06-17,2025-06-29,2025-06-29,true,false,
-opp_0146,acc_0197,con_00614,tm_07,Patriot Medical Systems Service - Scale (354 seats),Closed Lost,278000,Scale,Enterprise,Paid,2025-06-18,2025-08-24,2025-08-24,true,false,
-opp_0147,acc_0308,con_00937,tm_02,Huber Facilities Group - Starter (13 seats),Closed Lost,5900,Starter,SMB,Paid,2025-06-18,2025-07-08,2025-07-08,true,false,No Decision / Status Quo
-opp_0148,acc_0235,con_00721,tm_04,Duke Utility Services - Growth (73 seats),Closed Lost,48000,Growth,Mid-Market,Inbound Web,2025-06-19,2025-08-08,2025-08-08,true,false,Timing / Budget
-opp_0149,acc_0305,con_00998,tm_07,South Fiber Services - Scale (369 seats),Closed Lost,300000,Scale,Enterprise,Outbound,2025-06-28,2025-10-05,2025-10-05,true,false,Missing Feature
-opp_0150,acc_0298,con_00911,tm_01,Tri-County Lift Services - Starter (20 seats),Closed Lost,7900,Starter,SMB,Paid,2025-06-28,2025-07-13,2025-07-13,true,false,
-opp_0151,acc_0215,con_00658,tm_04,Granite Comfort Systems Group - Growth (83 seats),Closed Lost,52400,Growth,Mid-Market,Inbound Web,2025-06-30,2025-07-31,2025-07-31,true,false,Missing Feature
-opp_0152,acc_0236,con_00743,tm_08,Mcintosh Property Maintenance Group - Scale (283 seats),Closed Lost,222800,Scale,Enterprise,Paid,2025-07-02,2025-09-25,2025-09-25,true,false,Missing Feature
-opp_0153,acc_0296,con_00710,tm_07,Joshuaberg Plumbing & HVAC - Scale (413 seats),Closed Won,328500,Scale,Enterprise,Paid,2025-07-05,2026-02-16,2026-02-16,true,true,
-opp_0154,acc_0302,con_00920,tm_06,Hicks Facility Services Group - Starter (14 seats),Closed Lost,6100,Starter,Mid-Market,Outbound,2025-07-06,2025-09-05,2025-09-05,true,false,
-opp_0155,acc_0307,con_00912,tm_01,Fischer Comfort Systems Group - Starter (15 seats),Closed Lost,6600,Starter,SMB,Paid,2025-07-07,2025-07-31,2025-07-31,true,false,Lost to Competitor
-opp_0156,acc_0301,con_00930,tm_01,Byrd Communications - Growth (81 seats),Closed Lost,45300,Growth,SMB,Inbound Web,2025-07-07,2025-08-02,2025-08-02,true,false,Price
-opp_0157,acc_0304,con_00954,tm_04,Coastal Property Maintenance - Starter (33 seats),Closed Won,14700,Starter,Mid-Market,Partner,2025-07-08,2025-09-07,2025-09-07,true,true,
-opp_0158,acc_0309,con_01006,tm_06,Pinecrest Facilities Group - Starter (23 seats),Closed Lost,10100,Starter,Mid-Market,Inbound Web,2025-07-12,2025-08-29,2025-08-29,true,false,Price
-opp_0159,acc_0312,con_00995,tm_01,Metro Energy Services - Starter (13 seats),Closed Lost,5800,Starter,SMB,Inbound Web,2025-07-13,2025-07-29,2025-07-29,true,false,No Decision / Status Quo
-opp_0160,acc_0256,con_00760,tm_06,Scott Alarm & Monitoring - Growth (57 seats),Closed Lost,36500,Growth,Mid-Market,Inbound Web,2025-07-14,2025-09-03,2025-09-03,true,false,Price
-opp_0161,acc_0320,con_00927,tm_02,Crystalport Clinical Engineering - Growth (43 seats),Closed Lost,24700,Growth,SMB,Outbound,2025-07-14,2025-08-11,2025-08-11,true,false,Champion Left
-opp_0162,acc_0284,con_00985,tm_07,Patriot Property Maintenance - Scale (249 seats),Closed Won,184200,Scale,Enterprise,Outbound,2025-07-15,2025-09-15,2025-09-15,true,true,
-opp_0163,acc_0313,con_00952,tm_03,Gill Facility Services - Growth (77 seats),Closed Lost,46000,Growth,SMB,Event,2025-07-16,2025-08-11,2025-08-11,true,false,Price
-opp_0164,acc_0229,con_00766,tm_03,Williams Climate Services - Starter (24 seats),Closed Lost,10000,Starter,SMB,Paid,2025-07-20,2025-08-01,2025-08-01,true,false,No Decision / Status Quo
-opp_0165,acc_0322,con_00981,tm_02,Smith Facilities Group - Starter (21 seats),Closed Lost,10000,Starter,SMB,Inbound Web,2025-07-21,2025-08-29,2025-08-29,true,false,Timing / Budget
-opp_0166,acc_0261,con_00872,tm_02,Wood Elevator - Starter (25 seats),Closed Lost,10700,Starter,SMB,Inbound Web,2025-07-22,2025-08-10,2025-08-10,true,false,Price
-opp_0167,acc_0327,con_00992,tm_01,Riverbend Integrated Security - Starter (13 seats),Closed Lost,5300,Starter,SMB,Outbound,2025-07-26,2025-08-17,2025-08-17,true,false,
-opp_0168,acc_0183,con_00576,tm_06,Olson Network Services - Scale (291 seats),Closed Lost,235100,Scale,Mid-Market,Partner,2025-07-31,2025-08-25,2025-08-25,true,false,Missing Feature
-opp_0169,acc_0306,con_01034,tm_08,Frey Climate Services - Scale (322 seats),Closed Won,261300,Scale,Enterprise,Outbound,2025-08-01,2025-11-18,2025-11-18,true,true,
-opp_0170,acc_0316,con_00987,tm_04,Metro Fire & Safety Inc. - Growth (101 seats),Closed Won,62800,Growth,Mid-Market,Outbound,2025-08-01,2025-09-24,2025-09-24,true,true,
-opp_0171,acc_0310,con_01007,tm_07,West Property Maintenance LLC - Scale (452 seats),Closed Lost,337600,Scale,Enterprise,Event,2025-08-02,2026-01-26,2026-01-26,true,false,
-opp_0172,acc_0299,con_00974,tm_01,Shanemouth Line Contractors - Starter (21 seats),Closed Won,9500,Starter,SMB,Inbound Web,2025-08-02,2025-09-11,2025-09-11,true,true,
-opp_0173,acc_0329,con_00973,tm_07,Moorefurt Alarm & Monitoring - Scale (324 seats),Closed Lost,223900,Scale,Enterprise,Outbound,2025-08-05,2025-10-31,2025-10-31,true,false,No Decision / Status Quo
-opp_0174,acc_0314,con_01043,tm_06,Ironwood Climate Services - Growth (51 seats),Closed Lost,28400,Growth,Mid-Market,Inbound Web,2025-08-06,2025-10-27,2025-10-27,true,false,Champion Left
-opp_0175,acc_0315,con_00984,tm_03,Silverline Utility Services - Starter (16 seats),Closed Lost,7100,Starter,SMB,Inbound Web,2025-08-07,2025-08-21,2025-08-21,true,false,
-opp_0176,acc_0324,con_01036,tm_05,Griffith Climate Services - Starter (32 seats),Closed Lost,13300,Starter,Mid-Market,Outbound,2025-08-09,2025-10-07,2025-10-07,true,false,Lost to Competitor
-opp_0177,acc_0325,con_01001,tm_04,Monroe Elevator Co. - Growth (103 seats),Closed Won,67400,Growth,Mid-Market,Partner,2025-08-09,2025-09-22,2025-09-22,true,true,
-opp_0178,acc_0318,con_01010,tm_06,Summit Climate Services Inc. - Starter (21 seats),Closed Lost,8500,Starter,Mid-Market,Inbound Web,2025-08-10,2025-09-22,2025-09-22,true,false,Missing Feature
-opp_0179,acc_0497,con_00768,tm_06,Ewing Integrated Security - Growth (83 seats),Closed Lost,54700,Growth,Mid-Market,Inbound Web,2025-08-11,2025-09-14,2025-09-14,true,false,Missing Feature
-opp_0180,acc_0198,con_00604,tm_01,Rivera Fire & Safety LLC - Growth (57 seats),Closed Lost,37100,Growth,SMB,Inbound Web,2025-08-11,2025-09-14,2025-09-14,true,false,Lost to Competitor
-opp_0181,acc_0470,con_01042,tm_06,Prairie Utility Services Co. - Growth (67 seats),Closed Lost,39300,Growth,Mid-Market,Event,2025-08-12,2025-10-22,2025-10-22,true,false,No Decision / Status Quo
-opp_0182,acc_0321,con_00997,tm_05,Moon Utility Services - Starter (30 seats),Closed Lost,13800,Starter,Mid-Market,Paid,2025-08-13,2025-11-02,2025-11-02,true,false,Price
-opp_0183,acc_0236,con_00743,tm_08,Mcintosh Property Maintenance Group - Growth (90 seats),Closed Lost,55300,Growth,Enterprise,Paid,2025-08-17,2025-11-09,2025-11-09,true,false,Price
-opp_0184,acc_0311,con_00633,tm_04,Martinez Elevator - Growth (106 seats),Closed Won,69900,Growth,Mid-Market,Inbound Web,2025-08-17,2025-11-05,2025-11-05,true,true,
-opp_0185,acc_0239,con_00790,tm_05,Westbrook Climate Services - Growth (68 seats),Closed Lost,40700,Growth,Mid-Market,Paid,2025-08-19,2025-09-19,2025-09-19,true,false,Lost to Competitor
-opp_0186,acc_0332,con_01027,tm_06,Jenniferbury Vertical Transport - Growth (70 seats),Closed Lost,43400,Growth,Mid-Market,Paid,2025-08-19,2025-09-02,2025-09-02,true,false,Timing / Budget
-opp_0187,acc_0330,con_01031,tm_08,Leonard Fire & Safety Group - Scale (280 seats),Closed Lost,212900,Scale,Enterprise,Inbound Web,2025-08-21,2025-11-23,2025-11-23,true,false,Lost to Competitor
-opp_0188,acc_0274,con_00798,tm_02,Woods Communications - Starter (18 seats),Closed Lost,8000,Starter,SMB,Partner,2025-08-22,2025-08-31,2025-08-31,true,false,No Decision / Status Quo
-opp_0189,acc_0280,con_00896,tm_05,West Medical Systems Service - Starter (21 seats),Closed Lost,8900,Starter,Mid-Market,Outbound,2025-08-24,2025-11-18,2025-11-18,true,false,Missing Feature
-opp_0190,acc_0323,con_01059,tm_05,Williams Alarm & Monitoring Co. - Growth (85 seats),Closed Won,52500,Growth,Mid-Market,Event,2025-09-04,2025-10-19,2025-10-19,true,true,
-opp_0191,acc_0337,con_01049,tm_05,Gross Building Services Co. - Scale (387 seats),Closed Won,304100,Scale,Mid-Market,Inbound Web,2025-09-04,2025-11-03,2025-11-03,true,true,
-opp_0192,acc_0319,con_01035,tm_03,Brown Vertical Transport - Starter (18 seats),Closed Won,7500,Starter,SMB,Paid,2025-09-06,2025-10-07,2025-10-07,true,true,
-opp_0193,acc_0317,con_01054,tm_04,Westbrook Heating & Air Group - Growth (117 seats),Closed Won,73300,Growth,Mid-Market,Outbound,2025-09-09,2025-12-27,2025-12-27,true,true,
-opp_0194,acc_0328,con_01089,tm_04,Cedar Power Services - Starter (25 seats),Closed Lost,11200,Starter,Mid-Market,Outbound,2025-09-10,2025-12-06,2025-12-06,true,false,Timing / Budget
-opp_0195,acc_0346,con_01063,tm_08,Robertfurt Climate Services - Scale (331 seats),Closed Lost,256800,Scale,Enterprise,Inbound Web,2025-09-12,2025-12-15,2025-12-15,true,false,No Decision / Status Quo
-opp_0196,acc_0326,con_01076,tm_08,Spencerchester Fiber Services Inc. - Scale (324 seats),Closed Won,258300,Scale,Enterprise,Inbound Web,2025-09-15,2025-12-21,2025-12-21,true,true,
-opp_0197,acc_0331,con_01048,tm_02,Granite Comfort Systems - Starter (14 seats),Closed Lost,5500,Starter,SMB,Inbound Web,2025-09-16,2025-10-16,2025-10-16,true,false,Lost to Competitor
-opp_0198,acc_0334,con_00693,tm_01,Riverbend Property Maintenance - Starter (18 seats),Closed Won,8300,Starter,SMB,Paid,2025-09-16,2025-10-12,2025-10-12,true,true,
-opp_0199,acc_0446,con_01069,tm_01,Rangel Lift Services - Starter (21 seats),Closed Lost,8500,Starter,SMB,Outbound,2025-09-17,2025-10-25,2025-10-25,true,false,Champion Left
-opp_0200,acc_0401,con_01068,tm_03,Bluewater Medical Systems Service Inc. - Starter (21 seats),Closed Lost,8500,Starter,SMB,Inbound Web,2025-09-18,2025-11-28,2025-11-28,true,false,Price
-opp_0201,acc_0340,con_01056,tm_01,Bluewater Facility Services - Starter (21 seats),Closed Won,9900,Starter,SMB,Inbound Web,2025-09-19,2025-11-02,2025-11-02,true,true,
-opp_0202,acc_0333,con_01046,tm_03,James Lift Services LLC - Starter (22 seats),Closed Lost,9900,Starter,SMB,Partner,2025-09-23,2025-10-08,2025-10-08,true,false,
-opp_0203,acc_0339,con_01094,tm_03,Bluewater Property Maintenance - Starter (26 seats),Closed Lost,10500,Starter,SMB,Outbound,2025-09-23,2025-10-06,2025-10-06,true,false,Missing Feature
-opp_0204,acc_0342,con_01091,tm_01,Mckinney Network Services Co. - Starter (25 seats),Closed Won,11300,Starter,SMB,Event,2025-09-23,2025-10-15,2025-10-15,true,true,
-opp_0205,acc_0350,con_01095,tm_06,Lake Network Services Group - Growth (46 seats),Closed Won,27800,Growth,Mid-Market,Inbound Web,2025-09-24,2025-11-09,2025-11-09,true,true,
-opp_0206,acc_0343,con_01130,tm_01,Monroe Telecom Contractors - Starter (15 seats),Closed Won,6100,Starter,SMB,Event,2025-09-24,2025-10-21,2025-10-21,true,true,
-opp_0207,acc_0446,con_01069,tm_01,Rangel Lift Services - Starter (27 seats),Closed Lost,12800,Starter,SMB,Outbound,2025-09-25,2025-10-24,2025-10-24,true,false,Timing / Budget
-opp_0208,acc_0183,con_00576,tm_05,Olson Network Services - Scale (506 seats),Closed Lost,419100,Scale,Mid-Market,Event,2025-09-28,2025-11-21,2025-11-21,true,false,Lost to Competitor
-opp_0209,acc_0335,con_01055,tm_07,Frontier Comfort Systems - Scale (235 seats),Closed Lost,192800,Scale,Enterprise,Outbound,2025-09-29,2026-01-01,2026-01-01,true,false,Timing / Budget
-opp_0210,acc_0360,con_01065,tm_04,Patriot Climate Services - Starter (27 seats),Closed Lost,12300,Starter,Mid-Market,Inbound Web,2025-09-30,2025-11-19,2025-11-19,true,false,No Decision / Status Quo
-opp_0211,acc_0347,con_01128,tm_06,Bluewater Mechanical Group - Growth (71 seats),Closed Lost,43300,Growth,Mid-Market,Inbound Web,2025-09-30,2025-11-17,2025-11-17,true,false,Missing Feature
-opp_0212,acc_0355,con_01079,tm_07,South Climate Services - Scale (286 seats),Closed Lost,238300,Scale,Enterprise,Outbound,2025-10-02,2025-12-20,2025-12-20,true,false,No Decision / Status Quo
-opp_0213,acc_0187,con_00624,tm_03,Stonebridge Security - Starter (27 seats),Closed Lost,12900,Starter,SMB,Outbound,2025-10-02,2025-10-14,2025-10-14,true,false,No Decision / Status Quo
-opp_0214,acc_0341,con_01153,tm_02,North Network Services - Growth (41 seats),Closed Lost,23100,Growth,SMB,Inbound Web,2025-10-03,2025-11-20,2025-11-20,true,false,Lost to Competitor
-opp_0215,acc_0461,con_01074,tm_07,Brownmouth Mechanical - Scale (395 seats),Closed Lost,298100,Scale,Enterprise,Inbound Web,2025-10-09,2026-02-21,2026-02-21,true,false,No Decision / Status Quo
-opp_0216,acc_0394,con_01099,tm_08,Jenningsfort Facility Services - Scale (381 seats),Closed Lost,304300,Scale,Enterprise,Outbound,2025-10-11,2025-11-22,2025-11-22,true,false,
-opp_0217,acc_0344,con_01110,tm_06,Harborview Building Services Co. - Growth (81 seats),Closed Lost,46300,Growth,Mid-Market,Outbound,2025-10-16,2026-03-23,2026-03-23,true,false,No Decision / Status Quo
-opp_0218,acc_0349,con_01106,tm_05,East Imaging Service Group - Growth (47 seats),Closed Lost,26300,Growth,Mid-Market,Outbound,2025-10-17,2026-01-01,2026-01-01,true,false,Timing / Budget
-opp_0219,acc_0232,con_00734,tm_06,Keystone Security - Growth (62 seats),Closed Lost,33600,Growth,Mid-Market,Paid,2025-10-18,2025-12-30,2025-12-30,true,false,Lost to Competitor
-opp_0220,acc_0366,con_00594,tm_06,Hall Comfort Systems - Growth (89 seats),Closed Won,53200,Growth,Mid-Market,Partner,2025-10-18,2025-12-04,2025-12-04,true,true,
-opp_0221,acc_0345,con_01137,tm_06,Rodriguez Integrated Security - Scale (364 seats),Closed Lost,301300,Scale,Mid-Market,Paid,2025-10-18,2025-12-21,2025-12-21,true,false,No Decision / Status Quo
-opp_0222,acc_0351,con_01151,tm_03,West Alarm & Monitoring - Starter (15 seats),Closed Lost,6500,Starter,SMB,Inbound Web,2025-10-18,2025-11-01,2025-11-01,true,false,Champion Left
-opp_0223,acc_0361,con_01088,tm_02,Elijahchester Facilities Group - Starter (15 seats),Closed Lost,6100,Starter,SMB,Partner,2025-10-21,2025-10-29,2025-10-29,true,false,
-opp_0224,acc_0359,con_01096,tm_05,Lake Climate Services - Growth (97 seats),Closed Won,57800,Growth,Mid-Market,Partner,2025-10-22,2025-11-25,2025-11-25,true,true,
-opp_0225,acc_0336,con_01141,tm_04,Woodsberg Climate Services - Starter (27 seats),Closed Won,11800,Starter,Mid-Market,Inbound Web,2025-10-23,2025-11-18,2025-11-18,true,true,
-opp_0226,acc_0348,con_01123,tm_07,Bluewater Climate Services Co. - Scale (364 seats),Closed Lost,255900,Scale,Enterprise,Inbound Web,2025-10-25,2026-01-22,2026-01-22,true,false,No Decision / Status Quo
-opp_0227,acc_0260,con_00785,tm_04,Hill Heating & Air - Scale (492 seats),Closed Lost,406400,Scale,Mid-Market,Event,2025-10-28,2025-12-08,2025-12-08,true,false,
-opp_0228,acc_0353,con_01173,tm_05,Evergreen Facility Services LLC - Growth (77 seats),Closed Lost,43500,Growth,Mid-Market,Event,2025-10-29,2025-12-12,2025-12-12,true,false,Lost to Competitor
-opp_0229,acc_0371,con_01140,tm_04,Harborview Facilities Group - Growth (76 seats),Closed Won,46300,Growth,Mid-Market,Inbound Web,2025-10-31,2025-12-28,2025-12-28,true,true,
-opp_0230,acc_0365,con_01145,tm_05,Brady Heating & Air - Growth (106 seats),Closed Lost,59700,Growth,Mid-Market,Inbound Web,2025-11-02,2025-12-29,2025-12-29,true,false,Price
-opp_0231,acc_0363,con_01186,tm_05,Howardfort Lift Services - Scale (250 seats),Closed Lost,206200,Scale,Mid-Market,Outbound,2025-11-03,2025-12-09,2025-12-09,true,false,No Decision / Status Quo
-opp_0232,acc_0362,con_01210,tm_06,Ironwood Medical Systems Service - Growth (79 seats),Closed Lost,45300,Growth,Mid-Market,Outbound,2025-11-06,2026-03-20,2026-03-20,true,false,No Decision / Status Quo
-opp_0233,acc_0228,con_00784,tm_08,Greer Building Services - Scale (220 seats),Closed Lost,162900,Scale,Enterprise,Outbound,2025-11-07,2026-05-05,2026-05-05,true,false,
-opp_0234,acc_0376,con_01199,tm_02,Jasonmouth Comfort Systems - Growth (43 seats),Closed Won,24000,Growth,SMB,Inbound Web,2025-11-10,2025-12-13,2025-12-13,true,true,
-opp_0235,acc_0375,con_01193,tm_08,Copeland Climate Services - Scale (202 seats),Closed Lost,156600,Scale,Enterprise,Paid,2025-11-11,2026-01-26,2026-01-26,true,false,Price
-opp_0236,acc_0372,con_01180,tm_06,Cedar Building Services LLC - Growth (105 seats),Closed Lost,59600,Growth,Mid-Market,Paid,2025-11-12,2026-01-22,2026-01-22,true,false,Missing Feature
-opp_0237,acc_0364,con_01144,tm_03,Edwards Heating & Air - Starter (15 seats),Closed Lost,6500,Starter,SMB,Inbound Web,2025-11-14,2025-12-09,2025-12-09,true,false,Lost to Competitor
-opp_0238,acc_0369,con_01223,tm_07,Jones Integrated Security - Scale (287 seats),Closed Lost,223700,Scale,Enterprise,Paid,2025-11-15,2026-02-11,2026-02-11,true,false,No Decision / Status Quo
-opp_0239,acc_0314,con_01043,tm_06,Ironwood Climate Services - Starter (19 seats),Closed Lost,8400,Starter,Mid-Market,Outbound,2025-11-16,2026-01-23,2026-01-23,true,false,Missing Feature
-opp_0240,acc_0382,con_01232,tm_05,Metro Elevator LLC - Growth (74 seats),Closed Lost,44600,Growth,Mid-Market,Paid,2025-11-17,2026-01-29,2026-01-29,true,false,Lost to Competitor
-opp_0241,acc_0498,con_01162,tm_01,Lakeshore Telecom Contractors - Starter (34 seats),Closed Lost,13900,Starter,SMB,Inbound Web,2025-11-19,2025-12-18,2025-12-18,true,false,Missing Feature
-opp_0242,acc_0338,con_01197,tm_01,Frontier Clinical Engineering LLC - Starter (11 seats),Closed Won,5000,Starter,SMB,Outbound,2025-11-21,2025-12-02,2025-12-02,true,true,
-opp_0243,acc_0356,con_01218,tm_02,Silverline Property Maintenance - Starter (18 seats),Closed Won,8100,Starter,SMB,Inbound Web,2025-11-21,2025-12-27,2025-12-27,true,true,
-opp_0244,acc_0358,con_01234,tm_05,Makaylaborough Facility Services - Growth (43 seats),Closed Won,26000,Growth,Mid-Market,Partner,2025-11-23,2025-12-30,2025-12-30,true,true,
-opp_0245,acc_0378,con_01154,tm_05,Diaz Telecom Contractors - Growth (79 seats),Closed Lost,45500,Growth,Mid-Market,Inbound Web,2025-11-23,2026-01-31,2026-01-31,true,false,Timing / Budget
-opp_0246,acc_0420,con_01231,tm_04,Olson Fire & Safety Inc. - Growth (122 seats),Closed Lost,76900,Growth,Mid-Market,Inbound Web,2025-11-24,2025-12-09,2025-12-09,true,false,Lost to Competitor
-opp_0247,acc_0255,con_00821,tm_08,Watson Clinical Engineering Group - Scale (287 seats),Closed Lost,236000,Scale,Enterprise,Inbound Web,2025-11-25,2026-03-09,2026-03-09,true,false,Price
-opp_0248,acc_0373,con_01166,tm_03,Stonebridge Line Contractors - Starter (15 seats),Closed Lost,6000,Starter,SMB,Partner,2025-11-25,2025-12-05,2025-12-05,true,false,Timing / Budget
-opp_0249,acc_0377,con_01203,tm_01,Calderon Climate Services - Starter (27 seats),Closed Lost,11000,Starter,SMB,Inbound Web,2025-11-25,2025-12-06,2025-12-06,true,false,Champion Left
-opp_0250,acc_0374,con_01240,tm_05,Coreymouth Facility Services Group - Growth (59 seats),Closed Lost,34800,Growth,Mid-Market,Partner,2025-11-29,2025-12-24,2025-12-24,true,false,Price
-opp_0251,acc_0384,con_01155,tm_06,Lloyd Integrated Security - Starter (17 seats),Closed Lost,7700,Starter,Mid-Market,Paid,2025-11-30,2026-01-24,2026-01-24,true,false,No Decision / Status Quo
-opp_0252,acc_0357,con_00793,tm_04,Brown Lift Services - Growth (77 seats),Closed Won,50000,Growth,Mid-Market,Paid,2025-11-30,2026-01-27,2026-01-27,true,true,
-opp_0253,acc_0354,con_01196,tm_02,Harborview Lift Services - Starter (26 seats),Closed Won,11500,Starter,SMB,Outbound,2025-11-30,2025-12-22,2025-12-22,true,true,
-opp_0254,acc_0380,con_01255,tm_04,Keystone Heating & Air - Growth (81 seats),Closed Won,52800,Growth,Mid-Market,Inbound Web,2025-12-07,2026-01-28,2026-01-28,true,true,
-opp_0255,acc_0367,con_01211,tm_02,Nicoleborough Facility Services LLC - Growth (75 seats),Closed Won,43300,Growth,SMB,Paid,2025-12-08,2025-12-31,2025-12-31,true,true,
-opp_0256,acc_0395,con_01191,tm_07,Ortiz Facility Services - Scale (258 seats),Closed Lost,197700,Scale,Enterprise,Event,2025-12-09,2026-03-01,2026-03-01,true,false,Lost to Competitor
-opp_0257,acc_0461,con_01074,tm_08,Brownmouth Mechanical - Scale (353 seats),Closed Lost,244900,Scale,Enterprise,Inbound Web,2025-12-09,2026-02-26,2026-02-26,true,false,Lost to Competitor
-opp_0258,acc_0433,con_01165,tm_02,Silverline Alarm & Monitoring - Starter (15 seats),Closed Lost,6500,Starter,SMB,Inbound Web,2025-12-09,2025-12-16,2025-12-16,true,false,Lost to Competitor
-opp_0259,acc_0245,con_00786,tm_03,New Comfort Systems LLC - Starter (16 seats),Closed Lost,7200,Starter,SMB,Inbound Web,2025-12-09,2025-12-29,2025-12-29,true,false,Lost to Competitor
-opp_0260,acc_0391,con_01185,tm_03,White Fire & Safety Inc. - Starter (28 seats),Closed Won,13300,Starter,SMB,Outbound,2025-12-09,2025-12-28,2025-12-28,true,true,
-opp_0261,acc_0379,con_01241,tm_02,Ironwood Elevator Group - Starter (15 seats),Closed Lost,6100,Starter,SMB,Event,2025-12-10,2025-12-26,2025-12-26,true,false,Missing Feature
-opp_0262,acc_0352,con_01220,tm_03,Bryan Plumbing & HVAC - Starter (22 seats),Closed Won,10000,Starter,SMB,Inbound Web,2025-12-13,2025-12-29,2025-12-29,true,true,
-opp_0263,acc_0397,con_01213,tm_02,Miller Fire & Safety - Starter (18 seats),Closed Lost,7300,Starter,SMB,Outbound,2025-12-15,2026-01-28,2026-01-28,true,false,No Decision / Status Quo
-opp_0264,acc_0388,con_00873,tm_01,Brightpath Medical Systems Service - Starter (14 seats),Closed Won,5600,Starter,SMB,Partner,2025-12-16,2025-12-22,2025-12-22,true,true,
-opp_0265,acc_0368,con_01262,tm_03,Cedar Facility Services - Growth (83 seats),Closed Won,54400,Growth,SMB,Event,2025-12-16,2025-12-30,2025-12-30,true,true,
-opp_0266,acc_0399,con_01282,tm_02,Sextonport Power Services - Starter (21 seats),Closed Lost,8700,Starter,SMB,Event,2025-12-17,2025-12-22,2025-12-22,true,false,
-opp_0267,acc_0387,con_01216,tm_01,United Vertical Transport Inc. - Starter (23 seats),Closed Lost,10400,Starter,SMB,Inbound Web,2025-12-17,2026-01-19,2026-01-19,true,false,Timing / Budget
-opp_0268,acc_0396,con_01206,tm_07,Lake Vertical Transport - Scale (519 seats),Closed Lost,389600,Scale,Enterprise,Event,2025-12-19,2026-03-08,2026-03-08,true,false,No Decision / Status Quo
-opp_0269,acc_0370,con_01242,tm_08,East Fire & Safety - Scale (367 seats),Closed Won,291900,Scale,Enterprise,Inbound Web,2025-12-20,2026-04-13,2026-04-13,true,true,
-opp_0270,acc_0386,con_01279,tm_04,Andrewview Facilities Group - Starter (21 seats),Closed Won,9900,Starter,Mid-Market,Paid,2025-12-31,2026-04-05,2026-04-05,true,true,
-opp_0271,acc_0398,con_01258,tm_02,Farmer Fiber Services - Growth (92 seats),Closed Lost,54400,Growth,SMB,Outbound,2025-12-31,2026-01-28,2026-01-28,true,false,Price
-opp_0272,acc_0383,con_01265,tm_07,Sellers Alarm & Monitoring - Growth (91 seats),Closed Won,60000,Growth,Enterprise,Outbound,2026-01-03,2026-03-25,2026-03-25,true,true,
-opp_0273,acc_0406,con_01225,tm_07,Sanchez Fiber Services Group - Scale (223 seats),Closed Lost,174600,Scale,Enterprise,Paid,2026-01-03,2026-04-18,2026-04-18,true,false,
-opp_0274,acc_0381,con_01305,tm_01,Oakridge Plumbing & HVAC Co. - Starter (25 seats),Closed Won,10100,Starter,SMB,Partner,2026-01-05,2026-02-01,2026-02-01,true,true,
-opp_0275,acc_0390,con_01296,tm_02,Keystone Imaging Service Co. - Growth (89 seats),Closed Won,50100,Growth,SMB,Inbound Web,2026-01-08,2026-02-03,2026-02-03,true,true,
-opp_0276,acc_0408,con_01303,tm_08,Hall Imaging Service - Scale (375 seats),Closed Lost,283300,Scale,Enterprise,Inbound Web,2026-01-12,2026-09-06,2026-09-06,true,false,No Decision / Status Quo
-opp_0277,acc_0385,con_00858,tm_03,Frontier Communications - Starter (23 seats),Closed Won,10100,Starter,SMB,Partner,2026-01-13,2026-02-02,2026-02-02,true,true,
-opp_0278,acc_0389,con_01252,tm_03,Lisafort Climate Services - Starter (23 seats),Closed Won,9500,Starter,SMB,Outbound,2026-01-15,2026-02-27,2026-02-27,true,true,
-opp_0279,acc_0470,con_01042,tm_05,Prairie Utility Services Co. - Growth (61 seats),Closed Lost,40000,Growth,Mid-Market,Outbound,2026-01-17,2026-03-03,2026-03-03,true,false,
-opp_0280,acc_0393,con_01278,tm_05,Reynolds Building Services - Growth (97 seats),Closed Won,54100,Growth,Mid-Market,Inbound Web,2026-01-17,2026-04-22,2026-04-22,true,true,
-opp_0281,acc_0400,con_01312,tm_03,Redline Vertical Transport Co. - Starter (21 seats),Proposal,10000,Starter,SMB,Paid,2026-01-19,2026-12-12,2026-10-21,false,false,
-opp_0282,acc_0403,con_01344,tm_08,Henry Heating & Air Co. - Scale (351 seats),Closed Lost,291000,Scale,Enterprise,Inbound Web,2026-01-23,2026-06-27,2026-06-27,true,false,Price
-opp_0283,acc_0415,con_01257,tm_01,Taylor Climate Services - Starter (27 seats),Closed Lost,11100,Starter,SMB,Partner,2026-01-28,2026-02-17,2026-02-17,true,false,Timing / Budget
-opp_0284,acc_0407,con_01289,tm_08,Prairie Biomedical - Scale (190 seats),Discovery,139900,Scale,Enterprise,Event,2026-01-29,2026-10-14,2026-09-23,false,false,
-opp_0285,acc_0269,con_00851,tm_05,Wood Plumbing & HVAC - Starter (20 seats),Discovery,9000,Starter,Mid-Market,Outbound,2026-01-29,2027-01-22,2026-09-25,false,false,
-opp_0286,acc_0404,con_01307,tm_05,Stonebridge Climate Services - Growth (57 seats),Closed Lost,35900,Growth,Mid-Market,Inbound Web,2026-01-29,2026-02-25,2026-02-25,true,false,Missing Feature
-opp_0287,acc_0392,con_01349,tm_07,Bluewater Elevator - Scale (224 seats),Closed Won,173800,Scale,Enterprise,Paid,2026-01-31,2026-05-25,2026-05-25,true,true,
-opp_0288,acc_0405,con_01324,tm_08,Evergreen Energy Services - Scale (534 seats),Closed Lost,376300,Scale,Enterprise,Outbound,2026-02-01,2026-07-15,2026-07-15,true,false,Timing / Budget
-opp_0289,acc_0417,con_01267,tm_05,Nelson Facility Services - Starter (13 seats),Closed Lost,6200,Starter,Mid-Market,Partner,2026-02-01,2026-03-02,2026-03-02,true,false,Lost to Competitor
-opp_0290,acc_0410,con_01323,tm_04,Allied Elevator - Growth (98 seats),Proposal,62100,Growth,Mid-Market,Paid,2026-02-03,2026-12-31,2026-10-25,false,false,
-opp_0291,acc_0414,con_01345,tm_03,Palmer Imaging Service Group - Starter (26 seats),Closed Lost,11100,Starter,SMB,Outbound,2026-02-04,2026-03-02,2026-03-02,true,false,
-opp_0292,acc_0271,con_00837,tm_07,Lake Facility Services Inc. - Scale (331 seats),Closed Lost,276000,Scale,Enterprise,Paid,2026-02-06,2026-05-09,2026-05-09,true,false,No Decision / Status Quo
-opp_0293,acc_0411,con_01286,tm_05,Rios Clinical Engineering - Starter (16 seats),Closed Won,7400,Starter,Mid-Market,Outbound,2026-02-07,2026-04-11,2026-04-11,true,true,
-opp_0294,acc_0413,con_01342,tm_08,Carter Biomedical - Scale (244 seats),Proposal,171300,Scale,Enterprise,Inbound Web,2026-02-11,2026-12-14,2026-09-25,false,false,
-opp_0295,acc_0409,con_01290,tm_08,Martinezberg Power Services LLC - Scale (377 seats),Closed Lost,316500,Scale,Enterprise,Paid,2026-02-12,2026-05-19,2026-05-19,true,false,No Decision / Status Quo
-opp_0296,acc_0255,con_00821,tm_08,Watson Clinical Engineering Group - Growth (65 seats),Closed Lost,36100,Growth,Enterprise,Event,2026-02-16,2026-04-27,2026-04-27,true,false,Price
-opp_0297,acc_0412,con_01337,tm_02,West Heating & Air - Starter (14 seats),Closed Lost,6400,Starter,SMB,Inbound Web,2026-02-17,2026-03-26,2026-03-26,true,false,Lost to Competitor
-opp_0298,acc_0423,con_01389,tm_07,Pioneer Telecom Contractors - Scale (227 seats),Proposal,181200,Scale,Enterprise,Inbound Web,2026-02-18,2027-01-14,2026-09-25,false,false,
-opp_0299,acc_0300,con_00945,tm_04,Gutierrez Biomedical Group - Scale (361 seats),Closed Lost,284500,Scale,Mid-Market,Outbound,2026-02-18,2026-03-25,2026-03-25,true,false,
-opp_0300,acc_0419,con_01398,tm_05,Wilson Imaging Service - Growth (80 seats),Closed Lost,46700,Growth,Mid-Market,Inbound Web,2026-02-21,2026-03-23,2026-03-23,true,false,Timing / Budget
-opp_0301,acc_0289,con_00953,tm_06,Bluewater Network Services LLC - Scale (338 seats),Demo,234800,Scale,Mid-Market,Partner,2026-02-22,2026-09-11,2026-08-24,false,false,
-opp_0302,acc_0425,con_01402,tm_04,Copperfield Energy Services - Scale (339 seats),Closed Lost,261800,Scale,Mid-Market,Outbound,2026-02-24,2026-04-08,2026-04-08,true,false,
-opp_0303,acc_0422,con_01341,tm_02,Russell Mechanical LLC - Growth (59 seats),Discovery,34100,Growth,SMB,Inbound Web,2026-02-24,2026-11-03,2026-09-23,false,false,
-opp_0304,acc_0416,con_00918,tm_05,Redline Facilities Group - Scale (187 seats),Closed Won,146700,Scale,Mid-Market,Inbound Web,2026-02-27,2026-05-07,2026-05-07,true,true,
-opp_0305,acc_0394,con_01099,tm_07,Jenningsfort Facility Services - Scale (485 seats),Closed Won,373600,Scale,Enterprise,Inbound Web,2026-03-01,2026-07-23,2026-07-23,true,true,
-opp_0306,acc_0418,con_01371,tm_06,Northgate Elevator - Growth (56 seats),Closed Won,34300,Growth,Mid-Market,Inbound Web,2026-03-04,2026-04-07,2026-04-07,true,true,
-opp_0307,acc_0402,con_01347,tm_03,Little Building Services Inc. - Growth (54 seats),Closed Won,30000,Growth,SMB,Inbound Web,2026-03-04,2026-03-26,2026-03-26,true,true,
-opp_0308,acc_0431,con_01351,tm_08,Riverbend Security - Scale (259 seats),Closed Lost,183300,Scale,Enterprise,Paid,2026-03-06,2026-08-06,2026-08-06,true,false,
-opp_0309,acc_0500,con_01339,tm_05,Washington Property Maintenance - Scale (393 seats),Closed Lost,288600,Scale,Mid-Market,Paid,2026-03-06,2026-05-14,2026-05-14,true,false,No Decision / Status Quo
-opp_0310,acc_0265,con_00849,tm_02,Esparza Heating & Air - Growth (80 seats),Closed Lost,48200,Growth,SMB,Outbound,2026-03-06,2026-04-06,2026-04-06,true,false,Lost to Competitor
-opp_0311,acc_0401,con_01068,tm_03,Bluewater Medical Systems Service Inc. - Starter (14 seats),Closed Won,5700,Starter,SMB,Outbound,2026-03-12,2026-04-15,2026-04-15,true,true,
-opp_0312,acc_0252,con_00746,tm_02,Lake Building Services - Starter (17 seats),Closed Lost,6900,Starter,SMB,Inbound Web,2026-03-12,2026-04-08,2026-04-08,true,false,Timing / Budget
-opp_0313,acc_0420,con_01231,tm_04,Olson Fire & Safety Inc. - Growth (79 seats),Closed Won,47900,Growth,Mid-Market,Inbound Web,2026-03-14,2026-05-20,2026-05-20,true,true,
-opp_0314,acc_0427,con_01375,tm_04,New Biomedical - Growth (88 seats),Discovery,53700,Growth,Mid-Market,Event,2026-03-14,2026-09-11,2026-06-26,false,false,
-opp_0315,acc_0435,con_01376,tm_03,Flemington Facilities Group - Starter (18 seats),Closed Lost,7600,Starter,SMB,Outbound,2026-03-16,2026-04-23,2026-04-23,true,false,No Decision / Status Quo
-opp_0316,acc_0313,con_00952,tm_02,Gill Facility Services - Starter (20 seats),Closed Lost,8600,Starter,SMB,Outbound,2026-03-16,2026-04-17,2026-04-17,true,false,Lost to Competitor
-opp_0317,acc_0421,con_01350,tm_05,Ironwood Lift Services - Growth (69 seats),Closed Lost,43200,Growth,Mid-Market,Event,2026-03-18,2026-04-30,2026-04-30,true,false,No Decision / Status Quo
-opp_0318,acc_0424,con_01357,tm_06,Coastal Alarm & Monitoring - Growth (67 seats),Closed Lost,42800,Growth,Mid-Market,Paid,2026-03-19,2026-06-20,2026-06-20,true,false,No Decision / Status Quo
-opp_0319,acc_0436,con_01417,tm_05,Travisport Biomedical - Scale (505 seats),Closed Lost,376100,Scale,Mid-Market,Paid,2026-03-19,2026-05-01,2026-05-01,true,false,Champion Left
-opp_0320,acc_0426,con_01418,tm_01,Lakeshore Line Contractors - Starter (15 seats),Discovery,7100,Starter,SMB,Event,2026-03-19,2027-01-15,2026-08-12,false,false,
-opp_0321,acc_0191,con_00637,tm_07,Dennis Climate Services - Scale (231 seats),Closed Lost,167700,Scale,Enterprise,Partner,2026-03-20,2026-06-28,2026-06-28,true,false,Lost to Competitor
-opp_0322,acc_0441,con_01380,tm_02,Summit Fiber Services - Starter (15 seats),Demo,,Starter,SMB,Outbound,2026-03-20,2026-09-23,2026-07-08,false,false,
-opp_0323,acc_0438,con_01386,tm_08,Port Fiber Services - Scale (196 seats),Closed Lost,161300,Scale,Enterprise,Inbound Web,2026-03-27,2026-08-01,2026-08-01,true,false,Missing Feature
-opp_0324,acc_0432,con_01433,tm_07,Hayesmouth Biomedical - Scale (479 seats),Closed Lost,361100,Scale,Enterprise,Partner,2026-03-27,2026-08-19,2026-08-19,true,false,Missing Feature
-opp_0325,acc_0247,con_00759,tm_07,Pioneer Communications Inc. - Scale (346 seats),Closed Lost,238900,Scale,Enterprise,Event,2026-03-28,2026-06-13,2026-06-13,true,false,Timing / Budget
-opp_0326,acc_0440,con_01369,tm_05,Stonebridge Property Maintenance - Scale (456 seats),Closed Won,378700,Scale,Mid-Market,Paid,2026-03-29,2026-06-21,2026-06-21,true,true,
-opp_0327,acc_0222,con_00745,tm_06,East Communications LLC - Scale (245 seats),Discovery,191800,Scale,Mid-Market,Event,2026-03-31,2026-11-13,2026-09-24,false,false,
-opp_0328,acc_0430,con_01411,tm_02,Davis Vertical Transport - Starter (23 seats),Closed Lost,9600,Starter,SMB,Partner,2026-04-02,2026-04-24,2026-04-24,true,false,No Decision / Status Quo
-opp_0329,acc_0428,con_01406,tm_05,Hogan Alarm & Monitoring Inc. - Starter (19 seats),Closed Lost,8600,Starter,Mid-Market,Partner,2026-04-03,2026-04-16,2026-04-16,true,false,Lost to Competitor
-opp_0330,acc_0448,con_01404,tm_08,Pioneer Comfort Systems Inc. - Growth (66 seats),Closed Lost,39200,Growth,Enterprise,Inbound Web,2026-04-07,2026-07-10,2026-07-10,true,false,Champion Left
-opp_0331,acc_0447,con_01426,tm_01,Meza Telecom Contractors - Starter (28 seats),Closed Lost,11800,Starter,SMB,Paid,2026-04-07,2026-05-17,2026-05-17,true,false,Missing Feature
-opp_0332,acc_0450,con_01485,tm_08,Robles Energy Services - Scale (366 seats),Closed Lost,264400,Scale,Enterprise,Outbound,2026-04-16,2026-06-11,2026-06-11,true,false,Lost to Competitor
-opp_0333,acc_0439,con_01486,tm_04,Harborview Heating & Air Co. - Growth (86 seats),Closed Lost,54300,Growth,Mid-Market,Paid,2026-04-24,2026-07-09,2026-07-09,true,false,
-opp_0334,acc_0442,con_01420,tm_02,Micheleborough Facilities Group LLC - Growth (67 seats),Closed Lost,39900,Growth,SMB,Outbound,2026-04-24,2026-05-31,2026-05-31,true,false,Champion Left
-opp_0335,acc_0445,con_01423,tm_08,Burke Telecom Contractors - Scale (398 seats),Proposal,288500,Scale,Enterprise,Inbound Web,2026-04-26,2026-11-22,2026-08-12,false,false,
-opp_0336,acc_0282,con_00964,tm_06,Riverbend Comfort Systems Co. - Scale (212 seats),Closed Lost,157000,Scale,Mid-Market,Outbound,2026-04-27,2026-07-01,2026-07-01,true,false,Timing / Budget
-opp_0337,acc_0443,con_01500,tm_05,New Fire & Safety LLC - Growth (97 seats),Closed Lost,62800,Growth,Mid-Market,Paid,2026-04-28,2026-06-06,2026-06-06,true,false,
-opp_0338,acc_0433,con_01165,tm_01,Silverline Alarm & Monitoring - Starter (31 seats),Closed Won,12300,Starter,SMB,Partner,2026-05-02,2026-06-01,2026-06-01,true,true,
-opp_0339,acc_0372,con_01180,tm_06,Cedar Building Services LLC - Growth (74 seats),Closed Lost,42600,Growth,Mid-Market,Outbound,2026-05-08,2026-06-07,2026-06-07,true,false,No Decision / Status Quo
-opp_0340,acc_0454,con_01452,tm_06,South Imaging Service - Growth (111 seats),Closed Won,65000,Growth,Mid-Market,Event,2026-05-09,2026-06-30,2026-06-30,true,true,
-opp_0341,acc_0453,con_00644,tm_03,Northgate Alarm & Monitoring - Growth (49 seats),Closed Won,32100,Growth,SMB,Inbound Web,2026-05-09,2026-06-20,2026-06-20,true,true,
-opp_0342,acc_0456,con_01495,tm_04,Robles Heating & Air - Scale (341 seats),Closed Lost,281000,Scale,Mid-Market,Outbound,2026-05-10,2026-06-12,2026-06-12,true,false,Missing Feature
-opp_0343,acc_0460,con_01445,tm_02,Davis Biomedical LLC - Starter (18 seats),Closed Lost,7600,Starter,SMB,Paid,2026-05-10,2026-05-29,2026-05-29,true,false,
-opp_0344,acc_0437,con_01514,tm_01,Petersmouth Building Services - Starter (25 seats),Closed Won,10500,Starter,SMB,Inbound Web,2026-05-13,2026-06-14,2026-06-14,true,true,
-opp_0345,acc_0410,con_01323,tm_05,Allied Elevator - Growth (60 seats),Closed Lost,38500,Growth,Mid-Market,Paid,2026-05-17,2026-07-14,2026-07-14,true,false,
-opp_0346,acc_0429,con_01532,tm_03,Kemp Energy Services Group - Starter (20 seats),Closed Won,8000,Starter,SMB,Inbound Web,2026-05-17,2026-06-08,2026-06-08,true,true,
-opp_0347,acc_0384,con_01155,tm_06,Lloyd Integrated Security - Scale (303 seats),Demo,240500,Scale,Mid-Market,Partner,2026-05-18,2026-09-30,2026-09-29,false,false,
-opp_0348,acc_0434,con_01494,tm_06,Cunningham Communications - Scale (286 seats),Closed Won,234900,Scale,Mid-Market,Inbound Web,2026-05-19,2026-06-29,2026-06-29,true,true,
-opp_0349,acc_0451,con_01459,tm_07,Weber Power Services - Scale (390 seats),Closed Lost,291000,Scale,Enterprise,Paid,2026-05-20,2026-10-09,2026-10-09,true,false,Lost to Competitor
-opp_0350,acc_0449,con_01543,tm_05,Berryport Fiber Services Inc. - Growth (85 seats),Closed Won,54500,Growth,Mid-Market,Partner,2026-05-21,2026-06-19,2026-06-19,true,true,
-opp_0351,acc_0458,con_01483,tm_04,Cobb Climate Services - Growth (117 seats),Closed Won,73300,Growth,Mid-Market,Event,2026-05-22,2026-07-12,2026-07-12,true,true,
-opp_0352,acc_0471,con_01522,tm_05,Harborview Energy Services - Growth (58 seats),Demo,37700,Growth,Mid-Market,Inbound Web,2026-05-30,2026-12-18,2026-10-21,false,false,
-opp_0353,acc_0468,con_01568,tm_01,Kelley Elevator - Growth (110 seats),Closed Won,67800,Growth,SMB,Event,2026-05-30,2026-06-20,2026-06-20,true,true,
-opp_0354,acc_0463,con_01478,tm_07,Summit Energy Services - Growth (59 seats),Proposal,35800,Growth,Enterprise,Inbound Web,2026-05-31,2027-01-27,2026-11-23,false,false,
-opp_0355,acc_0500,con_01339,tm_05,Washington Property Maintenance - Growth (75 seats),Closed Lost,41500,Growth,Mid-Market,Paid,2026-06-01,2026-07-02,2026-07-02,true,false,Lost to Competitor
-opp_0356,acc_0459,con_01507,tm_05,Christopherstad Biomedical - Growth (71 seats),Closed Won,43200,Growth,Mid-Market,Inbound Web,2026-06-01,2026-07-15,2026-07-15,true,true,
-opp_0357,acc_0405,con_01324,tm_08,Evergreen Energy Services - Scale (362 seats),Closed Lost,267800,Scale,Enterprise,Inbound Web,2026-06-02,2026-08-07,2026-08-07,true,false,Lost to Competitor
-opp_0358,acc_0446,con_01069,tm_01,Rangel Lift Services - Starter (20 seats),Closed Won,9400,Starter,SMB,Paid,2026-06-05,2026-07-02,2026-07-02,true,true,
-opp_0359,acc_0538,con_01564,tm_02,Harrisonchester Comfort Systems Group - Growth (63 seats),Closed Lost,40400,Growth,SMB,Outbound,2026-06-06,2026-06-16,2026-06-16,true,false,No Decision / Status Quo
-opp_0360,acc_0470,con_01042,tm_04,Prairie Utility Services Co. - Growth (70 seats),Closed Won,43100,Growth,Mid-Market,Event,2026-06-07,2026-08-01,2026-08-01,true,true,
-opp_0361,acc_0455,con_01571,tm_05,Prairie Property Maintenance - Growth (94 seats),Closed Lost,59400,Growth,Mid-Market,Inbound Web,2026-06-07,2026-07-26,2026-07-26,true,false,Price
-opp_0362,acc_0479,con_01487,tm_08,Scott Heating & Air - Scale (501 seats),Closed Lost,386100,Scale,Enterprise,Event,2026-06-10,2026-10-05,2026-10-05,true,false,Lost to Competitor
-opp_0363,acc_0206,con_00619,tm_01,New Energy Services Group - Starter (21 seats),Closed Lost,9300,Starter,SMB,Partner,2026-06-10,2026-06-21,2026-06-21,true,false,No Decision / Status Quo
-opp_0364,acc_0474,con_01563,tm_03,West Fiber Services - Starter (15 seats),Closed Won,6300,Starter,SMB,Inbound Web,2026-06-11,2026-07-07,2026-07-07,true,true,
-opp_0365,acc_0462,con_01548,tm_01,Duarte Facility Services - Starter (13 seats),Closed Lost,5800,Starter,SMB,Inbound Web,2026-06-12,2026-07-27,2026-07-27,true,false,
-opp_0366,acc_0503,con_01584,tm_02,Cedar Climate Services Inc. - Starter (17 seats),Closed Lost,7300,Starter,SMB,Event,2026-06-12,2026-07-03,2026-07-03,true,false,Missing Feature
-opp_0367,acc_0305,con_00998,tm_07,South Fiber Services - Scale (328 seats),Proposal,240800,Scale,Enterprise,Inbound Web,2026-06-14,2026-09-27,2026-08-04,false,false,
-opp_0368,acc_0452,con_01508,tm_05,Ford Medical Systems Service - Growth (64 seats),Closed Won,42000,Growth,Mid-Market,Inbound Web,2026-06-14,2026-09-10,2026-09-10,true,true,
-opp_0369,acc_0532,con_01604,tm_01,Pinecrest Heating & Air - Starter (17 seats),Closed Lost,7900,Starter,SMB,Inbound Web,2026-06-15,2026-08-03,2026-08-03,true,false,Price
-opp_0370,acc_0467,con_01572,tm_01,Hoffman Alarm & Monitoring - Starter (18 seats),Closed Lost,8100,Starter,SMB,Partner,2026-06-15,2026-06-28,2026-06-28,true,false,Price
-opp_0371,acc_0444,con_01535,tm_04,Jamesport Biomedical LLC - Growth (54 seats),Closed Won,35400,Growth,Mid-Market,Inbound Web,2026-06-16,2026-09-06,2026-09-06,true,true,
-opp_0372,acc_0476,con_01586,tm_06,Davila Building Services Inc. - Growth (107 seats),Demo,65400,Growth,Mid-Market,Inbound Web,2026-06-16,2026-12-16,2026-08-15,false,false,
-opp_0373,acc_0465,con_01536,tm_07,Torres Building Services - Growth (62 seats),Discovery,,Growth,Enterprise,Outbound,2026-06-17,2026-11-16,2026-10-03,false,false,
-opp_0374,acc_0464,con_01506,tm_01,Leonard Building Services - Starter (13 seats),Discovery,5500,Starter,SMB,Outbound,2026-06-19,2026-12-20,2026-10-03,false,false,
-opp_0375,acc_0475,con_01617,tm_03,Cedar Property Maintenance - Starter (23 seats),Closed Lost,9200,Starter,SMB,Outbound,2026-06-19,2026-07-10,2026-07-10,true,false,Lost to Competitor
-opp_0376,acc_0330,con_01031,tm_07,Leonard Fire & Safety Group - Scale (303 seats),Proposal,,Scale,Enterprise,Paid,2026-06-22,2026-07-10,2026-07-06,false,false,
-opp_0377,acc_0478,con_01529,tm_08,Evergreen Biomedical - Scale (276 seats),Closed Lost,200000,Scale,Enterprise,Outbound,2026-06-23,2026-09-08,2026-09-08,true,false,Timing / Budget
-opp_0378,acc_0266,con_00845,tm_01,Prairie Building Services Group - Growth (71 seats),Demo,39500,Growth,SMB,Inbound Web,2026-06-23,2026-12-27,2026-08-01,false,false,
-opp_0379,acc_0469,con_01575,tm_03,Wilkins Energy Services LLC - Growth (109 seats),Closed Lost,62200,Growth,SMB,Partner,2026-06-28,2026-07-10,2026-07-10,true,false,
-opp_0380,acc_0483,con_01633,tm_02,Smith Integrated Security LLC - Starter (15 seats),Closed Lost,6300,Starter,SMB,Outbound,2026-06-30,2026-07-24,2026-07-24,true,false,No Decision / Status Quo
-opp_0381,acc_0489,con_01638,tm_03,Mariaberg Fiber Services - Starter (30 seats),Proposal,13200,Starter,SMB,Paid,2026-07-01,2026-10-25,2026-07-15,false,false,
-opp_0382,acc_0482,con_01620,tm_01,Jessicaport Energy Services - Starter (21 seats),Closed Won,10000,Starter,SMB,Partner,2026-07-02,2026-07-19,2026-07-19,true,true,
-opp_0383,acc_0486,con_01569,tm_08,Cedar Plumbing & HVAC - Scale (434 seats),Demo,336500,Scale,Enterprise,Event,2026-07-03,2027-04-04,2026-11-30,false,false,
-opp_0384,acc_0466,con_01646,tm_05,Coleman Elevator - Starter (30 seats),Closed Lost,13300,Starter,Mid-Market,Paid,2026-07-04,2026-08-29,2026-08-29,true,false,Missing Feature
-opp_0385,acc_0481,con_01601,tm_03,Harborview Biomedical - Starter (19 seats),Closed Lost,8900,Starter,SMB,Outbound,2026-07-05,2026-07-27,2026-07-27,true,false,Missing Feature
-opp_0386,acc_0480,con_01538,tm_07,Ironwood Fiber Services Inc. - Scale (331 seats),Closed Lost,236500,Scale,Enterprise,Paid,2026-07-09,2026-08-25,2026-08-25,true,false,Timing / Budget
-opp_0387,acc_0488,con_01602,tm_07,Cedar Mechanical - Scale (441 seats),Closed Lost,349000,Scale,Enterprise,Inbound Web,2026-07-11,2026-11-24,2026-11-24,true,false,Price
-opp_0388,acc_0457,con_01648,tm_04,Coastal Building Services - Starter (24 seats),Closed Won,10800,Starter,Mid-Market,Inbound Web,2026-07-11,2026-09-18,2026-09-18,true,true,
-opp_0389,acc_0477,con_01657,tm_03,West Power Services Inc. - Growth (81 seats),Closed Won,51500,Growth,SMB,Event,2026-07-13,2026-08-17,2026-08-17,true,true,
-opp_0390,acc_0473,con_01599,tm_01,Riverbend Line Contractors LLC - Starter (19 seats),Discovery,7500,Starter,SMB,Partner,2026-07-15,2027-01-16,2026-10-10,false,false,
-opp_0391,acc_0498,con_01162,tm_01,Lakeshore Telecom Contractors - Starter (27 seats),Closed Won,11700,Starter,SMB,Inbound Web,2026-07-22,2026-08-09,2026-08-09,true,true,
-opp_0392,acc_0494,con_01609,tm_08,Coastal Medical Systems Service Co. - Growth (66 seats),Closed Lost,42900,Growth,Enterprise,Inbound Web,2026-07-23,2026-09-29,2026-09-29,true,false,No Decision / Status Quo
-opp_0393,acc_0484,con_01628,tm_03,Bluewater Mechanical Inc. - Starter (28 seats),Closed Lost,11400,Starter,SMB,Paid,2026-07-23,2026-08-18,2026-08-18,true,false,No Decision / Status Quo
-opp_0394,acc_0487,con_01619,tm_03,East Biomedical - Starter (25 seats),Closed Won,11300,Starter,SMB,Paid,2026-07-26,2026-08-27,2026-08-27,true,true,
-opp_0395,acc_0461,con_01074,tm_08,Brownmouth Mechanical - Scale (439 seats),Closed Won,303800,Scale,Enterprise,Inbound Web,2026-07-27,2026-10-17,2026-10-17,true,true,
-opp_0396,acc_0492,con_01653,tm_02,Cedar Biomedical - Starter (15 seats),Closed Lost,6900,Starter,SMB,Outbound,2026-07-27,2026-08-25,2026-08-25,true,false,Missing Feature
-opp_0397,acc_0502,con_01678,tm_08,Summit Medical Systems Service - Scale (461 seats),Demo,355600,Scale,Enterprise,Paid,2026-07-31,2026-10-30,2026-08-15,false,false,
-opp_0398,acc_0224,con_00682,tm_08,Coastal Plumbing & HVAC LLC - Scale (470 seats),Closed Lost,373600,Scale,Enterprise,Paid,2026-08-01,2026-10-28,2026-10-28,true,false,Lost to Competitor
-opp_0399,acc_0506,con_01669,tm_06,Mason Property Maintenance - Scale (262 seats),Demo,214800,Scale,Mid-Market,Inbound Web,2026-08-03,2026-10-14,2026-10-08,false,false,
-opp_0400,acc_0309,con_01006,tm_04,Pinecrest Facilities Group - Growth (50 seats),Proposal,31300,Growth,Mid-Market,Paid,2026-08-04,2027-01-12,2026-10-10,false,false,
-opp_0401,acc_0485,con_01613,tm_05,Johnson Facilities Group Inc. - Growth (109 seats),Closed Lost,59800,Growth,Mid-Market,Paid,2026-08-04,2026-08-18,2026-08-18,true,false,Lost to Competitor
-opp_0402,acc_0472,con_01610,tm_05,Coastal Communications - Growth (98 seats),Closed Won,53900,Growth,Mid-Market,Event,2026-08-05,2026-10-11,2026-10-11,true,true,
-opp_0403,acc_0204,con_00630,tm_05,Allied Fiber Services - Scale (279 seats),Closed Lost,215300,Scale,Mid-Market,Event,2026-08-05,2026-10-21,2026-10-21,true,false,Lost to Competitor
-opp_0404,acc_0507,con_01614,tm_01,Cedar Facilities Group - Starter (22 seats),Closed Lost,9800,Starter,SMB,Paid,2026-08-08,2026-08-25,2026-08-25,true,false,Lost to Competitor
-opp_0405,acc_0532,con_01604,tm_01,Pinecrest Heating & Air - Starter (12 seats),Closed Lost,4900,Starter,SMB,Outbound,2026-08-09,2026-08-28,2026-08-28,true,false,Price
-opp_0406,acc_0490,con_01725,tm_08,Miller Alarm & Monitoring - Scale (449 seats),Discovery,367000,Scale,Enterprise,Event,2026-08-11,2026-10-26,2026-09-11,false,false,
-opp_0407,acc_0501,con_01622,tm_01,Johnson Lift Services - Starter (24 seats),Proposal,10600,Starter,SMB,Event,2026-08-12,2027-01-22,2026-09-11,false,false,
-opp_0408,acc_0493,con_01641,tm_03,Myers Communications - Starter (17 seats),Proposal,8000,Starter,SMB,Inbound Web,2026-08-14,2026-10-09,2026-09-23,false,false,
-opp_0409,acc_0508,con_01650,tm_02,Prairie Elevator - Growth (51 seats),Closed Lost,29300,Growth,SMB,Outbound,2026-08-15,2026-09-16,2026-09-16,true,false,Lost to Competitor
-opp_0410,acc_0496,con_01631,tm_02,North Fiber Services - Starter (22 seats),Closed Lost,8800,Starter,SMB,Inbound Web,2026-08-17,2026-09-11,2026-09-11,true,false,Price
-opp_0411,acc_0491,con_01715,tm_01,Lakeshore Fiber Services Co. - Starter (21 seats),Closed Won,9400,Starter,SMB,Partner,2026-08-17,2026-08-29,2026-08-29,true,true,
-opp_0412,acc_0499,con_01720,tm_07,Santiago Fire & Safety - Scale (403 seats),Discovery,330100,Scale,Enterprise,Paid,2026-08-18,2026-09-21,2026-09-11,false,false,
-opp_0413,acc_0510,con_01747,tm_06,Pioneer Alarm & Monitoring Co. - Growth (78 seats),Closed Won,43800,Growth,Mid-Market,Partner,2026-08-18,2026-09-14,2026-09-14,true,true,
-opp_0414,acc_0532,con_01604,tm_02,Pinecrest Heating & Air - Starter (16 seats),Closed Lost,6600,Starter,SMB,Outbound,2026-08-19,2026-09-04,2026-09-04,true,false,No Decision / Status Quo
-opp_0415,acc_0504,con_01709,tm_08,Pioneer Mechanical Group - Scale (234 seats),Proposal,162700,Scale,Enterprise,Inbound Web,2026-08-24,2027-02-03,2026-11-30,false,false,
-opp_0416,acc_0519,con_01700,tm_05,Brightpath Vertical Transport - Starter (17 seats),Closed Lost,8000,Starter,Mid-Market,Inbound Web,2026-08-24,2026-09-25,2026-09-25,true,false,Price
-opp_0417,acc_0521,con_01649,tm_04,Schwartz Vertical Transport Group - Growth (58 seats),Closed Lost,37500,Growth,Mid-Market,Inbound Web,2026-08-25,2026-10-18,2026-10-18,true,false,
-opp_0418,acc_0512,con_01711,tm_01,East Mechanical - Growth (55 seats),Closed Lost,32700,Growth,SMB,Outbound,2026-08-25,2026-09-06,2026-09-06,true,false,Timing / Budget
-opp_0419,acc_0516,con_01660,tm_06,United Mechanical - Scale (266 seats),Closed Lost,216400,Scale,Mid-Market,Event,2026-08-26,2026-11-17,2026-11-17,true,false,No Decision / Status Quo
-opp_0420,acc_0520,con_01701,tm_04,Brown Comfort Systems - Scale (579 seats),Closed Won,471000,Scale,Mid-Market,Inbound Web,2026-08-26,2026-10-22,2026-10-22,true,true,
-opp_0421,acc_0495,con_01713,tm_06,Cuevas Facilities Group - Growth (107 seats),Closed Won,58800,Growth,Mid-Market,Outbound,2026-08-27,2026-11-16,2026-11-16,true,true,
-opp_0422,acc_0372,con_01180,tm_06,Cedar Building Services LLC - Scale (430 seats),Closed Lost,359700,Scale,Mid-Market,Paid,2026-08-27,2026-10-13,2026-10-13,true,false,
-opp_0423,acc_0517,con_01742,tm_02,Gonzalez Fire & Safety - Starter (15 seats),Closed Won,6100,Starter,SMB,Partner,2026-08-28,2026-09-17,2026-09-17,true,true,
-opp_0424,acc_0497,con_00768,tm_04,Ewing Integrated Security - Starter (33 seats),Closed Won,15200,Starter,Mid-Market,Partner,2026-09-02,2026-09-27,2026-09-27,true,true,
-opp_0425,acc_0509,con_01776,tm_04,Thomaschester Energy Services - Growth (92 seats),Proposal,57400,Growth,Mid-Market,Inbound Web,2026-09-02,2026-12-30,2026-11-28,false,false,
-opp_0426,acc_0232,con_00734,tm_04,Keystone Security - Scale (372 seats),Closed Lost,294500,Scale,Mid-Market,Paid,2026-09-02,2026-11-14,2026-11-14,true,false,
-opp_0427,acc_0361,con_01088,tm_02,Elijahchester Facilities Group - Starter (13 seats),Closed Lost,6200,Starter,SMB,Paid,2026-09-02,2026-09-27,2026-09-27,true,false,No Decision / Status Quo
-opp_0428,acc_0511,con_01781,tm_06,North Telecom Contractors Group - Starter (14 seats),Closed Won,5900,Starter,Mid-Market,Paid,2026-09-04,2026-10-24,2026-10-24,true,true,
-opp_0429,acc_0523,con_01786,tm_05,Mckee Line Contractors - Growth (66 seats),Closed Lost,36600,Growth,Mid-Market,Event,2026-09-05,2026-11-18,2026-11-18,true,false,
-opp_0430,acc_0341,con_01153,tm_02,North Network Services - Starter (17 seats),Closed Lost,7900,Starter,SMB,Inbound Web,2026-09-05,2026-10-11,2026-10-11,true,false,Lost to Competitor
-opp_0431,acc_0513,con_01668,tm_03,Frontier Imaging Service Co. - Starter (20 seats),Closed Lost,8500,Starter,SMB,Paid,2026-09-05,2026-10-14,2026-10-14,true,false,No Decision / Status Quo
-opp_0432,acc_0505,con_01746,tm_01,West Climate Services - Growth (46 seats),Closed Lost,25900,Growth,SMB,Paid,2026-09-05,2026-09-22,2026-09-22,true,false,Missing Feature
-opp_0433,acc_0518,con_01675,tm_07,United Network Services - Growth (77 seats),Closed Lost,45600,Growth,Enterprise,Inbound Web,2026-09-07,2026-10-27,2026-10-27,true,false,Price
-opp_0434,acc_0514,con_01751,tm_08,Lake Integrated Security - Scale (235 seats),Discovery,193100,Scale,Enterprise,Outbound,2026-09-08,2027-06-22,2026-11-16,false,false,
-opp_0435,acc_0515,con_01750,tm_02,New Building Services - Starter (22 seats),Closed Lost,10100,Starter,SMB,Outbound,2026-09-12,2026-11-04,2026-11-04,true,false,Lost to Competitor
-opp_0436,acc_0503,con_01584,tm_01,Cedar Climate Services Inc. - Starter (33 seats),Closed Won,13800,Starter,SMB,Inbound Web,2026-09-15,2026-10-13,2026-10-13,true,true,
-opp_0437,acc_0399,con_01282,tm_02,Sextonport Power Services - Starter (19 seats),Closed Lost,8600,Starter,SMB,Outbound,2026-09-21,2026-10-16,2026-10-16,true,false,Missing Feature
-opp_0438,acc_0451,con_01459,tm_08,Weber Power Services - Scale (347 seats),Discovery,270000,Scale,Enterprise,Inbound Web,2026-09-24,2027-03-11,2026-11-28,false,false,
-opp_0439,acc_0535,con_01812,tm_06,Allen Vertical Transport LLC - Growth (49 seats),Proposal,28800,Growth,Mid-Market,Paid,2026-09-27,2026-12-26,2026-11-23,false,false,
-opp_0440,acc_0525,con_01831,tm_03,Harborview Fiber Services - Growth (68 seats),Closed Lost,42800,Growth,SMB,Inbound Web,2026-09-28,2026-10-12,2026-10-12,true,false,
-opp_0441,acc_0529,con_01816,tm_07,West Network Services - Growth (71 seats),Discovery,41200,Growth,Enterprise,Paid,2026-09-29,2027-03-08,2026-11-29,false,false,
-opp_0442,acc_0305,con_00998,tm_08,South Fiber Services - Scale (513 seats),Demo,373400,Scale,Enterprise,Inbound Web,2026-09-30,2027-02-12,2026-11-23,false,false,
-opp_0443,acc_0526,con_01820,tm_08,Fowler Energy Services - Scale (288 seats),Demo,212400,Scale,Enterprise,Partner,2026-10-05,2027-02-17,2026-11-24,false,false,
-opp_0444,acc_0522,con_01836,tm_02,Metro Climate Services - Starter (18 seats),Closed Lost,8200,Starter,SMB,Inbound Web,2026-10-05,2026-11-10,2026-11-10,true,false,No Decision / Status Quo
-opp_0445,acc_0524,con_01821,tm_04,South Facility Services - Starter (24 seats),Demo,11300,Starter,Mid-Market,Inbound Web,2026-10-06,2027-02-11,2026-10-06,false,false,
-opp_0446,acc_0500,con_01339,tm_05,Washington Property Maintenance - Growth (52 seats),Closed Won,34000,Growth,Mid-Market,Inbound Web,2026-10-09,2026-11-15,2026-11-15,true,true,
-opp_0447,acc_0427,con_01375,tm_05,New Biomedical - Growth (86 seats),Closed Lost,54800,Growth,Mid-Market,Inbound Web,2026-10-09,2026-11-09,2026-11-09,true,false,Timing / Budget
-opp_0448,acc_0530,con_01804,tm_01,Lewisshire Building Services - Starter (26 seats),Closed Lost,12300,Starter,SMB,Inbound Web,2026-10-09,2026-10-20,2026-10-20,true,false,No Decision / Status Quo
-opp_0449,acc_0528,con_01819,tm_03,Jenniferville Telecom Contractors Co. - Starter (26 seats),Closed Lost,11900,Starter,SMB,Outbound,2026-10-10,2026-10-28,2026-10-28,true,false,Lost to Competitor
-opp_0450,acc_0531,con_01744,tm_08,Smith Fiber Services - Growth (90 seats),Discovery,54700,Growth,Enterprise,Inbound Web,2026-10-11,2027-05-20,2026-11-28,false,false,
-opp_0451,acc_0527,con_01873,tm_08,Salinas Facility Services - Scale (261 seats),Discovery,209700,Scale,Enterprise,Inbound Web,2026-10-12,2027-05-22,2026-11-21,false,false,
-opp_0452,acc_0542,con_01849,tm_03,Tri-County Power Services - Starter (13 seats),Closed Lost,6000,Starter,SMB,Event,2026-10-13,2026-11-01,2026-11-01,true,false,Missing Feature
-opp_0453,acc_0537,con_01808,tm_04,Duncan Utility Services - Starter (17 seats),Closed Lost,7900,Starter,Mid-Market,Outbound,2026-10-14,2026-11-28,2026-11-28,true,false,
-opp_0454,acc_0221,con_00685,tm_07,Robertborough Network Services Co. - Growth (58 seats),Demo,32900,Growth,Enterprise,Partner,2026-10-15,2027-01-02,2026-11-19,false,false,
-opp_0455,acc_0540,con_01795,tm_08,Underwood Utility Services LLC - Scale (303 seats),Discovery,209500,Scale,Enterprise,Outbound,2026-10-16,2027-02-09,2026-11-21,false,false,
-opp_0456,acc_0541,con_01760,tm_07,Adkins Comfort Systems Group - Growth (106 seats),Demo,65100,Growth,Enterprise,Inbound Web,2026-10-18,2027-01-09,2026-11-28,false,false,
-opp_0457,acc_0209,con_00724,tm_04,Cedar Security - Growth (88 seats),Negotiation,53800,Growth,Mid-Market,Paid,2026-10-19,2026-12-02,2026-11-21,false,false,
-opp_0458,acc_0240,con_00712,tm_01,Brightpath Property Maintenance - Starter (23 seats),Closed Lost,9900,Starter,SMB,Outbound,2026-10-20,2026-11-02,2026-11-02,true,false,Champion Left
-opp_0459,acc_0395,con_01191,tm_08,Ortiz Facility Services - Scale (357 seats),Discovery,254500,Scale,Enterprise,Paid,2026-10-22,2027-04-14,2026-11-23,false,false,
-opp_0460,acc_0188,con_00635,tm_03,Stonebridge Plumbing & HVAC - Starter (24 seats),Closed Lost,10400,Starter,SMB,Inbound Web,2026-10-23,2026-11-08,2026-11-08,true,false,Missing Feature
-opp_0461,acc_0407,con_01289,tm_08,Prairie Biomedical - Scale (289 seats),Discovery,229000,Scale,Enterprise,Outbound,2026-10-24,2027-02-04,2026-11-16,false,false,
-opp_0462,acc_0554,con_01893,tm_02,Davidstad Vertical Transport - Starter (16 seats),Closed Lost,6400,Starter,SMB,Outbound,2026-10-26,2026-11-18,2026-11-18,true,false,Price
-opp_0463,acc_0271,con_00837,tm_08,Lake Facility Services Inc. - Scale (262 seats),Discovery,196700,Scale,Enterprise,Outbound,2026-10-27,2027-02-06,2026-11-30,false,false,
-opp_0464,acc_0533,con_01852,tm_06,Richards Biomedical Co. - Starter (18 seats),Discovery,7900,Starter,Mid-Market,Outbound,2026-10-27,2027-02-24,2026-11-25,false,false,
-opp_0465,acc_0556,con_01865,tm_03,Jones Alarm & Monitoring - Growth (53 seats),Closed Lost,34200,Growth,SMB,Inbound Web,2026-10-27,2026-11-09,2026-11-09,true,false,No Decision / Status Quo
-opp_0466,acc_0369,con_01223,tm_07,Jones Integrated Security - Scale (318 seats),Discovery,244100,Scale,Enterprise,Inbound Web,2026-10-30,2027-01-25,2026-11-24,false,false,
-opp_0467,acc_0208,con_00669,tm_04,Taylorport Fire & Safety - Growth (83 seats),Proposal,52400,Growth,Mid-Market,Event,2026-10-31,2026-12-19,2026-11-22,false,false,
-opp_0468,acc_0473,con_01599,tm_03,Riverbend Line Contractors LLC - Starter (29 seats),Closed Lost,13200,Starter,SMB,Paid,2026-11-01,2026-11-23,2026-11-23,true,false,No Decision / Status Quo
-opp_0469,acc_0538,con_01564,tm_01,Harrisonchester Comfort Systems Group - Growth (104 seats),Closed Won,63200,Growth,SMB,Outbound,2026-11-01,2026-11-24,2026-11-24,true,true,
-opp_0470,acc_0561,con_01848,tm_03,West Communications Co. - Starter (22 seats),Proposal,10600,Starter,SMB,Paid,2026-11-03,2026-12-10,2026-11-17,false,false,
-opp_0471,acc_0547,con_01920,tm_07,Pinecrest Vertical Transport LLC - Scale (536 seats),Prospecting,373500,Scale,Enterprise,Inbound Web,2026-11-04,2027-05-05,2026-11-18,false,false,
-opp_0472,acc_0532,con_01604,tm_03,Pinecrest Heating & Air - Starter (26 seats),Closed Won,11100,Starter,SMB,Outbound,2026-11-05,2026-11-29,2026-11-29,true,true,
-opp_0473,acc_0557,con_01863,tm_04,Chang Power Services - Growth (79 seats),Demo,50900,Growth,Mid-Market,Event,2026-11-06,2026-12-29,2026-11-18,false,false,
-opp_0474,acc_0560,con_01796,tm_04,Northgate Heating & Air - Growth (131 seats),Discovery,79100,Growth,Mid-Market,Event,2026-11-06,2027-01-27,2026-11-25,false,false,
-opp_0475,acc_0534,con_01802,tm_07,Tri-County Vertical Transport Inc. - Scale (576 seats),Prospecting,398000,Scale,Enterprise,Inbound Web,2026-11-07,2027-06-19,2026-11-21,false,false,
-opp_0476,acc_0365,con_01145,tm_04,Brady Heating & Air - Growth (60 seats),Proposal,36400,Growth,Mid-Market,Inbound Web,2026-11-08,2026-12-12,2026-11-25,false,false,
-opp_0477,acc_0207,con_00668,tm_02,Frontier Elevator - Starter (14 seats),Demo,,Starter,SMB,Outbound,2026-11-08,2026-12-20,2026-11-17,false,false,
-opp_0478,acc_0544,con_01898,tm_01,Harrisonchester Facility Services - Starter (20 seats),Closed Lost,8900,Starter,SMB,Outbound,2026-11-08,2026-11-29,2026-11-29,true,false,
-opp_0479,acc_0448,con_01404,tm_08,Pioneer Comfort Systems Inc. - Scale (306 seats),Discovery,253500,Scale,Enterprise,Outbound,2026-11-09,2027-01-20,2026-11-18,false,false,
-opp_0480,acc_0536,con_01938,tm_02,Collins Building Services Inc. - Starter (25 seats),Closed Lost,11800,Starter,SMB,Inbound Web,2026-11-10,2026-11-28,2026-11-28,true,false,Missing Feature
-opp_0481,acc_0545,con_01928,tm_04,Allen Alarm & Monitoring - Scale (214 seats),Demo,174000,Scale,Mid-Market,Event,2026-11-11,2026-12-25,2026-11-22,false,false,
-opp_0482,acc_0552,con_01842,tm_04,Redline Mechanical - Scale (361 seats),Discovery,298200,Scale,Mid-Market,Inbound Web,2026-11-12,2027-01-25,2026-11-23,false,false,
-opp_0483,acc_0539,con_01847,tm_03,Ross Line Contractors - Starter (17 seats),Closed Lost,6700,Starter,SMB,Inbound Web,2026-11-12,2026-11-27,2026-11-27,true,false,No Decision / Status Quo
-opp_0484,acc_0543,con_01886,tm_08,United Imaging Service - Scale (255 seats),Prospecting,177900,Scale,Enterprise,Inbound Web,2026-11-13,2027-02-17,2026-11-29,false,false,
-opp_0485,acc_0550,con_01892,tm_07,Ochoa Biomedical LLC - Scale (296 seats),Prospecting,211500,Scale,Enterprise,Inbound Web,2026-11-13,2027-04-10,2026-11-21,false,false,
-opp_0486,acc_0558,con_01851,tm_04,Nelson Comfort Systems - Scale (540 seats),Demo,,Scale,Mid-Market,Paid,2026-11-15,2026-12-14,2026-11-29,false,false,
-opp_0487,acc_0565,con_01906,tm_06,Harborview Vertical Transport Group - Growth (47 seats),Demo,30200,Growth,Mid-Market,Partner,2026-11-16,2026-12-19,2026-11-16,false,false,
-opp_0488,acc_0548,con_01923,tm_05,Gardner Facility Services LLC - Growth (65 seats),Discovery,37700,Growth,Mid-Market,Inbound Web,2026-11-16,2027-01-04,2026-11-27,false,false,
-opp_0489,acc_0562,con_01835,tm_05,Hernandez Communications - Growth (85 seats),Demo,,Growth,Mid-Market,Paid,2026-11-19,2026-12-14,2026-11-30,false,false,
-opp_0490,acc_0563,con_01939,tm_02,Deannastad Utility Services - Growth (59 seats),Demo,33700,Growth,SMB,Inbound Web,2026-11-19,2026-12-16,2026-11-26,false,false,
-opp_0491,acc_0546,con_01947,tm_02,Ramos Heating & Air - Growth (52 seats),Demo,33500,Growth,SMB,Inbound Web,2026-11-20,2026-12-08,2026-11-21,false,false,
-opp_0492,acc_0559,con_01868,tm_01,Tammymouth Mechanical - Growth (78 seats),Demo,50100,Growth,SMB,Inbound Web,2026-11-20,2026-12-07,2026-11-20,false,false,
-opp_0493,acc_0564,con_01885,tm_02,Graham Integrated Security - Growth (92 seats),Discovery,59900,Growth,SMB,Inbound Web,2026-11-21,2026-12-20,2026-11-21,false,false,
-opp_0494,acc_0261,con_00872,tm_03,Wood Elevator - Starter (21 seats),Negotiation,10000,Starter,SMB,Partner,2026-11-22,2026-12-02,2026-11-22,false,false,
-opp_0495,acc_0341,con_01153,tm_02,North Network Services - Growth (56 seats),Discovery,35900,Growth,SMB,Inbound Web,2026-11-22,2026-12-16,2026-11-30,false,false,
-opp_0496,acc_0553,con_01911,tm_06,Collinsburgh Heating & Air Group - Growth (66 seats),Prospecting,42800,Growth,Mid-Market,Outbound,2026-11-23,2027-01-14,2026-11-23,false,false,
-opp_0497,acc_0555,con_01846,tm_07,East Utility Services Inc. - Growth (80 seats),Prospecting,44800,Growth,Enterprise,Event,2026-11-24,2027-03-01,2026-11-24,false,false,
-opp_0498,acc_0235,con_00721,tm_04,Duke Utility Services - Growth (67 seats),Prospecting,44000,Growth,Mid-Market,Outbound,2026-11-24,2026-12-29,2026-11-24,false,false,
-opp_0499,acc_0551,con_01962,tm_02,Port Energy Services - Starter (12 seats),Discovery,4800,Starter,SMB,Event,2026-11-24,2026-12-21,2026-11-27,false,false,
-opp_0500,acc_0549,con_01968,tm_03,Schwartz Security - Starter (27 seats),Discovery,11800,Starter,SMB,Outbound,2026-11-26,2026-12-16,2026-11-26,false,false,
+opp_0001,acc_0259,con_00608,tm_01,York & Peterson Communications - Starter (15 seats),Closed Lost,6600,Starter,SMB,Outbound,2024-12-01,2024-12-17,2024-12-17,true,false,No Decision / Status Quo
+opp_0002,acc_0198,con_00626,tm_08,Edwards Alarm & Monitoring Inc. - Growth (76 seats),Closed Lost,41900,Growth,Enterprise,Inbound Web,2024-12-03,2024-12-12,2024-12-12,true,false,No Decision / Status Quo
+opp_0003,acc_0189,con_00613,tm_04,Hodges Plumbing & HVAC - Growth (114 seats),Closed Won,73800,Growth,Mid-Market,Inbound Web,2024-12-03,2025-02-09,2025-02-09,true,true,
+opp_0004,acc_0188,con_00636,tm_05,Metro Facilities Group - Scale (396 seats),Closed Lost,287800,Scale,Mid-Market,Paid,2024-12-03,2025-01-02,2025-01-02,true,false,
+opp_0005,acc_0192,con_00606,tm_02,Harmon Utility Services LLC - Growth (81 seats),Closed Lost,47400,Growth,SMB,Event,2024-12-04,2024-12-20,2024-12-20,true,false,Lost to Competitor
+opp_0006,acc_0178,con_00646,tm_03,Northgate Network Services Inc. - Starter (22 seats),Closed Won,9300,Starter,SMB,Partner,2024-12-07,2024-12-24,2024-12-24,true,true,
+opp_0007,acc_0183,con_00665,tm_05,Fowler Elevator Inc. - Growth (59 seats),Closed Lost,32700,Growth,Mid-Market,Outbound,2024-12-08,2025-01-14,2025-01-14,true,false,Price
+opp_0008,acc_0197,con_00618,tm_01,Mccormick & Moss Vertical Transport Co. - Starter (18 seats),Closed Lost,8200,Starter,SMB,Outbound,2024-12-09,2024-12-20,2024-12-20,true,false,No Decision / Status Quo
+opp_0009,acc_0202,con_00663,tm_04,Silva Building Services - Growth (76 seats),Closed Won,47900,Growth,Mid-Market,Partner,2024-12-11,2025-02-03,2025-02-03,true,true,
+opp_0010,acc_0199,con_00640,tm_01,Pinecrest Energy Services - Starter (15 seats),Closed Lost,6700,Starter,SMB,Inbound Web,2024-12-11,2024-12-18,2024-12-18,true,false,Champion Left
+opp_0011,acc_0179,con_00672,tm_04,Brown Plumbing & HVAC - Growth (93 seats),Closed Won,56600,Growth,Mid-Market,Paid,2024-12-12,2025-02-02,2025-02-02,true,true,
+opp_0012,acc_0182,con_00620,tm_04,Hansen & Chambers Biomedical - Scale (372 seats),Closed Lost,306200,Scale,Mid-Market,Event,2024-12-12,2025-02-01,2025-02-01,true,false,
+opp_0013,acc_0193,con_00684,tm_02,Perez & Maddox Fiber Services - Growth (54 seats),Closed Lost,35000,Growth,SMB,Partner,2024-12-14,2024-12-26,2024-12-26,true,false,Price
+opp_0014,acc_0206,con_00639,tm_06,Nguyen Telecom Contractors - Starter (20 seats),Closed Lost,9000,Starter,Mid-Market,Outbound,2024-12-20,2025-01-15,2025-01-15,true,false,Price
+opp_0015,acc_0181,con_00711,tm_03,Humphrey Plumbing & HVAC Group - Starter (15 seats),Closed Won,6200,Starter,SMB,Paid,2024-12-21,2024-12-25,2024-12-25,true,true,
+opp_0016,acc_0185,con_00710,tm_04,Benitez Comfort Systems - Growth (94 seats),Closed Won,58900,Growth,Mid-Market,Inbound Web,2024-12-23,2025-02-28,2025-02-28,true,true,
+opp_0017,acc_0212,con_00633,tm_05,Peterson & Olson Security - Scale (406 seats),Closed Lost,335200,Scale,Mid-Market,Inbound Web,2024-12-25,2025-03-24,2025-03-24,true,false,
+opp_0018,acc_0186,con_00645,tm_05,Pierce & Nguyen Plumbing & HVAC - Growth (80 seats),Closed Lost,51800,Growth,Mid-Market,Inbound Web,2024-12-26,2025-02-21,2025-02-21,true,false,No Decision / Status Quo
+opp_0019,acc_0210,con_00642,tm_03,Reese Mechanical Co. - Growth (66 seats),Closed Lost,41500,Growth,SMB,Paid,2024-12-27,2025-01-20,2025-01-20,true,false,No Decision / Status Quo
+opp_0020,acc_0207,con_00670,tm_03,Patriot Elevator - Starter (20 seats),Closed Lost,7900,Starter,SMB,Inbound Web,2024-12-29,2025-02-01,2025-02-01,true,false,No Decision / Status Quo
+opp_0021,acc_0217,con_00694,tm_07,Sanchez Imaging Service - Scale (314 seats),Closed Lost,248900,Scale,Enterprise,Outbound,2024-12-30,2025-03-08,2025-03-08,true,false,No Decision / Status Quo
+opp_0022,acc_0187,con_00660,tm_03,Ironwood Property Maintenance Group - Starter (20 seats),Closed Lost,9000,Starter,SMB,Outbound,2025-01-01,2025-01-24,2025-01-24,true,false,No Decision / Status Quo
+opp_0023,acc_0196,con_00638,tm_06,Patton Comfort Systems Group - Growth (95 seats),Closed Lost,55100,Growth,Mid-Market,Inbound Web,2025-01-03,2025-04-13,2025-04-13,true,false,Timing / Budget
+opp_0024,acc_0400,con_00667,tm_08,Summers & Gonzalez Facility Services - Scale (406 seats),Closed Lost,283000,Scale,Enterprise,Paid,2025-01-04,2025-03-30,2025-03-30,true,false,
+opp_0025,acc_0208,con_00671,tm_08,Lara Clinical Engineering Group - Scale (189 seats),Closed Lost,135800,Scale,Enterprise,Paid,2025-01-05,2025-04-14,2025-04-14,true,false,Lost to Competitor
+opp_0026,acc_0475,con_00669,tm_02,Reynolds & Gibson Fiber Services - Growth (70 seats),Closed Lost,40000,Growth,SMB,Event,2025-01-07,2025-02-14,2025-02-14,true,false,Lost to Competitor
+opp_0027,acc_0200,con_00715,tm_06,West Utility Services - Starter (21 seats),Closed Lost,9900,Starter,Mid-Market,Outbound,2025-01-08,2025-05-26,2025-05-26,true,false,No Decision / Status Quo
+opp_0028,acc_0209,con_00650,tm_05,Guerrero Utility Services - Growth (103 seats),Closed Lost,63600,Growth,Mid-Market,Outbound,2025-01-08,2025-03-02,2025-03-02,true,false,No Decision / Status Quo
+opp_0029,acc_0195,con_00668,tm_07,Patriot Facility Services - Scale (229 seats),Closed Won,186400,Scale,Enterprise,Outbound,2025-01-10,2025-07-24,2025-07-24,true,true,
+opp_0030,acc_0225,con_00713,tm_03,Keystone Facility Services Group - Starter (14 seats),Closed Lost,6100,Starter,SMB,Outbound,2025-01-10,2025-01-23,2025-01-23,true,false,No Decision / Status Quo
+opp_0031,acc_0216,con_00722,tm_08,Campos & Rowland Integrated Security Co. - Scale (463 seats),Closed Lost,325500,Scale,Enterprise,Inbound Web,2025-01-12,2025-06-09,2025-06-09,true,false,No Decision / Status Quo
+opp_0032,acc_0204,con_00712,tm_05,Ironwood Fiber Services - Growth (93 seats),Closed Lost,58600,Growth,Mid-Market,Paid,2025-01-12,2025-05-07,2025-05-07,true,false,Price
+opp_0033,acc_0308,con_00657,tm_06,Coastal Property Maintenance - Growth (84 seats),Closed Lost,53300,Growth,Mid-Market,Outbound,2025-01-13,2025-03-25,2025-03-25,true,false,No Decision / Status Quo
+opp_0034,acc_0201,con_00681,tm_01,Morrow & Moore Building Services Inc. - Starter (20 seats),Closed Lost,9500,Starter,SMB,Outbound,2025-01-13,2025-02-21,2025-02-21,true,false,
+opp_0035,acc_0213,con_00714,tm_01,Frontier Comfort Systems LLC - Starter (22 seats),Closed Lost,9600,Starter,SMB,Inbound Web,2025-01-14,2025-02-02,2025-02-02,true,false,
+opp_0036,acc_0219,con_00693,tm_02,Cox & Douglas Security - Starter (27 seats),Closed Lost,12300,Starter,SMB,Outbound,2025-01-16,2025-02-03,2025-02-03,true,false,No Decision / Status Quo
+opp_0037,acc_0205,con_00735,tm_08,Morrow Alarm & Monitoring Group - Scale (307 seats),Closed Lost,216300,Scale,Enterprise,Inbound Web,2025-01-17,2025-04-26,2025-04-26,true,false,No Decision / Status Quo
+opp_0038,acc_0194,con_00706,tm_04,Davis Network Services - Growth (48 seats),Closed Won,30900,Growth,Mid-Market,Inbound Web,2025-01-17,2025-03-08,2025-03-08,true,true,
+opp_0039,acc_0222,con_00743,tm_04,Frontier Heating & Air - Growth (117 seats),Closed Lost,73000,Growth,Mid-Market,Inbound Web,2025-01-17,2025-03-02,2025-03-02,true,false,
+opp_0040,acc_0203,con_00695,tm_02,King & Lowery Imaging Service - Starter (18 seats),Closed Lost,8200,Starter,SMB,Outbound,2025-01-17,2025-02-01,2025-02-01,true,false,Timing / Budget
+opp_0041,acc_0184,con_00729,tm_06,Beck & Moss Energy Services - Growth (107 seats),Closed Won,65900,Growth,Mid-Market,Inbound Web,2025-01-20,2025-03-10,2025-03-10,true,true,
+opp_0042,acc_0211,con_00757,tm_02,Lewis & Winters Network Services - Starter (20 seats),Closed Lost,8700,Starter,SMB,Paid,2025-01-20,2025-01-29,2025-01-29,true,false,No Decision / Status Quo
+opp_0043,acc_0190,con_00724,tm_03,Copperfield Clinical Engineering - Starter (18 seats),Closed Won,7400,Starter,SMB,Inbound Web,2025-01-26,2025-02-27,2025-02-27,true,true,
+opp_0044,acc_0224,con_00720,tm_02,Prairie Clinical Engineering - Growth (70 seats),Closed Lost,38600,Growth,SMB,Event,2025-01-27,2025-04-10,2025-04-10,true,false,Lost to Competitor
+opp_0045,acc_0230,con_00756,tm_01,Wiggins Elevator - Starter (19 seats),Closed Won,8600,Starter,SMB,Outbound,2025-02-02,2025-03-15,2025-03-15,true,true,
+opp_0046,acc_0220,con_00783,tm_01,Shepherd Fiber Services - Starter (20 seats),Closed Lost,8900,Starter,SMB,Inbound Web,2025-02-02,2025-02-23,2025-02-23,true,false,Lost to Competitor
+opp_0047,acc_0218,con_00790,tm_06,Hodges Mechanical - Growth (82 seats),Closed Lost,49400,Growth,Mid-Market,Inbound Web,2025-02-04,2025-04-07,2025-04-07,true,false,Lost to Competitor
+opp_0048,acc_0226,con_00768,tm_02,Martinez Biomedical Co. - Growth (53 seats),Closed Lost,34100,Growth,SMB,Paid,2025-02-05,2025-02-27,2025-02-27,true,false,
+opp_0049,acc_0223,con_00709,tm_02,Curtis & Smith Mechanical - Starter (16 seats),Closed Lost,7600,Starter,SMB,Outbound,2025-02-07,2025-02-26,2025-02-26,true,false,Price
+opp_0050,acc_0239,con_00721,tm_04,Lane Power Services - Growth (94 seats),Closed Lost,59700,Growth,Mid-Market,Outbound,2025-02-08,2025-03-21,2025-03-21,true,false,No Decision / Status Quo
+opp_0051,acc_0235,con_00766,tm_02,Pruitt Integrated Security - Starter (27 seats),Closed Lost,11700,Starter,SMB,Event,2025-02-09,2025-03-11,2025-03-11,true,false,Timing / Budget
+opp_0052,acc_0240,con_00784,tm_05,Pioneer Vertical Transport - Growth (54 seats),Closed Lost,32000,Growth,Mid-Market,Inbound Web,2025-02-10,2025-03-02,2025-03-02,true,false,Price
+opp_0053,acc_0232,con_00740,tm_06,Prairie Energy Services Inc. - Growth (72 seats),Closed Lost,45100,Growth,Mid-Market,Event,2025-02-10,2025-03-26,2025-03-26,true,false,Missing Feature
+opp_0054,acc_0228,con_00802,tm_03,Brightpath Plumbing & HVAC - Starter (18 seats),Closed Lost,7800,Starter,SMB,Inbound Web,2025-02-12,2025-02-27,2025-02-27,true,false,Lost to Competitor
+opp_0055,acc_0221,con_00749,tm_06,Pinecrest Plumbing & HVAC - Growth (95 seats),Closed Lost,58500,Growth,Mid-Market,Outbound,2025-02-13,2025-04-02,2025-04-02,true,false,Timing / Budget
+opp_0056,acc_0227,con_00708,tm_03,Cunningham Property Maintenance - Starter (12 seats),Closed Lost,5700,Starter,SMB,Inbound Web,2025-02-13,2025-03-19,2025-03-19,true,false,No Decision / Status Quo
+opp_0057,acc_0238,con_00801,tm_07,Schwartz Utility Services - Growth (110 seats),Closed Lost,68400,Growth,Enterprise,Partner,2025-02-14,2025-03-14,2025-03-14,true,false,Lost to Competitor
+opp_0058,acc_0191,con_00760,tm_03,Brock Network Services - Starter (27 seats),Closed Won,11800,Starter,SMB,Partner,2025-02-16,2025-03-05,2025-03-05,true,true,
+opp_0059,acc_0246,con_00817,tm_07,Jackson Facility Services Co. - Scale (319 seats),Closed Won,232700,Scale,Enterprise,Paid,2025-02-18,2025-05-18,2025-05-18,true,true,
+opp_0060,acc_0234,con_00765,tm_02,Garcia Climate Services - Starter (27 seats),Closed Lost,11900,Starter,SMB,Paid,2025-02-20,2025-03-22,2025-03-22,true,false,Timing / Budget
+opp_0061,acc_0245,con_00754,tm_02,Hayes & Abbott Comfort Systems LLC - Starter (16 seats),Closed Lost,6500,Starter,SMB,Paid,2025-02-21,2025-03-26,2025-03-26,true,false,Price
+opp_0062,acc_0388,con_00825,tm_07,Woods Alarm & Monitoring - Scale (202 seats),Closed Lost,157500,Scale,Enterprise,Partner,2025-02-24,2025-07-10,2025-07-10,true,false,No Decision / Status Quo
+opp_0063,acc_0244,con_00811,tm_04,Granite Energy Services - Growth (76 seats),Closed Lost,46900,Growth,Mid-Market,Paid,2025-02-24,2025-04-03,2025-04-03,true,false,Lost to Competitor
+opp_0064,acc_0247,con_00745,tm_01,Pioneer Communications Inc. - Growth (76 seats),Closed Lost,47700,Growth,SMB,Event,2025-02-25,2025-03-14,2025-03-14,true,false,Lost to Competitor
+opp_0065,acc_0250,con_00726,tm_04,Ironwood Plumbing & HVAC LLC - Growth (80 seats),Closed Lost,51200,Growth,Mid-Market,Outbound,2025-02-27,2025-04-16,2025-04-16,true,false,
+opp_0066,acc_0214,con_00731,tm_04,Riverbend Heating & Air - Growth (119 seats),Closed Won,72000,Growth,Mid-Market,Inbound Web,2025-03-01,2025-05-22,2025-05-22,true,true,
+opp_0067,acc_0243,con_00752,tm_07,Cruz Alarm & Monitoring - Growth (54 seats),Closed Lost,31600,Growth,Enterprise,Partner,2025-03-02,2025-04-29,2025-04-29,true,false,Timing / Budget
+opp_0068,acc_0229,con_00786,tm_04,Wilkerson & Bates Security - Growth (124 seats),Closed Won,75700,Growth,Mid-Market,Inbound Web,2025-03-03,2025-04-09,2025-04-09,true,true,
+opp_0069,acc_0249,con_00810,tm_03,Oliver Utility Services - Starter (33 seats),Closed Lost,15100,Starter,SMB,Inbound Web,2025-03-05,2025-03-24,2025-03-24,true,false,Lost to Competitor
+opp_0070,acc_0233,con_00770,tm_07,Green Building Services - Scale (341 seats),Closed Lost,282400,Scale,Enterprise,Outbound,2025-03-08,2025-05-09,2025-05-09,true,false,No Decision / Status Quo
+opp_0071,acc_0326,con_00818,tm_05,Pacheco Alarm & Monitoring Co. - Growth (62 seats),Closed Lost,35800,Growth,Mid-Market,Inbound Web,2025-03-08,2025-05-25,2025-05-25,true,false,Price
+opp_0072,acc_0248,con_00844,tm_04,Granite Property Maintenance - Growth (72 seats),Closed Won,47400,Growth,Mid-Market,Inbound Web,2025-03-09,2025-05-17,2025-05-17,true,true,
+opp_0073,acc_0242,con_00839,tm_03,Evergreen Communications - Starter (24 seats),Closed Lost,9900,Starter,SMB,Partner,2025-03-10,2025-03-28,2025-03-28,true,false,No Decision / Status Quo
+opp_0074,acc_0263,con_00759,tm_03,Warren Lift Services Group - Starter (14 seats),Closed Lost,6000,Starter,SMB,Outbound,2025-03-16,2025-04-02,2025-04-02,true,false,Price
+opp_0075,acc_0231,con_00837,tm_02,Garcia Mechanical Co. - Starter (24 seats),Closed Won,9800,Starter,SMB,Inbound Web,2025-03-18,2025-04-08,2025-04-08,true,true,
+opp_0076,acc_0183,con_00665,tm_04,Fowler Elevator Inc. - Growth (76 seats),Closed Lost,46100,Growth,Mid-Market,Inbound Web,2025-03-23,2025-06-05,2025-06-05,true,false,Champion Left
+opp_0077,acc_0251,con_00828,tm_07,Tri-County Facility Services - Scale (223 seats),Closed Lost,165200,Scale,Enterprise,Outbound,2025-03-24,2025-08-04,2025-08-04,true,false,
+opp_0078,acc_0257,con_00859,tm_06,Tri-County Communications LLC - Growth (65 seats),Closed Lost,40600,Growth,Mid-Market,Partner,2025-03-25,2025-04-24,2025-04-24,true,false,Lost to Competitor
+opp_0079,acc_0215,con_00848,tm_05,Patriot Mechanical - Growth (83 seats),Closed Won,45600,Growth,Mid-Market,Outbound,2025-03-25,2025-04-19,2025-04-19,true,true,
+opp_0080,acc_0255,con_00845,tm_07,Redline Heating & Air LLC - Scale (280 seats),Closed Lost,196200,Scale,Enterprise,Event,2025-03-26,2025-07-24,2025-07-24,true,false,Lost to Competitor
+opp_0081,acc_0188,con_00636,tm_04,Metro Facilities Group - Growth (58 seats),Closed Lost,35500,Growth,Mid-Market,Paid,2025-03-28,2025-06-04,2025-06-04,true,false,No Decision / Status Quo
+opp_0082,acc_0261,con_00816,tm_05,Patriot Comfort Systems - Growth (102 seats),Closed Lost,57900,Growth,Mid-Market,Outbound,2025-03-28,2025-06-13,2025-06-13,true,false,
+opp_0083,acc_0256,con_00872,tm_06,Paul Clinical Engineering Group - Growth (50 seats),Closed Lost,30900,Growth,Mid-Market,Event,2025-03-30,2025-04-25,2025-04-25,true,false,
+opp_0084,acc_0241,con_00789,tm_02,Manning Property Maintenance - Starter (16 seats),Closed Won,7500,Starter,SMB,Inbound Web,2025-03-30,2025-05-13,2025-05-13,true,true,
+opp_0085,acc_0183,con_00665,tm_05,Fowler Elevator Inc. - Growth (65 seats),Closed Lost,38800,Growth,Mid-Market,Event,2025-03-31,2025-07-08,2025-07-08,true,false,No Decision / Status Quo
+opp_0086,acc_0260,con_00860,tm_02,Hill Alarm & Monitoring - Starter (15 seats),Closed Lost,6500,Starter,SMB,Outbound,2025-04-01,2025-04-13,2025-04-13,true,false,Lost to Competitor
+opp_0087,acc_0395,con_00838,tm_02,Chen & Baker Climate Services - Starter (19 seats),Closed Lost,8000,Starter,SMB,Outbound,2025-04-01,2025-04-23,2025-04-23,true,false,
+opp_0088,acc_0259,con_00608,tm_03,York & Peterson Communications - Growth (61 seats),Closed Won,35400,Growth,SMB,Paid,2025-04-02,2025-05-06,2025-05-06,true,true,
+opp_0089,acc_0370,con_00824,tm_06,Harborview Facilities Group - Growth (62 seats),Closed Lost,39600,Growth,Mid-Market,Partner,2025-04-05,2025-05-12,2025-05-12,true,false,No Decision / Status Quo
+opp_0090,acc_0193,con_00684,tm_02,Perez & Maddox Fiber Services - Starter (20 seats),Closed Lost,8200,Starter,SMB,Paid,2025-04-05,2025-04-12,2025-04-12,true,false,Price
+opp_0091,acc_0262,con_00822,tm_01,Soto Integrated Security - Starter (26 seats),Closed Won,11200,Starter,SMB,Inbound Web,2025-04-05,2025-05-02,2025-05-02,true,true,
+opp_0092,acc_0187,con_00660,tm_02,Ironwood Property Maintenance Group - Starter (21 seats),Closed Lost,8700,Starter,SMB,Inbound Web,2025-04-11,2025-05-01,2025-05-01,true,false,Lost to Competitor
+opp_0093,acc_0268,con_00850,tm_02,Morris Climate Services Co. - Growth (55 seats),Closed Lost,35700,Growth,SMB,Event,2025-04-11,2025-05-03,2025-05-03,true,false,Timing / Budget
+opp_0094,acc_0236,con_00847,tm_04,Stonebridge Fire & Safety - Growth (78 seats),Closed Won,47800,Growth,Mid-Market,Outbound,2025-04-12,2025-06-12,2025-06-12,true,true,
+opp_0095,acc_0203,con_00695,tm_02,King & Lowery Imaging Service - Starter (12 seats),Closed Lost,4800,Starter,SMB,Outbound,2025-04-12,2025-05-15,2025-05-15,true,false,No Decision / Status Quo
+opp_0096,acc_0188,con_00636,tm_06,Metro Facilities Group - Growth (67 seats),Closed Lost,43200,Growth,Mid-Market,Event,2025-04-15,2025-06-18,2025-06-18,true,false,Lost to Competitor
+opp_0097,acc_0274,con_00854,tm_03,Silverline Biomedical - Starter (15 seats),Closed Lost,6300,Starter,SMB,Inbound Web,2025-04-17,2025-05-17,2025-05-17,true,false,No Decision / Status Quo
+opp_0098,acc_0265,con_00874,tm_08,Bluewater Mechanical LLC - Growth (62 seats),Closed Lost,37100,Growth,Enterprise,Partner,2025-04-19,2025-08-25,2025-08-25,true,false,Timing / Budget
+opp_0099,acc_0396,con_00833,tm_03,Butler Fire & Safety Inc. - Starter (26 seats),Closed Lost,11800,Starter,SMB,Outbound,2025-04-20,2025-05-05,2025-05-05,true,false,
+opp_0100,acc_0360,con_00851,tm_05,Romero Lift Services - Scale (258 seats),Closed Lost,198100,Scale,Mid-Market,Partner,2025-04-23,2025-06-01,2025-06-01,true,false,Missing Feature
+opp_0101,acc_0280,con_00882,tm_05,Bluewater Building Services Inc. - Growth (95 seats),Closed Lost,61300,Growth,Mid-Market,Inbound Web,2025-04-25,2025-07-20,2025-07-20,true,false,
+opp_0102,acc_0276,con_00896,tm_04,United Security - Starter (21 seats),Closed Won,9400,Starter,Mid-Market,Paid,2025-04-26,2025-06-25,2025-06-25,true,true,
+opp_0103,acc_0281,con_00907,tm_02,Freeman & Collins Telecom Contractors - Starter (13 seats),Closed Lost,5600,Starter,SMB,Partner,2025-04-27,2025-05-14,2025-05-14,true,false,No Decision / Status Quo
+opp_0104,acc_0237,con_00887,tm_03,Ritter Facilities Group - Growth (76 seats),Closed Won,43500,Growth,SMB,Inbound Web,2025-04-28,2025-06-03,2025-06-03,true,true,
+opp_0105,acc_0264,con_00834,tm_08,Baker Plumbing & HVAC - Scale (467 seats),Closed Won,346300,Scale,Enterprise,Partner,2025-04-30,2025-06-25,2025-06-25,true,true,
+opp_0106,acc_0273,con_00895,tm_06,Keystone Vertical Transport - Growth (96 seats),Closed Lost,57500,Growth,Mid-Market,Paid,2025-05-04,2025-06-09,2025-06-09,true,false,Timing / Budget
+opp_0107,acc_0278,con_00921,tm_01,Allied Fiber Services - Starter (27 seats),Closed Lost,12400,Starter,SMB,Outbound,2025-05-04,2025-05-18,2025-05-18,true,false,Price
+opp_0108,acc_0252,con_00885,tm_05,Granite Building Services - Growth (102 seats),Closed Won,66700,Growth,Mid-Market,Inbound Web,2025-05-05,2025-06-28,2025-06-28,true,true,
+opp_0109,acc_0258,con_00857,tm_01,Frontier Energy Services - Starter (17 seats),Closed Won,7500,Starter,SMB,Partner,2025-05-05,2025-05-27,2025-05-27,true,true,
+opp_0110,acc_0286,con_00862,tm_01,Northgate Building Services - Starter (23 seats),Closed Lost,10900,Starter,SMB,Outbound,2025-05-05,2025-06-24,2025-06-24,true,false,Price
+opp_0111,acc_0254,con_00898,tm_01,Shepherd Building Services LLC - Growth (74 seats),Closed Won,42400,Growth,SMB,Partner,2025-05-05,2025-05-12,2025-05-12,true,true,
+opp_0112,acc_0253,con_00915,tm_08,Pinecrest Comfort Systems - Scale (335 seats),Closed Won,276400,Scale,Enterprise,Outbound,2025-05-08,2025-08-08,2025-08-08,true,true,
+opp_0113,acc_0285,con_00877,tm_06,Pinecrest Biomedical Group - Growth (98 seats),Closed Lost,60900,Growth,Mid-Market,Outbound,2025-05-09,2025-06-09,2025-06-09,true,false,Champion Left
+opp_0114,acc_0282,con_00893,tm_08,Riley Comfort Systems - Scale (481 seats),Closed Won,402500,Scale,Enterprise,Partner,2025-05-10,2025-09-03,2025-09-03,true,true,
+opp_0115,acc_0283,con_00926,tm_02,Hicks Mechanical - Starter (11 seats),Closed Lost,4800,Starter,SMB,Outbound,2025-05-12,2025-06-21,2025-06-21,true,false,Lost to Competitor
+opp_0116,acc_0271,con_00935,tm_07,Brown Security LLC - Scale (308 seats),Closed Lost,226600,Scale,Enterprise,Partner,2025-05-15,2025-07-01,2025-07-01,true,false,Champion Left
+opp_0117,acc_0270,con_00858,tm_02,Hicks & Ford Facility Services Inc. - Starter (16 seats),Closed Lost,7000,Starter,SMB,Event,2025-05-15,2025-06-14,2025-06-14,true,false,Lost to Competitor
+opp_0118,acc_0266,con_00912,tm_04,Edwards Heating & Air - Growth (59 seats),Closed Lost,37700,Growth,Mid-Market,Inbound Web,2025-05-18,2025-06-22,2025-06-22,true,false,
+opp_0119,acc_0277,con_00870,tm_03,Hall & Dennis Medical Systems Service - Starter (21 seats),Closed Lost,8900,Starter,SMB,Outbound,2025-05-19,2025-07-30,2025-07-30,true,false,Lost to Competitor
+opp_0120,acc_0267,con_00891,tm_08,Ironwood Mechanical - Scale (313 seats),Closed Won,239200,Scale,Enterprise,Event,2025-05-20,2025-11-05,2025-11-05,true,true,
+opp_0121,acc_0295,con_00869,tm_02,Patriot Climate Services - Starter (16 seats),Closed Lost,7200,Starter,SMB,Outbound,2025-05-21,2025-06-15,2025-06-15,true,false,No Decision / Status Quo
+opp_0122,acc_0292,con_00919,tm_03,Duncan Integrated Security - Starter (24 seats),Closed Won,9900,Starter,SMB,Partner,2025-05-21,2025-06-05,2025-06-05,true,true,
+opp_0123,acc_0365,con_00913,tm_03,Cedar Facility Services - Starter (22 seats),Closed Lost,9800,Starter,SMB,Paid,2025-05-22,2025-06-25,2025-06-25,true,false,Champion Left
+opp_0124,acc_0293,con_00936,tm_02,Summit Clinical Engineering - Starter (24 seats),Closed Lost,10500,Starter,SMB,Outbound,2025-05-23,2025-06-23,2025-06-23,true,false,Lost to Competitor
+opp_0125,acc_0288,con_00884,tm_03,Rivera & Lewis Communications - Growth (84 seats),Closed Lost,51100,Growth,SMB,Inbound Web,2025-05-24,2025-06-14,2025-06-14,true,false,No Decision / Status Quo
+opp_0126,acc_0300,con_00888,tm_01,Ironwood Communications - Starter (17 seats),Closed Lost,7400,Starter,SMB,Outbound,2025-05-29,2025-06-19,2025-06-19,true,false,Missing Feature
+opp_0127,acc_0291,con_00892,tm_02,Mclaughlin Imaging Service - Starter (19 seats),Closed Lost,8600,Starter,SMB,Paid,2025-05-30,2025-06-09,2025-06-09,true,false,No Decision / Status Quo
+opp_0128,acc_0284,con_00927,tm_06,Ironwood Power Services - Growth (59 seats),Closed Lost,32800,Growth,Mid-Market,Partner,2025-05-31,2025-06-14,2025-06-14,true,false,Champion Left
+opp_0129,acc_0279,con_00886,tm_08,Jones & Huang Alarm & Monitoring - Scale (451 seats),Closed Lost,344900,Scale,Enterprise,Outbound,2025-06-01,2025-10-20,2025-10-20,true,false,No Decision / Status Quo
+opp_0130,acc_0301,con_00920,tm_01,Rivers Property Maintenance - Starter (14 seats),Closed Won,6000,Starter,SMB,Event,2025-06-01,2025-06-20,2025-06-20,true,true,
+opp_0131,acc_0211,con_00757,tm_01,Lewis & Winters Network Services - Starter (29 seats),Closed Lost,13200,Starter,SMB,Event,2025-06-01,2025-06-29,2025-06-29,true,false,Missing Feature
+opp_0132,acc_0296,con_00966,tm_03,Westbrook Alarm & Monitoring Inc. - Growth (89 seats),Closed Won,57900,Growth,SMB,Outbound,2025-06-01,2025-06-28,2025-06-28,true,true,
+opp_0133,acc_0287,con_00977,tm_04,Johnson Vertical Transport - Growth (78 seats),Closed Lost,48700,Growth,Mid-Market,Partner,2025-06-04,2025-07-02,2025-07-02,true,false,Lost to Competitor
+opp_0134,acc_0306,con_00901,tm_03,Redline Elevator - Starter (28 seats),Closed Lost,13000,Starter,SMB,Outbound,2025-06-04,2025-06-21,2025-06-21,true,false,Timing / Budget
+opp_0135,acc_0269,con_00967,tm_04,Jones & Foster Power Services Co. - Starter (33 seats),Closed Won,14600,Starter,Mid-Market,Inbound Web,2025-06-06,2025-08-31,2025-08-31,true,true,
+opp_0136,acc_0299,con_00969,tm_04,Robinson Telecom Contractors - Starter (27 seats),Closed Lost,12700,Starter,Mid-Market,Partner,2025-06-08,2025-07-22,2025-07-22,true,false,Timing / Budget
+opp_0137,acc_0200,con_00715,tm_05,West Utility Services - Growth (66 seats),Closed Lost,39000,Growth,Mid-Market,Inbound Web,2025-06-08,2025-07-19,2025-07-19,true,false,No Decision / Status Quo
+opp_0138,acc_0434,con_00908,tm_04,Smith Communications - Growth (72 seats),Closed Lost,45100,Growth,Mid-Market,Paid,2025-06-08,2025-09-17,2025-09-17,true,false,Price
+opp_0139,acc_0272,con_00934,tm_05,Murphy Telecom Contractors - Growth (93 seats),Closed Won,61100,Growth,Mid-Market,Outbound,2025-06-09,2025-08-09,2025-08-09,true,true,
+opp_0140,acc_0275,con_00899,tm_03,Oakridge Communications - Starter (13 seats),Closed Won,5700,Starter,SMB,Paid,2025-06-09,2025-07-05,2025-07-05,true,true,
+opp_0141,acc_0221,con_00749,tm_04,Pinecrest Plumbing & HVAC - Growth (101 seats),Closed Lost,61200,Growth,Mid-Market,Inbound Web,2025-06-12,2025-07-09,2025-07-09,true,false,
+opp_0142,acc_0239,con_00721,tm_05,Lane Power Services - Growth (106 seats),Closed Lost,68800,Growth,Mid-Market,Outbound,2025-06-14,2025-07-14,2025-07-14,true,false,Champion Left
+opp_0143,acc_0294,con_00965,tm_03,Copperfield Biomedical - Starter (15 seats),Closed Won,7100,Starter,SMB,Partner,2025-06-15,2025-07-02,2025-07-02,true,true,
+opp_0144,acc_0303,con_00970,tm_01,Lakeshore Medical Systems Service - Starter (22 seats),Closed Lost,10500,Starter,SMB,Paid,2025-06-16,2025-07-22,2025-07-22,true,false,Lost to Competitor
+opp_0145,acc_0305,con_00983,tm_03,King Line Contractors Co. - Starter (11 seats),Closed Lost,5000,Starter,SMB,Inbound Web,2025-06-17,2025-06-29,2025-06-29,true,false,
+opp_0146,acc_0297,con_00948,tm_07,Oakridge Network Services - Scale (354 seats),Closed Lost,278000,Scale,Enterprise,Paid,2025-06-18,2025-08-24,2025-08-24,true,false,Missing Feature
+opp_0147,acc_0290,con_00988,tm_02,Evergreen Lift Services - Starter (13 seats),Closed Lost,5900,Starter,SMB,Paid,2025-06-18,2025-07-08,2025-07-08,true,false,No Decision / Status Quo
+opp_0148,acc_0221,con_00749,tm_04,Pinecrest Plumbing & HVAC - Growth (73 seats),Closed Lost,48000,Growth,Mid-Market,Inbound Web,2025-06-19,2025-08-08,2025-08-08,true,false,Timing / Budget
+opp_0149,acc_0388,con_00825,tm_07,Woods Alarm & Monitoring - Scale (369 seats),Closed Lost,300000,Scale,Enterprise,Outbound,2025-06-28,2025-10-05,2025-10-05,true,false,
+opp_0150,acc_0309,con_00917,tm_01,Dillon & Lee Fiber Services - Starter (20 seats),Closed Lost,7900,Starter,SMB,Paid,2025-06-28,2025-07-13,2025-07-13,true,false,Champion Left
+opp_0151,acc_0302,con_00981,tm_04,Tri-County Lift Services - Growth (83 seats),Closed Lost,52400,Growth,Mid-Market,Inbound Web,2025-06-30,2025-07-31,2025-07-31,true,false,Missing Feature
+opp_0152,acc_0205,con_00735,tm_08,Morrow Alarm & Monitoring Group - Scale (283 seats),Closed Lost,222800,Scale,Enterprise,Paid,2025-07-02,2025-09-25,2025-09-25,true,false,Missing Feature
+opp_0153,acc_0298,con_00932,tm_07,Lopez & Hodge Plumbing & HVAC - Scale (413 seats),Closed Won,328500,Scale,Enterprise,Paid,2025-07-05,2026-02-16,2026-02-16,true,true,
+opp_0154,acc_0250,con_00726,tm_06,Ironwood Plumbing & HVAC LLC - Starter (14 seats),Closed Lost,6100,Starter,Mid-Market,Outbound,2025-07-06,2025-09-05,2025-09-05,true,false,Price
+opp_0155,acc_0307,con_00949,tm_01,White Facility Services Group - Starter (15 seats),Closed Lost,6600,Starter,SMB,Paid,2025-07-07,2025-07-31,2025-07-31,true,false,Lost to Competitor
+opp_0156,acc_0312,con_00962,tm_01,Owens Comfort Systems Group - Growth (81 seats),Closed Lost,45300,Growth,SMB,Inbound Web,2025-07-07,2025-08-02,2025-08-02,true,false,Price
+opp_0157,acc_0308,con_00657,tm_04,Coastal Property Maintenance - Starter (33 seats),Closed Won,14700,Starter,Mid-Market,Partner,2025-07-08,2025-09-07,2025-09-07,true,true,
+opp_0158,acc_0310,con_00953,tm_06,Harris Communications - Starter (23 seats),Closed Lost,10100,Starter,Mid-Market,Inbound Web,2025-07-12,2025-08-29,2025-08-29,true,false,Price
+opp_0159,acc_0313,con_00958,tm_01,Pinecrest Facilities Group - Starter (13 seats),Closed Lost,5800,Starter,SMB,Inbound Web,2025-07-13,2025-07-29,2025-07-29,true,false,No Decision / Status Quo
+opp_0160,acc_0316,con_00954,tm_06,Metro Energy Services - Growth (57 seats),Closed Lost,36500,Growth,Mid-Market,Inbound Web,2025-07-14,2025-09-03,2025-09-03,true,false,Price
+opp_0161,acc_0263,con_00759,tm_02,Warren Lift Services Group - Growth (43 seats),Closed Lost,24700,Growth,SMB,Outbound,2025-07-14,2025-08-11,2025-08-11,true,false,Champion Left
+opp_0162,acc_0289,con_00968,tm_07,Patriot Property Maintenance - Scale (249 seats),Closed Won,184200,Scale,Enterprise,Outbound,2025-07-15,2025-09-15,2025-09-15,true,true,
+opp_0163,acc_0325,con_01016,tm_03,Scott & Combs Clinical Engineering - Growth (77 seats),Closed Lost,46000,Growth,SMB,Event,2025-07-16,2025-08-11,2025-08-11,true,false,
+opp_0164,acc_0321,con_00991,tm_03,Garcia Facility Services - Starter (24 seats),Closed Lost,10000,Starter,SMB,Paid,2025-07-20,2025-08-01,2025-08-01,true,false,No Decision / Status Quo
+opp_0165,acc_0227,con_00708,tm_02,Cunningham Property Maintenance - Starter (21 seats),Closed Lost,10000,Starter,SMB,Inbound Web,2025-07-21,2025-08-29,2025-08-29,true,false,
+opp_0166,acc_0327,con_00993,tm_02,Yang Facilities Group - Starter (25 seats),Closed Lost,10700,Starter,SMB,Inbound Web,2025-07-22,2025-08-10,2025-08-10,true,false,Price
+opp_0167,acc_0260,con_00860,tm_01,Hill Alarm & Monitoring - Starter (13 seats),Closed Lost,5300,Starter,SMB,Outbound,2025-07-26,2025-08-17,2025-08-17,true,false,Lost to Competitor
+opp_0168,acc_0332,con_00992,tm_06,Riverbend Integrated Security - Scale (291 seats),Closed Lost,235100,Scale,Mid-Market,Partner,2025-07-31,2025-08-25,2025-08-25,true,false,Missing Feature
+opp_0169,acc_0311,con_00984,tm_08,Lewis Climate Services - Scale (322 seats),Closed Won,261300,Scale,Enterprise,Outbound,2025-08-01,2025-11-18,2025-11-18,true,true,
+opp_0170,acc_0318,con_01064,tm_04,Metro Fire & Safety Inc. - Growth (101 seats),Closed Won,62800,Growth,Mid-Market,Outbound,2025-08-01,2025-09-24,2025-09-24,true,true,
+opp_0171,acc_0198,con_00626,tm_07,Edwards Alarm & Monitoring Inc. - Scale (452 seats),Closed Lost,337600,Scale,Enterprise,Event,2025-08-02,2026-01-26,2026-01-26,true,false,Price
+opp_0172,acc_0304,con_00989,tm_01,Reed & Davis Line Contractors - Starter (21 seats),Closed Won,9500,Starter,SMB,Inbound Web,2025-08-02,2025-09-11,2025-09-11,true,true,
+opp_0173,acc_0315,con_01045,tm_07,Allen & Harrington Property Maintenance LLC - Scale (324 seats),Closed Lost,223900,Scale,Enterprise,Outbound,2025-08-05,2025-10-31,2025-10-31,true,false,No Decision / Status Quo
+opp_0174,acc_0333,con_01051,tm_06,Tran & Garrett Alarm & Monitoring - Growth (51 seats),Closed Lost,28400,Growth,Mid-Market,Inbound Web,2025-08-06,2025-10-27,2025-10-27,true,false,Champion Left
+opp_0175,acc_0317,con_01035,tm_03,Ironwood Climate Services - Starter (16 seats),Closed Lost,7100,Starter,SMB,Inbound Web,2025-08-07,2025-08-21,2025-08-21,true,false,
+opp_0176,acc_0319,con_00994,tm_05,Silverline Utility Services - Starter (32 seats),Closed Lost,13300,Starter,Mid-Market,Outbound,2025-08-09,2025-10-07,2025-10-07,true,false,Lost to Competitor
+opp_0177,acc_0328,con_01066,tm_04,Beard Elevator Co. - Growth (103 seats),Closed Won,67400,Growth,Mid-Market,Partner,2025-08-09,2025-09-22,2025-09-22,true,true,
+opp_0178,acc_0329,con_01058,tm_06,King Climate Services - Starter (21 seats),Closed Lost,8500,Starter,Mid-Market,Inbound Web,2025-08-10,2025-09-22,2025-09-22,true,false,Missing Feature
+opp_0179,acc_0322,con_01030,tm_06,Summit Climate Services Inc. - Growth (83 seats),Closed Lost,54700,Growth,Mid-Market,Inbound Web,2025-08-11,2025-09-14,2025-09-14,true,false,Missing Feature
+opp_0180,acc_0187,con_00660,tm_01,Ironwood Property Maintenance Group - Growth (57 seats),Closed Lost,37100,Growth,SMB,Inbound Web,2025-08-11,2025-09-14,2025-09-14,true,false,Lost to Competitor
+opp_0181,acc_0323,con_01029,tm_06,Gallagher Utility Services - Growth (67 seats),Closed Lost,39300,Growth,Mid-Market,Event,2025-08-12,2025-10-22,2025-10-22,true,false,No Decision / Status Quo
+opp_0182,acc_0244,con_00811,tm_05,Granite Energy Services - Starter (30 seats),Closed Lost,13800,Starter,Mid-Market,Paid,2025-08-13,2025-11-02,2025-11-02,true,false,
+opp_0183,acc_0251,con_00828,tm_08,Tri-County Facility Services - Growth (90 seats),Closed Lost,55300,Growth,Enterprise,Paid,2025-08-17,2025-11-09,2025-11-09,true,false,Price
+opp_0184,acc_0314,con_01071,tm_04,Salas Elevator - Growth (106 seats),Closed Won,69900,Growth,Mid-Market,Inbound Web,2025-08-17,2025-11-05,2025-11-05,true,true,
+opp_0185,acc_0337,con_01063,tm_05,Greene & Cooley Vertical Transport - Growth (68 seats),Closed Lost,40700,Growth,Mid-Market,Paid,2025-08-19,2025-09-19,2025-09-19,true,false,Lost to Competitor
+opp_0186,acc_0334,con_01014,tm_06,Watkins Fire & Safety Group - Growth (70 seats),Closed Lost,43400,Growth,Mid-Market,Paid,2025-08-19,2025-09-02,2025-09-02,true,false,Timing / Budget
+opp_0187,acc_0271,con_00935,tm_08,Brown Security LLC - Scale (280 seats),Closed Lost,212900,Scale,Enterprise,Inbound Web,2025-08-21,2025-11-23,2025-11-23,true,false,
+opp_0188,acc_0277,con_00870,tm_02,Hall & Dennis Medical Systems Service - Starter (18 seats),Closed Lost,8000,Starter,SMB,Partner,2025-08-22,2025-08-31,2025-08-31,true,false,No Decision / Status Quo
+opp_0189,acc_0493,con_01036,tm_05,Kelley Integrated Security - Starter (21 seats),Closed Lost,8900,Starter,Mid-Market,Outbound,2025-08-24,2025-11-18,2025-11-18,true,false,Missing Feature
+opp_0190,acc_0326,con_00818,tm_05,Pacheco Alarm & Monitoring Co. - Growth (85 seats),Closed Won,52500,Growth,Mid-Market,Event,2025-09-04,2025-10-19,2025-10-19,true,true,
+opp_0191,acc_0341,con_01057,tm_05,Chapman Building Services Co. - Scale (387 seats),Closed Won,304100,Scale,Mid-Market,Inbound Web,2025-09-04,2025-11-03,2025-11-03,true,true,
+opp_0192,acc_0324,con_01098,tm_03,Sweeney Vertical Transport - Starter (18 seats),Closed Won,7500,Starter,SMB,Paid,2025-09-06,2025-10-07,2025-10-07,true,true,
+opp_0193,acc_0320,con_01106,tm_04,Westbrook Heating & Air Group - Growth (117 seats),Closed Won,73300,Growth,Mid-Market,Outbound,2025-09-09,2025-12-27,2025-12-27,true,true,
+opp_0194,acc_0331,con_01055,tm_04,Cedar Power Services - Starter (25 seats),Closed Lost,11200,Starter,Mid-Market,Outbound,2025-09-10,2025-12-06,2025-12-06,true,false,Timing / Budget
+opp_0195,acc_0462,con_01077,tm_08,Kemp & Cunningham Mechanical - Scale (331 seats),Closed Lost,256800,Scale,Enterprise,Inbound Web,2025-09-12,2025-12-15,2025-12-15,true,false,No Decision / Status Quo
+opp_0196,acc_0330,con_01070,tm_08,Hill & Anderson Fiber Services Inc. - Scale (324 seats),Closed Won,258300,Scale,Enterprise,Inbound Web,2025-09-15,2025-12-21,2025-12-21,true,true,
+opp_0197,acc_0351,con_01117,tm_02,Willis & Hansen Climate Services - Starter (14 seats),Closed Lost,5500,Starter,SMB,Inbound Web,2025-09-16,2025-10-16,2025-10-16,true,false,Lost to Competitor
+opp_0198,acc_0338,con_01092,tm_01,Riverbend Property Maintenance - Starter (18 seats),Closed Won,8300,Starter,SMB,Paid,2025-09-16,2025-10-12,2025-10-12,true,true,
+opp_0199,acc_0336,con_01060,tm_01,Miranda & Cisneros Mechanical Inc. - Starter (21 seats),Closed Lost,8500,Starter,SMB,Outbound,2025-09-17,2025-10-25,2025-10-25,true,false,Champion Left
+opp_0200,acc_0335,con_01078,tm_03,Evergreen Climate Services - Starter (21 seats),Closed Lost,8500,Starter,SMB,Inbound Web,2025-09-18,2025-11-28,2025-11-28,true,false,Price
+opp_0201,acc_0343,con_01085,tm_01,Bluewater Facility Services - Starter (21 seats),Closed Won,9900,Starter,SMB,Inbound Web,2025-09-19,2025-11-02,2025-11-02,true,true,
+opp_0202,acc_0344,con_01133,tm_03,Palmer & Haynes Security - Starter (22 seats),Closed Lost,9900,Starter,SMB,Partner,2025-09-23,2025-10-08,2025-10-08,true,false,Timing / Budget
+opp_0203,acc_0353,con_01079,tm_03,Frontier Property Maintenance LLC - Starter (26 seats),Closed Lost,10500,Starter,SMB,Outbound,2025-09-23,2025-10-06,2025-10-06,true,false,Missing Feature
+opp_0204,acc_0345,con_01073,tm_01,Jones Network Services Co. - Starter (25 seats),Closed Won,11300,Starter,SMB,Event,2025-09-23,2025-10-15,2025-10-15,true,true,
+opp_0205,acc_0352,con_01108,tm_06,Pollard & Contreras Network Services Group - Growth (46 seats),Closed Won,27800,Growth,Mid-Market,Inbound Web,2025-09-24,2025-11-09,2025-11-09,true,true,
+opp_0206,acc_0346,con_01146,tm_01,West Telecom Contractors - Starter (15 seats),Closed Won,6100,Starter,SMB,Event,2025-09-24,2025-10-21,2025-10-21,true,true,
+opp_0207,acc_0350,con_01105,tm_01,Sanchez Climate Services - Starter (27 seats),Closed Lost,12800,Starter,SMB,Outbound,2025-09-25,2025-10-24,2025-10-24,true,false,Timing / Budget
+opp_0208,acc_0239,con_00721,tm_05,Lane Power Services - Scale (506 seats),Closed Lost,419100,Scale,Mid-Market,Event,2025-09-28,2025-11-21,2025-11-21,true,false,Lost to Competitor
+opp_0209,acc_0238,con_00801,tm_07,Schwartz Utility Services - Scale (235 seats),Closed Lost,192800,Scale,Enterprise,Outbound,2025-09-29,2026-01-01,2026-01-01,true,false,Timing / Budget
+opp_0210,acc_0358,con_01096,tm_04,Pinecrest Climate Services - Starter (27 seats),Closed Lost,12300,Starter,Mid-Market,Inbound Web,2025-09-30,2025-11-19,2025-11-19,true,false,No Decision / Status Quo
+opp_0211,acc_0339,con_01135,tm_06,Granite Plumbing & HVAC - Growth (71 seats),Closed Lost,43300,Growth,Mid-Market,Inbound Web,2025-09-30,2025-11-17,2025-11-17,true,false,Missing Feature
+opp_0212,acc_0462,con_01077,tm_07,Kemp & Cunningham Mechanical - Scale (286 seats),Closed Lost,238300,Scale,Enterprise,Outbound,2025-10-02,2025-12-20,2025-12-20,true,false,No Decision / Status Quo
+opp_0213,acc_0383,con_01081,tm_03,Oakridge Plumbing & HVAC Co. - Starter (27 seats),Closed Lost,12900,Starter,SMB,Outbound,2025-10-02,2025-10-14,2025-10-14,true,false,No Decision / Status Quo
+opp_0214,acc_0187,con_00660,tm_02,Ironwood Property Maintenance Group - Growth (41 seats),Closed Lost,23100,Growth,SMB,Inbound Web,2025-10-03,2025-11-20,2025-11-20,true,false,Lost to Competitor
+opp_0215,acc_0347,con_01102,tm_07,Butler Heating & Air - Scale (395 seats),Closed Lost,298100,Scale,Enterprise,Inbound Web,2025-10-09,2026-02-21,2026-02-21,true,false,No Decision / Status Quo
+opp_0216,acc_0400,con_00667,tm_08,Summers & Gonzalez Facility Services - Scale (381 seats),Closed Lost,304300,Scale,Enterprise,Outbound,2025-10-11,2025-11-22,2025-11-22,true,false,Missing Feature
+opp_0217,acc_0369,con_01099,tm_06,Chandler Facilities Group - Growth (81 seats),Closed Lost,46300,Growth,Mid-Market,Outbound,2025-10-16,2026-03-23,2026-03-23,true,false,No Decision / Status Quo
+opp_0218,acc_0349,con_01095,tm_05,Pioneer Medical Systems Service - Growth (47 seats),Closed Lost,26300,Growth,Mid-Market,Outbound,2025-10-17,2026-01-01,2026-01-01,true,false,Timing / Budget
+opp_0219,acc_0373,con_01192,tm_06,Prairie Telecom Contractors - Growth (62 seats),Closed Lost,33600,Growth,Mid-Market,Paid,2025-10-18,2025-12-30,2025-12-30,true,false,Lost to Competitor
+opp_0220,acc_0364,con_01176,tm_06,Morris Comfort Systems - Growth (89 seats),Closed Won,53200,Growth,Mid-Market,Partner,2025-10-18,2025-12-04,2025-12-04,true,true,
+opp_0221,acc_0367,con_01100,tm_06,Morrison Climate Services - Scale (364 seats),Closed Lost,301300,Scale,Mid-Market,Paid,2025-10-18,2025-12-21,2025-12-21,true,false,No Decision / Status Quo
+opp_0222,acc_0348,con_01156,tm_03,Miller & Gonzalez Alarm & Monitoring - Starter (15 seats),Closed Lost,6500,Starter,SMB,Inbound Web,2025-10-18,2025-11-01,2025-11-01,true,false,Champion Left
+opp_0223,acc_0366,con_01112,tm_02,Cross & Clark Heating & Air - Starter (15 seats),Closed Lost,6100,Starter,SMB,Partner,2025-10-21,2025-10-29,2025-10-29,true,false,Price
+opp_0224,acc_0361,con_01132,tm_05,Hester & Campbell Climate Services - Growth (97 seats),Closed Won,57800,Growth,Mid-Market,Partner,2025-10-22,2025-11-25,2025-11-25,true,true,
+opp_0225,acc_0340,con_01109,tm_04,Eaton & Diaz Climate Services - Starter (27 seats),Closed Won,11800,Starter,Mid-Market,Inbound Web,2025-10-23,2025-11-18,2025-11-18,true,true,
+opp_0226,acc_0355,con_01130,tm_07,Contreras Fire & Safety Co. - Scale (364 seats),Closed Lost,255900,Scale,Enterprise,Inbound Web,2025-10-25,2026-01-22,2026-01-22,true,false,No Decision / Status Quo
+opp_0227,acc_0470,con_01143,tm_04,Prairie Utility Services Co. - Scale (492 seats),Closed Lost,406400,Scale,Mid-Market,Event,2025-10-28,2025-12-08,2025-12-08,true,false,Lost to Competitor
+opp_0228,acc_0507,con_01170,tm_05,Stewart & Woods Telecom Contractors Group - Growth (77 seats),Closed Lost,43500,Growth,Mid-Market,Event,2025-10-29,2025-12-12,2025-12-12,true,false,Lost to Competitor
+opp_0229,acc_0370,con_00824,tm_04,Harborview Facilities Group - Growth (76 seats),Closed Won,46300,Growth,Mid-Market,Inbound Web,2025-10-31,2025-12-28,2025-12-28,true,true,
+opp_0230,acc_0379,con_01124,tm_05,United Heating & Air - Growth (106 seats),Closed Lost,59700,Growth,Mid-Market,Inbound Web,2025-11-02,2025-12-29,2025-12-29,true,false,Price
+opp_0231,acc_0380,con_01199,tm_05,Silverline Building Services - Scale (250 seats),Closed Lost,206200,Scale,Mid-Market,Outbound,2025-11-03,2025-12-09,2025-12-09,true,false,No Decision / Status Quo
+opp_0232,acc_0362,con_01139,tm_06,Smith Medical Systems Service - Growth (79 seats),Closed Lost,45300,Growth,Mid-Market,Outbound,2025-11-06,2026-03-20,2026-03-20,true,false,No Decision / Status Quo
+opp_0233,acc_0378,con_01196,tm_08,United Clinical Engineering - Scale (220 seats),Closed Lost,162900,Scale,Enterprise,Outbound,2025-11-07,2026-05-05,2026-05-05,true,false,Timing / Budget
+opp_0234,acc_0376,con_01166,tm_02,Dunn & Spencer Comfort Systems - Growth (43 seats),Closed Won,24000,Growth,SMB,Inbound Web,2025-11-10,2025-12-13,2025-12-13,true,true,
+opp_0235,acc_0377,con_01148,tm_08,Copperfield Line Contractors Co. - Scale (202 seats),Closed Lost,156600,Scale,Enterprise,Paid,2025-11-11,2026-01-26,2026-01-26,true,false,Price
+opp_0236,acc_0273,con_00895,tm_06,Keystone Vertical Transport - Growth (105 seats),Closed Lost,59600,Growth,Mid-Market,Paid,2025-11-12,2026-01-22,2026-01-22,true,false,Missing Feature
+opp_0237,acc_0368,con_01189,tm_03,Tri-County Network Services Group - Starter (15 seats),Closed Lost,6500,Starter,SMB,Inbound Web,2025-11-14,2025-12-09,2025-12-09,true,false,Lost to Competitor
+opp_0238,acc_0205,con_00735,tm_07,Morrow Alarm & Monitoring Group - Scale (287 seats),Closed Lost,223700,Scale,Enterprise,Paid,2025-11-15,2026-02-11,2026-02-11,true,false,No Decision / Status Quo
+opp_0239,acc_0186,con_00645,tm_06,Pierce & Nguyen Plumbing & HVAC - Starter (19 seats),Closed Lost,8400,Starter,Mid-Market,Outbound,2025-11-16,2026-01-23,2026-01-23,true,false,Missing Feature
+opp_0240,acc_0372,con_01234,tm_05,Heath Plumbing & HVAC - Growth (74 seats),Closed Lost,44600,Growth,Mid-Market,Paid,2025-11-17,2026-01-29,2026-01-29,true,false,Lost to Competitor
+opp_0241,acc_0374,con_01215,tm_01,Coastal Climate Services - Starter (34 seats),Closed Lost,13900,Starter,SMB,Inbound Web,2025-11-19,2025-12-18,2025-12-18,true,false,Missing Feature
+opp_0242,acc_0342,con_01227,tm_01,Frontier Clinical Engineering LLC - Starter (11 seats),Closed Won,5000,Starter,SMB,Outbound,2025-11-21,2025-12-02,2025-12-02,true,true,
+opp_0243,acc_0357,con_01154,tm_02,Silverline Property Maintenance - Starter (18 seats),Closed Won,8100,Starter,SMB,Inbound Web,2025-11-21,2025-12-27,2025-12-27,true,true,
+opp_0244,acc_0359,con_01206,tm_05,Perry & White Facility Services - Growth (43 seats),Closed Won,26000,Growth,Mid-Market,Partner,2025-11-23,2025-12-30,2025-12-30,true,true,
+opp_0245,acc_0244,con_00811,tm_05,Granite Energy Services - Growth (79 seats),Closed Lost,45500,Growth,Mid-Market,Inbound Web,2025-11-23,2026-01-31,2026-01-31,true,false,Timing / Budget
+opp_0246,acc_0381,con_01193,tm_04,King Utility Services - Growth (122 seats),Closed Lost,76900,Growth,Mid-Market,Inbound Web,2025-11-24,2025-12-09,2025-12-09,true,false,Lost to Competitor
+opp_0247,acc_0387,con_01260,tm_08,Johnson & Fletcher Security - Scale (287 seats),Closed Lost,236000,Scale,Enterprise,Inbound Web,2025-11-25,2026-03-09,2026-03-09,true,false,Price
+opp_0248,acc_0386,con_01244,tm_03,Keystone Building Services - Starter (15 seats),Closed Lost,6000,Starter,SMB,Partner,2025-11-25,2025-12-05,2025-12-05,true,false,Timing / Budget
+opp_0249,acc_0375,con_01201,tm_01,Zimmerman & Williams Property Maintenance - Starter (27 seats),Closed Lost,11000,Starter,SMB,Inbound Web,2025-11-25,2025-12-06,2025-12-06,true,false,Champion Left
+opp_0250,acc_0218,con_00790,tm_05,Hodges Mechanical - Growth (59 seats),Closed Lost,34800,Growth,Mid-Market,Partner,2025-11-29,2025-12-24,2025-12-24,true,false,Price
+opp_0251,acc_0390,con_01183,tm_06,Ashley Fire & Safety - Starter (17 seats),Closed Lost,7700,Starter,Mid-Market,Paid,2025-11-30,2026-01-24,2026-01-24,true,false,No Decision / Status Quo
+opp_0252,acc_0360,con_00851,tm_04,Romero Lift Services - Growth (77 seats),Closed Won,50000,Growth,Mid-Market,Paid,2025-11-30,2026-01-27,2026-01-27,true,true,
+opp_0253,acc_0356,con_01178,tm_02,Harborview Lift Services - Starter (26 seats),Closed Won,11500,Starter,SMB,Outbound,2025-11-30,2025-12-22,2025-12-22,true,true,
+opp_0254,acc_0382,con_01210,tm_04,Keystone Heating & Air - Growth (81 seats),Closed Won,52800,Growth,Mid-Market,Inbound Web,2025-12-07,2026-01-28,2026-01-28,true,true,
+opp_0255,acc_0363,con_01184,tm_02,Le & Garcia Facility Services LLC - Growth (75 seats),Closed Won,43300,Growth,SMB,Paid,2025-12-08,2025-12-31,2025-12-31,true,true,
+opp_0256,acc_0462,con_01077,tm_07,Kemp & Cunningham Mechanical - Scale (258 seats),Closed Lost,197700,Scale,Enterprise,Event,2025-12-09,2026-03-01,2026-03-01,true,false,Lost to Competitor
+opp_0257,acc_0265,con_00874,tm_08,Bluewater Mechanical LLC - Scale (353 seats),Closed Lost,244900,Scale,Enterprise,Inbound Web,2025-12-09,2026-02-26,2026-02-26,true,false,Lost to Competitor
+opp_0258,acc_0389,con_01246,tm_02,Thomas & Tucker Line Contractors - Starter (15 seats),Closed Lost,6500,Starter,SMB,Inbound Web,2025-12-09,2025-12-16,2025-12-16,true,false,Lost to Competitor
+opp_0259,acc_0476,con_01259,tm_03,Chambers & Marsh Power Services Inc. - Starter (16 seats),Closed Lost,7200,Starter,SMB,Inbound Web,2025-12-09,2025-12-29,2025-12-29,true,false,Lost to Competitor
+opp_0260,acc_0396,con_00833,tm_03,Butler Fire & Safety Inc. - Starter (28 seats),Closed Won,13300,Starter,SMB,Outbound,2025-12-09,2025-12-28,2025-12-28,true,true,
+opp_0261,acc_0402,con_01188,tm_02,Miller Climate Services LLC - Starter (15 seats),Closed Lost,6100,Starter,SMB,Event,2025-12-10,2025-12-26,2025-12-26,true,false,Missing Feature
+opp_0262,acc_0354,con_01241,tm_03,Miller Plumbing & HVAC - Starter (22 seats),Closed Won,10000,Starter,SMB,Inbound Web,2025-12-13,2025-12-29,2025-12-29,true,true,
+opp_0263,acc_0281,con_00907,tm_02,Freeman & Collins Telecom Contractors - Starter (18 seats),Closed Lost,7300,Starter,SMB,Outbound,2025-12-15,2026-01-28,2026-01-28,true,false,No Decision / Status Quo
+opp_0264,acc_0394,con_01256,tm_01,Brightpath Medical Systems Service - Starter (14 seats),Closed Won,5600,Starter,SMB,Partner,2025-12-16,2025-12-22,2025-12-22,true,true,
+opp_0265,acc_0365,con_00913,tm_03,Cedar Facility Services - Growth (83 seats),Closed Won,54400,Growth,SMB,Event,2025-12-16,2025-12-30,2025-12-30,true,true,
+opp_0266,acc_0393,con_01306,tm_02,Hayden Power Services - Starter (21 seats),Closed Lost,8700,Starter,SMB,Event,2025-12-17,2025-12-22,2025-12-22,true,false,Champion Left
+opp_0267,acc_0385,con_01288,tm_01,Wang Property Maintenance Inc. - Starter (23 seats),Closed Lost,10400,Starter,SMB,Inbound Web,2025-12-17,2026-01-19,2026-01-19,true,false,Timing / Budget
+opp_0268,acc_0384,con_01317,tm_07,Coastal Energy Services - Scale (519 seats),Closed Lost,389600,Scale,Enterprise,Event,2025-12-19,2026-03-08,2026-03-08,true,false,
+opp_0269,acc_0371,con_01262,tm_08,Park & Kaufman Fire & Safety - Scale (367 seats),Closed Won,291900,Scale,Enterprise,Inbound Web,2025-12-20,2026-04-13,2026-04-13,true,true,
+opp_0270,acc_0392,con_01239,tm_04,Brown & Carrillo Facilities Group - Starter (21 seats),Closed Won,9900,Starter,Mid-Market,Paid,2025-12-31,2026-04-05,2026-04-05,true,true,
+opp_0271,acc_0401,con_01286,tm_02,Granite Fire & Safety - Growth (92 seats),Closed Lost,54400,Growth,SMB,Outbound,2025-12-31,2026-01-28,2026-01-28,true,false,
+opp_0272,acc_0388,con_00825,tm_07,Woods Alarm & Monitoring - Growth (91 seats),Closed Won,60000,Growth,Enterprise,Outbound,2026-01-03,2026-03-25,2026-03-25,true,true,
+opp_0273,acc_0462,con_01077,tm_07,Kemp & Cunningham Mechanical - Scale (223 seats),Closed Lost,174600,Scale,Enterprise,Paid,2026-01-03,2026-04-18,2026-04-18,true,false,Price
+opp_0274,acc_0383,con_01081,tm_01,Oakridge Plumbing & HVAC Co. - Starter (25 seats),Closed Won,10100,Starter,SMB,Partner,2026-01-05,2026-02-01,2026-02-01,true,true,
+opp_0275,acc_0397,con_01336,tm_02,Keystone Imaging Service Co. - Growth (89 seats),Closed Won,50100,Growth,SMB,Inbound Web,2026-01-08,2026-02-03,2026-02-03,true,true,
+opp_0276,acc_0233,con_00770,tm_08,Green Building Services - Scale (375 seats),Closed Lost,283300,Scale,Enterprise,Inbound Web,2026-01-12,2026-09-06,2026-09-06,true,false,No Decision / Status Quo
+opp_0277,acc_0391,con_01264,tm_03,Frontier Communications - Starter (23 seats),Closed Won,10100,Starter,SMB,Partner,2026-01-13,2026-02-02,2026-02-02,true,true,
+opp_0278,acc_0395,con_00838,tm_03,Chen & Baker Climate Services - Starter (23 seats),Closed Won,9500,Starter,SMB,Outbound,2026-01-15,2026-02-27,2026-02-27,true,true,
+opp_0279,acc_0408,con_01309,tm_05,Wright Security - Growth (61 seats),Closed Lost,40000,Growth,Mid-Market,Outbound,2026-01-17,2026-03-03,2026-03-03,true,false,Lost to Competitor
+opp_0280,acc_0399,con_01278,tm_05,Franklin Building Services - Growth (97 seats),Closed Won,54100,Growth,Mid-Market,Inbound Web,2026-01-17,2026-04-22,2026-04-22,true,true,
+opp_0281,acc_0405,con_01298,tm_03,Summit Power Services - Starter (21 seats),Proposal,10000,Starter,SMB,Paid,2026-01-19,2026-12-12,2026-10-21,false,false,
+opp_0282,acc_0347,con_01102,tm_08,Butler Heating & Air - Scale (351 seats),Closed Lost,291000,Scale,Enterprise,Inbound Web,2026-01-23,2026-06-27,2026-06-27,true,false,Price
+opp_0283,acc_0295,con_00869,tm_01,Patriot Climate Services - Starter (27 seats),Closed Lost,11100,Starter,SMB,Partner,2026-01-28,2026-02-17,2026-02-17,true,false,
+opp_0284,acc_0243,con_00752,tm_08,Cruz Alarm & Monitoring - Scale (190 seats),Discovery,139900,Scale,Enterprise,Event,2026-01-29,2026-10-14,2026-09-23,false,false,
+opp_0285,acc_0412,con_01365,tm_05,Harborview Comfort Systems - Starter (20 seats),Discovery,9000,Starter,Mid-Market,Outbound,2026-01-29,2027-01-22,2026-09-25,false,false,
+opp_0286,acc_0407,con_01284,tm_05,Snyder & Gutierrez Comfort Systems - Growth (57 seats),Closed Lost,35900,Growth,Mid-Market,Inbound Web,2026-01-29,2026-02-25,2026-02-25,true,false,Missing Feature
+opp_0287,acc_0398,con_01362,tm_07,Bluewater Elevator - Scale (224 seats),Closed Won,173800,Scale,Enterprise,Paid,2026-01-31,2026-05-25,2026-05-25,true,true,
+opp_0288,acc_0409,con_01310,tm_08,Craig Facility Services - Scale (534 seats),Closed Lost,376300,Scale,Enterprise,Outbound,2026-02-01,2026-07-15,2026-07-15,true,false,Timing / Budget
+opp_0289,acc_0414,con_01326,tm_05,Tri-County Climate Services Inc. - Starter (13 seats),Closed Lost,6200,Starter,Mid-Market,Partner,2026-02-01,2026-03-02,2026-03-02,true,false,Lost to Competitor
+opp_0290,acc_0417,con_01383,tm_04,Cedar Power Services Group - Growth (98 seats),Proposal,62100,Growth,Mid-Market,Paid,2026-02-03,2026-12-31,2026-10-25,false,false,
+opp_0291,acc_0234,con_00765,tm_03,Garcia Climate Services - Starter (26 seats),Closed Lost,11100,Starter,SMB,Outbound,2026-02-04,2026-03-02,2026-03-02,true,false,Lost to Competitor
+opp_0292,acc_0255,con_00845,tm_07,Redline Heating & Air LLC - Scale (331 seats),Closed Lost,276000,Scale,Enterprise,Paid,2026-02-06,2026-05-09,2026-05-09,true,false,No Decision / Status Quo
+opp_0293,acc_0410,con_01375,tm_05,Landry Clinical Engineering - Starter (16 seats),Closed Won,7400,Starter,Mid-Market,Outbound,2026-02-07,2026-04-11,2026-04-11,true,true,
+opp_0294,acc_0406,con_01330,tm_08,Redline Line Contractors - Scale (244 seats),Proposal,171300,Scale,Enterprise,Inbound Web,2026-02-11,2026-12-14,2026-09-25,false,false,
+opp_0295,acc_0271,con_00935,tm_08,Brown Security LLC - Scale (377 seats),Closed Lost,316500,Scale,Enterprise,Paid,2026-02-12,2026-05-19,2026-05-19,true,false,No Decision / Status Quo
+opp_0296,acc_0421,con_01340,tm_08,Allied Elevator - Growth (65 seats),Closed Lost,36100,Growth,Enterprise,Event,2026-02-16,2026-04-27,2026-04-27,true,false,Price
+opp_0297,acc_0534,con_01370,tm_02,Schmidt & Cooper Comfort Systems Group - Starter (14 seats),Closed Lost,6400,Starter,SMB,Inbound Web,2026-02-17,2026-03-26,2026-03-26,true,false,Lost to Competitor
+opp_0298,acc_0418,con_01420,tm_07,Martinez Imaging Service Group - Scale (227 seats),Proposal,181200,Scale,Enterprise,Inbound Web,2026-02-18,2027-01-14,2026-09-25,false,false,
+opp_0299,acc_0287,con_00977,tm_04,Johnson Vertical Transport - Scale (361 seats),Closed Lost,284500,Scale,Mid-Market,Outbound,2026-02-18,2026-03-25,2026-03-25,true,false,Price
+opp_0300,acc_0415,con_01418,tm_05,Stuart Biomedical - Growth (80 seats),Closed Lost,46700,Growth,Mid-Market,Inbound Web,2026-02-21,2026-03-23,2026-03-23,true,false,Timing / Budget
+opp_0301,acc_0411,con_01339,tm_06,Butler & Thompson Power Services LLC - Scale (338 seats),Demo,234800,Scale,Mid-Market,Partner,2026-02-22,2026-09-11,2026-08-24,false,false,
+opp_0302,acc_0273,con_00895,tm_04,Keystone Vertical Transport - Scale (339 seats),Closed Lost,261800,Scale,Mid-Market,Outbound,2026-02-24,2026-04-08,2026-04-08,true,false,No Decision / Status Quo
+opp_0303,acc_0413,con_01419,tm_02,Andrews & Stevenson Heating & Air - Growth (59 seats),Discovery,34100,Growth,SMB,Inbound Web,2026-02-24,2026-11-03,2026-09-23,false,false,
+opp_0304,acc_0416,con_01410,tm_05,Redline Facilities Group - Scale (187 seats),Closed Won,146700,Scale,Mid-Market,Inbound Web,2026-02-27,2026-05-07,2026-05-07,true,true,
+opp_0305,acc_0400,con_00667,tm_07,Summers & Gonzalez Facility Services - Scale (485 seats),Closed Won,373600,Scale,Enterprise,Inbound Web,2026-03-01,2026-07-23,2026-07-23,true,true,
+opp_0306,acc_0419,con_01376,tm_06,Northgate Elevator - Growth (56 seats),Closed Won,34300,Growth,Mid-Market,Inbound Web,2026-03-04,2026-04-07,2026-04-07,true,true,
+opp_0307,acc_0404,con_01363,tm_03,Stone Building Services Inc. - Growth (54 seats),Closed Won,30000,Growth,SMB,Inbound Web,2026-03-04,2026-03-26,2026-03-26,true,true,
+opp_0308,acc_0429,con_01447,tm_08,Pioneer Telecom Contractors - Scale (259 seats),Closed Lost,183300,Scale,Enterprise,Paid,2026-03-06,2026-08-06,2026-08-06,true,false,Champion Left
+opp_0309,acc_0299,con_00969,tm_05,Robinson Telecom Contractors - Scale (393 seats),Closed Lost,288600,Scale,Mid-Market,Paid,2026-03-06,2026-05-14,2026-05-14,true,false,No Decision / Status Quo
+opp_0310,acc_0424,con_01380,tm_02,Northgate Imaging Service - Growth (80 seats),Closed Lost,48200,Growth,SMB,Outbound,2026-03-06,2026-04-06,2026-04-06,true,false,Lost to Competitor
+opp_0311,acc_0403,con_01411,tm_03,Bluewater Medical Systems Service Inc. - Starter (14 seats),Closed Won,5700,Starter,SMB,Outbound,2026-03-12,2026-04-15,2026-04-15,true,true,
+opp_0312,acc_0423,con_01437,tm_02,Cruz & Bailey Alarm & Monitoring - Starter (17 seats),Closed Lost,6900,Starter,SMB,Inbound Web,2026-03-12,2026-04-08,2026-04-08,true,false,Timing / Budget
+opp_0313,acc_0420,con_01433,tm_04,Dyer Fire & Safety Inc. - Growth (79 seats),Closed Won,47900,Growth,Mid-Market,Inbound Web,2026-03-14,2026-05-20,2026-05-20,true,true,
+opp_0314,acc_0436,con_01369,tm_04,Prairie Facility Services LLC - Growth (88 seats),Discovery,53700,Growth,Mid-Market,Event,2026-03-14,2026-09-11,2026-06-26,false,false,
+opp_0315,acc_0428,con_01384,tm_03,Allied Climate Services Group - Starter (18 seats),Closed Lost,7600,Starter,SMB,Outbound,2026-03-16,2026-04-23,2026-04-23,true,false,No Decision / Status Quo
+opp_0316,acc_0431,con_01381,tm_02,Cummings Plumbing & HVAC - Starter (20 seats),Closed Lost,8600,Starter,SMB,Outbound,2026-03-16,2026-04-17,2026-04-17,true,false,
+opp_0317,acc_0422,con_01408,tm_05,Cedar Mechanical - Growth (69 seats),Closed Lost,43200,Growth,Mid-Market,Event,2026-03-18,2026-04-30,2026-04-30,true,false,No Decision / Status Quo
+opp_0318,acc_0430,con_01431,tm_06,Castro Alarm & Monitoring Group - Growth (67 seats),Closed Lost,42800,Growth,Mid-Market,Paid,2026-03-19,2026-06-20,2026-06-20,true,false,No Decision / Status Quo
+opp_0319,acc_0261,con_00816,tm_05,Patriot Comfort Systems - Scale (505 seats),Closed Lost,376100,Scale,Mid-Market,Paid,2026-03-19,2026-05-01,2026-05-01,true,false,
+opp_0320,acc_0425,con_01446,tm_01,Vang Telecom Contractors - Starter (15 seats),Discovery,7100,Starter,SMB,Event,2026-03-19,2027-01-15,2026-08-12,false,false,
+opp_0321,acc_0427,con_01421,tm_07,Roberts & Ferguson Medical Systems Service - Scale (231 seats),Closed Lost,167700,Scale,Enterprise,Partner,2026-03-20,2026-06-28,2026-06-28,true,false,Lost to Competitor
+opp_0322,acc_0290,con_00988,tm_02,Evergreen Lift Services - Starter (15 seats),Demo,6900,Starter,SMB,Outbound,2026-03-20,2026-09-23,2026-07-08,false,false,
+opp_0323,acc_0433,con_01414,tm_08,Pioneer Lift Services - Scale (196 seats),Closed Lost,161300,Scale,Enterprise,Inbound Web,2026-03-27,2026-08-01,2026-08-01,true,false,
+opp_0324,acc_0243,con_00752,tm_07,Cruz Alarm & Monitoring - Scale (479 seats),Closed Lost,361100,Scale,Enterprise,Partner,2026-03-27,2026-08-19,2026-08-19,true,false,Missing Feature
+opp_0325,acc_0441,con_01394,tm_07,Roberts Comfort Systems - Scale (346 seats),Closed Lost,238900,Scale,Enterprise,Event,2026-03-28,2026-06-13,2026-06-13,true,false,Timing / Budget
+opp_0326,acc_0439,con_01464,tm_05,Stonebridge Property Maintenance - Scale (456 seats),Closed Won,378700,Scale,Mid-Market,Paid,2026-03-29,2026-06-21,2026-06-21,true,true,
+opp_0327,acc_0440,con_01424,tm_06,Alexander & Cervantes Climate Services - Scale (245 seats),Discovery,191800,Scale,Mid-Market,Event,2026-03-31,2026-11-13,2026-09-24,false,false,
+opp_0328,acc_0438,con_01428,tm_02,Bray Telecom Contractors - Starter (23 seats),Closed Lost,9600,Starter,SMB,Partner,2026-04-02,2026-04-24,2026-04-24,true,false,No Decision / Status Quo
+opp_0329,acc_0435,con_01422,tm_05,Richardson & Velasquez Building Services Inc. - Starter (19 seats),Closed Lost,8600,Starter,Mid-Market,Partner,2026-04-03,2026-04-16,2026-04-16,true,false,Lost to Competitor
+opp_0330,acc_0444,con_01476,tm_08,Moore Vertical Transport - Growth (66 seats),Closed Lost,39200,Growth,Enterprise,Inbound Web,2026-04-07,2026-07-10,2026-07-10,true,false,Champion Left
+opp_0331,acc_0445,con_01438,tm_01,Powell Fiber Services - Starter (28 seats),Closed Lost,11800,Starter,SMB,Paid,2026-04-07,2026-05-17,2026-05-17,true,false,Missing Feature
+opp_0332,acc_0451,con_01449,tm_08,Richardson & Padilla Vertical Transport Inc. - Scale (366 seats),Closed Lost,264400,Scale,Enterprise,Outbound,2026-04-16,2026-06-11,2026-06-11,true,false,Lost to Competitor
+opp_0333,acc_0232,con_00740,tm_04,Prairie Energy Services Inc. - Growth (86 seats),Closed Lost,54300,Growth,Mid-Market,Paid,2026-04-24,2026-07-09,2026-07-09,true,false,
+opp_0334,acc_0448,con_01484,tm_02,Mckenzie Medical Systems Service - Growth (67 seats),Closed Lost,39900,Growth,SMB,Outbound,2026-04-24,2026-05-31,2026-05-31,true,false,Champion Left
+opp_0335,acc_0208,con_00671,tm_08,Lara Clinical Engineering Group - Scale (398 seats),Proposal,288500,Scale,Enterprise,Inbound Web,2026-04-26,2026-11-22,2026-08-12,false,false,
+opp_0336,acc_0450,con_01514,tm_06,Klein Utility Services - Scale (212 seats),Closed Lost,157000,Scale,Mid-Market,Outbound,2026-04-27,2026-07-01,2026-07-01,true,false,Timing / Budget
+opp_0337,acc_0349,con_01095,tm_05,Pioneer Medical Systems Service - Growth (97 seats),Closed Lost,62800,Growth,Mid-Market,Paid,2026-04-28,2026-06-06,2026-06-06,true,false,No Decision / Status Quo
+opp_0338,acc_0432,con_01450,tm_01,Silverline Alarm & Monitoring - Starter (31 seats),Closed Won,12300,Starter,SMB,Partner,2026-05-02,2026-06-01,2026-06-01,true,true,
+opp_0339,acc_0407,con_01284,tm_06,Snyder & Gutierrez Comfort Systems - Growth (74 seats),Closed Lost,42600,Growth,Mid-Market,Outbound,2026-05-08,2026-06-07,2026-06-07,true,false,No Decision / Status Quo
+opp_0340,acc_0454,con_01545,tm_06,Gonzalez & Brown Imaging Service - Growth (111 seats),Closed Won,65000,Growth,Mid-Market,Event,2026-05-09,2026-06-30,2026-06-30,true,true,
+opp_0341,acc_0452,con_01543,tm_03,Northgate Alarm & Monitoring - Growth (49 seats),Closed Won,32100,Growth,SMB,Inbound Web,2026-05-09,2026-06-20,2026-06-20,true,true,
+opp_0342,acc_0458,con_01483,tm_04,Robinson Heating & Air - Scale (341 seats),Closed Lost,281000,Scale,Mid-Market,Outbound,2026-05-10,2026-06-12,2026-06-12,true,false,
+opp_0343,acc_0453,con_01530,tm_02,Martinez Plumbing & HVAC - Starter (18 seats),Closed Lost,7600,Starter,SMB,Paid,2026-05-10,2026-05-29,2026-05-29,true,false,No Decision / Status Quo
+opp_0344,acc_0437,con_01485,tm_01,Potter & Anderson Building Services - Starter (25 seats),Closed Won,10500,Starter,SMB,Inbound Web,2026-05-13,2026-06-14,2026-06-14,true,true,
+opp_0345,acc_0464,con_01567,tm_05,Oakridge Medical Systems Service - Growth (60 seats),Closed Lost,38500,Growth,Mid-Market,Paid,2026-05-17,2026-07-14,2026-07-14,true,false,Missing Feature
+opp_0346,acc_0426,con_01544,tm_03,Sanchez Energy Services Group - Starter (20 seats),Closed Won,8000,Starter,SMB,Inbound Web,2026-05-17,2026-06-08,2026-06-08,true,true,
+opp_0347,acc_0455,con_01524,tm_06,Metro Lift Services - Scale (303 seats),Demo,240500,Scale,Mid-Market,Partner,2026-05-18,2026-09-30,2026-09-29,false,false,
+opp_0348,acc_0434,con_00908,tm_06,Smith Communications - Scale (286 seats),Closed Won,234900,Scale,Mid-Market,Inbound Web,2026-05-19,2026-06-29,2026-06-29,true,true,
+opp_0349,acc_0447,con_01466,tm_07,Copperfield Plumbing & HVAC - Scale (390 seats),Closed Lost,291000,Scale,Enterprise,Paid,2026-05-20,2026-10-09,2026-10-09,true,false,Lost to Competitor
+opp_0350,acc_0446,con_01509,tm_05,Suarez & Sellers Fiber Services Inc. - Growth (85 seats),Closed Won,54500,Growth,Mid-Market,Partner,2026-05-21,2026-06-19,2026-06-19,true,true,
+opp_0351,acc_0459,con_01516,tm_04,Dominguez Climate Services - Growth (117 seats),Closed Won,73300,Growth,Mid-Market,Event,2026-05-22,2026-07-12,2026-07-12,true,true,
+opp_0352,acc_0469,con_01562,tm_05,Barnes Biomedical LLC - Growth (58 seats),Demo,37700,Growth,Mid-Market,Inbound Web,2026-05-30,2026-12-18,2026-10-21,false,false,
+opp_0353,acc_0468,con_01507,tm_01,Hess Elevator - Growth (110 seats),Closed Won,67800,Growth,SMB,Event,2026-05-30,2026-06-20,2026-06-20,true,true,
+opp_0354,acc_0418,con_01420,tm_07,Martinez Imaging Service Group - Growth (59 seats),Proposal,35800,Growth,Enterprise,Inbound Web,2026-05-31,2027-01-27,2026-11-23,false,false,
+opp_0355,acc_0417,con_01383,tm_05,Cedar Power Services Group - Growth (75 seats),Closed Lost,41500,Growth,Mid-Market,Paid,2026-06-01,2026-07-02,2026-07-02,true,false,Lost to Competitor
+opp_0356,acc_0460,con_01586,tm_05,Henry & Sims Biomedical - Growth (71 seats),Closed Won,43200,Growth,Mid-Market,Inbound Web,2026-06-01,2026-07-15,2026-07-15,true,true,
+opp_0357,acc_0456,con_01506,tm_08,Lakeshore Line Contractors - Scale (362 seats),Closed Lost,267800,Scale,Enterprise,Inbound Web,2026-06-02,2026-08-07,2026-08-07,true,false,Lost to Competitor
+opp_0358,acc_0443,con_01539,tm_01,Hayes Lift Services - Starter (20 seats),Closed Won,9400,Starter,SMB,Paid,2026-06-05,2026-07-02,2026-07-02,true,true,
+opp_0359,acc_0465,con_01550,tm_02,Frontier Facility Services Group - Growth (63 seats),Closed Lost,40400,Growth,SMB,Outbound,2026-06-06,2026-06-16,2026-06-16,true,false,No Decision / Status Quo
+opp_0360,acc_0470,con_01143,tm_04,Prairie Utility Services Co. - Growth (70 seats),Closed Won,43100,Growth,Mid-Market,Event,2026-06-07,2026-08-01,2026-08-01,true,true,
+opp_0361,acc_0212,con_00633,tm_05,Peterson & Olson Security - Growth (94 seats),Closed Lost,59400,Growth,Mid-Market,Inbound Web,2026-06-07,2026-07-26,2026-07-26,true,false,
+opp_0362,acc_0477,con_01523,tm_08,Sanders & Marquez Plumbing & HVAC - Scale (501 seats),Closed Lost,386100,Scale,Enterprise,Event,2026-06-10,2026-10-05,2026-10-05,true,false,Lost to Competitor
+opp_0363,acc_0210,con_00642,tm_01,Reese Mechanical Co. - Starter (21 seats),Closed Lost,9300,Starter,SMB,Partner,2026-06-10,2026-06-21,2026-06-21,true,false,No Decision / Status Quo
+opp_0364,acc_0475,con_00669,tm_03,Reynolds & Gibson Fiber Services - Starter (15 seats),Closed Won,6300,Starter,SMB,Inbound Web,2026-06-11,2026-07-07,2026-07-07,true,true,
+opp_0365,acc_0317,con_01035,tm_01,Ironwood Climate Services - Starter (13 seats),Closed Lost,5800,Starter,SMB,Inbound Web,2026-06-12,2026-07-27,2026-07-27,true,false,Price
+opp_0366,acc_0463,con_01584,tm_02,Brightpath Facility Services - Starter (17 seats),Closed Lost,7300,Starter,SMB,Event,2026-06-12,2026-07-03,2026-07-03,true,false,Missing Feature
+opp_0367,acc_0472,con_01601,tm_07,Harborview Network Services - Scale (328 seats),Proposal,240800,Scale,Enterprise,Inbound Web,2026-06-14,2026-09-27,2026-08-04,false,false,
+opp_0368,acc_0449,con_01559,tm_05,Porter Medical Systems Service - Growth (64 seats),Closed Won,42000,Growth,Mid-Market,Inbound Web,2026-06-14,2026-09-10,2026-09-10,true,true,
+opp_0369,acc_0461,con_01618,tm_01,Brewer & Williams Climate Services Co. - Starter (17 seats),Closed Lost,7900,Starter,SMB,Inbound Web,2026-06-15,2026-08-03,2026-08-03,true,false,Price
+opp_0370,acc_0471,con_01535,tm_01,Elliott Property Maintenance - Starter (18 seats),Closed Lost,8100,Starter,SMB,Partner,2026-06-15,2026-06-28,2026-06-28,true,false,Price
+opp_0371,acc_0442,con_01600,tm_04,Diaz & Powell Biomedical LLC - Growth (54 seats),Closed Won,35400,Growth,Mid-Market,Inbound Web,2026-06-16,2026-09-06,2026-09-06,true,true,
+opp_0372,acc_0380,con_01199,tm_06,Silverline Building Services - Growth (107 seats),Demo,65400,Growth,Mid-Market,Inbound Web,2026-06-16,2026-12-16,2026-08-15,false,false,
+opp_0373,acc_0279,con_00886,tm_07,Jones & Huang Alarm & Monitoring - Growth (62 seats),Discovery,36900,Growth,Enterprise,Outbound,2026-06-17,2026-11-16,2026-10-03,false,false,
+opp_0374,acc_0325,con_01016,tm_01,Scott & Combs Clinical Engineering - Starter (13 seats),Discovery,5500,Starter,SMB,Outbound,2026-06-19,2026-12-20,2026-10-03,false,false,
+opp_0375,acc_0498,con_01533,tm_03,Cedar Climate Services Inc. - Starter (23 seats),Closed Lost,9200,Starter,SMB,Outbound,2026-06-19,2026-07-10,2026-07-10,true,false,Lost to Competitor
+opp_0376,acc_0347,con_01102,tm_07,Butler Heating & Air - Scale (303 seats),Proposal,243800,Scale,Enterprise,Paid,2026-06-22,2026-07-10,2026-07-06,false,false,
+opp_0377,acc_0467,con_01624,tm_08,Curry Building Services - Scale (276 seats),Closed Lost,200000,Scale,Enterprise,Outbound,2026-06-23,2026-09-08,2026-09-08,true,false,Timing / Budget
+opp_0378,acc_0466,con_01630,tm_01,James Building Services - Growth (71 seats),Demo,39500,Growth,SMB,Inbound Web,2026-06-23,2026-12-27,2026-08-01,false,false,
+opp_0379,acc_0534,con_01370,tm_03,Schmidt & Cooper Comfort Systems Group - Growth (109 seats),Closed Lost,62200,Growth,SMB,Partner,2026-06-28,2026-07-10,2026-07-10,true,false,No Decision / Status Quo
+opp_0380,acc_0480,con_01640,tm_02,Cedar Property Maintenance - Starter (15 seats),Closed Lost,6300,Starter,SMB,Outbound,2026-06-30,2026-07-24,2026-07-24,true,false,No Decision / Status Quo
+opp_0381,acc_0295,con_00869,tm_03,Patriot Climate Services - Starter (30 seats),Proposal,13200,Starter,SMB,Paid,2026-07-01,2026-10-25,2026-07-15,false,false,
+opp_0382,acc_0478,con_01548,tm_01,Macdonald & Hart Energy Services - Starter (21 seats),Closed Won,10000,Starter,SMB,Partner,2026-07-02,2026-07-19,2026-07-19,true,true,
+opp_0383,acc_0481,con_01623,tm_08,Evergreen Biomedical - Scale (434 seats),Demo,336500,Scale,Enterprise,Event,2026-07-03,2027-04-04,2026-11-30,false,false,
+opp_0384,acc_0299,con_00969,tm_05,Robinson Telecom Contractors - Starter (30 seats),Closed Lost,13300,Starter,Mid-Market,Paid,2026-07-04,2026-08-29,2026-08-29,true,false,
+opp_0385,acc_0473,con_01628,tm_03,Lakeshore Power Services - Starter (19 seats),Closed Lost,8900,Starter,SMB,Outbound,2026-07-05,2026-07-27,2026-07-27,true,false,Missing Feature
+opp_0386,acc_0315,con_01045,tm_07,Allen & Harrington Property Maintenance LLC - Scale (331 seats),Closed Lost,236500,Scale,Enterprise,Paid,2026-07-09,2026-08-25,2026-08-25,true,false,Timing / Budget
+opp_0387,acc_0487,con_01636,tm_07,Waller Clinical Engineering - Scale (441 seats),Closed Lost,349000,Scale,Enterprise,Inbound Web,2026-07-11,2026-11-24,2026-11-24,true,false,Price
+opp_0388,acc_0457,con_01643,tm_04,Coastal Building Services - Starter (24 seats),Closed Won,10800,Starter,Mid-Market,Inbound Web,2026-07-11,2026-09-18,2026-09-18,true,true,
+opp_0389,acc_0476,con_01259,tm_03,Chambers & Marsh Power Services Inc. - Growth (81 seats),Closed Won,51500,Growth,SMB,Event,2026-07-13,2026-08-17,2026-08-17,true,true,
+opp_0390,acc_0495,con_01604,tm_01,Patterson & Ross Communications - Starter (19 seats),Discovery,7500,Starter,SMB,Partner,2026-07-15,2027-01-16,2026-10-10,false,false,
+opp_0391,acc_0494,con_01588,tm_01,Lakeshore Telecom Contractors - Starter (27 seats),Closed Won,11700,Starter,SMB,Inbound Web,2026-07-22,2026-08-09,2026-08-09,true,true,
+opp_0392,acc_0479,con_01626,tm_08,Brown & Taylor Line Contractors - Growth (66 seats),Closed Lost,42900,Growth,Enterprise,Inbound Web,2026-07-23,2026-09-29,2026-09-29,true,false,No Decision / Status Quo
+opp_0393,acc_0402,con_01188,tm_03,Miller Climate Services LLC - Starter (28 seats),Closed Lost,11400,Starter,SMB,Paid,2026-07-23,2026-08-18,2026-08-18,true,false,No Decision / Status Quo
+opp_0394,acc_0484,con_01619,tm_03,Barnes & Cruz Biomedical - Starter (25 seats),Closed Won,11300,Starter,SMB,Paid,2026-07-26,2026-08-27,2026-08-27,true,true,
+opp_0395,acc_0462,con_01077,tm_08,Kemp & Cunningham Mechanical - Scale (439 seats),Closed Won,303800,Scale,Enterprise,Inbound Web,2026-07-27,2026-10-17,2026-10-17,true,true,
+opp_0396,acc_0485,con_01625,tm_02,Summit Facilities Group Co. - Starter (15 seats),Closed Lost,6900,Starter,SMB,Outbound,2026-07-27,2026-08-25,2026-08-25,true,false,Missing Feature
+opp_0397,acc_0482,con_01671,tm_08,Gordon Facility Services - Scale (461 seats),Demo,355600,Scale,Enterprise,Paid,2026-07-31,2026-10-30,2026-08-15,false,false,
+opp_0398,acc_0483,con_01684,tm_08,Perez & Adams Energy Services Co. - Scale (470 seats),Closed Lost,373600,Scale,Enterprise,Paid,2026-08-01,2026-10-28,2026-10-28,true,false,Lost to Competitor
+opp_0399,acc_0488,con_01631,tm_06,Summit Alarm & Monitoring Co. - Scale (262 seats),Demo,214800,Scale,Mid-Market,Inbound Web,2026-08-03,2026-10-14,2026-10-08,false,false,
+opp_0400,acc_0373,con_01192,tm_04,Prairie Telecom Contractors - Growth (50 seats),Proposal,31300,Growth,Mid-Market,Paid,2026-08-04,2027-01-12,2026-10-10,false,false,
+opp_0401,acc_0490,con_01713,tm_05,Moreno Facility Services Group - Growth (109 seats),Closed Lost,59800,Growth,Mid-Market,Paid,2026-08-04,2026-08-18,2026-08-18,true,false,Lost to Competitor
+opp_0402,acc_0474,con_01654,tm_05,Coastal Communications - Growth (98 seats),Closed Won,53900,Growth,Mid-Market,Event,2026-08-05,2026-10-11,2026-10-11,true,true,
+opp_0403,acc_0499,con_01638,tm_05,Kelly Network Services - Scale (279 seats),Closed Lost,215300,Scale,Mid-Market,Event,2026-08-05,2026-10-21,2026-10-21,true,false,Lost to Competitor
+opp_0404,acc_0327,con_00993,tm_01,Yang Facilities Group - Starter (22 seats),Closed Lost,9800,Starter,SMB,Paid,2026-08-08,2026-08-25,2026-08-25,true,false,Lost to Competitor
+opp_0405,acc_0489,con_01688,tm_01,Boyle & Atkinson Communications - Starter (12 seats),Closed Lost,4900,Starter,SMB,Outbound,2026-08-09,2026-08-28,2026-08-28,true,false,
+opp_0406,acc_0208,con_00671,tm_08,Lara Clinical Engineering Group - Scale (449 seats),Discovery,367000,Scale,Enterprise,Event,2026-08-11,2026-10-26,2026-09-11,false,false,
+opp_0407,acc_0249,con_00810,tm_01,Oliver Utility Services - Starter (24 seats),Proposal,10600,Starter,SMB,Event,2026-08-12,2027-01-22,2026-09-11,false,false,
+opp_0408,acc_0192,con_00606,tm_03,Harmon Utility Services LLC - Starter (17 seats),Proposal,8000,Starter,SMB,Inbound Web,2026-08-14,2026-10-09,2026-09-23,false,false,
+opp_0409,acc_0506,con_01678,tm_02,Hernandez Medical Systems Service Inc. - Growth (51 seats),Closed Lost,29300,Growth,SMB,Outbound,2026-08-15,2026-09-16,2026-09-16,true,false,
+opp_0410,acc_0234,con_00765,tm_02,Garcia Climate Services - Starter (22 seats),Closed Lost,8800,Starter,SMB,Inbound Web,2026-08-17,2026-09-11,2026-09-11,true,false,Price
+opp_0411,acc_0486,con_01753,tm_01,Lakeshore Fiber Services Co. - Starter (21 seats),Closed Won,9400,Starter,SMB,Partner,2026-08-17,2026-08-29,2026-08-29,true,true,
+opp_0412,acc_0496,con_01674,tm_07,Perry Vertical Transport - Scale (403 seats),Discovery,330100,Scale,Enterprise,Paid,2026-08-18,2026-09-21,2026-09-11,false,false,
+opp_0413,acc_0503,con_01707,tm_06,Pioneer Alarm & Monitoring Co. - Growth (78 seats),Closed Won,43800,Growth,Mid-Market,Partner,2026-08-18,2026-09-14,2026-09-14,true,true,
+opp_0414,acc_0509,con_01668,tm_02,Evergreen Security - Starter (16 seats),Closed Lost,6600,Starter,SMB,Outbound,2026-08-19,2026-09-04,2026-09-04,true,false,No Decision / Status Quo
+opp_0415,acc_0513,con_01717,tm_08,Brightpath Utility Services Co. - Scale (234 seats),Proposal,162700,Scale,Enterprise,Inbound Web,2026-08-24,2027-02-03,2026-11-30,false,false,
+opp_0416,acc_0492,con_01712,tm_05,Watson Heating & Air Inc. - Starter (17 seats),Closed Lost,8000,Starter,Mid-Market,Inbound Web,2026-08-24,2026-09-25,2026-09-25,true,false,Price
+opp_0417,acc_0508,con_01691,tm_04,Howard Medical Systems Service - Growth (58 seats),Closed Lost,37500,Growth,Mid-Market,Inbound Web,2026-08-25,2026-10-18,2026-10-18,true,false,No Decision / Status Quo
+opp_0418,acc_0504,con_01718,tm_01,Silverline Telecom Contractors - Growth (55 seats),Closed Lost,32700,Growth,SMB,Outbound,2026-08-25,2026-09-06,2026-09-06,true,false,Timing / Budget
+opp_0419,acc_0502,con_01652,tm_06,Burns Fiber Services - Scale (266 seats),Closed Lost,216400,Scale,Mid-Market,Event,2026-08-26,2026-11-17,2026-11-17,true,false,No Decision / Status Quo
+opp_0420,acc_0514,con_01689,tm_04,Wallace Comfort Systems - Scale (579 seats),Closed Won,471000,Scale,Mid-Market,Inbound Web,2026-08-26,2026-10-22,2026-10-22,true,true,
+opp_0421,acc_0491,con_01700,tm_06,Cook Facilities Group - Growth (107 seats),Closed Won,58800,Growth,Mid-Market,Outbound,2026-08-27,2026-11-16,2026-11-16,true,true,
+opp_0422,acc_0505,con_01686,tm_06,Smith Fire & Safety - Scale (430 seats),Closed Lost,359700,Scale,Mid-Market,Paid,2026-08-27,2026-10-13,2026-10-13,true,false,Lost to Competitor
+opp_0423,acc_0510,con_01714,tm_02,Cobb Fire & Safety - Starter (15 seats),Closed Won,6100,Starter,SMB,Partner,2026-08-28,2026-09-17,2026-09-17,true,true,
+opp_0424,acc_0493,con_01036,tm_04,Kelley Integrated Security - Starter (33 seats),Closed Won,15200,Starter,Mid-Market,Partner,2026-09-02,2026-09-27,2026-09-27,true,true,
+opp_0425,acc_0519,con_01720,tm_04,Spencer Integrated Security - Growth (92 seats),Proposal,57400,Growth,Mid-Market,Inbound Web,2026-09-02,2026-12-30,2026-11-28,false,false,
+opp_0426,acc_0512,con_01677,tm_04,Miller Building Services - Scale (372 seats),Closed Lost,294500,Scale,Mid-Market,Paid,2026-09-02,2026-11-14,2026-11-14,true,false,
+opp_0427,acc_0517,con_01681,tm_02,Davis Fiber Services - Starter (13 seats),Closed Lost,6200,Starter,SMB,Paid,2026-09-02,2026-09-27,2026-09-27,true,false,No Decision / Status Quo
+opp_0428,acc_0507,con_01170,tm_06,Stewart & Woods Telecom Contractors Group - Starter (14 seats),Closed Won,5900,Starter,Mid-Market,Paid,2026-09-04,2026-10-24,2026-10-24,true,true,
+opp_0429,acc_0500,con_01729,tm_05,Pacheco Facility Services - Growth (66 seats),Closed Lost,36600,Growth,Mid-Market,Event,2026-09-05,2026-11-18,2026-11-18,true,false,No Decision / Status Quo
+opp_0430,acc_0405,con_01298,tm_02,Summit Power Services - Starter (17 seats),Closed Lost,7900,Starter,SMB,Inbound Web,2026-09-05,2026-10-11,2026-10-11,true,false,Lost to Competitor
+opp_0431,acc_0520,con_01789,tm_03,Garcia Facilities Group Group - Starter (20 seats),Closed Lost,8500,Starter,SMB,Paid,2026-09-05,2026-10-14,2026-10-14,true,false,No Decision / Status Quo
+opp_0432,acc_0511,con_01757,tm_01,Wallace & Liu Mechanical - Growth (46 seats),Closed Lost,25900,Growth,SMB,Paid,2026-09-05,2026-09-22,2026-09-22,true,false,Missing Feature
+opp_0433,acc_0515,con_01682,tm_07,Ward & Martin Mechanical LLC - Growth (77 seats),Closed Lost,45600,Growth,Enterprise,Inbound Web,2026-09-07,2026-10-27,2026-10-27,true,false,Price
+opp_0434,acc_0501,con_01702,tm_08,Sexton Plumbing & HVAC - Scale (235 seats),Discovery,193100,Scale,Enterprise,Outbound,2026-09-08,2027-06-22,2026-11-16,false,false,
+opp_0435,acc_0522,con_01755,tm_02,Collins Security Inc. - Starter (22 seats),Closed Lost,10100,Starter,SMB,Outbound,2026-09-12,2026-11-04,2026-11-04,true,false,Lost to Competitor
+opp_0436,acc_0498,con_01533,tm_01,Cedar Climate Services Inc. - Starter (33 seats),Closed Won,13800,Starter,SMB,Inbound Web,2026-09-15,2026-10-13,2026-10-13,true,true,
+opp_0437,acc_0527,con_01698,tm_02,Miller Facilities Group LLC - Starter (19 seats),Closed Lost,8600,Starter,SMB,Outbound,2026-09-21,2026-10-16,2026-10-16,true,false,
+opp_0438,acc_0525,con_01785,tm_08,Pena Mechanical - Scale (347 seats),Discovery,270000,Scale,Enterprise,Inbound Web,2026-09-24,2027-03-11,2026-11-28,false,false,
+opp_0439,acc_0530,con_01761,tm_06,Webb & Krueger Climate Services - Growth (49 seats),Proposal,28800,Growth,Mid-Market,Paid,2026-09-27,2026-12-26,2026-11-23,false,false,
+opp_0440,acc_0521,con_01744,tm_03,United Network Services - Growth (68 seats),Closed Lost,42800,Growth,SMB,Inbound Web,2026-09-28,2026-10-12,2026-10-12,true,false,No Decision / Status Quo
+opp_0441,acc_0516,con_01754,tm_07,Cruz & Smith Integrated Security - Growth (71 seats),Discovery,41200,Growth,Enterprise,Paid,2026-09-29,2027-03-08,2026-11-29,false,false,
+opp_0442,acc_0518,con_01724,tm_08,Lee & Johnson Building Services - Scale (513 seats),Demo,373400,Scale,Enterprise,Inbound Web,2026-09-30,2027-02-12,2026-11-23,false,false,
+opp_0443,acc_0433,con_01414,tm_08,Pioneer Lift Services - Scale (288 seats),Demo,212400,Scale,Enterprise,Partner,2026-10-05,2027-02-17,2026-11-24,false,false,
+opp_0444,acc_0465,con_01550,tm_02,Frontier Facility Services Group - Starter (18 seats),Closed Lost,8200,Starter,SMB,Inbound Web,2026-10-05,2026-11-10,2026-11-10,true,false,No Decision / Status Quo
+opp_0445,acc_0539,con_01763,tm_04,Rodriguez Vertical Transport LLC - Starter (24 seats),Demo,11300,Starter,Mid-Market,Inbound Web,2026-10-06,2027-02-11,2026-10-06,false,false,
+opp_0446,acc_0497,con_01770,tm_05,Howard Property Maintenance - Growth (52 seats),Closed Won,34000,Growth,Mid-Market,Inbound Web,2026-10-09,2026-11-15,2026-11-15,true,true,
+opp_0447,acc_0524,con_01792,tm_05,Harborview Fiber Services - Growth (86 seats),Closed Lost,54800,Growth,Mid-Market,Inbound Web,2026-10-09,2026-11-09,2026-11-09,true,false,Timing / Budget
+opp_0448,acc_0529,con_01866,tm_01,Williams & Johnson Network Services - Starter (26 seats),Closed Lost,12300,Starter,SMB,Inbound Web,2026-10-09,2026-10-20,2026-10-20,true,false,No Decision / Status Quo
+opp_0449,acc_0260,con_00860,tm_03,Hill Alarm & Monitoring - Starter (26 seats),Closed Lost,11900,Starter,SMB,Outbound,2026-10-10,2026-10-28,2026-10-28,true,false,Lost to Competitor
+opp_0450,acc_0523,con_01876,tm_08,Martinez & Thomas Utility Services - Growth (90 seats),Discovery,54700,Growth,Enterprise,Inbound Web,2026-10-11,2027-05-20,2026-11-28,false,false,
+opp_0451,acc_0384,con_01317,tm_08,Coastal Energy Services - Scale (261 seats),Discovery,209700,Scale,Enterprise,Inbound Web,2026-10-12,2027-05-22,2026-11-21,false,false,
+opp_0452,acc_0538,con_01857,tm_03,Westbrook Integrated Security - Starter (13 seats),Closed Lost,6000,Starter,SMB,Event,2026-10-13,2026-11-01,2026-11-01,true,false,Missing Feature
+opp_0453,acc_0537,con_01873,tm_04,Tri-County Facilities Group - Starter (17 seats),Closed Lost,7900,Starter,Mid-Market,Outbound,2026-10-14,2026-11-28,2026-11-28,true,false,No Decision / Status Quo
+opp_0454,acc_0409,con_01310,tm_07,Craig Facility Services - Growth (58 seats),Demo,32900,Growth,Enterprise,Partner,2026-10-15,2027-01-02,2026-11-19,false,false,
+opp_0455,acc_0542,con_01890,tm_08,Cedar Facilities Group - Scale (303 seats),Discovery,209500,Scale,Enterprise,Outbound,2026-10-16,2027-02-09,2026-11-21,false,false,
+opp_0456,acc_0528,con_01783,tm_07,Watson & Reed Telecom Contractors Co. - Growth (106 seats),Demo,65100,Growth,Enterprise,Inbound Web,2026-10-18,2027-01-09,2026-11-28,false,false,
+opp_0457,acc_0531,con_01842,tm_04,Hoffman Fiber Services - Growth (88 seats),Negotiation,53800,Growth,Mid-Market,Paid,2026-10-19,2026-12-02,2026-11-21,false,false,
+opp_0458,acc_0526,con_01882,tm_01,Powers Facility Services - Starter (23 seats),Closed Lost,9900,Starter,SMB,Outbound,2026-10-20,2026-11-02,2026-11-02,true,false,Champion Left
+opp_0459,acc_0546,con_01847,tm_08,Tri-County Power Services - Scale (357 seats),Discovery,254500,Scale,Enterprise,Paid,2026-10-22,2027-04-14,2026-11-23,false,false,
+opp_0460,acc_0540,con_01784,tm_03,Munoz Utility Services - Starter (24 seats),Closed Lost,10400,Starter,SMB,Inbound Web,2026-10-23,2026-11-08,2026-11-08,true,false,Missing Feature
+opp_0461,acc_0238,con_00801,tm_08,Schwartz Utility Services - Scale (289 seats),Discovery,229000,Scale,Enterprise,Outbound,2026-10-24,2027-02-04,2026-11-16,false,false,
+opp_0462,acc_0544,con_01787,tm_02,Patterson Utility Services LLC - Starter (16 seats),Closed Lost,6400,Starter,SMB,Outbound,2026-10-26,2026-11-18,2026-11-18,true,false,
+opp_0463,acc_0545,con_01843,tm_08,Golden Comfort Systems Group - Scale (262 seats),Discovery,,Scale,Enterprise,Outbound,2026-10-27,2027-02-06,2026-11-30,false,false,
+opp_0464,acc_0222,con_00743,tm_06,Frontier Heating & Air - Starter (18 seats),Discovery,7900,Starter,Mid-Market,Outbound,2026-10-27,2027-02-24,2026-11-25,false,false,
+opp_0465,acc_0242,con_00839,tm_03,Evergreen Communications - Growth (53 seats),Closed Lost,34200,Growth,SMB,Inbound Web,2026-10-27,2026-11-09,2026-11-09,true,false,
+opp_0466,acc_0384,con_01317,tm_07,Coastal Energy Services - Scale (318 seats),Discovery,244100,Scale,Enterprise,Inbound Web,2026-10-30,2027-01-25,2026-11-24,false,false,
+opp_0467,acc_0212,con_00633,tm_04,Peterson & Olson Security - Growth (83 seats),Proposal,52400,Growth,Mid-Market,Event,2026-10-31,2026-12-19,2026-11-22,false,false,
+opp_0468,acc_0336,con_01060,tm_03,Miranda & Cisneros Mechanical Inc. - Starter (29 seats),Closed Lost,13200,Starter,SMB,Paid,2026-11-01,2026-11-23,2026-11-23,true,false,No Decision / Status Quo
+opp_0469,acc_0534,con_01370,tm_01,Schmidt & Cooper Comfort Systems Group - Growth (104 seats),Closed Won,63200,Growth,SMB,Outbound,2026-11-01,2026-11-24,2026-11-24,true,true,
+opp_0470,acc_0556,con_01927,tm_03,Hamilton & Knight Vertical Transport - Starter (22 seats),Proposal,10600,Starter,SMB,Paid,2026-11-03,2026-12-10,2026-11-17,false,false,
+opp_0471,acc_0265,con_00874,tm_07,Bluewater Mechanical LLC - Scale (536 seats),Prospecting,373500,Scale,Enterprise,Inbound Web,2026-11-04,2027-05-05,2026-11-18,false,false,
+opp_0472,acc_0532,con_01928,tm_03,Pinecrest Heating & Air - Starter (26 seats),Closed Won,11100,Starter,SMB,Outbound,2026-11-05,2026-11-29,2026-11-29,true,true,
+opp_0473,acc_0536,con_01899,tm_04,Douglas Biomedical Co. - Growth (79 seats),Demo,50900,Growth,Mid-Market,Event,2026-11-06,2026-12-29,2026-11-18,false,false,
+opp_0474,acc_0559,con_01865,tm_04,Tri-County Integrated Security - Growth (131 seats),Discovery,79100,Growth,Mid-Market,Event,2026-11-06,2027-01-27,2026-11-25,false,false,
+opp_0475,acc_0315,con_01045,tm_07,Allen & Harrington Property Maintenance LLC - Scale (576 seats),Prospecting,398000,Scale,Enterprise,Inbound Web,2026-11-07,2027-06-19,2026-11-21,false,false,
+opp_0476,acc_0533,con_01933,tm_04,Carrillo Comfort Systems - Growth (60 seats),Proposal,36400,Growth,Mid-Market,Inbound Web,2026-11-08,2026-12-12,2026-11-25,false,false,
+opp_0477,acc_0535,con_01942,tm_02,Northgate Power Services Group - Starter (14 seats),Demo,6000,Starter,SMB,Outbound,2026-11-08,2026-12-20,2026-11-17,false,false,
+opp_0478,acc_0551,con_01855,tm_01,Wood & Terry Line Contractors - Starter (20 seats),Closed Lost,8900,Starter,SMB,Outbound,2026-11-08,2026-11-29,2026-11-29,true,false,Lost to Competitor
+opp_0479,acc_0406,con_01330,tm_08,Redline Line Contractors - Scale (306 seats),Discovery,253500,Scale,Enterprise,Outbound,2026-11-09,2027-01-20,2026-11-18,false,false,
+opp_0480,acc_0541,con_01849,tm_02,Northgate Plumbing & HVAC - Starter (25 seats),Closed Lost,11800,Starter,SMB,Inbound Web,2026-11-10,2026-11-28,2026-11-28,true,false,Missing Feature
+opp_0481,acc_0408,con_01309,tm_04,Wright Security - Scale (214 seats),Demo,174000,Scale,Mid-Market,Event,2026-11-11,2026-12-25,2026-11-22,false,false,
+opp_0482,acc_0414,con_01326,tm_04,Tri-County Climate Services Inc. - Scale (361 seats),Discovery,298200,Scale,Mid-Market,Inbound Web,2026-11-12,2027-01-25,2026-11-23,false,false,
+opp_0483,acc_0555,con_01869,tm_03,Frontier Biomedical - Starter (17 seats),Closed Lost,6700,Starter,SMB,Inbound Web,2026-11-12,2026-11-27,2026-11-27,true,false,No Decision / Status Quo
+opp_0484,acc_0558,con_01910,tm_08,Garrison Security LLC - Scale (255 seats),Prospecting,177900,Scale,Enterprise,Inbound Web,2026-11-13,2027-02-17,2026-11-29,false,false,
+opp_0485,acc_0560,con_01826,tm_07,Granite Security - Scale (296 seats),Prospecting,211500,Scale,Enterprise,Inbound Web,2026-11-13,2027-04-10,2026-11-21,false,false,
+opp_0486,acc_0547,con_01832,tm_04,Silverline Fiber Services Co. - Scale (540 seats),Demo,422700,Scale,Mid-Market,Paid,2026-11-15,2026-12-14,2026-11-29,false,false,
+opp_0487,acc_0367,con_01100,tm_06,Morrison Climate Services - Growth (47 seats),Demo,30200,Growth,Mid-Market,Partner,2026-11-16,2026-12-19,2026-11-16,false,false,
+opp_0488,acc_0196,con_00638,tm_05,Patton Comfort Systems Group - Growth (65 seats),Discovery,37700,Growth,Mid-Market,Inbound Web,2026-11-16,2027-01-04,2026-11-27,false,false,
+opp_0489,acc_0430,con_01431,tm_05,Castro Alarm & Monitoring Group - Growth (85 seats),Demo,46200,Growth,Mid-Market,Paid,2026-11-19,2026-12-14,2026-11-30,false,false,
+opp_0490,acc_0550,con_01883,tm_02,Davis & Hernandez Property Maintenance - Growth (59 seats),Demo,,Growth,SMB,Inbound Web,2026-11-19,2026-12-16,2026-11-26,false,false,
+opp_0491,acc_0553,con_01924,tm_02,Gonzalez Energy Services Co. - Growth (52 seats),Demo,33500,Growth,SMB,Inbound Web,2026-11-20,2026-12-08,2026-11-21,false,false,
+opp_0492,acc_0336,con_01060,tm_01,Miranda & Cisneros Mechanical Inc. - Growth (78 seats),Demo,,Growth,SMB,Inbound Web,2026-11-20,2026-12-07,2026-11-20,false,false,
+opp_0493,acc_0552,con_01889,tm_02,Evergreen Medical Systems Service - Growth (92 seats),Discovery,59900,Growth,SMB,Inbound Web,2026-11-21,2026-12-20,2026-11-21,false,false,
+opp_0494,acc_0561,con_01951,tm_03,Coastal Comfort Systems - Starter (21 seats),Negotiation,10000,Starter,SMB,Partner,2026-11-22,2026-12-02,2026-11-22,false,false,
+opp_0495,acc_0543,con_01859,tm_02,Prince Facility Services - Growth (56 seats),Discovery,35900,Growth,SMB,Inbound Web,2026-11-22,2026-12-16,2026-11-30,false,false,
+opp_0496,acc_0548,con_01969,tm_06,Hayes Security Co. - Growth (66 seats),Prospecting,42800,Growth,Mid-Market,Outbound,2026-11-23,2027-01-14,2026-11-23,false,false,
+opp_0497,acc_0279,con_00886,tm_07,Jones & Huang Alarm & Monitoring - Growth (80 seats),Prospecting,44800,Growth,Enterprise,Event,2026-11-24,2027-03-01,2026-11-24,false,false,
+opp_0498,acc_0549,con_01944,tm_04,Edwards Elevator - Growth (67 seats),Prospecting,44000,Growth,Mid-Market,Outbound,2026-11-24,2026-12-29,2026-11-24,false,false,
+opp_0499,acc_0557,con_01935,tm_02,Williams Power Services Group - Starter (12 seats),Discovery,4800,Starter,SMB,Event,2026-11-24,2026-12-21,2026-11-27,false,false,
+opp_0500,acc_0554,con_01911,tm_03,Scott & Mccormick Utility Services - Starter (27 seats),Discovery,11800,Starter,SMB,Outbound,2026-11-26,2026-12-16,2026-11-26,false,false,

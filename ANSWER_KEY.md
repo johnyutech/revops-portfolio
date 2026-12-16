@@ -47,9 +47,9 @@ Lever: deals closing in Q4 get a 1.28× win multiplier (Q1: 0.88×), and 60% of 
 ### 5. Churned accounts decline 60–90 days before they churn
 Lever: in the 3 calendar months before the churn month, active users are multiplied by 0.82 → 0.62 → 0.44, logins and feature adoption fall with them, and ticket volume is multiplied by 2.5× → 3.5× → 5× with more High/Urgent tickets and lower CSAT (mean 2.7 vs 4.3). Churn only happens on a contract anniversary.
 
-**37 churned accounts:** `acc_0049`, `acc_0140`, `acc_0156`, `acc_0152`, `acc_0056`, `acc_0149`, `acc_0162`, `acc_0117`, `acc_0064`, `acc_0018`<br>`acc_0176`, `acc_0173`, `acc_0171`, `acc_0013`, `acc_0170`, `acc_0123`, `acc_0033`, `acc_0032`, `acc_0134`, `acc_0089`<br>`acc_0194`, `acc_0081`, `acc_0082`, `acc_0039`, `acc_0226`, `acc_0150`, `acc_0044`, `acc_0093`, `acc_0092`, `acc_0103`<br>`acc_0020`, `acc_0268`, `acc_0109`, `acc_0112`, `acc_0066`, `acc_0340`, `acc_0135`
+**50 churned accounts:** `acc_0150`, `acc_0039`, `acc_0162`, `acc_0105`, `acc_0041`, `acc_0096`, `acc_0002`, `acc_0019`, `acc_0152`, `acc_0057`<br>`acc_0053`, `acc_0009`, `acc_0052`, `acc_0067`, `acc_0104`, `acc_0065`, `acc_0119`, `acc_0118`, `acc_0121`, `acc_0173`<br>`acc_0181`, `acc_0144`, `acc_0131`, `acc_0142`, `acc_0125`, `acc_0202`, `acc_0086`, `acc_0230`, `acc_0157`, `acc_0047`<br>`acc_0029`, `acc_0231`, `acc_0153`, `acc_0237`, `acc_0058`, `acc_0055`, `acc_0114`, `acc_0151`, `acc_0060`, `acc_0272`<br>`acc_0107`, `acc_0111`, `acc_0308`, `acc_0025`, `acc_0078`, `acc_0126`, `acc_0338`, `acc_0015`, `acc_0166`, `acc_0177`
 
-**Bonus for the Week 4 health score: 10 active accounts are already sliding** (same decline over Sep–Nov 2026, renewal within 120 days, not churned yet): `acc_0031`, `acc_0034`, `acc_0086`, `acc_0114`, `acc_0122`, `acc_0130`, `acc_0143`, `acc_0317`, `acc_0381`, `acc_0390`
+**Bonus for the Week 4 health score: 10 active accounts are already sliding** (same decline over Sep–Nov 2026, renewal within 120 days, not churned yet): `acc_0038`, `acc_0130`, `acc_0132`, `acc_0138`, `acc_0145`, `acc_0184`, `acc_0354`, `acc_0357`, `acc_0363`, `acc_0391`
 
 ## Planted mess (for the Week 3 hygiene bot)
 
@@ -57,16 +57,16 @@ Lever: in the 3 calendar months before the churn month, active users are multipl
 |---|---|---|
 | Duplicate contacts | 100 | Pairs below: original → duplicate, with the variation used |
 | Leads at a customer's domain but not linked to the account | 10 | `account_id` is null though `company_domain` matches an account |
-| Contacts missing email | 45 | `email` null |
-| Contacts missing lead source | 54 | `lead_source` null |
-| Contacts missing title | 76 | `title` null |
-| Contact title casing / abbreviations | 240 | lowercase, UPPERCASE or abbreviated (e.g. `VP Field Ops`) |
-| Contact state written inconsistently | 296 | full name, lowercase, or `TX.` instead of a 2-letter code |
-| Account state written inconsistently | 78 | same as above, on accounts |
-| Accounts missing industry | 12 | `industry` null |
+| Contacts missing email | 39 | `email` null |
+| Contacts missing lead source | 56 | `lead_source` null |
+| Contacts missing title | 77 | `title` null |
+| Contact title casing / abbreviations | 249 | lowercase, UPPERCASE or abbreviated (e.g. `VP Field Ops`) |
+| Contact state written inconsistently | 289 | full name, lowercase, or `TX.` instead of a 2-letter code |
+| Account state written inconsistently | 89 | same as above, on accounts |
+| Accounts missing industry | 15 | `industry` null |
 | Customer accounts with no owner | 7 | `owner_id` null |
-| Closed Lost deals with no loss reason | 43 | `loss_reason` null |
-| Open deals with no amount | 6 | `amount` null |
+| Closed Lost deals with no loss reason | 40 | `loss_reason` null |
+| Open deals with no amount | 3 | `amount` null |
 | Stale open deals (no activity in 30+ days) | 31 | `last_activity_date` before 2026-11-30 minus 30 days |
 | Open deals with a close date in the past | 17 | `close_date` < 2026-11-30 while still open |
 
@@ -76,152 +76,152 @@ Variations: `email_case` (same address, different casing), `plus_alias` (`name+t
 
 | Original | Duplicate | Variation |
 |---|---|---|
-| `con_00012` | `con_00024` | nickname |
-| `con_00014` | `con_00019` | name_format |
-| `con_00035` | `con_00135` | name_format |
-| `con_00036` | `con_00048` | name_format |
-| `con_00047` | `con_00164` | name_format |
-| `con_00067` | `con_00101` | nickname |
-| `con_00072` | `con_00125` | nickname |
-| `con_00115` | `con_00155` | personal_email |
-| `con_00120` | `con_00213` | email_case |
-| `con_00172` | `con_00214` | plus_alias |
-| `con_00174` | `con_00210` | email_case |
-| `con_00181` | `con_00218` | plus_alias |
-| `con_00199` | `con_00228` | name_format |
-| `con_00203` | `con_00279` | nickname |
-| `con_00205` | `con_00311` | email_case |
-| `con_00231` | `con_00308` | nickname |
-| `con_00241` | `con_00255` | email_case |
-| `con_00251` | `con_00272` | plus_alias |
-| `con_00257` | `con_00365` | email_case |
-| `con_00264` | `con_00378` | email_case |
-| `con_00265` | `con_00374` | nickname |
-| `con_00276` | `con_00297` | email_case |
-| `con_00328` | `con_00369` | name_format |
-| `con_00344` | `con_00525` | nickname |
-| `con_00364` | `con_00421` | personal_email |
-| `con_00411` | `con_00551` | email_case |
-| `con_00549` | `con_00666` | personal_email |
-| `con_00561` | `con_00749` | name_format |
-| `con_00563` | `con_00610` | name_format |
-| `con_00568` | `con_00894` | plus_alias |
-| `con_00573` | `con_00897` | nickname |
-| `con_00584` | `con_01018` | nickname |
-| `con_00596` | `con_00732` | email_case |
-| `con_00599` | `con_00820` | email_case |
-| `con_00619` | `con_00915` | plus_alias |
-| `con_00621` | `con_01075` | nickname |
-| `con_00633` | `con_00794` | name_format |
-| `con_00656` | `con_01132` | plus_alias |
-| `con_00663` | `con_00978` | plus_alias |
-| `con_00669` | `con_00859` | email_case |
-| `con_00670` | `con_00944` | name_format |
-| `con_00685` | `con_00795` | name_format |
-| `con_00705` | `con_01107` | nickname |
-| `con_00743` | `con_01058` | email_case |
-| `con_00751` | `con_00934` | name_format |
-| `con_00755` | `con_01084` | email_case |
-| `con_00818` | `con_01261` | email_case |
-| `con_00822` | `con_01275` | plus_alias |
-| `con_00823` | `con_01119` | name_format |
-| `con_00834` | `con_00857` | nickname |
-| `con_00929` | `con_01427` | email_case |
-| `con_00977` | `con_01292` | nickname |
-| `con_01068` | `con_01228` | nickname |
-| `con_01078` | `con_01470` | email_case |
-| `con_01094` | `con_01387` | email_case |
-| `con_01101` | `con_01632` | email_case |
-| `con_01112` | `con_01626` | nickname |
-| `con_01116` | `con_01331` | nickname |
-| `con_01158` | `con_01175` | personal_email |
-| `con_01201` | `con_01221` | email_case |
-| `con_01214` | `con_01363` | plus_alias |
-| `con_01222` | `con_01645` | email_case |
-| `con_01264` | `con_01438` | plus_alias |
-| `con_01269` | `con_01479` | nickname |
-| `con_01278` | `con_01531` | plus_alias |
-| `con_01311` | `con_01782` | name_format |
-| `con_01315` | `con_01489` | email_case |
-| `con_01328` | `con_01858` | nickname |
-| `con_01346` | `con_01362` | plus_alias |
-| `con_01368` | `con_01608` | name_format |
-| `con_01378` | `con_01534` | email_case |
-| `con_01439` | `con_01988` | name_format |
-| `con_01451` | `con_01676` | personal_email |
-| `con_01458` | `con_01520` | nickname |
-| `con_01459` | `con_01896` | personal_email |
-| `con_01511` | `con_01982` | name_format |
-| `con_01527` | `con_01990` | nickname |
-| `con_01545` | `con_01581` | plus_alias |
-| `con_01583` | `con_01969` | nickname |
-| `con_01590` | `con_01830` | email_case |
-| `con_01593` | `con_01974` | name_format |
-| `con_01594` | `con_01999` | nickname |
-| `con_01646` | `con_01983` | nickname |
-| `con_01679` | `con_01992` | plus_alias |
-| `con_01683` | `con_01984` | nickname |
-| `con_01690` | `con_01743` | email_case |
-| `con_01723` | `con_01915` | email_case |
-| `con_01753` | `con_01987` | nickname |
-| `con_01757` | `con_01997` | nickname |
-| `con_01764` | `con_01998` | email_case |
-| `con_01767` | `con_01934` | nickname |
-| `con_01770` | `con_01985` | email_case |
-| `con_01771` | `con_01991` | personal_email |
-| `con_01862` | `con_01986` | personal_email |
-| `con_01869` | `con_01883` | name_format |
-| `con_01874` | `con_01995` | email_case |
-| `con_01882` | `con_01994` | email_case |
-| `con_01944` | `con_01996` | personal_email |
-| `con_01950` | `con_01989` | email_case |
-| `con_01971` | `con_01993` | plus_alias |
+| `con_00011` | `con_00089` | nickname |
+| `con_00015` | `con_00036` | email_case |
+| `con_00020` | `con_00051` | nickname |
+| `con_00104` | `con_00163` | nickname |
+| `con_00126` | `con_00201` | name_format |
+| `con_00149` | `con_00217` | nickname |
+| `con_00150` | `con_00173` | email_case |
+| `con_00156` | `con_00210` | personal_email |
+| `con_00186` | `con_00281` | email_case |
+| `con_00187` | `con_00330` | nickname |
+| `con_00202` | `con_00306` | email_case |
+| `con_00244` | `con_00390` | personal_email |
+| `con_00253` | `con_00280` | name_format |
+| `con_00273` | `con_00360` | plus_alias |
+| `con_00323` | `con_00368` | email_case |
+| `con_00328` | `con_00362` | plus_alias |
+| `con_00355` | `con_00408` | nickname |
+| `con_00361` | `con_00530` | email_case |
+| `con_00413` | `con_00508` | email_case |
+| `con_00415` | `con_00423` | email_case |
+| `con_00424` | `con_00493` | name_format |
+| `con_00430` | `con_00476` | plus_alias |
+| `con_00465` | `con_00612` | nickname |
+| `con_00474` | `con_00588` | email_case |
+| `con_00480` | `con_00519` | name_format |
+| `con_00481` | `con_00515` | personal_email |
+| `con_00490` | `con_00505` | email_case |
+| `con_00537` | `con_00567` | name_format |
+| `con_00548` | `con_00577` | personal_email |
+| `con_00593` | `con_00803` | plus_alias |
+| `con_00609` | `con_00699` | name_format |
+| `con_00623` | `con_01061` | plus_alias |
+| `con_00649` | `con_00662` | plus_alias |
+| `con_00660` | `con_00688` | name_format |
+| `con_00663` | `con_01007` | personal_email |
+| `con_00692` | `con_01040` | email_case |
+| `con_00693` | `con_00763` | email_case |
+| `con_00702` | `con_00815` | name_format |
+| `con_00705` | `con_00909` | email_case |
+| `con_00729` | `con_01163` | plus_alias |
+| `con_00755` | `con_00889` | plus_alias |
+| `con_00881` | `con_01322` | nickname |
+| `con_00883` | `con_01116` | plus_alias |
+| `con_00887` | `con_01137` | email_case |
+| `con_00911` | `con_01126` | email_case |
+| `con_00913` | `con_01313` | email_case |
+| `con_00924` | `con_01273` | personal_email |
+| `con_00985` | `con_01011` | name_format |
+| `con_01000` | `con_01172` | personal_email |
+| `con_01004` | `con_01180` | email_case |
+| `con_01019` | `con_01281` | nickname |
+| `con_01031` | `con_01510` | nickname |
+| `con_01042` | `con_01238` | personal_email |
+| `con_01044` | `con_01104` | plus_alias |
+| `con_01081` | `con_01505` | plus_alias |
+| `con_01089` | `con_01258` | personal_email |
+| `con_01092` | `con_01292` | nickname |
+| `con_01108` | `con_01609` | nickname |
+| `con_01109` | `con_01457` | email_case |
+| `con_01111` | `con_01565` | plus_alias |
+| `con_01121` | `con_01211` | plus_alias |
+| `con_01146` | `con_01224` | nickname |
+| `con_01236` | `con_01687` | name_format |
+| `con_01257` | `con_01536` | nickname |
+| `con_01276` | `con_01333` | name_format |
+| `con_01305` | `con_01848` | plus_alias |
+| `con_01312` | `con_01743` | nickname |
+| `con_01331` | `con_01416` | email_case |
+| `con_01361` | `con_01881` | email_case |
+| `con_01364` | `con_01845` | email_case |
+| `con_01396` | `con_01541` | plus_alias |
+| `con_01398` | `con_01430` | email_case |
+| `con_01460` | `con_01657` | nickname |
+| `con_01463` | `con_01471` | nickname |
+| `con_01465` | `con_01526` | name_format |
+| `con_01475` | `con_01995` | plus_alias |
+| `con_01485` | `con_01766` | nickname |
+| `con_01490` | `con_01854` | plus_alias |
+| `con_01520` | `con_01575` | personal_email |
+| `con_01535` | `con_01768` | email_case |
+| `con_01549` | `con_01860` | email_case |
+| `con_01552` | `con_01987` | email_case |
+| `con_01567` | `con_01930` | name_format |
+| `con_01604` | `con_01993` | nickname |
+| `con_01691` | `con_01699` | plus_alias |
+| `con_01695` | `con_01999` | personal_email |
+| `con_01716` | `con_01915` | email_case |
+| `con_01717` | `con_01968` | plus_alias |
+| `con_01741` | `con_01990` | nickname |
+| `con_01782` | `con_01989` | name_format |
+| `con_01783` | `con_02000` | personal_email |
+| `con_01785` | `con_01996` | personal_email |
+| `con_01786` | `con_01836` | nickname |
+| `con_01796` | `con_01997` | email_case |
+| `con_01803` | `con_01974` | nickname |
+| `con_01844` | `con_01998` | nickname |
+| `con_01872` | `con_01992` | name_format |
+| `con_01886` | `con_01988` | email_case |
+| `con_01897` | `con_01991` | plus_alias |
+| `con_01934` | `con_01994` | nickname |
 
 ### Record IDs for each other problem
 
 **Leads at a customer's domain but not linked to the account** (10)
 
-`con_01164`, `con_00907`, `con_00708`, `con_00850`, `con_01576`, `con_01205`, `con_01259`, `con_01497`, `con_01367`, `con_01249`
+`con_01221`, `con_00753`, `con_00868`, `con_00812`, `con_00863`, `con_01589`, `con_01228`, `con_01285`, `con_01521`, `con_01395`
 
-**Contacts missing email** (45)
+**Contacts missing email** (39)
 
-`con_00045`, `con_00057`, `con_00061`, `con_00075`, `con_00111`, `con_00153`, `con_00212`, `con_00235`, `con_00259`, `con_00298`<br>`con_00299`, `con_00309`, `con_00328`, `con_00366`, `con_00395`, `con_00418`, `con_00461`, `con_00584`, `con_00688`, `con_00690`<br>`con_00700`, `con_00742`, `con_00782`, `con_00869`, `con_00881`, `con_01047`, `con_01091`, `con_01117`, `con_01140`, `con_01148`<br>`con_01240`, `con_01245`, `con_01307`, `con_01485`, `con_01496`, `con_01607`, `con_01618`, `con_01650`, `con_01657`, `con_01726`<br>`con_01853`, `con_01854`, `con_01865`, `con_01898`, `con_01928`
+`con_00025`, `con_00128`, `con_00223`, `con_00259`, `con_00301`, `con_00360`, `con_00383`, `con_00407`, `con_00446`, `con_00447`<br>`con_00457`, `con_00476`, `con_00514`, `con_00543`, `con_00566`, `con_00609`, `con_00732`, `con_00836`, `con_00838`, `con_00848`<br>`con_00890`, `con_00930`, `con_01017`, `con_01029`, `con_01195`, `con_01239`, `con_01265`, `con_01288`, `con_01296`, `con_01388`<br>`con_01393`, `con_01455`, `con_01633`, `con_01644`, `con_01755`, `con_01766`, `con_01798`, `con_01805`, `con_01874`
 
-**Contacts missing lead source** (54)
+**Contacts missing lead source** (56)
 
-`con_00017`, `con_00032`, `con_00037`, `con_00104`, `con_00162`, `con_00239`, `con_00329`, `con_00343`, `con_00376`, `con_00385`<br>`con_00431`, `con_00461`, `con_00497`, `con_00513`, `con_00565`, `con_00631`, `con_00637`, `con_00677`, `con_00688`, `con_00757`<br>`con_00809`, `con_00848`, `con_00861`, `con_00888`, `con_00944`, `con_00945`, `con_00966`, `con_00972`, `con_00991`, `con_01018`<br>`con_01086`, `con_01101`, `con_01137`, `con_01242`, `con_01346`, `con_01347`, `con_01352`, `con_01385`, `con_01389`, `con_01476`<br>`con_01499`, `con_01500`, `con_01506`, `con_01534`, `con_01547`, `con_01578`, `con_01632`, `con_01649`, `con_01670`, `con_01781`<br>`con_01818`, `con_01911`, `con_01925`, `con_01939`
+`con_00011`, `con_00057`, `con_00066`, `con_00069`, `con_00111`, `con_00115`, `con_00165`, `con_00197`, `con_00252`, `con_00310`<br>`con_00387`, `con_00477`, `con_00491`, `con_00524`, `con_00533`, `con_00579`, `con_00609`, `con_00645`, `con_00661`, `con_00713`<br>`con_00779`, `con_00785`, `con_00825`, `con_00836`, `con_00905`, `con_00957`, `con_00996`, `con_01009`, `con_01036`, `con_01092`<br>`con_01093`, `con_01114`, `con_01120`, `con_01139`, `con_01166`, `con_01234`, `con_01249`, `con_01285`, `con_01390`, `con_01494`<br>`con_01495`, `con_01500`, `con_01533`, `con_01537`, `con_01624`, `con_01647`, `con_01648`, `con_01654`, `con_01682`, `con_01695`<br>`con_01726`, `con_01780`, `con_01797`, `con_01818`, `con_01929`, `con_01966`
 
-**Contacts missing title** (76)
+**Contacts missing title** (77)
 
-`con_00003`, `con_00011`, `con_00050`, `con_00133`, `con_00161`, `con_00165`, `con_00229`, `con_00240`, `con_00244`, `con_00248`<br>`con_00307`, `con_00335`, `con_00372`, `con_00397`, `con_00399`, `con_00410`, `con_00467`, `con_00485`, `con_00550`, `con_00566`<br>`con_00591`, `con_00605`, `con_00617`, `con_00649`, `con_00672`, `con_00712`, `con_00721`, `con_00723`, `con_00745`, `con_00770`<br>`con_00774`, `con_00806`, `con_00817`, `con_00842`, `con_00875`, `con_00890`, `con_00897`, `con_00935`, `con_00938`, `con_00977`<br>`con_00991`, `con_01018`, `con_01084`, `con_01095`, `con_01110`, `con_01170`, `con_01180`, `con_01227`, `con_01263`, `con_01295`<br>`con_01316`, `con_01353`, `con_01361`, `con_01363`, `con_01364`, `con_01413`, `con_01425`, `con_01513`, `con_01530`, `con_01535`<br>`con_01541`, `con_01548`, `con_01550`, `con_01568`, `con_01637`, `con_01675`, `con_01690`, `con_01705`, `con_01803`, `con_01809`<br>`con_01907`, `con_01910`, `con_01931`, `con_01934`, `con_01940`, `con_01947`
+`con_00010`, `con_00052`, `con_00055`, `con_00071`, `con_00151`, `con_00159`, `con_00184`, `con_00185`, `con_00192`, `con_00204`<br>`con_00281`, `con_00309`, `con_00313`, `con_00377`, `con_00388`, `con_00392`, `con_00396`, `con_00455`, `con_00483`, `con_00520`<br>`con_00545`, `con_00547`, `con_00558`, `con_00615`, `con_00633`, `con_00698`, `con_00714`, `con_00739`, `con_00753`, `con_00765`<br>`con_00797`, `con_00820`, `con_00860`, `con_00869`, `con_00871`, `con_00893`, `con_00918`, `con_00922`, `con_00954`, `con_00965`<br>`con_00990`, `con_01023`, `con_01038`, `con_01045`, `con_01083`, `con_01086`, `con_01125`, `con_01139`, `con_01166`, `con_01232`<br>`con_01243`, `con_01258`, `con_01318`, `con_01328`, `con_01375`, `con_01411`, `con_01443`, `con_01464`, `con_01501`, `con_01509`<br>`con_01511`, `con_01512`, `con_01561`, `con_01573`, `con_01661`, `con_01678`, `con_01683`, `con_01689`, `con_01696`, `con_01698`<br>`con_01716`, `con_01785`, `con_01823`, `con_01838`, `con_01853`, `con_01951`, `con_01957`
 
-**Contact title casing / abbreviations** (240)
+**Contact title casing / abbreviations** (249)
 
-`con_00003`, `con_00038`, `con_00043`, `con_00044`, `con_00045`, `con_00061`, `con_00069`, `con_00078`, `con_00087`, `con_00092`<br>`con_00102`, `con_00105`, `con_00111`, `con_00115`, `con_00119`, `con_00136`, `con_00146`, `con_00148`, `con_00157`, `con_00189`<br>`con_00191`, `con_00194`, `con_00196`, `con_00198`, `con_00204`, `con_00211`, `con_00236`, `con_00256`, `con_00257`, `con_00259`<br>`con_00260`, `con_00262`, `con_00264`, `con_00266`, `con_00275`, `con_00304`, `con_00305`, `con_00311`, `con_00314`, `con_00324`<br>`con_00326`, `con_00328`, `con_00340`, `con_00342`, `con_00344`, `con_00345`, `con_00349`, `con_00351`, `con_00361`, `con_00366`<br>`con_00392`, `con_00395`, `con_00396`, `con_00413`, `con_00416`, `con_00419`, `con_00424`, `con_00431`, `con_00462`, `con_00472`<br>`con_00476`, `con_00477`, `con_00487`, `con_00517`, `con_00536`, `con_00543`, `con_00565`, `con_00573`, `con_00576`, `con_00585`<br>`con_00593`, `con_00616`, `con_00640`, `con_00655`, `con_00657`, `con_00658`, `con_00668`, `con_00687`, `con_00688`, `con_00693`<br>`con_00704`, `con_00710`, `con_00717`, `con_00718`, `con_00721`, `con_00725`, `con_00728`, `con_00730`, `con_00731`, `con_00744`<br>`con_00748`, `con_00749`, `con_00755`, `con_00757`, `con_00765`, `con_00768`, `con_00772`, `con_00784`, `con_00787`, `con_00794`<br>`con_00803`, `con_00807`, `con_00826`, `con_00828`, `con_00831`, `con_00842`, `con_00853`, `con_00856`, `con_00863`, `con_00889`<br>`con_00902`, `con_00906`, `con_00912`, `con_00920`, `con_00934`, `con_00936`, `con_00940`, `con_00949`, `con_00954`, `con_00962`<br>`con_00972`, `con_00974`, `con_00977`, `con_00980`, `con_00987`, `con_00991`, `con_00999`, `con_01002`, `con_01015`, `con_01016`<br>`con_01024`, `con_01026`, `con_01049`, `con_01072`, `con_01082`, `con_01084`, `con_01095`, `con_01099`, `con_01101`, `con_01104`<br>`con_01114`, `con_01117`, `con_01120`, `con_01124`, `con_01128`, `con_01143`, `con_01157`, `con_01159`, `con_01176`, `con_01182`<br>`con_01185`, `con_01200`, `con_01201`, `con_01208`, `con_01214`, `con_01215`, `con_01219`, `con_01223`, `con_01225`, `con_01241`<br>`con_01248`, `con_01264`, `con_01268`, `con_01290`, `con_01300`, `con_01316`, `con_01318`, `con_01326`, `con_01327`, `con_01334`<br>`con_01346`, `con_01363`, `con_01366`, `con_01372`, `con_01378`, `con_01384`, `con_01392`, `con_01396`, `con_01398`, `con_01404`<br>`con_01414`, `con_01429`, `con_01470`, `con_01472`, `con_01492`, `con_01493`, `con_01496`, `con_01499`, `con_01500`, `con_01509`<br>`con_01514`, `con_01517`, `con_01520`, `con_01530`, `con_01531`, `con_01547`, `con_01548`, `con_01550`, `con_01562`, `con_01565`<br>`con_01586`, `con_01587`, `con_01596`, `con_01607`, `con_01612`, `con_01613`, `con_01614`, `con_01622`, `con_01625`, `con_01639`<br>`con_01646`, `con_01660`, `con_01665`, `con_01667`, `con_01668`, `con_01673`, `con_01687`, `con_01694`, `con_01706`, `con_01710`<br>`con_01721`, `con_01725`, `con_01741`, `con_01756`, `con_01763`, `con_01773`, `con_01775`, `con_01778`, `con_01783`, `con_01800`<br>`con_01828`, `con_01851`, `con_01858`, `con_01866`, `con_01868`, `con_01899`, `con_01932`, `con_01944`, `con_01984`, `con_01997`
+`con_00030`, `con_00046`, `con_00048`, `con_00050`, `con_00052`, `con_00056`, `con_00061`, `con_00073`, `con_00091`, `con_00098`<br>`con_00105`, `con_00107`, `con_00118`, `con_00122`, `con_00127`, `con_00128`, `con_00149`, `con_00151`, `con_00170`, `con_00173`<br>`con_00182`, `con_00193`, `con_00201`, `con_00203`, `con_00226`, `con_00235`, `con_00240`, `con_00250`, `con_00253`, `con_00259`<br>`con_00263`, `con_00267`, `con_00284`, `con_00294`, `con_00296`, `con_00305`, `con_00337`, `con_00339`, `con_00342`, `con_00344`<br>`con_00346`, `con_00352`, `con_00359`, `con_00384`, `con_00404`, `con_00405`, `con_00407`, `con_00408`, `con_00410`, `con_00412`<br>`con_00414`, `con_00423`, `con_00452`, `con_00453`, `con_00459`, `con_00462`, `con_00472`, `con_00474`, `con_00476`, `con_00488`<br>`con_00490`, `con_00492`, `con_00493`, `con_00497`, `con_00499`, `con_00509`, `con_00514`, `con_00540`, `con_00543`, `con_00544`<br>`con_00561`, `con_00564`, `con_00567`, `con_00572`, `con_00579`, `con_00610`, `con_00620`, `con_00624`, `con_00625`, `con_00635`<br>`con_00665`, `con_00684`, `con_00691`, `con_00713`, `con_00721`, `con_00724`, `con_00733`, `con_00741`, `con_00764`, `con_00788`<br>`con_00803`, `con_00805`, `con_00806`, `con_00816`, `con_00835`, `con_00836`, `con_00841`, `con_00852`, `con_00858`, `con_00865`<br>`con_00866`, `con_00869`, `con_00873`, `con_00876`, `con_00878`, `con_00879`, `con_00892`, `con_00896`, `con_00897`, `con_00903`<br>`con_00905`, `con_00913`, `con_00916`, `con_00920`, `con_00932`, `con_00935`, `con_00942`, `con_00951`, `con_00955`, `con_00974`<br>`con_00976`, `con_00979`, `con_00990`, `con_01001`, `con_01004`, `con_01011`, `con_01037`, `con_01050`, `con_01054`, `con_01060`<br>`con_01068`, `con_01082`, `con_01084`, `con_01088`, `con_01097`, `con_01102`, `con_01110`, `con_01120`, `con_01122`, `con_01125`<br>`con_01128`, `con_01135`, `con_01139`, `con_01147`, `con_01150`, `con_01163`, `con_01164`, `con_01172`, `con_01174`, `con_01197`<br>`con_01220`, `con_01230`, `con_01232`, `con_01243`, `con_01247`, `con_01249`, `con_01252`, `con_01262`, `con_01265`, `con_01268`<br>`con_01272`, `con_01276`, `con_01291`, `con_01305`, `con_01307`, `con_01324`, `con_01330`, `con_01333`, `con_01348`, `con_01349`<br>`con_01356`, `con_01362`, `con_01363`, `con_01367`, `con_01371`, `con_01373`, `con_01389`, `con_01396`, `con_01412`, `con_01416`<br>`con_01438`, `con_01448`, `con_01464`, `con_01466`, `con_01474`, `con_01475`, `con_01482`, `con_01494`, `con_01511`, `con_01514`<br>`con_01520`, `con_01526`, `con_01532`, `con_01540`, `con_01544`, `con_01546`, `con_01552`, `con_01562`, `con_01577`, `con_01618`<br>`con_01620`, `con_01640`, `con_01641`, `con_01644`, `con_01647`, `con_01648`, `con_01657`, `con_01662`, `con_01665`, `con_01668`<br>`con_01678`, `con_01679`, `con_01695`, `con_01696`, `con_01698`, `con_01710`, `con_01713`, `con_01734`, `con_01735`, `con_01744`<br>`con_01755`, `con_01760`, `con_01761`, `con_01762`, `con_01770`, `con_01773`, `con_01787`, `con_01794`, `con_01808`, `con_01813`<br>`con_01815`, `con_01816`, `con_01821`, `con_01835`, `con_01842`, `con_01854`, `con_01858`, `con_01869`, `con_01873`, `con_01889`<br>`con_01904`, `con_01911`, `con_01921`, `con_01923`, `con_01926`, `con_01931`, `con_01948`, `con_01976`, `con_01999`
 
-**Contact state written inconsistently** (296)
+**Contact state written inconsistently** (289)
 
-`con_00001`, `con_00005`, `con_00006`, `con_00013`, `con_00017`, `con_00021`, `con_00035`, `con_00043`, `con_00044`, `con_00050`<br>`con_00051`, `con_00054`, `con_00055`, `con_00057`, `con_00058`, `con_00060`, `con_00063`, `con_00067`, `con_00079`, `con_00099`<br>`con_00100`, `con_00110`, `con_00111`, `con_00113`, `con_00122`, `con_00129`, `con_00133`, `con_00137`, `con_00139`, `con_00142`<br>`con_00146`, `con_00152`, `con_00155`, `con_00172`, `con_00177`, `con_00185`, `con_00187`, `con_00204`, `con_00210`, `con_00212`<br>`con_00220`, `con_00223`, `con_00228`, `con_00237`, `con_00240`, `con_00243`, `con_00246`, `con_00263`, `con_00283`, `con_00285`<br>`con_00288`, `con_00292`, `con_00303`, `con_00307`, `con_00313`, `con_00340`, `con_00346`, `con_00350`, `con_00364`, `con_00366`<br>`con_00367`, `con_00377`, `con_00379`, `con_00382`, `con_00383`, `con_00386`, `con_00392`, `con_00397`, `con_00401`, `con_00402`<br>`con_00417`, `con_00419`, `con_00420`, `con_00448`, `con_00461`, `con_00462`, `con_00466`, `con_00475`, `con_00480`, `con_00489`<br>`con_00498`, `con_00499`, `con_00500`, `con_00514`, `con_00516`, `con_00526`, `con_00531`, `con_00537`, `con_00539`, `con_00542`<br>`con_00548`, `con_00551`, `con_00556`, `con_00568`, `con_00592`, `con_00594`, `con_00596`, `con_00599`, `con_00608`, `con_00626`<br>`con_00630`, `con_00631`, `con_00636`, `con_00638`, `con_00645`, `con_00677`, `con_00683`, `con_00687`, `con_00693`, `con_00704`<br>`con_00708`, `con_00710`, `con_00734`, `con_00746`, `con_00752`, `con_00758`, `con_00766`, `con_00782`, `con_00784`, `con_00795`<br>`con_00799`, `con_00824`, `con_00825`, `con_00828`, `con_00829`, `con_00836`, `con_00846`, `con_00853`, `con_00855`, `con_00859`<br>`con_00869`, `con_00871`, `con_00873`, `con_00877`, `con_00878`, `con_00898`, `con_00899`, `con_00915`, `con_00919`, `con_00923`<br>`con_00926`, `con_00935`, `con_00939`, `con_00942`, `con_00949`, `con_00957`, `con_00964`, `con_00969`, `con_00970`, `con_00976`<br>`con_00980`, `con_00985`, `con_00986`, `con_00987`, `con_00988`, `con_01000`, `con_01015`, `con_01025`, `con_01042`, `con_01057`<br>`con_01065`, `con_01067`, `con_01068`, `con_01076`, `con_01080`, `con_01081`, `con_01084`, `con_01090`, `con_01093`, `con_01109`<br>`con_01115`, `con_01116`, `con_01135`, `con_01142`, `con_01143`, `con_01144`, `con_01156`, `con_01171`, `con_01175`, `con_01178`<br>`con_01179`, `con_01189`, `con_01197`, `con_01208`, `con_01217`, `con_01229`, `con_01246`, `con_01247`, `con_01250`, `con_01260`<br>`con_01264`, `con_01267`, `con_01268`, `con_01281`, `con_01286`, `con_01289`, `con_01297`, `con_01298`, `con_01300`, `con_01301`<br>`con_01305`, `con_01306`, `con_01315`, `con_01319`, `con_01324`, `con_01362`, `con_01378`, `con_01379`, `con_01382`, `con_01392`<br>`con_01402`, `con_01403`, `con_01404`, `con_01413`, `con_01420`, `con_01422`, `con_01434`, `con_01443`, `con_01446`, `con_01458`<br>`con_01461`, `con_01465`, `con_01468`, `con_01469`, `con_01472`, `con_01478`, `con_01498`, `con_01500`, `con_01511`, `con_01515`<br>`con_01524`, `con_01525`, `con_01540`, `con_01549`, `con_01555`, `con_01557`, `con_01559`, `con_01566`, `con_01575`, `con_01579`<br>`con_01600`, `con_01612`, `con_01616`, `con_01630`, `con_01634`, `con_01642`, `con_01647`, `con_01655`, `con_01670`, `con_01672`<br>`con_01676`, `con_01677`, `con_01682`, `con_01686`, `con_01697`, `con_01702`, `con_01708`, `con_01730`, `con_01737`, `con_01742`<br>`con_01754`, `con_01774`, `con_01776`, `con_01781`, `con_01791`, `con_01797`, `con_01805`, `con_01809`, `con_01810`, `con_01816`<br>`con_01819`, `con_01830`, `con_01836`, `con_01839`, `con_01845`, `con_01847`, `con_01855`, `con_01860`, `con_01863`, `con_01873`<br>`con_01877`, `con_01902`, `con_01904`, `con_01921`, `con_01926`, `con_01928`, `con_01935`, `con_01938`, `con_01948`, `con_01952`<br>`con_01958`, `con_01976`, `con_01981`, `con_01995`, `con_01996`, `con_02000`
+`con_00008`, `con_00022`, `con_00026`, `con_00031`, `con_00047`, `con_00053`, `con_00063`, `con_00078`, `con_00083`, `con_00089`<br>`con_00093`, `con_00096`, `con_00102`, `con_00105`, `con_00107`, `con_00109`, `con_00121`, `con_00122`, `con_00132`, `con_00153`<br>`con_00154`, `con_00161`, `con_00165`, `con_00169`, `con_00170`, `con_00180`, `con_00192`, `con_00206`, `con_00209`, `con_00212`<br>`con_00217`, `con_00227`, `con_00247`, `con_00248`, `con_00258`, `con_00259`, `con_00261`, `con_00270`, `con_00277`, `con_00281`<br>`con_00285`, `con_00287`, `con_00290`, `con_00294`, `con_00300`, `con_00303`, `con_00320`, `con_00325`, `con_00333`, `con_00335`<br>`con_00352`, `con_00358`, `con_00360`, `con_00368`, `con_00371`, `con_00376`, `con_00385`, `con_00388`, `con_00391`, `con_00394`<br>`con_00411`, `con_00431`, `con_00433`, `con_00436`, `con_00440`, `con_00451`, `con_00455`, `con_00461`, `con_00488`, `con_00494`<br>`con_00498`, `con_00512`, `con_00514`, `con_00515`, `con_00525`, `con_00527`, `con_00530`, `con_00531`, `con_00534`, `con_00540`<br>`con_00545`, `con_00549`, `con_00550`, `con_00565`, `con_00567`, `con_00568`, `con_00596`, `con_00609`, `con_00610`, `con_00614`<br>`con_00623`, `con_00628`, `con_00637`, `con_00646`, `con_00647`, `con_00648`, `con_00662`, `con_00664`, `con_00674`, `con_00679`<br>`con_00685`, `con_00687`, `con_00690`, `con_00696`, `con_00699`, `con_00704`, `con_00716`, `con_00740`, `con_00742`, `con_00744`<br>`con_00747`, `con_00756`, `con_00774`, `con_00778`, `con_00779`, `con_00784`, `con_00786`, `con_00793`, `con_00825`, `con_00831`<br>`con_00835`, `con_00841`, `con_00852`, `con_00856`, `con_00858`, `con_00882`, `con_00894`, `con_00900`, `con_00906`, `con_00914`<br>`con_00930`, `con_00932`, `con_00943`, `con_00947`, `con_00972`, `con_00973`, `con_00976`, `con_00977`, `con_00984`, `con_00994`<br>`con_01001`, `con_01003`, `con_01007`, `con_01017`, `con_01019`, `con_01021`, `con_01025`, `con_01026`, `con_01046`, `con_01047`<br>`con_01063`, `con_01067`, `con_01071`, `con_01074`, `con_01083`, `con_01087`, `con_01090`, `con_01097`, `con_01105`, `con_01112`<br>`con_01117`, `con_01118`, `con_01124`, `con_01128`, `con_01133`, `con_01134`, `con_01135`, `con_01136`, `con_01148`, `con_01163`<br>`con_01173`, `con_01190`, `con_01205`, `con_01213`, `con_01215`, `con_01216`, `con_01224`, `con_01228`, `con_01229`, `con_01232`<br>`con_01238`, `con_01241`, `con_01257`, `con_01263`, `con_01264`, `con_01283`, `con_01290`, `con_01291`, `con_01292`, `con_01304`<br>`con_01319`, `con_01323`, `con_01326`, `con_01327`, `con_01337`, `con_01345`, `con_01356`, `con_01365`, `con_01377`, `con_01394`<br>`con_01395`, `con_01398`, `con_01408`, `con_01412`, `con_01415`, `con_01416`, `con_01429`, `con_01434`, `con_01437`, `con_01445`<br>`con_01446`, `con_01448`, `con_01449`, `con_01453`, `con_01454`, `con_01463`, `con_01467`, `con_01472`, `con_01510`, `con_01526`<br>`con_01527`, `con_01530`, `con_01540`, `con_01550`, `con_01551`, `con_01552`, `con_01561`, `con_01568`, `con_01570`, `con_01582`<br>`con_01591`, `con_01594`, `con_01606`, `con_01609`, `con_01613`, `con_01616`, `con_01617`, `con_01620`, `con_01626`, `con_01646`<br>`con_01648`, `con_01659`, `con_01663`, `con_01672`, `con_01673`, `con_01688`, `con_01697`, `con_01703`, `con_01705`, `con_01707`<br>`con_01714`, `con_01723`, `con_01727`, `con_01748`, `con_01760`, `con_01764`, `con_01778`, `con_01782`, `con_01790`, `con_01795`<br>`con_01803`, `con_01818`, `con_01820`, `con_01824`, `con_01825`, `con_01830`, `con_01834`, `con_01845`, `con_01850`, `con_01856`<br>`con_01878`, `con_01885`, `con_01890`, `con_01902`, `con_01922`, `con_01924`, `con_01929`, `con_01939`, `con_01945`, `con_01953`<br>`con_01957`, `con_01958`, `con_01964`, `con_01967`, `con_01978`, `con_01984`, `con_01987`, `con_01993`, `con_01995`
 
-**Account state written inconsistently** (78)
+**Account state written inconsistently** (89)
 
-`acc_0002`, `acc_0016`, `acc_0025`, `acc_0030`, `acc_0037`, `acc_0038`, `acc_0055`, `acc_0060`, `acc_0067`, `acc_0072`<br>`acc_0074`, `acc_0100`, `acc_0107`, `acc_0114`, `acc_0141`, `acc_0146`, `acc_0155`, `acc_0167`, `acc_0178`, `acc_0179`<br>`acc_0191`, `acc_0197`, `acc_0199`, `acc_0203`, `acc_0207`, `acc_0220`, `acc_0225`, `acc_0228`, `acc_0231`, `acc_0232`<br>`acc_0249`, `acc_0254`, `acc_0261`, `acc_0265`, `acc_0274`, `acc_0278`, `acc_0281`, `acc_0288`, `acc_0294`, `acc_0295`<br>`acc_0312`, `acc_0339`, `acc_0346`, `acc_0351`, `acc_0353`, `acc_0356`, `acc_0359`, `acc_0370`, `acc_0374`, `acc_0400`<br>`acc_0411`, `acc_0419`, `acc_0421`, `acc_0426`, `acc_0430`, `acc_0434`, `acc_0435`, `acc_0438`, `acc_0453`, `acc_0458`<br>`acc_0463`, `acc_0467`, `acc_0478`, `acc_0493`, `acc_0494`, `acc_0499`, `acc_0501`, `acc_0503`, `acc_0512`, `acc_0513`<br>`acc_0516`, `acc_0517`, `acc_0519`, `acc_0525`, `acc_0532`, `acc_0557`, `acc_0558`, `acc_0559`
+`acc_0010`, `acc_0012`, `acc_0016`, `acc_0017`, `acc_0020`, `acc_0027`, `acc_0028`, `acc_0030`, `acc_0036`, `acc_0040`<br>`acc_0042`, `acc_0051`, `acc_0056`, `acc_0059`, `acc_0064`, `acc_0072`, `acc_0089`, `acc_0097`, `acc_0101`, `acc_0103`<br>`acc_0120`, `acc_0121`, `acc_0123`, `acc_0132`, `acc_0134`, `acc_0139`, `acc_0144`, `acc_0149`, `acc_0153`, `acc_0160`<br>`acc_0163`, `acc_0176`, `acc_0188`, `acc_0192`, `acc_0194`, `acc_0198`, `acc_0202`, `acc_0204`, `acc_0205`, `acc_0212`<br>`acc_0222`, `acc_0226`, `acc_0229`, `acc_0234`, `acc_0245`, `acc_0257`, `acc_0259`, `acc_0261`, `acc_0264`, `acc_0266`<br>`acc_0272`, `acc_0274`, `acc_0287`, `acc_0291`, `acc_0305`, `acc_0315`, `acc_0317`, `acc_0334`, `acc_0355`, `acc_0358`<br>`acc_0363`, `acc_0375`, `acc_0380`, `acc_0385`, `acc_0388`, `acc_0403`, `acc_0406`, `acc_0412`, `acc_0422`, `acc_0429`<br>`acc_0432`, `acc_0433`, `acc_0447`, `acc_0465`, `acc_0466`, `acc_0467`, `acc_0480`, `acc_0493`, `acc_0494`, `acc_0495`<br>`acc_0508`, `acc_0510`, `acc_0514`, `acc_0516`, `acc_0521`, `acc_0539`, `acc_0541`, `acc_0555`, `acc_0558`
 
-**Accounts missing industry** (12)
+**Accounts missing industry** (15)
 
-`acc_0087`, `acc_0095`, `acc_0156`, `acc_0222`, `acc_0234`, `acc_0292`, `acc_0362`, `acc_0387`, `acc_0391`, `acc_0452`<br>`acc_0468`, `acc_0487`
+`acc_0094`, `acc_0106`, `acc_0109`, `acc_0134`, `acc_0156`, `acc_0191`, `acc_0195`, `acc_0204`, `acc_0209`, `acc_0261`<br>`acc_0334`, `acc_0360`, `acc_0390`, `acc_0479`, `acc_0551`
 
 **Customer accounts with no owner** (7)
 
-`acc_0050`, `acc_0069`, `acc_0071`, `acc_0155`, `acc_0166`, `acc_0176`, `acc_0381`
+`acc_0022`, `acc_0039`, `acc_0050`, `acc_0076`, `acc_0103`, `acc_0123`, `acc_0395`
 
-**Closed Lost deals with no loss reason** (43)
+**Closed Lost deals with no loss reason** (40)
 
-`opp_0002`, `opp_0034`, `opp_0046`, `opp_0063`, `opp_0096`, `opp_0099`, `opp_0101`, `opp_0103`, `opp_0118`, `opp_0119`<br>`opp_0136`, `opp_0145`, `opp_0146`, `opp_0150`, `opp_0154`, `opp_0167`, `opp_0171`, `opp_0175`, `opp_0202`, `opp_0216`<br>`opp_0223`, `opp_0227`, `opp_0233`, `opp_0266`, `opp_0273`, `opp_0279`, `opp_0291`, `opp_0299`, `opp_0302`, `opp_0308`<br>`opp_0333`, `opp_0337`, `opp_0343`, `opp_0345`, `opp_0365`, `opp_0379`, `opp_0417`, `opp_0422`, `opp_0426`, `opp_0429`<br>`opp_0440`, `opp_0453`, `opp_0478`
+`opp_0004`, `opp_0012`, `opp_0017`, `opp_0024`, `opp_0034`, `opp_0035`, `opp_0039`, `opp_0048`, `opp_0065`, `opp_0077`<br>`opp_0082`, `opp_0083`, `opp_0087`, `opp_0099`, `opp_0101`, `opp_0118`, `opp_0141`, `opp_0145`, `opp_0149`, `opp_0163`<br>`opp_0165`, `opp_0175`, `opp_0182`, `opp_0187`, `opp_0268`, `opp_0271`, `opp_0283`, `opp_0316`, `opp_0319`, `opp_0323`<br>`opp_0333`, `opp_0342`, `opp_0361`, `opp_0384`, `opp_0405`, `opp_0409`, `opp_0426`, `opp_0437`, `opp_0462`, `opp_0465`
 
-**Open deals with no amount** (6)
+**Open deals with no amount** (3)
 
-`opp_0322`, `opp_0373`, `opp_0376`, `opp_0477`, `opp_0486`, `opp_0489`
+`opp_0463`, `opp_0490`, `opp_0492`
 
 **Stale open deals (no activity in 30+ days)** (31)
 

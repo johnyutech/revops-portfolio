@@ -51,7 +51,7 @@ Schema: [supabase/migrations/0001_init.sql](supabase/migrations/0001_init.sql), 
 | | Supabase (warehouse) | HubSpot (CRM) |
 |---|---|---|
 | Accounts | all | all, as **companies** |
-| Contacts | all 2,000 | 500: every deal's primary contact, ~50 duplicate pairs HubSpot can hold side by side, and a random sample |
+| Contacts | all 2,000 | 500: every deal's primary contact, ~50 duplicate pairs HubSpot can hold side by side, and a random sample. Tickets link to a contact only when that contact is in the 500 |
 | Opportunities | all | all, as **deals** (stages mapped to HubSpot's default pipeline) |
 | Support tickets | all | 300 |
 | Product usage | all | (stays in the warehouse) |
@@ -62,7 +62,8 @@ Every HubSpot record carries a unique **`supabase_id`** property (for example `a
 - **Reproducible:** one seed and a fixed "as of" date mean the answer key never drifts.
 - **Re-runnable loads:** Supabase is truncated and reloaded in a single transaction, so a failed run changes nothing. HubSpot uses batch **upsert** keyed on `supabase_id`, so running twice updates records instead of duplicating them.
 - **Respects HubSpot limits:** batches of 100, about 8 requests per second (under the 100-per-10-seconds cap), and exponential backoff that honors `Retry-After` on 429 and 5xx responses. Free portals cap custom properties, so only `supabase_id` is required. Extra fields are created if allowed, and otherwise their values go in the record's description.
-- **Safe synthetic data:** every company and email domain uses the reserved `.example` TLD, so no record points at a real business or inbox. Credentials are read from `.env`, which git ignores, and are never printed.
+- **Safe synthetic data:** every company and email domain is a subdomain of the reserved `example.com` (for example `jane.doe@redlinemechanical.example.com`), so no record points at a real business or inbox. HubSpot rejects the bare `.example` TLD, which is why the subdomain form is used.
+- **HubSpot sets its own create dates:** `createdate` is read-only on upsert, so each company, deal and ticket keeps its original date in its description. Supabase holds the exact timestamps. Credentials are read from `.env`, which git ignores, and are never printed.
 
 ## How to run
 Prerequisites: Python 3.10+, a free [Supabase](https://supabase.com) project and a free [HubSpot](https://www.hubspot.com) account.
@@ -76,8 +77,8 @@ python run_all.py       # generate -> Supabase -> HubSpot -> validate
 
 | Variable | Where to find it |
 |---|---|
-| `SUPABASE_DB_URL` | Supabase → **Connect** → *Session pooler* connection string (works on IPv4 networks) |
-| `HUBSPOT_TOKEN` | HubSpot → Settings → Integrations → **Private apps** (newer accounts: Development → Legacy apps) → create an app with scopes `crm.objects.companies/contacts/deals.read+write`, `tickets`, and `crm.schemas.companies/contacts/deals.read+write`, then copy its access token |
+| `SUPABASE_DB_URL` | Supabase → **Connect** → *Session pooler* connection string (works on IPv4 networks). Replace `[YOUR-PASSWORD]` **including the brackets** with your database password |
+| `HUBSPOT_TOKEN` | HubSpot → **Development → Keys → Service keys** → *Create a service key* (older accounts: Settings → Integrations → Private apps). Add 16 scopes: `crm.objects.{companies,contacts,deals,tickets}.{read,write}` and `crm.schemas.{companies,contacts,deals,tickets}.{read,write}`, then copy the `pat-…` key |
 
 Tip: in HubSpot, turn off *Settings → Objects → Companies → "Create and associate companies with contacts"*. Otherwise HubSpot auto-creates extra companies from lead email domains.
 

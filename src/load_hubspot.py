@@ -3,6 +3,9 @@
 What goes over (see data/hubspot_subset.csv): every account as a company, ~500
 contacts, every opportunity as a deal, ~300 tickets. Product usage stays in Supabase.
 
+HubSpot sets createdate itself (it is read-only on upsert), so each record's
+original created date goes in its description; Supabase keeps the exact values.
+
 Re-runnable: every record carries a unique `supabase_id` property and is written
 with batch *upsert* keyed on it, so a second run updates records instead of
 duplicating them. Associations are idempotent.
@@ -67,6 +70,7 @@ def build_payloads(stage_map: dict, ticket_stages: dict, optional: set, ticket_o
         if a["id"] not in subset["company"]:
             continue
         desc = (f"Segment: {a['segment']} | Status: {a['status']} | Industry: {a['industry'] or 'unknown'} | "
+                f"Created: {a['created_at']} | "
                 f"AE: {team.get(a['owner_id'], 'unassigned')}")
         if a["status"] != "prospect":
             desc += (f" | CSM: {team.get(a['csm_id'])} | Tier: {a['tier']} | ARR: ${float(a['arr']):,.0f} | "
@@ -75,7 +79,6 @@ def build_payloads(stage_map: dict, ticket_stages: dict, optional: set, ticket_o
         companies.append((a["id"], clean({
             "name": a["name"], "domain": a["domain"], "numberofemployees": a["employee_count"],
             "state": a["state"], "lifecyclestage": COMPANY_LIFECYCLE[a["status"]], "description": desc,
-            "createdate": iso_ts(a["created_at"]),
             "rl_segment": a["segment"] if ("companies", "rl_segment") in optional else None,
         })))
 
@@ -88,7 +91,6 @@ def build_payloads(stage_map: dict, ticket_stages: dict, optional: set, ticket_o
             "email": c["email"].strip() if c["email"] else None, "firstname": c["first_name"],
             "lastname": c["last_name"], "jobtitle": c["title"], "company": c["company_name"],
             "website": c["company_domain"], "state": c["state"], "lifecyclestage": c["lifecycle_stage"],
-            "createdate": iso_ts(c["created_at"]),
             "rl_lead_source": c["lead_source"] if ("contacts", "rl_lead_source") in optional else None,
         })))
 
@@ -98,11 +100,11 @@ def build_payloads(stage_map: dict, ticket_stages: dict, optional: set, ticket_o
             continue
         deal_rows[o["id"]] = o
         desc = (f"Segment: {o['segment']} | Source: {o['source']} | Tier: {o['tier']} | "
-                f"AE: {team[o['owner_id']]} | Last activity: {o['last_activity_date']}")
+                f"AE: {team[o['owner_id']]} | Created: {o['created_date']} | Last activity: {o['last_activity_date']}")
         deals.append((o["id"], clean({
             "dealname": o["name"], "amount": o["amount"], "pipeline": stage_map["pipeline"],
             "dealstage": stage_map[o["stage"]], "closedate": iso_ts(o["close_date"]),
-            "createdate": iso_ts(o["created_date"]), "dealtype": "newbusiness",
+            "dealtype": "newbusiness",
             "closed_lost_reason": o["loss_reason"], "description": desc,
             "rl_lead_source": o["source"] if ("deals", "rl_lead_source") in optional else None,
             "rl_segment": o["segment"] if ("deals", "rl_segment") in optional else None,
@@ -115,7 +117,7 @@ def build_payloads(stage_map: dict, ticket_stages: dict, optional: set, ticket_o
             continue
         ticket_rows[t["id"]] = t
         resolved = t["resolved_at"]
-        content = (f"Category: {t['category']} | Priority: {t['priority']} | "
+        content = (f"Category: {t['category']} | Priority: {t['priority']} | Opened: {iso_ts(t['created_at'])} | "
                    f"Resolved: {iso_ts(resolved) if resolved else 'open'} | CSAT: {t['csat'] or 'n/a'}")
         priority = t["priority"].upper()
         category = TICKET_CATEGORY[t["category"]]
@@ -124,7 +126,6 @@ def build_payloads(stage_map: dict, ticket_stages: dict, optional: set, ticket_o
             "hs_pipeline_stage": ticket_stages["closed" if resolved else "open"],
             "hs_ticket_priority": priority if priority in ticket_options["priority"] else None,
             "hs_ticket_category": category if category in ticket_options["category"] else None,
-            "createdate": iso_ts(t["created_at"]),
             "rl_csat": t["csat"] if ("tickets", "rl_csat") in optional else None,
         })))
 

@@ -130,7 +130,7 @@ flowchart LR
 - **Re-runnable and safe:** routing upserts the contact by `supabase_id`, so re-sending a lead updates it instead of duplicating it. Backlog contacts keep their stored values; only the owner, score and lifecycle stage are written.
 - **Failures stay visible:** HubSpot calls retry 3 times. If they still fail, the error is recorded on the log row and the lead stays routed in Supabase. A Slack outage never blocks routing.
 
-**Results** (`python src/validate_routing.py`, 18/18 checks pass)
+**Results** (`python src/validate_routing.py`, 19/19 checks pass)
 
 | Check | Result |
 |---|---|
@@ -139,6 +139,7 @@ flowchart LR
 | Scores | 203 of 203 match an independent Python re-implementation |
 | Round-robin | SMB 30/30/30 · Mid-Market 18/17/17 · Enterprise 13/12; every slot used once |
 | HubSpot | 193 of 193 routed contacts synced with rep, score, grade and reason |
+| Slack | a message in `#lead-routing` for each of the 27 routed web leads, plus one summary per backlog sweep |
 | Speed to lead | median 0.2 s from form post to assigned rep |
 
 ### Run it

@@ -26,7 +26,8 @@ def main() -> None:
     with psycopg.connect(require_env("SUPABASE_DB_URL"), connect_timeout=15) as conn:
         with conn.transaction():
             if args.reset:
-                conn.execute("drop table if exists lead_routing_log, routing_state, "
+                conn.execute("drop table if exists hygiene_changes, hygiene_queue, hygiene_runs, "
+                             "lead_routing_log, routing_state, "
                              + ", ".join(reversed(TABLES)) + " cascade")
                 conn.execute("drop sequence if exists contact_id_seq")
                 print("Dropped existing tables")

@@ -138,6 +138,57 @@ class HubSpot:
             done += len(chunk) - len(resp.get("errors", []))
         return done
 
+    # ------------------------------------------------------- hygiene bot
+    def list_all(self, obj: str, props: list[str], associations: tuple[str, ...] = ()) -> list[dict]:
+        """Every record of an object type (paged list endpoint, not search)."""
+        out, after = [], None
+        params = {"limit": 100, "properties": ",".join(props), "archived": "false"}
+        if associations:
+            params["associations"] = ",".join(associations)
+        while True:
+            if after:
+                params["after"] = after
+            resp = self.request("GET", f"/crm/v3/objects/{obj}", params=params)
+            out.extend(resp.get("results", []))
+            after = resp.get("paging", {}).get("next", {}).get("after")
+            if not after:
+                return out
+
+    def batch_update(self, obj: str, updates: list[tuple[str, dict]]) -> int:
+        """Update properties by HubSpot id. Returns how many records HubSpot confirmed."""
+        done = 0
+        for k in range(0, len(updates), BATCH):
+            inputs = [{"id": i, "properties": p} for i, p in updates[k:k + BATCH]]
+            resp = self.request("POST", f"/crm/v3/objects/{obj}/batch/update", json={"inputs": inputs})
+            done += len(resp.get("results", []))
+        return done
+
+    def create_tasks(self, tasks: list[dict]) -> list[str]:
+        """Create tasks (each {"properties":…, "associations":…}); ids in input order."""
+        ids = []
+        for t in tasks:  # one call each: batch create does not guarantee result order
+            ids.append(self.request("POST", "/crm/v3/objects/tasks", json=t)["id"])
+        return ids
+
+    def read_tasks(self, ids: list[str]) -> dict[str, dict]:
+        """Task properties by id. Ids HubSpot no longer has (deleted tasks) are absent."""
+        out = {}
+        for k in range(0, len(ids), BATCH):
+            body = {"properties": ["hs_task_status", "hs_task_body", "hs_task_subject"],
+                    "inputs": [{"id": i} for i in ids[k:k + BATCH]]}
+            for res in self.request("POST", "/crm/v3/objects/tasks/batch/read", json=body).get("results", []):
+                if not res.get("archived"):
+                    out[res["id"]] = res["properties"]
+        return out
+
+    def merge_contacts(self, primary_id: str, merge_id: str) -> str:
+        """Merge merge_id into primary_id. HubSpot returns the survivor under a NEW id."""
+        return self.request("POST", "/crm/v3/objects/contacts/merge",
+                            json={"primaryObjectId": primary_id, "objectIdToMerge": merge_id})["id"]
+
+    def archive(self, obj: str, hs_id: str) -> None:
+        self.request("DELETE", f"/crm/v3/objects/{obj}/{hs_id}")
+
     # ------------------------------------------------------------ validation
     def count_with_property(self, obj: str, prop: str) -> int:
         body = {"filterGroups": [{"filters": [{"propertyName": prop, "operator": "HAS_PROPERTY"}]}], "limit": 1}

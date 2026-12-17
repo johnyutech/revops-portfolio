@@ -142,7 +142,7 @@ flowchart LR
 | Slack | a message in `#lead-routing` for each of the 27 routed web leads, plus one summary per backlog sweep |
 | Speed to lead | median 0.2 s from form post to assigned rep |
 
-What reps see in `#lead-routing`: who got the lead, why, and how the score was built.
+What `#lead-routing` shows: a summary after each backlog sweep, then one message per lead with the rep (and CSM, for customers), the reason and how the score was built.
 
 ![Lead notifications in the #lead-routing Slack channel](docs/slack_lead_routing.png)
 

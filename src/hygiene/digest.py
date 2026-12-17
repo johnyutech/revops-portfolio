@@ -53,12 +53,12 @@ def render_digest(run: dict) -> str:
         lines.append("    " + " · ".join(f"{rep} {money(v)}" for rep, v in r["by_rep"][:6]))
     q = run["queue_open"]
     breakdown = " · ".join(f"{QUEUE_LABEL.get(k, k)} {v}" for k, v in sorted(q.items(), key=lambda kv: -kv[1]) if v)
-    status = [f"{run['new_tasks']} new", f"{run['resolved']} resolved"]
+    status = [f"{run['new_tasks']} new tasks", f"{run['resolved']} resolved"]
     if run["reopened"]:
         status.append(f"{run['reopened']} reopened")
     if run["needs_decision"]:
         status.append(f"{run['needs_decision']} need a MERGE/KEEP decision")
-    lines.append(f"*Review queue:* {sum(q.values())} open in HubSpot ({', '.join(status)})" + (f": {breakdown}" if breakdown else ""))
+    lines.append(f"*Review queue:* {sum(q.values())} open issues in HubSpot ({', '.join(status)})" + (f": {breakdown}" if breakdown else ""))
     if run["merged"]:
         lines.append(f"*Merged after review:* {run['merged']} duplicate pairs")
     fx = run["fixes"]

@@ -5,6 +5,7 @@ A working revenue operations stack for a fictional B2B SaaS company, built as a 
 - **Week 1: the data foundation.** Two years of realistic, reproducible GTM data is loaded into a Postgres warehouse (Supabase) and a live CRM (HubSpot), with the two systems linked record by record.
 - **Week 2: [lead routing in n8n](#week-2-lead-routing-in-n8n).** Every new lead is cleaned, scored and assigned to the right rep in under a second, synced to HubSpot and announced in Slack. A Python checker re-derives each decision independently.
 - **Week 3: [a CRM hygiene bot](#week-3-crm-hygiene-bot).** A weekly bot fixes safe formatting problems in HubSpot by itself and sends duplicates, money and ownership problems to a person as HubSpot tasks. Its Slack digest leads with the pipeline dollars that can't be trusted. It found 100% of the planted problems, with 0 merges nobody approved.
+- **Week 4: [a pipeline dashboard and customer health score](#week-4-pipeline-dashboard-and-customer-health-score).** One page shows win rates, cycle time, rep performance and seasonality, and a health score flags at-risk renewals. The score caught all 10 sliding accounts with 0 false alarms, and would have flagged 48 of 50 churned accounts before they left.
 
 ## The company
 **Routelark** sells field-service scheduling and dispatch software to companies with technicians in the field (HVAC, facilities, medical equipment, telecom). It has three annual tiers (Starter, Growth, Scale), three sales segments (SMB, Mid-Market, Enterprise), 8 AEs and 3 CSMs. Full profile: [COMPANY.md](COMPANY.md).
@@ -227,17 +228,60 @@ python src/hygiene_bot.py --reset                # archive the bot's tasks and m
 ```
 It runs every Monday at 08:00 UTC from [.github/workflows/hygiene.yml](.github/workflows/hygiene.yml), and can also be started by hand. Credentials come from the repository secrets `HUBSPOT_TOKEN`, `SUPABASE_DB_URL` and `SLACK_WEBHOOK_URL`, and no step prints them.
 
+## Week 4: pipeline dashboard and customer health score
+**$684k of ARR renews in the next 120 days at accounts whose health score is red.** The score names all 10 of them, with 0 false alarms among the other 240 active accounts, and gives the reason for each.
+
+**[Open the live dashboard](https://johnyutech.github.io/revops-portfolio/dashboard/)**: one page, a segment filter that scopes every number, hover tooltips, a table view under each chart, and light and dark mode.
+
+![Customer health: the hero number, tiles and the renewals-at-risk table](docs/dashboard_health.png)
+
+![Pipeline: win rate and cycle by source and segment, reps vs their segment, bookings by quarter](docs/dashboard_pipeline.png)
+
+**Customer health score (0–100)**, recomputed monthly for every account from usage and support data:
+
+| Part | Points | Full points at | Why it matters |
+|---|---|---|---|
+| Seat utilization (active users / seats) | 30 | 80%+ | Unused seats get cut at renewal, or the whole contract does |
+| Usage trend (active users vs a quarter earlier) | 30 | no decline | The decline shows up 60–90 days before a churn decision |
+| Feature adoption (dispatch board, mobile app, route optimization) | 20 | 70%+ | Accounts using one feature are easy to replace |
+| Support (High/Urgent tickets, volume, CSAT, last 90 days) | 20 | no strain | Frustration a CSM can act on |
+
+Green is 70+, yellow 50–69 and red below 50. Usage carries 80% of the weight because tickets are sparse here: the median account files 1 a quarter, and only 89 of 225 accounts had a rated ticket. Every account's row also states its biggest drag, for example "Active users down 55% vs a quarter earlier", so a CSM knows what to open the call with.
+
+**Scorecard** (`python src/validate_week4.py`, 12/12 checks pass), graded against `ANSWER_KEY.md`:
+
+| Check | Result |
+|---|---|
+| Pipeline patterns | the dashboard's view reproduces every planted number: Partner 45% vs 27% win rate and 26 vs 45 days to win; segment deal size and cycle; all 8 reps' win rates; 2025 bookings by quarter (Q4 38%) |
+| Strong and weak rep | Priya Raman +19 pts and Derek Holloway −16 pts vs their own segment, the two extremes |
+| Sliding accounts | 10/10 red |
+| False alarms | 0 of 240 other active accounts red; 2 yellow (low seat use, renewals a year out) |
+| Backtest on the 50 churned accounts | 48/50 red in the last full month before churning; 38/50 red 2+ months before |
+
+**How it's built:** `supabase/migrations/0004_analytics.sql` adds two views, `v_deal_facts` (one row per deal with rep, cycle days and close quarter) and `v_account_health` (latest score per active account with ARR, renewal, AE and CSM). It also adds the `account_health` table. Both the code dashboard and the planned Tableau version read these same views. `src/build_dashboard.py` writes one self-contained HTML page with plain SVG, no chart library and no external requests. Every account in the data is fictional.
+
+**Honest caveat:** the thresholds were chosen after comparing the 10 known sliding accounts with the rest of the base, so 10/10 is not an out-of-sample result. The churn backtest is the fairer test: those 50 accounts weren't looked at when the score was designed. In production the weights would be tuned on churn history, held out by time, and the score refreshed every week after the usage sync.
+
+### Run it
+```bash
+python src/health_score.py      # score every account-month into account_health
+python src/validate_week4.py    # check the views and the score against ANSWER_KEY.md
+python src/build_dashboard.py   # write docs/dashboard/index.html
+```
+
 ## Repo layout
 ```
 COMPANY.md       fictional company, pricing, ICP, segments
 ANSWER_KEY.md    planted patterns and mess, with record IDs (generated)
 data/            generated CSVs (committed for BI tools) + hubspot_subset.csv
-supabase/        SQL migrations (0001 data model, 0002 lead routing, 0003 hygiene)
+supabase/        SQL migrations (0001 data model, 0002 lead routing, 0003 hygiene, 0004 analytics)
 src/             generate_data.py, load_supabase.py, load_hubspot.py, validate.py, hubspot.py (API client)
                  build_workflow.py, setup_n8n.py, simulate_leads.py, validate_routing.py (Week 2)
                  hygiene_bot.py, hygiene/ (rules, checks, queue, digest), validate_hygiene.py (Week 3)
-tests/           pytest unit tests for the hygiene logic
+                 health/ (score), health_score.py, build_dashboard.py, dashboard_template.html, validate_week4.py (Week 4)
+tests/           pytest unit tests for the hygiene and health score logic
 .github/         workflows/hygiene.yml (weekly hygiene run)
+docs/            screenshots, and dashboard/index.html (the Week 4 dashboard, served by GitHub Pages)
 n8n/             lead_routing.json (workflow), code/ (JavaScript nodes), sql/ (queries), start.sh
 run_all.py       one command for the whole pipeline
 ```
@@ -248,4 +292,4 @@ run_all.py       one command for the whole pipeline
 | **1** | Data foundation ✅ | — |
 | **2** | ✅ **n8n lead-routing workflow:** score and assign new leads to the right AE by segment and account match, then notify the rep | Unassigned leads (`owner_id` null), `company_employees`, `lead_source`, leads at existing customer domains |
 | **3** | ✅ **CRM hygiene bot:** find and fix duplicates, missing fields, stale deals and format drift in HubSpot, and post a weekly digest | The planted mess, scored against `ANSWER_KEY.md` |
-| **4** | **Pipeline dashboard (Tableau/Power BI) + customer health score:** win rates, cycle time, rep performance and seasonality, plus a usage + ticket + CSAT health score that flags at-risk renewals | Opportunities, usage and tickets. The answer key lists 10 at-risk accounts the score should catch |
+| **4** | ✅ **Pipeline dashboard + customer health score** (code dashboard now; Tableau version next): win rates, cycle time, rep performance and seasonality, plus a usage + ticket + CSAT health score that flags at-risk renewals | Opportunities, usage and tickets. The answer key lists 10 at-risk accounts the score should catch |

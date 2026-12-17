@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Routelark · Pipeline & customer health</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface-1: #ffffff;
+  --text-primary: #191919; --text-secondary: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+  --series-1: #257de0; --series-2: #f47230;
+  --div-pos: #257de0; --div-neg: #ec4647;
+  --good: #0aac23; --warning: #fbb315; --critical: #dc3c3d;
+  --on-good: #ffffff; --on-warning: #0b0b0b; --on-critical: #ffffff;
+  --wash: rgba(37,125,224,0.08);
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface-1: #191919;
+    --text-primary: #efefef; --text-secondary: #9c9c9c;
+    --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+    --series-1: #338ced; --series-2: #e76624;
+    --div-pos: #338ced; --div-neg: #eb6263;
+    --wash: rgba(51,140,237,0.14);
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface-1: #191919;
+  --text-primary: #efefef; --text-secondary: #9c9c9c;
+  --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+  --series-1: #338ced; --series-2: #e76624;
+  --div-pos: #338ced; --div-neg: #eb6263;
+  --wash: rgba(51,140,237,0.14);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.viz-root { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--page);
+  color: var(--text-primary); min-height: 100vh; padding: 28px 24px 48px; }
+.wrap { max-width: 1180px; margin: 0 auto; }
+header h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; }
+.sub { color: var(--text-secondary); font-size: 13px; margin: 0; }
+.sub a { color: inherit; }
+.filters { display: flex; gap: 16px; align-items: center; margin: 20px 0 18px; flex-wrap: wrap; }
+.filters label { font-size: 13px; color: var(--text-secondary); display: flex; gap: 8px; align-items: center; }
+select, button.theme { font: inherit; font-size: 13px; color: var(--text-primary); background: var(--surface-1);
+  border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; }
+button.theme { margin-left: auto; cursor: pointer; }
+.tiles { display: grid; grid-template-columns: 1.6fr repeat(4, 1fr); gap: 12px; margin-bottom: 28px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.tile .label { font-size: 13px; color: var(--text-secondary); }
+.tile .value { font-size: 28px; font-weight: 600; margin: 6px 0 2px; }
+.tile.hero .value { font-size: 52px; line-height: 1.05; }
+.tile .note { font-size: 12px; color: var(--text-secondary); }
+h2 { font-size: 16px; font-weight: 600; margin: 8px 0 12px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(480px, 1fr)); gap: 14px; margin-bottom: 28px; align-items: start; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 18px 18px 12px; }
+.card.wide { grid-column: 1 / -1; }
+.card h3 { font-size: 14px; font-weight: 600; margin: 0 0 2px; }
+.card .sub { margin-bottom: 10px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.pair h4 { font-size: 12px; font-weight: 500; color: var(--text-secondary); margin: 0 0 4px; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { font-family: inherit; }
+.t-label { fill: var(--text-primary); font-size: 12px; }
+.t-sec { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: tabular-nums; }
+.t-val { fill: var(--text-primary); font-size: 12px; font-weight: 600; }
+.mark { cursor: default; outline: none; }
+.mark:hover .hit, .mark:focus .hit { fill: var(--wash); }
+.hit { fill: transparent; }
+details.tv { margin-top: 8px; font-size: 12px; }
+details.tv summary { color: var(--text-secondary); cursor: pointer; }
+table { border-collapse: collapse; width: 100%; font-size: 12px; margin-top: 6px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+th { color: var(--text-secondary); font-weight: 500; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.badge { display: inline-flex; gap: 4px; align-items: center; border-radius: 6px; padding: 1px 7px; font-weight: 600;
+  font-size: 11px; white-space: nowrap; }
+.b-green { background: var(--good); color: var(--on-good); }
+.b-yellow { background: var(--warning); color: var(--on-warning); }
+.b-red { background: var(--critical); color: var(--on-critical); }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 12px; color: var(--text-secondary); margin-top: 10px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.key { width: 14px; height: 2px; display: inline-block; border-radius: 1px; }
+#tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary);
+  border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.12);
+  display: none; z-index: 10; max-width: 280px; }
+#tip .h { color: var(--text-secondary); margin-bottom: 4px; }
+#tip .r { display: flex; gap: 8px; align-items: baseline; }
+#tip .r b { font-variant-numeric: tabular-nums; }
+#tip .r span { color: var(--text-secondary); }
+footer { font-size: 12px; color: var(--text-secondary); }
+@media (max-width: 900px) { .tiles { grid-template-columns: 1fr 1fr; } .tile.hero { grid-column: 1 / -1; }
+  .grid { grid-template-columns: 1fr; } .pair { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <header>
+    <h1>Routelark · Pipeline &amp; customer health</h1>
+    <p class="sub" id="asof"></p>
+  </header>
+
+  <div class="filters">
+    <label>Segment
+      <select id="seg"><option>All</option><option>SMB</option><option>Mid-Market</option><option>Enterprise</option></select>
+    </label>
+    <button class="theme" id="theme" type="button">Dark mode</button>
+  </div>
+
+  <section class="tiles" id="tiles"></section>
+
+  <h2>Customer health</h2>
+  <div class="grid">
+    <div class="card wide">
+      <h3>Renewals at risk</h3>
+      <p class="sub">Every active account that isn't green, red first, then by renewal date. Each row names the biggest drag on the score.</p>
+      <div id="risk"></div>
+    </div>
+    <div class="card">
+      <h3>Active accounts by health</h3>
+      <p class="sub">Score 0–100 from seat use, usage trend, feature adoption and support (green 70+, red below 50).</p>
+      <div id="bands"></div>
+    </div>
+    <div class="card">
+      <h3>The red accounts started sliding in September</h3>
+      <p class="sub">Average health score by month, accounts red today vs every other active account.</p>
+      <div id="trend"></div>
+    </div>
+  </div>
+
+  <h2>Pipeline</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Partner deals win more often and close faster</h3>
+      <p class="sub">Closed deals by lead source.</p>
+      <div class="pair"><div><h4>Win rate</h4><div id="srcWin"></div></div><div><h4>Median days to win</h4><div id="srcDays"></div></div></div>
+      <div id="srcTable"></div>
+    </div>
+    <div class="card">
+      <h3>Bigger deals take longer to close</h3>
+      <p class="sub">Won deals by segment.</p>
+      <div class="pair"><div><h4>Average won deal</h4><div id="segAmt"></div></div><div><h4>Median days to win</h4><div id="segDays"></div></div></div>
+      <div id="segTable"></div>
+    </div>
+    <div class="card">
+      <h3>Rep win rate vs their own segment</h3>
+      <p class="sub">Percentage points above or below the segment's win rate, since segments have different base rates.</p>
+      <div id="reps"></div>
+    </div>
+    <div class="card">
+      <h3>Bookings peak in Q4</h3>
+      <p class="sub">Won amount by close quarter. Dec 2024, the data's first month, is left out; the last quarter runs to the as-of date (Nov 30).</p>
+      <div id="quarters"></div>
+    </div>
+  </div>
+  <footer id="foot"></footer>
+</div>
+<div id="tip" role="status" aria-live="polite"></div>
+</div>
+
+<script>
+const D = /*__DATA__*/null;
+const NS = "http://www.w3.org/2000/svg";
+const SEGS = ["SMB", "Mid-Market", "Enterprise"];
+const SOURCES = ["Partner", "Inbound Web", "Event", "Paid", "Outbound"];
+const BAND = { green: { name: "Green", icon: "✓", cls: "b-green", color: "var(--good)", on: "var(--on-good)" },
+               yellow: { name: "Yellow", icon: "!", cls: "b-yellow", color: "var(--warning)", on: "var(--on-warning)" },
+               red: { name: "Red", icon: "✕", cls: "b-red", color: "var(--critical)", on: "var(--on-critical)" } };
+const deals = D.deals.map(d => ({ seg: d[0], src: d[1], rep: d[2], closed: d[3], won: d[4], amt: d[5], cyc: d[6],
+                                  yq: d[7], close: d[8], act: d[9] }));
+const asOf = new Date(D.asOf + "T00:00:00Z");
+
+// ---------- helpers ----------
+function el(tag, attrs = {}, text) {
+  const n = tag.startsWith("svg:") ? document.createElementNS(NS, tag.slice(4)) : document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+const median = a => { if (!a.length) return null; const s = [...a].sort((x, y) => x - y), m = s.length >> 1;
+  return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const sum = a => a.reduce((x, y) => x + y, 0);
+function money(v) { const a = Math.abs(v);
+  return a >= 1e6 ? `$${(v / 1e6).toFixed(a >= 1e7 ? 1 : 2)}M` : a >= 1e4 ? `$${Math.round(v / 1e3)}k` : a >= 1e3 ? `$${(v / 1e3).toFixed(1)}k` : `$${Math.round(v)}`; }
+const pct = v => `${Math.round(v * 100)}%`;
+const days = (a, b) => Math.round((new Date(a + "T00:00:00Z") - new Date(b + "T00:00:00Z")) / 864e5);
+function winRate(ds) { const c = ds.filter(d => d.closed); return { w: c.filter(d => d.won).length, c: c.length }; }
+function roundPath(x, y, w, h, r, side) {   // rounded data end on `side` ("right" | "top" | "left"), square at baseline
+  r = Math.min(r, w / 2, h / 2); if (w <= 0 || h <= 0) return "";
+  if (side === "right") return `M${x},${y}h${w - r}a${r},${r} 0 0 1 ${r},${r}v${h - 2 * r}a${r},${r} 0 0 1 -${r},${r}h-${w - r}z`;
+  if (side === "left") return `M${x + w},${y}h-${w - r}a${r},${r} 0 0 0 -${r},${r}v${h - 2 * r}a${r},${r} 0 0 0 ${r},${r}h${w - r}z`;
+  return `M${x},${y + h}v-${h - r}a${r},${r} 0 0 1 ${r},-${r}h${w - 2 * r}a${r},${r} 0 0 1 ${r},${r}v${h - r}z`;
+}
+
+// ---------- tooltip (values lead, labels follow; textContent only) ----------
+const tip = document.getElementById("tip");
+function showTip(head, rows, x, y) {
+  tip.replaceChildren(el("div", { class: "h" }, head));
+  for (const [val, label, key] of rows) {
+    const r = el("div", { class: "r" });
+    if (key) r.append(el("i", { class: "key", style: `background:${key}` }));
+    r.append(el("b", {}, val), el("span", {}, label));
+    tip.append(r);
+  }
+  tip.style.display = "block";
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = Math.min(x + 14, innerWidth - w - 8) + "px";
+  tip.style.top = Math.max(8, y - h - 12) + "px";
+}
+const hideTip = () => { tip.style.display = "none"; };
+function hover(g, fn) {
+  g.setAttribute("tabindex", "0"); g.classList.add("mark");
+  g.addEventListener("pointermove", e => { const [h, r] = fn(); showTip(h, r, e.clientX, e.clientY); });
+  g.addEventListener("pointerleave", hideTip);
+  g.addEventListener("focus", () => { const b = g.getBoundingClientRect(), [h, r] = fn(); showTip(h, r, b.left + b.width / 2, b.top); });
+  g.addEventListener("blur", hideTip);
+}
+function tableView(host, head, rows, numeric = []) {
+  const d = el("details", { class: "tv" }); d.append(el("summary", {}, "Show table"));
+  const t = el("table"), tr = el("tr");
+  head.forEach((h, i) => tr.append(el("th", numeric.includes(i) ? { class: "n" } : {}, h)));
+  t.append(tr);
+  for (const r of rows) { const row = el("tr"); r.forEach((v, i) => row.append(el("td", numeric.includes(i) ? { class: "n" } : {}, v))); t.append(row); }
+  d.append(t); host.append(d);
+}
+
+// ---------- charts ----------
+function hbars(host, rows, { fmt, labelW = 92, W = 260 }) {   // single series, value at the tip
+  const rowH = 30, bar = 14, H = rows.length * rowH + 6, x0 = labelW, plotW = W - labelW - 46;
+  const max = Math.max(...rows.map(r => r.value || 0), 1e-9);
+  const svg = el("svg:svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
+  svg.append(el("svg:line", { x1: x0, x2: x0, y1: 0, y2: H - 4, stroke: "var(--axis)", "stroke-width": 1 }));
+  rows.forEach((r, i) => {
+    const y = i * rowH + 4, g = el("svg:g");
+    g.append(el("svg:rect", { class: "hit", x: 0, y: y - 4, width: W, height: rowH, rx: 4 }));
+    g.append(el("svg:text", { class: "t-label", x: x0 - 8, y: y + bar / 2 + 4, "text-anchor": "end" }, r.label));
+    if (r.value == null) g.append(el("svg:text", { class: "t-sec", x: x0 + 6, y: y + bar / 2 + 4 }, "no data"));
+    else {
+      const w = Math.max(2, (r.value / max) * plotW);
+      g.append(el("svg:path", { d: roundPath(x0, y, w, bar, 4, "right"), fill: "var(--series-1)" }));
+      g.append(el("svg:text", { class: "t-val", x: x0 + w + 6, y: y + bar / 2 + 4 }, fmt(r.value)));
+    }
+    hover(g, () => [r.label, r.tip]);
+    svg.append(g);
+  });
+  svg.setAttribute("aria-label", rows.map(r => `${r.label} ${r.value == null ? "no data" : fmt(r.value)}`).join(", "));
+  host.replaceChildren(svg);
+}
+
+function divergingBars(host, rows) {   // percentage points vs segment
+  const W = 520, labelW = 150, rowH = 28, bar = 14, H = rows.length * rowH + 26;
+  const lim = Math.max(0.2, ...rows.map(r => Math.abs(r.value))), plotW = W - labelW - 40, cx = labelW + plotW / 2;
+  const sx = v => (v / lim) * (plotW / 2);
+  const svg = el("svg:svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
+  for (const t of [-lim, 0, lim]) {
+    const x = cx + sx(t);
+    svg.append(el("svg:line", { x1: x, x2: x, y1: 0, y2: H - 20, stroke: t ? "var(--grid)" : "var(--axis)", "stroke-width": 1 }));
+    svg.append(el("svg:text", { class: "t-sec", x, y: H - 4, "text-anchor": "middle" }, `${t > 0 ? "+" : ""}${Math.round(t * 100)} pts`));
+  }
+  rows.forEach((r, i) => {
+    const y = i * rowH + 4, g = el("svg:g"), w = Math.abs(sx(r.value)), pos = r.value >= 0;
+    g.append(el("svg:rect", { class: "hit", x: 0, y: y - 4, width: W, height: rowH, rx: 4 }));
+    g.append(el("svg:text", { class: "t-label", x: labelW - 10, y: y + bar / 2 + 4, "text-anchor": "end" }, r.label));
+    if (w > 0.5) g.append(el("svg:path", { d: roundPath(pos ? cx : cx - w, y, w, bar, 4, pos ? "right" : "left"),
+                                         fill: pos ? "var(--div-pos)" : "var(--div-neg)" }));
+    const lx = pos ? cx + w + 6 : cx - w - 6;
+    g.append(el("svg:text", { class: "t-val", x: lx, y: y + bar / 2 + 4, "text-anchor": pos ? "start" : "end" },
+                `${pos ? "+" : "−"}${Math.abs(Math.round(r.value * 100))}`));
+    hover(g, () => [r.label, r.tip]);
+    svg.append(g);
+  });
+  svg.setAttribute("aria-label", rows.map(r => `${r.label} ${Math.round(r.value * 100)} points`).join(", "));
+  host.replaceChildren(svg);
+}
+
+function columns(host, rows) {
+  const W = 520, H = 230, left = 46, bottom = 34, top = 18, plotW = W - left - 8, plotH = H - top - bottom;
+  const max = Math.max(...rows.map(r => r.value), 1), step = niceStep(max / 4), yMax = Math.ceil(max / step) * step;
+  const svg = el("svg:svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
+  for (let v = 0; v <= yMax + 1e-6; v += step) {
+    const y = top + plotH - (v / yMax) * plotH;
+    svg.append(el("svg:line", { x1: left, x2: W - 8, y1: y, y2: y, stroke: v ? "var(--grid)" : "var(--axis)", "stroke-width": 1 }));
+    svg.append(el("svg:text", { class: "t-sec", x: left - 6, y: y + 4, "text-anchor": "end" }, money(v)));
+  }
+  const band = plotW / rows.length, bw = Math.min(24, band * 0.6);
+  const maxRow = rows.reduce((a, b) => (b.value > a.value ? b : a), rows[0]);
+  rows.forEach((r, i) => {
+    const x = left + i * band + (band - bw) / 2, h = (r.value / yMax) * plotH, y = top + plotH - h, g = el("svg:g");
+    g.append(el("svg:rect", { class: "hit", x: left + i * band + 1, y: top, width: band - 2, height: plotH, rx: 4 }));
+    if (h > 0.5) g.append(el("svg:path", { d: roundPath(x, y, bw, h, 4, "top"), fill: "var(--series-1)" }));
+    if (r.label.endsWith("Q4") || r === maxRow)
+      g.append(el("svg:text", { class: "t-val", x: x + bw / 2, y: y - 6, "text-anchor": "middle" }, money(r.value)));
+    g.append(el("svg:text", { class: "t-sec", x: x + bw / 2, y: H - bottom + 16, "text-anchor": "middle" }, r.label.slice(5)));
+    if (r.label.endsWith("Q1") || i === 0)
+      g.append(el("svg:text", { class: "t-sec", x: x + bw / 2, y: H - bottom + 30, "text-anchor": "middle" }, r.label.slice(0, 4)));
+    hover(g, () => [r.label.replace("-", " ") + (r.partial ? " (to date)" : ""), r.tip]);
+    svg.append(g);
+  });
+  svg.setAttribute("aria-label", rows.map(r => `${r.label} ${money(r.value)}`).join(", "));
+  host.replaceChildren(svg);
+}
+function niceStep(raw) { const p = 10 ** Math.floor(Math.log10(raw)), f = raw / p; return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * p; }
+
+function lines(host, months, series) {
+  const W = 520, H = 230, left = 34, right = 132, top = 12, bottom = 28, plotW = W - left - right, plotH = H - top - bottom;
+  const sx = i => left + (i / (months.length - 1)) * plotW, sy = v => top + plotH - (v / 100) * plotH;
+  const svg = el("svg:svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
+  for (const v of [0, 25, 50, 75, 100]) {
+    svg.append(el("svg:line", { x1: left, x2: left + plotW, y1: sy(v), y2: sy(v), stroke: v ? "var(--grid)" : "var(--axis)", "stroke-width": 1 }));
+    svg.append(el("svg:text", { class: "t-sec", x: left - 6, y: sy(v) + 4, "text-anchor": "end" }, v));
+  }
+  for (const [v, name] of [[70, "Green 70+"], [50, "Red below 50"]]) {   // reference lines: name + number at the end
+    svg.append(el("svg:line", { x1: left, x2: left + plotW, y1: sy(v), y2: sy(v), stroke: "var(--text-secondary)",
+                                "stroke-width": 1.5, "stroke-dasharray": "6 4" }));
+    svg.append(el("svg:text", { class: "t-sec", x: left + plotW + 6, y: sy(v) + 4 }, name));
+  }
+  months.forEach((m, i) => { if (i % 2 === 1 || i === months.length - 1)
+    svg.append(el("svg:text", { class: "t-sec", x: sx(i), y: H - 8, "text-anchor": "middle" },
+      new Date(m + "T00:00:00Z").toLocaleString("en", { month: "short", timeZone: "UTC" }))); });
+  const ends = [];
+  for (const s of series) {
+    const pts = s.values.map((v, i) => (v == null ? null : [sx(i), sy(v)])).filter(Boolean);
+    svg.append(el("svg:path", { d: "M" + pts.map(p => p.join(",")).join("L"), fill: "none", stroke: s.color,
+                                "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+    const last = pts[pts.length - 1];
+    svg.append(el("svg:circle", { cx: last[0], cy: last[1], r: 4, fill: s.color, stroke: "var(--surface-1)", "stroke-width": 2 }));
+    ends.push({ y: last[1], s, v: s.values[s.values.length - 1] });
+  }
+  for (const e of ends) {   // end labels: value then name, well apart in this data
+    const t = el("svg:text", { class: "t-val", x: left + plotW + 8, y: e.y + 4 }, `${Math.round(e.v)} `);
+    t.append(el("svg:tspan", { class: "t-sec" }, e.s.name)); svg.append(t);
+  }
+  const cross = el("svg:line", { y1: top, y2: top + plotH, stroke: "var(--axis)", "stroke-width": 1, visibility: "hidden" });
+  svg.append(cross);
+  const hit = el("svg:rect", { x: left, y: top, width: plotW, height: plotH, fill: "transparent", tabindex: "0" });
+  const at = i => [new Date(months[i] + "T00:00:00Z").toLocaleString("en", { month: "long", year: "numeric", timeZone: "UTC" }),
+                   series.map(s => [s.values[i] == null ? "–" : Math.round(s.values[i]), s.name, s.color])];
+  const move = (i, x, y) => { cross.setAttribute("x1", sx(i)); cross.setAttribute("x2", sx(i)); cross.setAttribute("visibility", "visible");
+                              const [h, r] = at(i); showTip(h, r, x, y); };
+  hit.addEventListener("pointermove", e => { const b = svg.getBoundingClientRect(), scale = W / b.width;
+    const i = Math.max(0, Math.min(months.length - 1, Math.round(((e.clientX - b.left) * scale - left) / plotW * (months.length - 1))));
+    move(i, e.clientX, e.clientY); });
+  hit.addEventListener("pointerleave", () => { cross.setAttribute("visibility", "hidden"); hideTip(); });
+  hit.addEventListener("focus", () => { const b = svg.getBoundingClientRect(); move(months.length - 1, b.right - 120, b.top + 20); });
+  hit.addEventListener("blur", () => { cross.setAttribute("visibility", "hidden"); hideTip(); });
+  svg.append(hit);
+  svg.setAttribute("aria-label", series.map(s => `${s.name}: ${s.values.map(v => v == null ? "none" : Math.round(v)).join(", ")}`).join("; "));
+  host.replaceChildren(svg);
+}
+
+function segmented(host, parts) {   // tall segmented bar: one whole (active accounts), split by band
+  const W = 520, H = 28, gap = 2, total = sum(parts.map(p => p.count)) || 1;
+  const svg = el("svg:svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
+  let x = 0; const live = parts.filter(p => p.count > 0), avail = W - gap * (live.length - 1);
+  for (const p of live) {
+    const w = (p.count / total) * avail, g = el("svg:g"), b = BAND[p.band];
+    g.append(el("svg:rect", { x, y: 0, width: w, height: H, rx: 4, fill: b.color }));
+    const label = `${p.count}`;
+    if (w > label.length * 8 + 16) g.append(el("svg:text", { x: x + 8, y: H / 2 + 4, fill: b.on, "font-size": 12, "font-weight": 600 }, label));
+    hover(g, () => [`${b.icon} ${b.name}`, [[`${p.count}`, `accounts (${pct(p.count / total)})`], [money(p.arr), "ARR"]]]);
+    svg.append(g); x += w + gap;
+  }
+  svg.setAttribute("aria-label", parts.map(p => `${BAND[p.band].name} ${p.count} accounts, ${money(p.arr)} ARR`).join(", "));
+  const legend = el("div", { class: "legend" });
+  for (const p of parts) { const b = BAND[p.band], s = el("span");
+    s.append(el("i", { class: "sw", style: `background:${b.color}` }), `${b.icon} ${b.name} · ${money(p.arr)} ARR`);
+    if (p.count && (p.count / total) * avail <= `${p.count}`.length * 8 + 16) s.append(` · ${p.count}`);
+    legend.append(s); }
+  host.replaceChildren(svg, legend);
+}
+
+// ---------- render ----------
+function render() {
+  const seg = document.getElementById("seg").value;
+  const ds = deals.filter(d => seg === "All" || d.seg === seg);
+  const accts = D.accounts.filter(a => seg === "All" || a.segment === seg);
+  const scope = seg === "All" ? "all segments" : seg;
+
+  // tiles
+  const horizon = new Date(asOf.getTime() + 120 * 864e5).toISOString().slice(0, 10);
+  const redSoon = accts.filter(a => a.band === "red" && a.renewal && a.renewal <= horizon);
+  const open = ds.filter(d => !d.closed && d.amt != null);
+  const cutoff = new Date(asOf.getTime() - 30 * 864e5).toISOString().slice(0, 10);
+  const risky = open.filter(d => d.act < cutoff || d.close < D.asOf);
+  const wr = winRate(ds), won = ds.filter(d => d.won);
+  const tiles = [
+    ["hero", "ARR at risk: red accounts renewing in the next 120 days", money(sum(redSoon.map(a => a.arr))),
+     `${redSoon.length} account${redSoon.length === 1 ? "" : "s"} · renewals by ${horizon}`],
+    ["", "Open pipeline", money(sum(open.map(d => d.amt))), `${pct(sum(risky.map(d => d.amt)) / (sum(open.map(d => d.amt)) || 1))} stale or past its close date`],
+    ["", "Win rate", wr.c ? pct(wr.w / wr.c) : "–", `${wr.w} of ${wr.c} closed deals`],
+    ["", "Median days to win", won.length ? `${Math.round(median(won.map(d => d.cyc)))}` : "–", `${won.length} won deals`],
+    ["", "Active accounts", `${accts.length}`, `${accts.filter(a => a.band === "green").length} green · ${money(sum(accts.map(a => a.arr)))} ARR`],
+  ];
+  const T = document.getElementById("tiles"); T.replaceChildren();
+  for (const [cls, label, value, note] of tiles) {
+    const t = el("div", { class: "tile " + cls });
+    t.append(el("div", { class: "label" }, label), el("div", { class: "value" }, value), el("div", { class: "note" }, note));
+    T.append(t);
+  }
+
+  // renewals at risk
+  const order = { red: 0, yellow: 1 };
+  const risk = accts.filter(a => a.band !== "green").sort((a, b) => order[a.band] - order[b.band] || (a.renewal || "").localeCompare(b.renewal || ""));
+  const R = document.getElementById("risk");
+  if (!risk.length) R.replaceChildren(el("p", { class: "sub" }, `Every active account in ${scope} is green.`));
+  else {
+    const t = el("table"), hr = el("tr");
+    ["Account", "Segment", "ARR", "Renews", "Days left", "Health", "Why", "AE", "CSM"].forEach((h, i) =>
+      hr.append(el("th", [2, 4].includes(i) ? { class: "n" } : {}, h)));
+    t.append(hr);
+    for (const a of risk) {
+      const tr = el("tr"), b = BAND[a.band], badge = el("span", { class: "badge " + b.cls }, `${b.icon} ${b.name} ${a.score}`);
+      const cells = [a.name, a.segment, money(a.arr), a.renewal || "–", a.renewal ? `${days(a.renewal, D.asOf)}` : "–", badge, a.reason, a.ae || "unassigned", a.csm || "–"];
+      cells.forEach((c, i) => { const td = el("td", [2, 4].includes(i) ? { class: "n" } : {}); td.append(c); tr.append(td); });
+      t.append(tr);
+    }
+    R.replaceChildren(t);
+  }
+
+  // bands
+  const parts = ["green", "yellow", "red"].map(b => ({ band: b, count: accts.filter(a => a.band === b).length,
+                                                      arr: sum(accts.filter(a => a.band === b).map(a => a.arr)) }));
+  const B = document.getElementById("bands"); segmented(B, parts);
+  tableView(B, ["Band", "Accounts", "ARR"], parts.map(p => [BAND[p.band].name, `${p.count}`, money(p.arr)]), [1, 2]);
+
+  // trend
+  const avg = (as, i) => { const v = as.map(a => a.hist[i]).filter(x => x != null); return v.length ? sum(v) / v.length : null; };
+  const redNow = accts.filter(a => a.band === "red"), rest = accts.filter(a => a.band !== "red");
+  const series = [];
+  if (rest.length) series.push({ name: `Others (${rest.length})`, color: "var(--series-1)", values: D.months.map((_, i) => avg(rest, i)) });
+  if (redNow.length) series.push({ name: `Red today (${redNow.length})`, color: "var(--critical)", values: D.months.map((_, i) => avg(redNow, i)) });
+  const TR = document.getElementById("trend"); lines(TR, D.months, series);
+  tableView(TR, ["Month", ...series.map(s => s.name)], D.months.map((m, i) => [m.slice(0, 7), ...series.map(s => s.values[i] == null ? "–" : `${Math.round(s.values[i])}`)]),
+            series.map((_, i) => i + 1));
+
+  // sources
+  const src = SOURCES.map(s => { const x = ds.filter(d => d.src === s), r = winRate(x), w = x.filter(d => d.won);
+    return { s, r, med: w.length ? median(w.map(d => d.cyc)) : null, won: w.length }; });
+  hbars(document.getElementById("srcWin"), src.map(o => ({ label: o.s, value: o.r.c ? o.r.w / o.r.c : null,
+    tip: [[o.r.c ? pct(o.r.w / o.r.c) : "–", "win rate"], [`${o.r.w} of ${o.r.c}`, "closed deals won"]] })), { fmt: pct });
+  hbars(document.getElementById("srcDays"), src.map(o => ({ label: o.s, value: o.med,
+    tip: [[o.med == null ? "–" : `${Math.round(o.med)} days`, "median to win"], [`${o.won}`, "won deals"]] })), { fmt: v => `${Math.round(v)}` });
+  const ST = document.getElementById("srcTable"); ST.replaceChildren();
+  tableView(ST, ["Source", "Won", "Closed", "Win rate", "Median days to win"],
+            src.map(o => [o.s, `${o.r.w}`, `${o.r.c}`, o.r.c ? pct(o.r.w / o.r.c) : "–", o.med == null ? "–" : `${Math.round(o.med)}`]), [1, 2, 3, 4]);
+
+  // segments
+  const segs = SEGS.filter(s => seg === "All" || s === seg).map(s => { const w = ds.filter(d => d.seg === s && d.won);
+    return { s, n: w.length, avg: w.length ? sum(w.map(d => d.amt || 0)) / w.length : null, med: w.length ? median(w.map(d => d.cyc)) : null }; });
+  hbars(document.getElementById("segAmt"), segs.map(o => ({ label: o.s, value: o.avg,
+    tip: [[o.avg == null ? "–" : money(o.avg), "average won deal"], [`${o.n}`, "won deals"]] })), { fmt: money });
+  hbars(document.getElementById("segDays"), segs.map(o => ({ label: o.s, value: o.med,
+    tip: [[o.med == null ? "–" : `${Math.round(o.med)} days`, "median to win"], [`${o.n}`, "won deals"]] })), { fmt: v => `${Math.round(v)}` });
+  const GT = document.getElementById("segTable"); GT.replaceChildren();
+  tableView(GT, ["Segment", "Won deals", "Average won deal", "Median days to win"],
+            segs.map(o => [o.s, `${o.n}`, o.avg == null ? "–" : money(o.avg), o.med == null ? "–" : `${Math.round(o.med)}`]), [1, 2, 3]);
+
+  // reps vs their segment
+  const reps = [...new Set(ds.map(d => d.rep))].map(rep => {
+    const mine = ds.filter(d => d.rep === rep), s = mine[0].seg, r = winRate(mine), sr = winRate(deals.filter(d => d.seg === s));
+    return { rep, s, r, sr, gap: r.w / r.c - sr.w / sr.c };
+  }).sort((a, b) => b.gap - a.gap);
+  const RP = document.getElementById("reps");
+  divergingBars(RP, reps.map(o => ({ label: `${o.rep} · ${o.s === "Mid-Market" ? "MM" : o.s === "Enterprise" ? "Ent" : o.s}`, value: o.gap,
+    tip: [[`${o.gap >= 0 ? "+" : "−"}${Math.abs(Math.round(o.gap * 100))} pts`, "vs segment"], [pct(o.r.w / o.r.c), `win rate (${o.r.w}/${o.r.c})`],
+          [pct(o.sr.w / o.sr.c), `${o.s} win rate`]] })));
+  tableView(RP, ["Rep", "Segment", "Win rate", "Segment win rate", "Gap (pts)"],
+            reps.map(o => [o.rep, o.s, `${pct(o.r.w / o.r.c)} (${o.r.w}/${o.r.c})`, pct(o.sr.w / o.sr.c), `${Math.round(o.gap * 100)}`]), [2, 3, 4]);
+
+  // bookings by quarter
+  // the data window starts 24 months before the as-of date; a quarter it only partly covers at the start is left out
+  const start = new Date(asOf.getTime()); start.setUTCMonth(start.getUTCMonth() - 24); start.setUTCDate(start.getUTCDate() + 1);
+  const startQ = `${start.getUTCFullYear()}-Q${Math.floor(start.getUTCMonth() / 3) + 1}`, startFull = start.getUTCMonth() % 3 === 0 && start.getUTCDate() === 1;
+  const qs = [...new Set(deals.filter(d => d.won).map(d => d.yq))].sort().filter(q => startFull || q !== startQ);
+  const lastQ = D.asOf.slice(0, 4) + "-Q" + (Math.floor((+D.asOf.slice(5, 7) - 1) / 3) + 1);
+  const qrows = qs.map(q => { const w = ds.filter(d => d.won && d.yq === q);
+    return { label: q, value: sum(w.map(d => d.amt || 0)), partial: q === lastQ,
+             tip: [[money(sum(w.map(d => d.amt || 0))), "won"], [`${w.length}`, "deals"]] }; });
+  const Q = document.getElementById("quarters"); columns(Q, qrows);
+  tableView(Q, ["Quarter", "Won amount", "Won deals"], qrows.map(r => [r.label + (r.partial ? " (to date)" : ""), money(r.value), r.tip[1][0]]), [1, 2]);
+}
+
+document.getElementById("asof").textContent =
+  `Synthetic data as of ${D.asOf} · built ${D.built} from the Supabase views v_deal_facts and v_account_health`;
+const foot = document.getElementById("foot");
+foot.append("Source: ");
+foot.append(el("a", { href: "https://github.com/johnyutech/revops-portfolio" }, "github.com/johnyutech/revops-portfolio"));
+foot.append(". Health score and every number on this page are checked by src/validate_week4.py against ANSWER_KEY.md.");
+document.getElementById("seg").addEventListener("change", render);
+const themeBtn = document.getElementById("theme");
+function setTheme(t) { document.documentElement.setAttribute("data-theme", t); themeBtn.textContent = t === "dark" ? "Light mode" : "Dark mode"; }
+setTheme(matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+themeBtn.addEventListener("click", () => setTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark"));
+render();
+</script>
+</body>
+</html>

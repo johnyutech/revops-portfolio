@@ -10,7 +10,7 @@ const routes = count('route');
 const owners = count('owner_name');
 const label = {
   round_robin: 'round-robin', existing_customer: 'existing customer', existing_prospect: 'open prospect',
-  duplicate: 'duplicate (kept with owner)', needs_enrichment: 'needs enrichment', nurture: 'nurture', rejected: 'rejected',
+  duplicate: 'duplicate (follows the original record)', needs_enrichment: 'needs enrichment', nurture: 'nurture', rejected: 'rejected',
 };
 const routeLines = Object.entries(routes).sort((a, b) => b[1] - a[1]).map(([r, c]) => `• ${label[r] || r}: ${c}`);
 const ownerLines = Object.entries(owners).filter(([o]) => o !== 'none').sort((a, b) => b[1] - a[1]).map(([o, c]) => `${o} ${c}`);

@@ -9,6 +9,8 @@ A working revenue operations stack for a fictional B2B SaaS company, built as a 
 - **Week 3: [a CRM hygiene bot](#week-3-crm-hygiene-bot).** A weekly bot fixes safe formatting problems in HubSpot by itself and sends duplicates, money and ownership problems to a person as HubSpot tasks. Its Slack digest leads with the pipeline dollars that can't be trusted. It found 100% of the planted problems, with 0 merges nobody approved.
 - **Week 4: [a pipeline dashboard and customer health score](#week-4-pipeline-dashboard-and-customer-health-score).** One page leads with the $684k of red ARR renewing in the next 120 days and a ranked call list for the CSMs, then retention (91.8% gross revenue retention over 12 months), how much open pipeline is trustworthy, and rep, source and loss analysis. Every headline number is recomputed independently in SQL.
 
+- **Week 5: [conversation intelligence](#week-5-conversation-intelligence).** 100 sales and CSM conversations, tied to real deals and accounts, are read into a strict schema and written back to HubSpot as fields, tasks and drafted follow-ups. It finds that 5 green-health accounts ($994k ARR) have renewal risk only visible in what the customer said, and that the CRM loss reason is wrong or blank on 9 of 32 lost deals. Accuracy is measured against the plan and against blind human labels.
+
 ## The company
 **Routelark** sells field-service scheduling and dispatch software to companies with technicians in the field (HVAC, facilities, medical equipment, telecom). It has three annual tiers (Starter, Growth, Scale), three sales segments (SMB, Mid-Market, Enterprise), 8 AEs and 3 CSMs. Full profile: [COMPANY.md](COMPANY.md).
 
@@ -289,19 +291,108 @@ python src/build_dashboard.py   # write docs/dashboard/index.html (skipped when 
 python src/renewal_alert.py --dry-run   # print the Slack renewal alert without posting it
 ```
 
+## Week 5: conversation intelligence
+**5 accounts are green on the Week 4 health score but told their CSM something that puts a renewal at risk** (a champion leaving, a budget freeze, a competitive evaluation): $994k of ARR the usage-based score can't see. The pipeline reads every sales and CSM conversation into a fixed schema, puts the result on the HubSpot deal or company, and the weekly Slack digest leads with what it found.
+
+```mermaid
+flowchart LR
+    S[spec.py<br/>seeded plan, tied to<br/>real deals and accounts] --> W[Claude Code subagents<br/>write 100 transcripts]
+    W --> C[(Supabase<br/>conversations)]
+    C --> X[extract_insights.py --export<br/>redact phones and emails,<br/>skip cached hashes]
+    X --> R[Claude Code subagents<br/>read each transcript<br/>blind to the plan]
+    R --> V[extract_insights.py --ingest<br/>Pydantic schema, type rules,<br/>verbatim quotes, 1 retry]
+    V --> I[(conversation_insights<br/>+ views)]
+    I --> H[crm_writeback.py<br/>rl_ai_* fields, tasks,<br/>drafted CSM notes]
+    I --> E[eval_extraction.py<br/>EVAL.md]
+    I --> N[insights_report.py<br/>INSIGHTS.md]
+    I --> D[voc_digest.py<br/>weekly Slack digest]
+    L[labeling/index.html<br/>20 blind human labels] --> E
+```
+
+![A HubSpot deal with the AI conversation fields](docs/hubspot_ai_deal.png)
+
+![The Voice of the Customer digest in Slack](docs/slack_voc_digest.png)
+
+**What it found** ([INSIGHTS.md](INSIGHTS.md), as of Nov 30, 2026):
+
+| Question | Answer |
+|---|---|
+| Why do we lose? | Competitors 12 of 32 lost deals ($625k), the missing customer SMS ETA texts 7 ($766k), price 5 ($117k) |
+| Can we trust the CRM loss reason? | It disagrees with the call on 5 lost deals and is blank on 4, so picklist reporting undercounts competitors and integration effort |
+| What do customers object to? | Price leads in SMB (57% of calls); Mid-Market is split between integration effort (56%) and SMS ETAs (52%); Enterprise between SMS ETAs (50%) and integration effort (40%) |
+| How do we do against competitors? | 0 of 8 against Truvane; 3 of 7 against Crewmetric, level with the 33% with no competitor. Small n, directional |
+| What predicts churn? | Mobile app offline sync came up with 76% of churned or high-risk accounts vs 21% of the rest. 6 active accounts raising it ($490k) renew in the next 120 days |
+| What doesn't matter? | The time-off calendar request: 31% of won and 31% of lost deals |
+
+**Accuracy** ([EVAL.md](EVAL.md)). The reader recovered what was planted: objections on sales calls P 0.94 / R 1.00, competitors under evaluation 1.00 / 1.00, churn risk 93% exact, and every trap (a former vendor isn't a live competitor, an angry customer whose issue was fixed is low risk, all 5 hidden-risk accounts flagged). The section on blind human labels is filled in from `data/conversations/labels.json`, 20 conversations labeled without seeing the plan or the AI's answers.
+
+**Two things I got wrong and changed, both disclosed in EVAL.md.** Loss driver first scored 0.62: on deals lost to a competitor, the reader gave the reason the customer chose it (price, a missing feature) instead of "competitor". The reports now count a lost deal with a competitor under evaluation as lost to that competitor, the CRM picklist's definition (0.97). Next time it's two fields. And my summary check counted the period in "Inc." as a sentence end, which rejected 6 good answers until I fixed it.
+
+**Write-back to HubSpot**, built so a rep can trust it:
+- AI values go only into `rl_ai_*` properties in their own "AI conversation insights" group: primary objection, competitor, sentiment, churn risk, last summary, plus a source field naming the conversation, model, prompt version and date. A field a person has edited in HubSpot is never overwritten, and every write is logged with its before and after value in `crm_writeback_log`.
+- Objection, competitor and churn risk below 0.6 confidence aren't written: they become an `[AI review]` task.
+- A task per agreed next step with owner and due date, only for open deals and active customers with a conversation in the last 45 days, at most 25 open AI tasks, newest first.
+- Every active high-risk account gets a drafted follow-up email as a note, marked `[AI draft — not sent]`, built from its real tickets, usage drop and renewal date.
+- Idempotent: a second run wrote 0 values, created 0 tasks and attached 0 notes.
+
+<details><summary>Example drafted CSM follow-up</summary>
+
+```
+Subject: Following up on offline sync in the mobile app
+
+Hi Crystal,
+
+Thanks for the candid conversation on September 17. I heard that work your techs complete offline isn't syncing reliably, and I don't want that to keep costing your team time.
+
+Your recent tickets, so we're looking at the same list:
+- Configuring job checklists (ticket tkt_01316, opened Oct 16)
+
+I can also see active technicians in Routelark went from 77 to 32 over the last quarter. That usually means crews are going back to workarounds, so fixing this comes first.
+
+Your renewal is on March 10, 2027. Before then I'd like to book 30 minutes with you and our product lead to walk through the fix and a timeline you can hold us to. Does Tuesday or Thursday next week work?
+
+Best,
+Ethan Cho
+```
+</details>
+
+**How the data was made.** `src/conversations/spec.py` decides every planted fact up front with a fixed seed: 60 sales calls on real lost, won and open deals (partner-sourced ones warmer), 40 support and CSM conversations on real accounts, churned accounts showing risk 60–90 days before churning. Three objections vary by segment, two fictional competitors (Truvane, Crewmetric) show up mostly in lost deals, and offline sync is the churn theme. It also plants traps: wrong and blank CRM loss reasons, green accounts with hidden risk, angry customers who aren't leaving, and a feature request planted at the same rate in won and lost deals as a control. The answers are in the Week 5 section of [ANSWER_KEY.md](ANSWER_KEY.md).
+
+**Honest notes.**
+- **No API.** Claude Code subagents on my subscription wrote the transcripts and did the extraction, through files the scripts export and ingest. The pipeline is built the same way an API version would be (schema, retry, content-hash cache keyed by model and prompt version, run log), but there is no per-call cost. The run log records 540,974 subagent tokens for reading all 100 conversations.
+- **Same model family on both sides.** Claude wrote the conversations and Claude read them, so the scores are an upper bound. Real Gong or Zoom transcripts are messier. That's why the human labels matter.
+- **Small samples.** 32 lost deals and 8 head-to-heads with each competitor support directional conclusions only.
+- **The transcripts reuse phrases.** Five separately written conversations contain "sometimes it shows up four hours later". Real customers would describe the problem in more varied ways.
+
+### Run it
+```bash
+python src/generate_conversations.py --load        # plan -> spec.json, ANSWER_KEY section, load transcripts to Supabase
+python src/extract_insights.py --export DIR        # task files for conversations not yet in the cache
+#   (Claude Code subagents write DIR/<id>.json from each task file)
+python src/extract_insights.py --ingest DIR        # validate, store, and queue retries; --status shows the runs
+python src/label_tool.py                           # labeling/index.html for the 20 blind labels
+python src/eval_extraction.py                      # EVAL.md
+python src/insights_report.py                      # INSIGHTS.md
+python src/crm_writeback.py --dry-run              # print the HubSpot plan; drop --dry-run to write
+python src/voc_digest.py --dry-run                 # print the Slack digest; it also runs every Monday in weekly_refresh.yml
+```
+
 ## Repo layout
 ```
 COMPANY.md       fictional company, pricing, ICP, segments
 ANSWER_KEY.md    planted patterns and mess, with record IDs (generated)
-data/            generated CSVs (committed for BI tools) + hubspot_subset.csv
-supabase/        SQL migrations (0001 data model, 0002 lead routing, 0003 hygiene, 0004 analytics)
+data/            generated CSVs (committed for BI tools) + hubspot_subset.csv; conversations/ (transcripts, spec, labels)
+labeling/        blind labeling page and GUIDE.md (Week 5)
+supabase/        SQL migrations (0001 data model, 0002 lead routing, 0003 hygiene, 0004 analytics, 0005 conversations)
 src/             generate_data.py, load_supabase.py, load_hubspot.py, validate.py, hubspot.py (API client)
                  build_workflow.py, setup_n8n.py, simulate_leads.py, validate_routing.py (Week 2)
                  hygiene_bot.py, hygiene/ (rules, checks, queue, digest), validate_hygiene.py (Week 3)
                  health/ (score), health_score.py, gtm_metrics.py (retention, renewals, pipeline),
                  build_dashboard.py, dashboard_template.html, renewal_alert.py, export_tableau.py, validate_week4.py (Week 4)
-tests/           pytest unit tests for the hygiene, health score and GTM metric logic
-.github/         workflows/hygiene.yml (weekly hygiene run), weekly_refresh.yml (weekly health score, dashboard and renewal alert)
+                 conversations/ (spec, schema, prompt, redaction, metrics, write-back rules), generate_conversations.py,
+                 extract_insights.py, label_tool.py, eval_extraction.py, insights_report.py, crm_writeback.py, voc_digest.py (Week 5)
+tests/           pytest unit tests for the hygiene, health score, GTM metric and conversation logic
+.github/         workflows/hygiene.yml (weekly hygiene run), weekly_refresh.yml (weekly health score, dashboard, renewal alert and VoC digest)
 tableau/         CSV extracts and BUILD_GUIDE.md for the Tableau Public version
 docs/            screenshots, and dashboard/index.html (the Week 4 dashboard, served by GitHub Pages)
 n8n/             lead_routing.json (workflow), code/ (JavaScript nodes), sql/ (queries), start.sh
@@ -315,3 +406,4 @@ run_all.py       one command for the whole pipeline
 | **2** | ✅ **n8n lead-routing workflow:** score and assign new leads to the right AE by segment and account match, then notify the rep | Unassigned leads (`owner_id` null), `company_employees`, `lead_source`, leads at existing customer domains |
 | **3** | ✅ **CRM hygiene bot:** find and fix duplicates, missing fields, stale deals and format drift in HubSpot, and post a weekly digest | The planted mess, scored against `ANSWER_KEY.md` |
 | **4** | ✅ **Pipeline dashboard + customer health score** (code dashboard now; Tableau version next): win rates, cycle time, rep performance and seasonality, plus a usage + ticket + CSAT health score that flags at-risk renewals | Opportunities, usage and tickets. The answer key lists 10 at-risk accounts the score should catch |
+| **5** | ✅ **Conversation intelligence:** read sales and CSM conversations into a strict schema, write objections, competitors, sentiment, churn risk, next-step tasks and drafted follow-ups back to HubSpot, measure accuracy, and post a weekly Voice of the Customer digest | 100 synthetic transcripts tied to real deals, accounts and tickets; the Week 4 health score; `ANSWER_KEY.md` |

@@ -2,6 +2,8 @@
 
 A working revenue operations stack for a fictional B2B SaaS company, built as a portfolio project for **GTM automation, sales analytics and customer success** roles.
 
+**[▶ Open the live dashboard](https://johnyutech.github.io/revops-portfolio/dashboard/)**: pipeline performance and renewals at risk, built from this repo's data.
+
 - **Week 1: the data foundation.** Two years of realistic, reproducible GTM data is loaded into a Postgres warehouse (Supabase) and a live CRM (HubSpot), with the two systems linked record by record.
 - **Week 2: [lead routing in n8n](#week-2-lead-routing-in-n8n).** Every new lead is cleaned, scored and assigned to the right rep in under a second, synced to HubSpot and announced in Slack. A Python checker re-derives each decision independently.
 - **Week 3: [a CRM hygiene bot](#week-3-crm-hygiene-bot).** A weekly bot fixes safe formatting problems in HubSpot by itself and sends duplicates, money and ownership problems to a person as HubSpot tasks. Its Slack digest leads with the pipeline dollars that can't be trusted. It found 100% of the planted problems, with 0 merges nobody approved.

@@ -1,0 +1,788 @@
+{
+  "id": "RoutelarkLeadRtg",
+  "name": "Routelark: Lead Routing",
+  "active": false,
+  "nodes": [
+    {
+      "id": "26b5b1a1-4592-5522-8601-0274fc8979a1",
+      "name": "Note: intake",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        -260
+      ],
+      "parameters": {
+        "content": "## 1. Intake\nTwo ways in:\n- **Web form webhook** (`POST /webhook/new-lead`): real time, one lead\n- **Backlog sweep** every 15 minutes, or on demand (`POST /webhook/sweep-backlog`): every contact with no owner that routing hasn't processed yet\n\nEach lead is cleaned (email, names, title, state) and scored 0-100.",
+        "width": 700,
+        "height": 220,
+        "color": 5
+      }
+    },
+    {
+      "id": "708049eb-c828-516c-9c6d-25fa80a761db",
+      "name": "Note: route",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        700,
+        -260
+      ],
+      "parameters": {
+        "content": "## 2. Route (one lead at a time)\nRules in priority order: **rejected** \u2192 **duplicate** keeps its owner \u2192 **existing customer** goes to the account AE (CSM copied) \u2192 **open prospect** goes to its AE \u2192 **Cold** score goes to nurture \u2192 **unknown size** goes to the SMB pool, flagged \u2192 otherwise **round-robin** in the segment.\nThe rotation counter lives in Supabase and is bumped atomically.",
+        "width": 900,
+        "height": 220,
+        "color": 4
+      }
+    },
+    {
+      "id": "74125615-442c-52cc-b8ed-782ba67159d8",
+      "name": "Note: write",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1680,
+        -260
+      ],
+      "parameters": {
+        "content": "## 3. Write back & notify\nSupabase: contact owner, score, lifecycle + a `lead_routing_log` row (the audit trail).\nHubSpot: upsert the contact by `supabase_id` with rep, score, grade and the reason. Failures go to the error branch and are logged; the lead is never dropped.\nSlack: a message per web lead; one summary per backlog sweep.",
+        "width": 1100,
+        "height": 220,
+        "color": 6
+      }
+    },
+    {
+      "id": "2e825a9f-903a-5b82-98be-3b72150bf316",
+      "name": "Web form lead",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "new-lead",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "webhookId": "03081241-7f4b-5b50-aab7-bc65ecf16a7f"
+    },
+    {
+      "id": "11b20574-06b5-5869-99fc-cefb9abe12db",
+      "name": "Every 15 minutes",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ec3dedc0-8dff-5d7c-9422-cab1a2548806",
+      "name": "Sweep backlog now",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        400
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "sweep-backlog",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "webhookId": "afa2e9a8-fc88-5059-acf8-dffd1bd86149"
+    },
+    {
+      "id": "ca22e5f9-b3a6-5afe-b84b-8ce5cd85be36",
+      "name": "Fetch unrouted backlog",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        240,
+        300
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- Unrouted backlog: contacts with no owner that routing has never processed.\nselect to_jsonb(c) as contact\nfrom contacts c\nwhere c.owner_id is null and c.routed_at is null\norder by c.id\nlimit 250;\n",
+        "options": {}
+      },
+      "credentials": {
+        "postgres": {
+          "id": "RoutelarkPgSupa1",
+          "name": "Supabase Postgres (Routelark)"
+        }
+      }
+    },
+    {
+      "id": "38ba283e-d76f-56f5-86bf-b13462cddc7e",
+      "name": "Normalize & score lead",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        100
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// n8n Code node: \"Normalize & score lead\"  (mode: Run Once for Each Item)\n// Input: a web-form lead (webhook body) or an existing unrouted contact (backlog sweep).\n// Output: { lead } with cleaned fields, match keys and a 0-100 lead score.\n\nconst STATES = {\n  alabama: 'AL', alaska: 'AK', arizona: 'AZ', arkansas: 'AR', california: 'CA', colorado: 'CO',\n  connecticut: 'CT', delaware: 'DE', 'district of columbia': 'DC', florida: 'FL', georgia: 'GA',\n  hawaii: 'HI', idaho: 'ID', illinois: 'IL', indiana: 'IN', iowa: 'IA', kansas: 'KS', kentucky: 'KY',\n  louisiana: 'LA', maine: 'ME', maryland: 'MD', massachusetts: 'MA', michigan: 'MI', minnesota: 'MN',\n  mississippi: 'MS', missouri: 'MO', montana: 'MT', nebraska: 'NE', nevada: 'NV', 'new hampshire': 'NH',\n  'new jersey': 'NJ', 'new mexico': 'NM', 'new york': 'NY', 'north carolina': 'NC', 'north dakota': 'ND',\n  ohio: 'OH', oklahoma: 'OK', oregon: 'OR', pennsylvania: 'PA', 'rhode island': 'RI', 'south carolina': 'SC',\n  'south dakota': 'SD', tennessee: 'TN', texas: 'TX', utah: 'UT', vermont: 'VT', virginia: 'VA',\n  washington: 'WA', 'west virginia': 'WV', wisconsin: 'WI', wyoming: 'WY',\n};\nconst TITLE_EXPANSIONS = {\n  'vp field ops': 'VP of Field Operations', 'dir. field ops': 'Director of Field Operations',\n  'coo': 'Chief Operating Officer', 'cfo': 'Chief Financial Officer', 'ceo': 'Chief Executive Officer',\n  'ops mgr': 'Operations Manager', 'svc manager': 'Service Manager', 'gm': 'General Manager',\n};\nconst ACRONYMS = new Set(['VP', 'IT', 'HVAC', 'CEO', 'COO', 'CFO', 'CTO', 'SVP', 'EVP', 'GM']);\nconst SMALL_WORDS = new Set(['of', 'and', 'the', 'for', '&']);\nconst SOURCES = { 'inbound web': 'Inbound Web', inbound: 'Inbound Web', web: 'Inbound Web', outbound: 'Outbound',\n                  partner: 'Partner', referral: 'Partner', event: 'Event', 'trade show': 'Event', paid: 'Paid' };\nconst PERSONAL_DOMAINS = new Set(['gmail.com', 'yahoo.com', 'outlook.com', 'hotmail.com', 'icloud.com', 'aol.com',\n                                  'mailbox.example.com', 'inboxly.example.com', 'webpost.example.com']);\n\nconst clean = (v) => (v === undefined || v === null || String(v).trim() === '' ? null : String(v).trim().replace(/\\s+/g, ' '));\nconst isOneCase = (s) => s === s.toLowerCase() || s === s.toUpperCase();\nconst capWord = (w) => w.split(/([-'])/).map((p) => (/[-']/.test(p) ? p : p.charAt(0).toUpperCase() + p.slice(1).toLowerCase())).join('');\n\nfunction properName(s) {\n  if (!s) return s;\n  return isOneCase(s) ? s.split(' ').map(capWord).join(' ') : s;\n}\nfunction properTitle(s) {\n  if (!s) return s;\n  const expanded = TITLE_EXPANSIONS[s.toLowerCase()];\n  if (expanded) return expanded;\n  if (!isOneCase(s)) return s;\n  return s.split(' ').map((w, i) => {\n    const up = w.toUpperCase().replace(/\\.$/, '');\n    if (ACRONYMS.has(up)) return up;\n    if (i > 0 && SMALL_WORDS.has(w.toLowerCase())) return w.toLowerCase();\n    return capWord(w);\n  }).join(' ');\n}\nfunction stateCode(s) {\n  if (!s) return s;\n  const t = s.replace(/\\./g, '').trim();\n  if (/^[a-z]{2}$/i.test(t)) return t.toUpperCase();\n  return STATES[t.toLowerCase()] || s;\n}\n\n// ---- 1. Read the incoming record -------------------------------------------\nconst isBacklog = Boolean($json.contact);\nconst src = isBacklog ? $json.contact : ($json.body || $json);\nconst raw = {\n  first_name: clean(src.first_name ?? src.firstname),\n  last_name: clean(src.last_name ?? src.lastname),\n  email: clean(src.email),\n  title: clean(src.title ?? src.jobtitle),\n  company_name: clean(src.company_name ?? src.company),\n  company_domain: clean(src.company_domain ?? src.website),\n  company_employees: clean(src.company_employees ?? src.employees),\n  state: clean(src.state),\n  lead_source: clean(src.lead_source ?? src.source),\n};\n\n// ---- 2. Normalize ------------------------------------------------------------\nconst norm = {\n  first_name: properName(raw.first_name),\n  last_name: properName(raw.last_name),\n  email: raw.email ? raw.email.toLowerCase() : null,\n  title: properTitle(raw.title),\n  company_name: raw.company_name,\n  company_domain: raw.company_domain ? raw.company_domain.toLowerCase().replace(/^https?:\\/\\//, '').replace(/^www\\./, '').replace(/\\/.*$/, '') : null,\n  company_employees: raw.company_employees && /^\\d+$/.test(raw.company_employees.replace(/,/g, '')) ? Number(raw.company_employees.replace(/,/g, '')) : null,\n  state: stateCode(raw.state),\n  lead_source: raw.lead_source ? (SOURCES[raw.lead_source.toLowerCase()] || null) : null,\n};\nconst emailValid = norm.email ? /^[^@\\s]+@[^@\\s]+\\.[a-z]{2,}$/.test(norm.email) : false;\nif (!emailValid) norm.email = null;\nconst emailDomain = norm.email ? norm.email.split('@')[1] : null;\nif (!norm.company_domain && emailDomain && !PERSONAL_DOMAINS.has(emailDomain)) norm.company_domain = emailDomain;\n\nconst cleaned_fields = Object.keys(norm)\n  .filter((k) => raw[k] !== null && String(norm[k] ?? '') !== String(raw[k]))\n  .map((k) => ({ field: k, from: raw[k], to: norm[k] }));\n\n// ---- 3. Score: seniority + source + ICP size + completeness = 0..100 ---------\nconst t = (norm.title || '').toLowerCase();\nconst seniority = !t ? 0\n  : /\\b(chief|ceo|coo|cfo|cto|owner|president|founder)\\b/.test(t) ? 35\n  : /\\bvp\\b|vice president/.test(t) ? 32\n  : /director|head of/.test(t) ? 28\n  : /manager|supervisor|lead\\b/.test(t) ? 18 : 8;\nconst source = { Partner: 25, 'Inbound Web': 20, Event: 15, Paid: 10, Outbound: 8 }[norm.lead_source] ?? 5;\nconst n = norm.company_employees;\nconst size = n === null ? 5 : n >= 50 && n <= 10000 ? 25 : n >= 15 ? 15 : 5;\nconst completeness = (norm.email ? 5 : 0) + (norm.first_name && norm.last_name ? 4 : 0) + (norm.title ? 3 : 0) + (norm.company_name ? 3 : 0);\nconst score = seniority + source + size + completeness;\nconst grade = score >= 75 ? 'Hot' : score >= 50 ? 'Warm' : 'Cold';\n\n// ---- 4. Output ---------------------------------------------------------------\n// New leads are stored cleaned. Existing contacts keep their stored values: fixing\n// historical records is the Week 3 hygiene bot's job, routing only reads them.\nconst store = isBacklog\n  ? { first_name: src.first_name, last_name: src.last_name, email: src.email, title: src.title,\n      company_name: src.company_name, company_domain: src.company_domain,\n      company_employees: src.company_employees, state: src.state, lead_source: src.lead_source }\n  : { ...norm, company_domain: norm.company_domain };\n\nreturn {\n  json: {\n    lead: {\n      contact_id: isBacklog ? src.id : null,\n      trigger_source: isBacklog ? 'backlog_sweep' : 'webhook',\n      received_at: new Date().toISOString(),\n      lifecycle_stage: isBacklog ? src.lifecycle_stage : null,\n      store,\n      norm,\n      email_norm: norm.email ? norm.email.replace(/\\+[^@]*@/, '@') : null,\n      first_norm: norm.first_name ? norm.first_name.toLowerCase() : null,\n      last_norm: norm.last_name ? norm.last_name.toLowerCase() : null,\n      domain: norm.company_domain,\n      score, grade,\n      score_breakdown: { seniority, source, size, completeness },\n      cleaned_fields: isBacklog ? [] : cleaned_fields,\n      payload: isBacklog ? null : src,\n    },\n  },\n};\n"
+      }
+    },
+    {
+      "id": "3cfc07bd-17b9-55b1-93d5-a4231db3466b",
+      "name": "Loop over leads",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        720,
+        100
+      ],
+      "parameters": {
+        "batchSize": 1,
+        "options": {}
+      }
+    },
+    {
+      "id": "b8edc313-1a77-5702-b6d8-5dbd2af22ebc",
+      "name": "Look up account & duplicates",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        960,
+        200
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- $1 = lead JSON. Adds the matching account (by company domain) and the earliest\n-- existing contact that looks like the same person (same email ignoring case and\n-- +alias, or same name at the same company domain).\nwith l as (select $1::jsonb as j),\nacc as (\n    select a.id, a.name, a.owner_id, a.csm_id, a.status, a.segment\n    from accounts a, l\n    where a.domain = l.j->>'domain'\n    limit 1\n),\ndup as (\n    select c.id, c.owner_id,\n           case when regexp_replace(lower(trim(c.email)), '\\+[^@]*@', '@') = l.j->>'email_norm'\n                then 'same email' else 'same name and company' end as match_type\n    from contacts c, l\n    where c.id < coalesce(l.j->>'contact_id', 'con_99999')   -- only earlier records count as the original\n      and (\n            (c.email is not null and regexp_replace(lower(trim(c.email)), '\\+[^@]*@', '@') = l.j->>'email_norm')\n         or (lower(trim(c.first_name)) = l.j->>'first_norm'\n             and lower(trim(c.last_name)) = l.j->>'last_norm'\n             and lower(c.company_domain) = l.j->>'domain')\n      )\n    order by c.id\n    limit 1\n)\nselect l.j || jsonb_build_object(\n           'account',   (select to_jsonb(acc) from acc),\n           'duplicate', (select to_jsonb(dup) from dup)) as lead\nfrom l;\n",
+        "options": {
+          "queryReplacement": "={{ JSON.stringify($json.lead) }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "id": "RoutelarkPgSupa1",
+          "name": "Supabase Postgres (Routelark)"
+        }
+      }
+    },
+    {
+      "id": "b9cd1f25-efdc-56ba-9314-0e927fe61303",
+      "name": "Decide route",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1200,
+        200
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// n8n Code node: \"Decide route\"  (mode: Run Once for Each Item)\n// Input: { lead } enriched by \"Look up account & duplicates\" with lead.account and lead.duplicate.\n// Applies the routing rules in priority order and says whether round-robin is needed.\n//\n//   1. rejected          no valid email and no full name: nothing to route\n//   2. duplicate         same person already exists: a backlog copy always follows the original\n//                        (its owner, even none); a web lead only if the original has an owner\n//   3. existing_customer email domain matches a customer -> the account's AE (+ CSM is told)\n//   4. existing_prospect email domain matches a prospect account -> that account's AE\n//   5. nurture           Cold score (< 50): marketing nurture, no rep\n//   6. needs_enrichment  company size unknown -> SMB round-robin, flagged for enrichment\n//   7. round_robin       next AE in the lead's segment\n\nconst lead = { ...$json.lead };\nconst acc = lead.account;\nconst dup = lead.duplicate;\nconst segmentFor = (n) => (n === null || n === undefined ? null : n < 200 ? 'SMB' : n < 2000 ? 'Mid-Market' : 'Enterprise');\n\nlet route, reason;\nlead.owner_id = null;\nlead.csm_id = null;\nlead.needs_rotation = false;\nlead.segment = segmentFor(lead.norm.company_employees);\n\n// A web-form lead that matches an existing contact updates that contact instead of creating a new one.\nif (dup && lead.trigger_source === 'webhook') lead.contact_id = dup.id;\nconst dupNote = dup ? `Possible duplicate of ${dup.id} (${dup.match_type}). ` : '';\n\nif (!lead.norm.email && !(lead.norm.first_name && lead.norm.last_name)) {\n  route = 'rejected';\n  reason = 'No valid email and no full name, so the lead cannot be contacted or matched.';\n} else if (dup && (dup.owner_id || lead.trigger_source === 'backlog_sweep')) {\n  // A web lead matching an unowned original falls through: the original record gets routed.\n  route = 'duplicate';\n  lead.owner_id = dup.owner_id || null;\n  reason = dup.owner_id\n    ? `Duplicate of ${dup.id} (${dup.match_type}); kept with its existing owner.`\n    : `Duplicate of ${dup.id} (${dup.match_type}), which has no owner; left unassigned like the original and flagged for merge.`;\n} else if (acc && acc.status !== 'prospect') {\n  route = 'existing_customer';\n  lead.segment = acc.segment;\n  lead.csm_id = acc.status === 'active' ? acc.csm_id : null;\n  if (acc.owner_id) {\n    lead.owner_id = acc.owner_id;\n    reason = `${dupNote}Works at ${acc.status} customer ${acc.name}; routed to the account owner.`;\n  } else {\n    lead.needs_rotation = true;\n    reason = `${dupNote}Works at ${acc.status} customer ${acc.name}, which has no owner; round-robin in ${acc.segment}.`;\n  }\n} else if (acc) {\n  route = 'existing_prospect';\n  lead.segment = acc.segment;\n  lead.owner_id = acc.owner_id;\n  reason = `${dupNote}Works at ${acc.name}, an open prospect; routed to the AE already working it.`;\n} else if (lead.grade === 'Cold') {\n  route = 'nurture';\n  reason = `${dupNote}Score ${lead.score} is below 50 (Cold): sent to marketing nurture, not to a rep.`;\n} else if (!lead.segment) {\n  route = 'needs_enrichment';\n  lead.segment = 'SMB';\n  lead.needs_rotation = true;\n  reason = `${dupNote}Company size unknown: assigned in the SMB pool and flagged for enrichment.`;\n} else {\n  route = 'round_robin';\n  lead.needs_rotation = true;\n  reason = `${dupNote}${lead.grade} lead (score ${lead.score}), ${lead.norm.company_employees} employees: next AE in the ${lead.segment} rotation.`;\n}\n\n// Lifecycle: leads handed to a rep become MQLs; existing customers and further stages are left alone.\nconst handedToRep = Boolean(lead.owner_id) || lead.needs_rotation;\nconst stage = lead.lifecycle_stage;\nif (!stage || stage === 'subscriber' || stage === 'lead') {\n  lead.lifecycle_stage = handedToRep ? 'marketingqualifiedlead' : 'lead';\n}\n\nlead.route = route;\nlead.reason = reason;\nreturn { json: { lead } };\n"
+      }
+    },
+    {
+      "id": "b518d6f0-4c2c-500a-bce1-69965cc034ff",
+      "name": "Needs round-robin?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1420,
+        200
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "aaa5905f-bf16-5d1f-9528-c53c92f63219",
+              "leftValue": "={{ $json.lead.needs_rotation }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "ef6cc6fd-1668-5169-9bf2-4a7ab8d52937",
+      "name": "Next AE in rotation",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        1640,
+        100
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- $1 = lead JSON with \"segment\". Atomically takes the next round-robin slot for the\n-- segment and returns the AE in that slot (AEs ordered by id).\nwith l as (select $1::jsonb as j),\nslot as (\n    update routing_state\n    set counter = counter + 1\n    where segment = (select j->>'segment' from l)\n    returning counter - 1 as n\n),\nreps as (\n    select id, row_number() over (order by id) - 1 as idx, count(*) over () as total\n    from team_members\n    where role = 'AE' and segment = (select j->>'segment' from l)\n)\nselect l.j || jsonb_build_object('owner_id', reps.id, 'rotation_slot', slot.n) as lead\nfrom l, slot, reps\nwhere reps.idx = slot.n % reps.total;\n",
+        "options": {
+          "queryReplacement": "={{ JSON.stringify($json.lead) }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "id": "RoutelarkPgSupa1",
+          "name": "Supabase Postgres (Routelark)"
+        }
+      }
+    },
+    {
+      "id": "1d1b32f5-8138-5062-8743-e71605c2c797",
+      "name": "Save contact & audit log",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        1860,
+        200
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- $1 = routed lead JSON. In one statement: create or update the contact and write the\n-- audit-log row. New web leads get the next con_ id; existing contacts only get their\n-- owner, account link, lifecycle stage and score updated (their other fields are untouched).\nwith l as (select $1::jsonb as j),\nup as (\n    insert into contacts as c (\n        id, first_name, last_name, title, email, company_name, company_domain, company_employees,\n        state, account_id, owner_id, lead_source, lifecycle_stage, created_at, lead_score, lead_grade, routed_at)\n    select coalesce(j->>'contact_id', 'con_' || lpad(nextval('contact_id_seq')::text, 5, '0')),\n           j#>>'{store,first_name}', j#>>'{store,last_name}', j#>>'{store,title}', j#>>'{store,email}',\n           j#>>'{store,company_name}', j#>>'{store,company_domain}', (j#>>'{store,company_employees}')::int,\n           j#>>'{store,state}', j#>>'{account,id}', j->>'owner_id', j#>>'{store,lead_source}',\n           j->>'lifecycle_stage', (j->>'received_at')::timestamptz, (j->>'score')::int, j->>'grade', now()\n    from l\n    where j->>'route' <> 'rejected'\n    on conflict (id) do update set\n        owner_id        = coalesce(excluded.owner_id, c.owner_id),\n        account_id      = coalesce(c.account_id, excluded.account_id),\n        lifecycle_stage = excluded.lifecycle_stage,\n        lead_score      = excluded.lead_score,\n        lead_grade      = excluded.lead_grade,\n        routed_at       = excluded.routed_at\n    returning c.id\n),\nlog as (\n    insert into lead_routing_log (\n        contact_id, trigger_source, route, assigned_owner_id, rotation_slot, notify_csm_id, segment, lead_score,\n        lead_grade, reason, duplicate_of, cleaned_fields, payload, received_at)\n    select (select id from up), j->>'trigger_source', j->>'route', j->>'owner_id', (j->>'rotation_slot')::bigint, j->>'csm_id',\n           j->>'segment', (j->>'score')::int, j->>'grade', j->>'reason', j#>>'{duplicate,id}',\n           coalesce(j->'cleaned_fields', '[]'::jsonb), j->'payload', (j->>'received_at')::timestamptz\n    from l\n    returning id, contact_id\n)\nselect l.j || jsonb_build_object(\n           'contact_id', log.contact_id,\n           'log_id',     log.id,\n           'owner_name', (select full_name from team_members where id = l.j->>'owner_id'),\n           'csm_name',   (select full_name from team_members where id = l.j->>'csm_id')) as lead\nfrom l, log;\n",
+        "options": {
+          "queryReplacement": "={{ JSON.stringify($json.lead) }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "id": "RoutelarkPgSupa1",
+          "name": "Supabase Postgres (Routelark)"
+        }
+      }
+    },
+    {
+      "id": "2d436571-2993-5d36-b085-513d9d774f6f",
+      "name": "Build HubSpot & Slack payloads",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2080,
+        200
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// n8n Code node: \"Build HubSpot & Slack payloads\"  (mode: Run Once for Each Item)\n// Input: { lead } after it was saved to Supabase (has contact_id, log_id, owner_name).\n// Output: { lead, hubspot_body, slack_body }. A null body means \"skip that step\".\n\nconst lead = $json.lead;\nconst s = lead.store;\nconst n = lead.norm;\n\n// ---- HubSpot: upsert the contact keyed on supabase_id --------------------------\n// Duplicates are not pushed (the original is already the CRM record) and rejected\n// leads have nothing to push.\nlet hubspot_body = null;\nif (!['duplicate', 'rejected'].includes(lead.route)) {\n  const routing = {\n    rl_assigned_rep: lead.owner_name || 'Marketing nurture',\n    rl_lead_score: String(lead.score),\n    rl_lead_grade: lead.grade,\n    rl_routing_reason: lead.reason,\n    lifecyclestage: lead.lifecycle_stage,\n  };\n  // A web lead that matched an existing contact only gets routing fields, so the\n  // stored record isn't overwritten with the new form values.\n  const base = lead.trigger_source === 'webhook' && lead.duplicate ? {} : {\n    email: s.email ? String(s.email).trim() : undefined,\n    firstname: s.first_name || undefined, lastname: s.last_name || undefined,\n    jobtitle: s.title || undefined, company: s.company_name || undefined,\n    website: s.company_domain || undefined, state: s.state || undefined,\n    rl_lead_source: s.lead_source || undefined,\n  };\n  const properties = Object.fromEntries(Object.entries({ ...base, ...routing }).filter(([, v]) => v !== undefined && v !== null));\n  hubspot_body = { inputs: [{ idProperty: 'supabase_id', id: lead.contact_id, properties: { ...properties, supabase_id: lead.contact_id } }] };\n}\n\n// ---- Slack: one message per web lead (backlog sweeps send a summary instead) ----\nlet slack_body = null;\nif (lead.trigger_source === 'webhook' && lead.route !== 'nurture') {\n  const gradeIcon = { Hot: ':fire:', Warm: ':sunny:', Cold: ':snowflake:' }[lead.grade];\n  const headline = {\n    existing_customer: `:office: *Lead at existing customer* \u2192 *${lead.owner_name}*${lead.csm_name ? ` (CSM ${lead.csm_name} copied)` : ''}`,\n    existing_prospect: `:dart: *Lead at an open prospect* \u2192 *${lead.owner_name}*`,\n    duplicate: `:repeat: *Returning contact* \u2192 *${lead.owner_name}* (existing owner)`,\n    round_robin: `${gradeIcon} *${lead.grade} lead* \u2192 *${lead.owner_name}* \u00b7 ${lead.segment}`,\n    needs_enrichment: `:jigsaw: *Lead needs enrichment* \u2192 *${lead.owner_name}* \u00b7 SMB pool`,\n    rejected: ':warning: *Rejected lead*: no valid email or name. Logged for review.',\n  }[lead.route];\n  const who = [n.first_name, n.last_name].filter(Boolean).join(' ') || '(no name)';\n  const company = n.company_name ? ` @ ${n.company_name}` : '';\n  const size = n.company_employees ? `${n.company_employees.toLocaleString('en-US')} employees` : 'size unknown';\n  const b = lead.score_breakdown;\n  const seconds = ((Date.now() - new Date(lead.received_at).getTime()) / 1000).toFixed(1);\n  const lines = [\n    headline,\n    `*${who}*${n.title ? `, ${n.title}` : ''}${company} (${size}${n.state ? `, ${n.state}` : ''})`,\n    `Source: ${n.lead_source || 'unknown'} \u00b7 Score *${lead.score}*/100 (seniority ${b.seniority} + source ${b.source} + size ${b.size} + completeness ${b.completeness})`,\n    `_Why:_ ${lead.reason}`,\n    `\\`${lead.contact_id || 'not saved'}\\` \u00b7 routed in ${seconds}s${lead.cleaned_fields.length ? ` \u00b7 cleaned ${lead.cleaned_fields.map((f) => f.field).join(', ')}` : ''}`,\n  ];\n  slack_body = { text: lines.join('\\n') };\n}\n\nreturn { json: { lead, hubspot_body, slack_body } };\n"
+      }
+    },
+    {
+      "id": "2b066d4c-689c-5fa3-a108-d24c4a45baa0",
+      "name": "Push to HubSpot?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2300,
+        200
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "330cdbc1-47ba-5cb1-8590-ab546fdba9fa",
+              "leftValue": "={{ $json.hubspot_body !== null }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "73fae9db-62b7-57af-810f-3f2d80a1e36d",
+      "name": "Upsert contact in HubSpot",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2520,
+        100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.hubapi.com/crm/v3/objects/contacts/batch/upsert",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.hubspot_body) }}",
+        "options": {},
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth"
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "onError": "continueErrorOutput",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "RoutelarkHubSpot",
+          "name": "HubSpot service key (Routelark)"
+        }
+      }
+    },
+    {
+      "id": "f3b98ac2-3a9d-5a7a-a5c7-b1a96f5f3613",
+      "name": "Mark HubSpot synced",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        2760,
+        0
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- $1 = lead JSON, $2 = synced ok (true/false), $3 = error text or '-'\nwith u as (\n    update lead_routing_log\n    set hubspot_synced = $2::boolean, error = nullif($3, '-')\n    where id = ($1::jsonb->>'log_id')::bigint\n)\nselect $1::jsonb as lead;\n",
+        "options": {
+          "queryReplacement": "={{ JSON.stringify($('Build HubSpot & Slack payloads').item.json.lead) }}, {{ String(!($json.errors && $json.errors.length)) }}, {{ $json.errors ? JSON.stringify($json.errors).slice(0, 500) : '-' }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "id": "RoutelarkPgSupa1",
+          "name": "Supabase Postgres (Routelark)"
+        }
+      }
+    },
+    {
+      "id": "b4872c0a-fbb0-5a78-821e-070d7777a065",
+      "name": "Log HubSpot error",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        2760,
+        200
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- $1 = lead JSON, $2 = synced ok (true/false), $3 = error text or '-'\nwith u as (\n    update lead_routing_log\n    set hubspot_synced = $2::boolean, error = nullif($3, '-')\n    where id = ($1::jsonb->>'log_id')::bigint\n)\nselect $1::jsonb as lead;\n",
+        "options": {
+          "queryReplacement": "={{ JSON.stringify($('Build HubSpot & Slack payloads').item.json.lead) }}, {{ 'false' }}, {{ String(($json.error && ($json.error.message || JSON.stringify($json.error))) || 'HubSpot request failed').slice(0, 500) }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "id": "RoutelarkPgSupa1",
+          "name": "Supabase Postgres (Routelark)"
+        }
+      }
+    },
+    {
+      "id": "8be3e4fd-e05f-5254-b4d9-87cfe7ea328b",
+      "name": "Notify in Slack?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        3000,
+        200
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "22fd3641-ab14-5e8b-b5e6-78137a9e9c9b",
+              "leftValue": "={{ $('Build HubSpot & Slack payloads').item.json.slack_body !== null }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "4614cd1c-3f5d-5f58-a326-900c93f3440d",
+      "name": "Post to #lead-routing",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3220,
+        100
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.SLACK_WEBHOOK_URL }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($('Build HubSpot & Slack payloads').item.json.slack_body) }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "34ec1143-6795-5e6c-889a-1847328a055f",
+      "name": "Mark Slack notified",
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        3440,
+        100
+      ],
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- $1 = lead JSON, $2 = Slack message delivered (true/false)\nwith u as (\n    update lead_routing_log\n    set slack_notified = $2::boolean\n    where id = ($1::jsonb->>'log_id')::bigint\n)\nselect $1::jsonb as lead;\n",
+        "options": {
+          "queryReplacement": "={{ JSON.stringify($('Build HubSpot & Slack payloads').item.json.lead) }}, {{ String(!$json.error) }}"
+        }
+      },
+      "credentials": {
+        "postgres": {
+          "id": "RoutelarkPgSupa1",
+          "name": "Supabase Postgres (Routelark)"
+        }
+      }
+    },
+    {
+      "id": "ffe1d04f-7175-5d6c-aadb-8312bcb8becd",
+      "name": "Summarize sweep",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        960,
+        -60
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// n8n Code node: \"Summarize sweep\"  (mode: Run Once for All Items)\n// Runs when the loop finishes. Backlog sweeps post one Slack summary instead of a\n// message per lead; web-form runs stop here (their message was already sent).\n\nconst leads = $input.all().map((i) => i.json.lead).filter(Boolean);\nif (!leads.length || leads[0].trigger_source !== 'backlog_sweep') return [];\n\nconst count = (key) => leads.reduce((acc, l) => ({ ...acc, [l[key] || 'none']: (acc[l[key] || 'none'] || 0) + 1 }), {});\nconst routes = count('route');\nconst owners = count('owner_name');\nconst label = {\n  round_robin: 'round-robin', existing_customer: 'existing customer', existing_prospect: 'open prospect',\n  duplicate: 'duplicate (kept with owner)', needs_enrichment: 'needs enrichment', nurture: 'nurture', rejected: 'rejected',\n};\nconst routeLines = Object.entries(routes).sort((a, b) => b[1] - a[1]).map(([r, c]) => `\u2022 ${label[r] || r}: ${c}`);\nconst ownerLines = Object.entries(owners).filter(([o]) => o !== 'none').sort((a, b) => b[1] - a[1]).map(([o, c]) => `${o} ${c}`);\n\nconst text = [\n  `:broom: *Backlog sweep routed ${leads.length} unassigned leads*`,\n  ...routeLines,\n  `*Assigned:* ${ownerLines.join(' \u00b7 ')}`,\n  `Not assigned to a rep (nurture, or copies of unowned records): ${owners.none || 0}. Full audit trail in \\`lead_routing_log\\`.`,\n].join('\\n');\n\nreturn [{ json: { slack_body: { text }, total: leads.length, routes } }];\n"
+      }
+    },
+    {
+      "id": "37b4de51-688a-5960-8077-172ecbb2f0f5",
+      "name": "Post sweep summary",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1200,
+        -60
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.SLACK_WEBHOOK_URL }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.slack_body) }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "connections": {
+    "Web form lead": {
+      "main": [
+        [
+          {
+            "node": "Normalize & score lead",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Every 15 minutes": {
+      "main": [
+        [
+          {
+            "node": "Fetch unrouted backlog",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sweep backlog now": {
+      "main": [
+        [
+          {
+            "node": "Fetch unrouted backlog",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch unrouted backlog": {
+      "main": [
+        [
+          {
+            "node": "Normalize & score lead",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize & score lead": {
+      "main": [
+        [
+          {
+            "node": "Loop over leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop over leads": {
+      "main": [
+        [
+          {
+            "node": "Summarize sweep",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Look up account & duplicates",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Look up account & duplicates": {
+      "main": [
+        [
+          {
+            "node": "Decide route",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Decide route": {
+      "main": [
+        [
+          {
+            "node": "Needs round-robin?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Needs round-robin?": {
+      "main": [
+        [
+          {
+            "node": "Next AE in rotation",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Save contact & audit log",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Next AE in rotation": {
+      "main": [
+        [
+          {
+            "node": "Save contact & audit log",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save contact & audit log": {
+      "main": [
+        [
+          {
+            "node": "Build HubSpot & Slack payloads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build HubSpot & Slack payloads": {
+      "main": [
+        [
+          {
+            "node": "Push to HubSpot?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Push to HubSpot?": {
+      "main": [
+        [
+          {
+            "node": "Upsert contact in HubSpot",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Notify in Slack?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upsert contact in HubSpot": {
+      "main": [
+        [
+          {
+            "node": "Mark HubSpot synced",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Log HubSpot error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mark HubSpot synced": {
+      "main": [
+        [
+          {
+            "node": "Notify in Slack?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Log HubSpot error": {
+      "main": [
+        [
+          {
+            "node": "Notify in Slack?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Notify in Slack?": {
+      "main": [
+        [
+          {
+            "node": "Post to #lead-routing",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Loop over leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Post to #lead-routing": {
+      "main": [
+        [
+          {
+            "node": "Mark Slack notified",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mark Slack notified": {
+      "main": [
+        [
+          {
+            "node": "Loop over leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Summarize sweep": {
+      "main": [
+        [
+          {
+            "node": "Post sweep summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Los_Angeles",
+    "saveDataSuccessExecution": "all",
+    "saveManualExecutions": true
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": true
+  },
+  "tags": []
+}

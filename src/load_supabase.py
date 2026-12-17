@@ -26,13 +26,18 @@ def main() -> None:
     with psycopg.connect(require_env("SUPABASE_DB_URL"), connect_timeout=15) as conn:
         with conn.transaction():
             if args.reset:
-                conn.execute("drop table if exists " + ", ".join(reversed(TABLES)) + " cascade")
+                conn.execute("drop table if exists lead_routing_log, routing_state, "
+                             + ", ".join(reversed(TABLES)) + " cascade")
+                conn.execute("drop sequence if exists contact_id_seq")
                 print("Dropped existing tables")
             for path in sorted(MIGRATIONS_DIR.glob("*.sql")):
                 conn.execute(path.read_text())
                 print(f"Applied migration {path.name}")
 
+            # cascade also clears Week 2's lead_routing_log; then reset the routing state
             conn.execute("truncate " + ", ".join(TABLES) + " cascade")
+            conn.execute("update routing_state set counter = 0")
+            conn.execute("select setval('contact_id_seq', 2001, false)")
             with conn.cursor() as cur:
                 for table in TABLES:
                     path = DATA_DIR / f"{table}.csv"

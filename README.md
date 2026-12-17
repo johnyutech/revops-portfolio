@@ -142,6 +142,10 @@ flowchart LR
 | Slack | a message in `#lead-routing` for each of the 27 routed web leads, plus one summary per backlog sweep |
 | Speed to lead | median 0.2 s from form post to assigned rep |
 
+What reps see in `#lead-routing`: who got the lead, why, and how the score was built.
+
+![Lead notifications in the #lead-routing Slack channel](docs/slack_lead_routing.png)
+
 ### Run it
 Prerequisites: Week 1 loaded, Node 24 (`brew install node@24`) and a Slack [incoming webhook](https://api.slack.com/messaging/webhooks) URL in `.env` as `SLACK_WEBHOOK_URL` (optional; routing works without it).
 

@@ -1,0 +1,65 @@
+Sofia Lindqvist (Routelark): Good afternoon, Carla, Grace. Thanks for taking the time. It's October 28th, and I've got us down for forty-five minutes. Does that still work?
+
+Carla Horn (Martinez & Thomas Utility Services): Forty-five's fine. Grace may have to drop at quarter to, we've got a safety stand-down.
+
+Grace Phillips (Martinez & Thomas Utility Services): Yeah, sorry, it's mandatory after the incident last week. Nobody was hurt, a bucket truck outrigger sank in soft ground. But we're doing the whole review.
+
+Sofia Lindqvist (Routelark): Understood, safety first. So this is a discovery call, I mostly want to listen. Can you walk me through how work gets to your crews today?
+
+Carla Horn (Martinez & Thomas Utility Services): Sure. We do contract work for three utilities, mostly gas service line replacements, meter work, and some locate support. Ninety field techs, give or take. Work orders come in from the utilities' systems as PDFs or emails, my dispatch team of four keys them into our scheduling spreadsheet, and then we assign by area each morning.
+
+Sofia Lindqvist (Routelark): And where does that break down?
+
+Carla Horn (Martinez & Thomas Utility Services): Same-day changes. A utility calls with an emergency leak investigation and I need to pull someone off a scheduled meter swap. Right now that's a radio call, then a phone call, then updating the spreadsheet, and half the time the spreadsheet is wrong by noon.
+
+Grace Phillips (Martinez & Thomas Utility Services): And the paperwork coming back is slow. Crews fill out paper job tickets, and we can't bill the utility until the ticket comes back with the photos. Sometimes that's a week.
+
+Sofia Lindqvist (Routelark): That's a lot of cash sitting in truck cabs.
+
+Grace Phillips (Martinez & Thomas Utility Services): A lot. Our CFO would put it more colorfully.
+
+Sofia Lindqvist (Routelark): So, quickly, what that would look like in Routelark. Work orders land in the Dispatch Board, your team drags them onto a tech. For an emergency, you'd see on the map who's closest and reassign in one move. The tech gets it on the mobile app with photos and forms, and the completed ticket comes back the moment they close it. On Growth, Route Optimization builds the next day's sequence overnight.
+
+Carla Horn (Martinez & Thomas Utility Services): Okay. That's the right shape. Let me ask about something that's a must for us, though. The utilities want the homeowner notified when we're coming. Especially for gas, we need someone home to relight pilots. Can Routelark text the homeowner with an arrival time?
+
+Sofia Lindqvist (Routelark): I'll be direct with you. Today we don't send customer-facing SMS arrival-time texts. Dispatch sees live ETAs and can call ahead, but there's no automatic text to the end customer.
+
+Carla Horn (Martinez & Thomas Utility Services): Hm. That's a problem. Two of our three utility contracts have a customer-notification requirement, and our current workaround is a temp who makes calls all day. I was hoping to get rid of that.
+
+Sofia Lindqvist (Routelark): Understood. I don't want to oversell it, so I won't.
+
+Carla Horn (Martinez & Thomas Utility Services): Appreciated. It's a big gap for us.
+
+Grace Phillips (Martinez & Thomas Utility Services): Can we talk price before I have to leave? I want to know if this is even in the ballpark.
+
+Sofia Lindqvist (Routelark): Of course. Growth is fifty-five dollars per seat per month, annual contract. At ninety seats, that's roughly fifty-four, fifty-five thousand a year.
+
+Grace Phillips (Martinez & Thomas Utility Services): Okay. That's higher than we were expecting. We've got about forty thousand budgeted for field software next year, and that's supposed to cover more than just scheduling.
+
+Sofia Lindqvist (Routelark): That's helpful to know. A couple of things can move that number, mainly seat count. Do all ninety need a login?
+
+Carla Horn (Martinez & Thomas Utility Services): Probably not. Some of our people are laborers on the replacement crews, they ride with a foreman. I'd have to go through the roster.
+
+Grace Phillips (Martinez & Thomas Utility Services): Even then, I'm not sure it gets us to forty. I'm not saying no. I'm saying it's a stretch.
+
+Sofia Lindqvist (Routelark): Fair. Who else would need to weigh in on a decision like this?
+
+Grace Phillips (Martinez & Thomas Utility Services): Our VP of Operations, Dwight Ellison. He signs off on anything over twenty-five thousand. He's aware we're doing this and he's asked to be in the next conversation.
+
+Sofia Lindqvist (Routelark): Great, I'd like that. Carla, would you be able to set that up?
+
+Carla Horn (Martinez & Thomas Utility Services): Yeah, I'll get Dwight looped in. I'll send an invite by November 2nd.
+
+Sofia Lindqvist (Routelark): Perfect. And on the seat count?
+
+Carla Horn (Martinez & Thomas Utility Services): I'll go through the roster with the foremen and confirm the real number of tech seats by the 7th.
+
+Sofia Lindqvist (Routelark): That works. I'll be honest about where we are, then. The SMS piece is a real gap today, and the price is above your budget. I'd rather we look at those squarely with Dwight than pretend they're not there.
+
+Grace Phillips (Martinez & Thomas Utility Services): Appreciated. And I do like the board. I just need the numbers to work, and Carla needs the texting.
+
+Carla Horn (Martinez & Thomas Utility Services): Yeah. Those are the two.
+
+Grace Phillips (Martinez & Thomas Utility Services): Okay, I've got to run to the stand-down. Thanks, Sofia.
+
+Sofia Lindqvist (Routelark): Thank you both. Talk soon.

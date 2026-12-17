@@ -1,0 +1,73 @@
+Ethan Cho (Routelark): Frank, hey. Thanks for taking the call. You sound like you're outside.
+
+Frank Poole (Coastal Property Maintenance): I'm in the parking lot of one of the condo buildings on Ocean Drive. Got a guy inside fixing a pump in the garage. I've got maybe twenty minutes.
+
+Ethan Cho (Routelark): That works. I'll be quick. So I wanted to check in because it's been a while since our last call, and your renewal's coming up in September. I also wanted to talk about some of what I'm seeing in the usage numbers.
+
+Frank Poole (Coastal Property Maintenance): Yeah, I figured.
+
+Ethan Cho (Routelark): So, over the last couple of months, the share of jobs your techs close out in the Mobile App went from around eighty-five percent to about forty. And the jobs being scheduled on the board have dropped too. What's going on from your end?
+
+Frank Poole (Coastal Property Maintenance): Honestly, Ethan, it's the same thing I told you in March. The offline thing.
+
+Ethan Cho (Routelark): The sync.
+
+Frank Poole (Coastal Property Maintenance): The sync. Half our work is in basements and parking garages. Pump rooms, boiler rooms, electrical rooms. No signal. The guys do the job, they take the photos, they get the signature from the property manager, they hit complete, and then it just sits there. Sometimes it comes through three hours later when they're at the next building. Sometimes it never comes through at all.
+
+Ethan Cho (Routelark): And you raised that with me in March, and with support.
+
+Frank Poole (Coastal Property Maintenance): Twice with support. They told me it was a known issue and they were working on it. That was spring. It's the end of June. It's still happening, same as before.
+
+Ethan Cho (Routelark): I'm sorry, Frank. I know that's frustrating, and I know it's been a while.
+
+Frank Poole (Coastal Property Maintenance): It is. And here's the thing. When the signature doesn't come through, I can't bill. The property management companies want proof the job was done. If I don't have the signature, I'm calling the tech, the tech's calling the property manager, and somebody's re-signing a piece of paper. It's a mess.
+
+Ethan Cho (Routelark): So what are the techs doing now?
+
+Frank Poole (Coastal Property Maintenance): Most of them went back to paper tickets. They fill out a paper ticket, they get it signed, they take a photo of it with their own phone, and they bring the paper back at the end of the day. Some of them still use the app to see where they're going, but that's about it.
+
+Ethan Cho (Routelark): And on the dispatch side?
+
+Frank Poole (Coastal Property Maintenance): My dispatchers stopped trusting the board. If the techs aren't closing jobs out in the app, the board says a guy is still at a job he left two hours ago. So Michelle and Ray went back to the spreadsheet. They keep the spreadsheet open all day and they call the techs to see where they are. Exactly like before we bought this.
+
+Ethan Cho (Routelark): That's hard to hear, but I'm glad you're telling me.
+
+Frank Poole (Coastal Property Maintenance): Look, I'm not trying to beat you up. You've been good to us. But I've got thirty-three guys out there, and the app is supposed to make my life easier. Right now it's making it harder, because I've got two systems instead of one.
+
+Ethan Cho (Routelark): Yeah. That's fair.
+
+Frank Poole (Coastal Property Maintenance): Hold on. Sorry, one sec. Yeah, Luis, I'm out front. Is the pump done? Okay. Okay, give me ten minutes. Sorry, Ethan.
+
+Ethan Cho (Routelark): No worries. So let me tell you what I'd like to do, and you tell me if it's useful.
+
+Frank Poole (Coastal Property Maintenance): Go ahead.
+
+Ethan Cho (Routelark): First, the sync. I'm going to go back to product and get you an actual timeline for the offline-sync fix. Not "we're working on it." A real timeline, in writing, so you know where it stands.
+
+Frank Poole (Coastal Property Maintenance): That'd be a start. Honestly that's the only thing that's going to matter.
+
+Ethan Cho (Routelark): Understood. Second, I want to put together a usage report so you can see exactly where adoption dropped off, by tech and by week. Who's your ops lead these days? Is that still you?
+
+Frank Poole (Coastal Property Maintenance): It's me and my boss, Diane. Send it to me, I'll forward it.
+
+Ethan Cho (Routelark): Okay. I'll have that to you by July fifth.
+
+Frank Poole (Coastal Property Maintenance): Fine.
+
+Ethan Cho (Routelark): And third, I'd like to run a retraining session for Michelle and Ray. There's a way to flag jobs that haven't synced on the board, so they're not looking at a board that's wrong without knowing it. It won't fix the sync itself, but it might make the board usable again in the meantime.
+
+Frank Poole (Coastal Property Maintenance): Maybe. I'll ask them. I'm not going to promise they'll be excited about it. They kind of gave up on it.
+
+Ethan Cho (Routelark): That's fair. I'll keep it short.
+
+Frank Poole (Coastal Property Maintenance): Okay.
+
+Ethan Cho (Routelark): Is there anything else I should know about? Anything else on your mind?
+
+Frank Poole (Coastal Property Maintenance): No. It's the sync. If the sync worked, I'd have no complaints. It doesn't, and I'm tired of explaining to my techs why they should keep using something that loses their work.
+
+Ethan Cho (Routelark): Understood. I'll follow up on all three.
+
+Frank Poole (Coastal Property Maintenance): Alright. I've gotta go, Ethan.
+
+Ethan Cho (Routelark): Thanks, Frank. Talk soon.

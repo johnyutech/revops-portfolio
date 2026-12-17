@@ -1,0 +1,59 @@
+Luis Fernandez (Routelark): ...and that's pretty much the board. Twenty-eight techs, color-coded by job type. Questions so far?
+
+Karen Novak (Miller Climate Services LLC): Yeah, a few. Where do I see who's on vacation?
+
+Luis Fernandez (Routelark): Right now you'd block it out on their row by hand. There's no separate time-off calendar.
+
+Karen Novak (Miller Climate Services LLC): See, that's something I'd actually want. A PTO calendar right in the board. In August half my guys take a week off with their kids before school starts, and I track that in a notebook. If your thing had a time-off calendar built in, that'd be a reason for me to look at it.
+
+Luis Fernandez (Routelark): That's good feedback, I'll pass it to product.
+
+Tammy Anderson (Miller Climate Services LLC): My question's about the customers. Our biggest complaint, every single summer, is "when is the AC guy showing up." Does this text the homeowner when the tech's on the way? With the time?
+
+Luis Fernandez (Routelark): Not automatically, no. We don't send arrival-time texts to end customers today. The tech can tap "on my way" and text from his own phone...
+
+Tammy Anderson (Miller Climate Services LLC): That's what they do now. And they don't do it. That's the problem. I was hoping the software would do it for them.
+
+Luis Fernandez (Routelark): I understand. It's on the roadmap, but I can't give you a date.
+
+Tammy Anderson (Miller Climate Services LLC): Hm. Okay. That was kind of a big one for me.
+
+Karen Novak (Miller Climate Services LLC): And honestly, Luis, my bigger worry is just getting people to use it. I've got the whiteboard and the dispatch binder. The techs come in at 6:45, look at the board, grab their tickets, go. They've done it that way for fifteen years. You put an app in front of Big Mike, he's going to call me from the truck and ask me to read him the address anyway.
+
+Luis Fernandez (Routelark): We do on-site training, and the app is honestly built for that kind of tech, big buttons, very simple...
+
+Karen Novak (Miller Climate Services LLC): I believe you. It's not the buttons. It's them. And it's me, a little, if I'm being honest. I know where everything is on that whiteboard. I can see the whole day at once.
+
+Luis Fernandez (Routelark): That's actually what the board is for, though. You see the whole day at once, but if somebody gets stuck at a job, you just drag...
+
+Karen Novak (Miller Climate Services LLC): I saw. It's nice. I'm just not sure I can get twenty-eight guys to switch in the middle of cooling season. Or after it, frankly.
+
+Tammy Anderson (Miller Climate Services LLC): Let's talk money for a second. What's it come to?
+
+Luis Fernandez (Routelark): For 28 seats on Starter, it's about $11,400 for the year.
+
+Tammy Anderson (Miller Climate Services LLC): We'd talked about eight to twelve thousand, so the number itself isn't crazy. That's not really my problem.
+
+Luis Fernandez (Routelark): Okay, good. And in terms of when you'd want to decide or be up and running?
+
+Tammy Anderson (Miller Climate Services LLC): I'd wanted to have something by October, once the heat breaks and before furnace season. So, decide in the next month or so.
+
+Luis Fernandez (Routelark): And who'd be signing off? Is that you, Tammy?
+
+Tammy Anderson (Miller Climate Services LLC): Ugh, it's complicated. Technically I'm the owner, but my dad still has a say in anything that changes how the shop runs, and my brother's the one who handles the books. I don't know yet whether this is a "me" decision or a family dinner decision.
+
+Luis Fernandez (Routelark): Fair enough. Would it help if we did a short pilot, maybe five techs, so Karen could see if the crew would take to it?
+
+Karen Novak (Miller Climate Services LLC): In August? I'm running twelve no-cool calls a day. I don't have time to run two systems.
+
+Tammy Anderson (Miller Climate Services LLC): Yeah. Look, Luis, I'm going to be honest. I came into this hoping it'd solve the customer texting problem, and it doesn't. And Karen's telling me the crew won't switch. So I don't see the point right now. We're going to stick with the whiteboard and the binder for now.
+
+Luis Fernandez (Routelark): I'm sorry to hear that. Is there anything that would change your mind before October?
+
+Tammy Anderson (Miller Climate Services LLC): If you had the automatic texts, maybe. But even then, Karen's right about the guys. I'm a little frustrated, honestly, because I wanted this to be the year we modernized.
+
+Karen Novak (Miller Climate Services LLC): Sorry, Luis. You were nice about it.
+
+Luis Fernandez (Routelark): No, I appreciate the honesty. Hope the rest of the summer's a little cooler for you.
+
+Tammy Anderson (Miller Climate Services LLC): From your lips. Thanks.

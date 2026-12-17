@@ -1,0 +1,59 @@
+Owen Gallagher (Routelark): Okay, Nathan, you should see my screen now. Dispatch Board, loaded up with roughly your crew. I put in 58 techs, split between your biomed field team and the imaging specialists.
+
+Nathan Gomez (Barnes Biomedical LLC): I see it. That's... a lot of rows.
+
+Owen Gallagher (Routelark): It collapses by team, like this. So here's biomed, here's imaging. And I set up a typical Tuesday for you. Preventive maintenance at the two hospital systems, a handful of surgery centers, and a couple of break-fix calls.
+
+Nathan Gomez (Barnes Biomedical LLC): Okay. Walk me through a break-fix. Say St. Anne's calls in with an infusion pump down in the ICU.
+
+Owen Gallagher (Routelark): Sure. Call comes in, dispatcher creates the job, picks the asset from the site's equipment list, so you've got the model and serial right there. Then you look at who's nearby and qualified. You can filter by certification, so only techs with infusion pump certs show up. Drag it to, let's say, Andre. Andre gets it on his phone with the asset history, last PM date, the last three work orders.
+
+Nathan Gomez (Barnes Biomedical LLC): Asset history on the phone. That's useful. Right now my techs call the office to ask when we last touched a unit.
+
+Owen Gallagher (Routelark): Then on site, he documents the repair, takes photos, gets the biomed manager's signature, and the service report generates automatically. If the hospital's in a basement imaging suite with no signal, the app works offline and sends it when he's back up.
+
+Nathan Gomez (Barnes Biomedical LLC): Good, because half the imaging suites are basements. Okay. Show me the PM side.
+
+Owen Gallagher (Routelark): So with Route Optimization, which is in Growth, you load up the PM list for the week, and it builds routes by site and by tech qualification. Here, it's put Maria on the three surgery centers on the east side Wednesday instead of splitting them across two days.
+
+Nathan Gomez (Barnes Biomedical LLC): Hm. That's better than what Gloria does in Excel, frankly. Don't tell her I said that.
+
+Owen Gallagher (Routelark): Ha. Your secret's safe.
+
+Nathan Gomez (Barnes Biomedical LLC): Alright. My concern isn't really this part. The board's fine. It's what happens after the job's done. We bill out of NetSuite. Service contracts, time and materials, parts. Every service report has to turn into an invoice against the right contract, and a lot of our hospital customers have five or six contracts with us. How does that get into NetSuite?
+
+Owen Gallagher (Routelark): Growth includes the NetSuite connector. Completed jobs sync over as invoices, mapped to the customer and the items you set up.
+
+Nathan Gomez (Barnes Biomedical LLC): Mapped by who, though? That's my question. We don't have an IT department, really. We have Paul, who does our NetSuite admin part-time and also does our payroll. If this means Paul has to spend a month building mappings for every contract at every hospital, that's a real cost to us, and it's not one I've budgeted.
+
+Owen Gallagher (Routelark): Our onboarding team does the initial mapping with you, and there's a guide that walks through the contract and item setup.
+
+Nathan Gomez (Barnes Biomedical LLC): I'd want to see that guide before I believe it's a small job. No offense. Every vendor says onboarding handles it, and then it's Paul at nine at night.
+
+Owen Gallagher (Routelark): None taken, that's fair. Let me ask about the money side so I'm not guessing. What range are you working with?
+
+Nathan Gomez (Barnes Biomedical LLC): We've set aside thirty-five to forty thousand a year for this. Your number was a little under thirty-eight, so we're in range, assuming the seat count holds.
+
+Owen Gallagher (Routelark): Right, 58 seats at Growth is about $37,700. Is 58 the right number?
+
+Nathan Gomez (Barnes Biomedical LLC): It's close. We've got three techs finishing their imaging certs and a couple of open reqs. And I'm not sure whether the two parts runners need seats. Let me confirm the count on my end.
+
+Owen Gallagher (Routelark): Sounds good. Timeline-wise, what are you aiming for?
+
+Nathan Gomez (Barnes Biomedical LLC): The St. Anne's contract renews in March, and they're asking for better documentation on PMs. I'd like to be live by the first of March, which means deciding by mid-January.
+
+Owen Gallagher (Routelark): That's doable on our end. And who signs off at Barnes?
+
+Nathan Gomez (Barnes Biomedical LLC): Our CEO, Linda Barnes. She's been in on this from the start, she's read your proposal. She'll sign if I bring it to her, but she's going to ask me the NetSuite question, and right now I don't have a good answer.
+
+Owen Gallagher (Routelark): Okay. So let's get you that answer. I'll send over the NetSuite integration guide, including the service contract mapping, by the 25th, so before Thanksgiving. And you'll confirm the seat count.
+
+Nathan Gomez (Barnes Biomedical LLC): That works. I'll have Paul read the guide too. If he says it's a weekend of work, great. If he says it's a month, we'll have a different conversation.
+
+Owen Gallagher (Routelark): Fair enough. Anything else you want to see on the board while we're here?
+
+Nathan Gomez (Barnes Biomedical LLC): No, I've seen what I need on the dispatch side. It's the back-office piece now.
+
+Owen Gallagher (Routelark): Understood. Thanks for the time, Nathan. I'll get that guide over.
+
+Nathan Gomez (Barnes Biomedical LLC): Thanks, Owen.

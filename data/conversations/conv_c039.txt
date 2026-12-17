@@ -1,0 +1,51 @@
+Jasmine Patel (Routelark): Hi Crystal, hi Robert. Thanks for joining.
+
+Robert Gross (Frontier Communications): Yep. Let's get into it, I've got a crew meeting at two.
+
+Jasmine Patel (Routelark): Sure. So I asked for this call because I've been looking at your account, and usage has been going down for about three months. Jobs closed out in the app are down by about half since August, and the board's being used less each week. I wanted to understand what's going on.
+
+Crystal Kelly (Frontier Communications): I can tell you exactly what's going on. It's the reporting.
+
+Jasmine Patel (Routelark): Okay.
+
+Crystal Kelly (Frontier Communications): I told your team this back in the spring. We need to see job completion rates and first-time-fix rates. By tech, by week. That's how we get paid by the carriers we subcontract for. If our first-time-fix drops, we lose work. And Routelark can't show me that. The reports on Starter are just job counts.
+
+Robert Gross (Frontier Communications): And she asked about it in the spring, and again in August.
+
+Crystal Kelly (Frontier Communications): And both times I was told it's on the list. It's still not there.
+
+Jasmine Patel (Routelark): I'm sorry. I know you've raised it more than once, and I know it's not fixed.
+
+Crystal Kelly (Frontier Communications): So what's happened is, I stopped bothering. I export everything to a spreadsheet and build the numbers myself. And once I'm doing that, the guys figured, why close out in the app at all? Half of them went back to texting me their completions and I log them on the spreadsheet.
+
+Robert Gross (Frontier Communications): Which is how we did it two years ago.
+
+Jasmine Patel (Routelark): And the dispatchers? Are they still on the board?
+
+Crystal Kelly (Frontier Communications): Mostly not. Tom still puts the morning jobs on it. After that, it's phone calls and the whiteboard.
+
+Jasmine Patel (Routelark): Okay. That's helpful, and I'm glad you told me directly.
+
+Robert Gross (Frontier Communications): I'll be straight with you, Jasmine. I'm the GM. I see a bill for ten thousand dollars a year for a system that my ops manager has to work around. I'm not saying we're leaving. I'm also not saying we're staying. I'm saying I haven't decided, and February's not that far away.
+
+Jasmine Patel (Routelark): I understand. Let me tell you what I'd like to do. First, a usage report, week by week, so you can see exactly where adoption dropped and which techs are still in the app. Crystal, are you the right person for that?
+
+Crystal Kelly (Frontier Communications): I'm the ops lead, so yes.
+
+Jasmine Patel (Routelark): I'll have it to you by November twenty-fourth. Second, I'd like to run a retraining session for Tom and whoever else is dispatching, by the twenty-seventh. There are some board settings that might cut down on the phone calls.
+
+Crystal Kelly (Frontier Communications): Fine. I'm not sure it'll change much.
+
+Jasmine Patel (Routelark): Fair. And on the completion and first-time-fix reports, I'm not going to give you another "it's on the list." I don't have a date, and I'd rather say that than make one up.
+
+Crystal Kelly (Frontier Communications): I appreciate that, I guess. Oh, and one other thing, Tom read something in your release notes about an offline-sync update. A couple of our fiber crews work way out in the county. Can you find out when that's coming?
+
+Jasmine Patel (Routelark): Sure. I'll send you the offline-sync fix timeline too.
+
+Robert Gross (Frontier Communications): Okay. Send it all over. We'll look at it.
+
+Jasmine Patel (Routelark): I will. Thank you both for being honest.
+
+Robert Gross (Frontier Communications): Yep. I've got to run.
+
+Crystal Kelly (Frontier Communications): Bye, Jasmine.

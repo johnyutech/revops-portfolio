@@ -1,0 +1,109 @@
+From: Brandy George (Patriot Imaging Service) | 2025-05-14 07:12
+Subject: App down for all technicians [tkt_00290]
+
+Routelark support,
+
+As of about 6:40 this morning none of our technicians can open the Routelark Mobile App. They get a spinning wheel and then "Unable to load jobs." This is every tech I've heard from so far, iOS and Android, all regions. I've had calls from the Midwest crew, the Texas crew and two engineers in Atlanta who are standing outside hospital imaging suites with no idea which MRI they're supposed to be working on.
+
+We have 443 seats with you. This is the entire field organization. I need someone on this immediately, and I need a phone call, not a canned email.
+
+Brandy George
+IT Director, Patriot Imaging Service
+
+From: Leo Marchetti (Routelark) | 2025-05-14 07:21
+
+Hi Brandy,
+
+I'm Leo, a support engineer on the platform team. I've picked this up personally and flagged it as a Priority 1. I can confirm we're seeing failed job loads for a subset of Scale accounts that started at 6:37 Eastern, and your tenant is one of them. This is on our side, not your devices or network.
+
+Engineering is already on a bridge. I'll call your cell in the next ten minutes with what we know. In the meantime, your dispatchers can still see every assigned job on the Dispatch Board in the browser, so if they can phone or text techs their first job of the day, that will keep people moving.
+
+I'll update this thread at least every 30 minutes until it's resolved.
+
+Leo Marchetti
+Support Engineer, Routelark
+
+From: Richard Jones (Patriot Imaging Service) | 2025-05-14 07:48
+
+Leo,
+
+Richard Jones here, I run field operations. Brandy looped me in.
+
+I want to be very clear about what this means for us. These aren't HVAC calls where somebody's a little warm. Our engineers service CT and MRI scanners in hospitals. When a scanner is down, patients get rescheduled, and the hospital's radiology director calls me, not you. I've already got two of those calls this morning.
+
+Your dispatcher workaround is fine as far as it goes, but my dispatchers are now reading job details off the board to forty engineers over the phone. Service history, part numbers, site contacts, the whole thing. That's exactly what we bought Routelark to stop doing.
+
+I'd like an explanation of what happened and how you're going to make sure it doesn't happen again.
+
+Richard
+
+From: Leo Marchetti (Routelark) | 2025-05-14 08:16
+
+Richard, Brandy,
+
+Understood, and I'm sorry. I know what a down scanner means for your customers and I'm not going to minimize it.
+
+Update: engineering has identified the cause. A configuration change to our job-sync service went out at 6:30 this morning and caused the mobile app to time out when loading job lists over a certain size. Larger Scale accounts like yours were hit first. The change is being rolled back now. We expect the app to recover within 20 to 30 minutes. Techs may need to force-close and reopen the app once it's back.
+
+I'll confirm here the moment it's resolved.
+
+Leo
+
+From: Leo Marchetti (Routelark) | 2025-05-14 08:47
+
+Brandy, Richard,
+
+The rollback is complete and the Mobile App is loading jobs normally for your tenant as of 8:41. I've tested with a sample of your technician accounts across iOS and Android and job lists, attachments and service history are all coming through.
+
+Please have techs force-close and reopen the app. If anyone still sees a spinning wheel, send me their name and I'll check their account directly.
+
+No job data was lost. Anything your techs completed offline before the outage will sync as normal when they reopen.
+
+A full incident report will follow within two business days, including the root cause and the changes we're making to our release process so a config change like this gets caught before it reaches production.
+
+Leo
+
+From: Brandy George (Patriot Imaging Service) | 2025-05-14 09:05
+
+Leo,
+
+Confirmed on our end. I've heard from about a dozen techs in different regions and they're all back in. Thank you for the speed and for actually picking up the phone this morning. That mattered.
+
+I'll look for the incident report.
+
+Brandy
+
+From: Richard Jones (Patriot Imaging Service) | 2025-05-14 10:32
+
+Leo, Ethan,
+
+Adding Ethan since he's our CSM.
+
+I was angry this morning and I meant it. Two hours of dispatchers reading jobs over the phone is not something I want to repeat. But I'll also say Leo handled it the right way, and the fact that you knew what broke within an hour tells me you know your system.
+
+For what it's worth, this doesn't change our direction. We renewed in January and we're still planning to bring the two new service regions in the Carolinas onto Routelark this summer. We're in this for the long haul. I just need to know you take it as seriously as we do.
+
+A couple of things I'd like from you, Ethan. First, some of my dispatchers clearly forgot how to work the board without the app doing half the job for them. I'd like a refresher session for the dispatch team. Second, I'd like a call with your leadership this week, not a sales call, just a check-in on reliability. And while you're at it, can you send me the usage report you mentioned last month? I want to show my VP how much the team actually relies on this.
+
+Richard
+
+From: Ethan Cho (Routelark) | 2025-05-14 11:05
+
+Richard, Brandy,
+
+Thank you both, and I'm sorry about this morning. Leo kept me in the loop, and I'm glad the team moved quickly, but I know that doesn't give you back those two hours.
+
+Here's what I'll take on:
+
+1. I'll run a dispatcher retraining session for your dispatch team. I'll reach out to schedule it around their busiest hours, and I'll focus on working jobs from the board when the field side is degraded.
+
+2. I'll book an executive check-in with our VP of Customer Success and our head of engineering, by Saturday, May 17. I'll send times today.
+
+3. I'll share the usage report with you, Richard, so you have it for your VP.
+
+And I'll make sure the incident report goes to both of you as soon as it's ready.
+
+Really glad to hear about the Carolinas. We'll make sure that rollout goes smoothly.
+
+Ethan Cho
+Customer Success Manager, Routelark

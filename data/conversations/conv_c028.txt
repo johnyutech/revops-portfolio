@@ -1,0 +1,65 @@
+Rachel Moreno (Routelark): Good morning, Madeline. And Cynthia — great to see you, it's been a while.
+
+Cynthia Robbins (Lopez & Hodge Plumbing & HVAC): Since the kickoff, I think. Good to see you, Rachel.
+
+Madeline Delacruz (Lopez & Hodge Plumbing & HVAC): Morning! Sorry, I'm in the Phoenix office this week, so if you hear a leaf blower, that's the landscapers.
+
+Rachel Moreno (Routelark): Ha, no problem. How's Phoenix?
+
+Madeline Delacruz (Lopez & Hodge Plumbing & HVAC): Finally under a hundred. The techs are celebrating.
+
+Rachel Moreno (Routelark): I bet. Okay, so I'll start with the good news, because there's a lot of it. Usage is strong across the board. Your 413 seats — over ninety percent of techs closed jobs in the app last month. The dispatch board's being used in every branch. And the route optimization numbers are great — average drive time per job is down about eleven percent compared to when you started.
+
+Madeline Delacruz (Lopez & Hodge Plumbing & HVAC): That matches what we see. The dispatchers love it. Honestly, the Tucson branch was the holdout, and even they're fully on it now.
+
+Cynthia Robbins (Lopez & Hodge Plumbing & HVAC): We're very happy with the product, Rachel. I want to say that upfront, because the next part isn't about you.
+
+Rachel Moreno (Routelark): Okay. I'm listening.
+
+Cynthia Robbins (Lopez & Hodge Plumbing & HVAC): So, our CFO and the board put a freeze on software spend about three weeks ago. Every software contract, at renewal, has to be re-justified from scratch. Nothing renews automatically. It doesn't matter if it's a forty-dollar tool or a three-hundred-thousand-dollar one. And honestly, the bigger the line item, the harder the look.
+
+Rachel Moreno (Routelark): And at about three twenty-eight a year, we're one of the bigger ones.
+
+Cynthia Robbins (Lopez & Hodge Plumbing & HVAC): You're one of the bigger ones. You're in the top five, actually.
+
+Madeline Delacruz (Lopez & Hodge Plumbing & HVAC): It's not a reflection on Routelark. They're going through everything — the fleet telematics, the HR software, even the coffee service.
+
+Cynthia Robbins (Lopez & Hodge Plumbing & HVAC): The coffee service did not survive, by the way.
+
+Rachel Moreno (Routelark): Oh no. RIP coffee.
+
+Cynthia Robbins (Lopez & Hodge Plumbing & HVAC): People are still upset. Anyway, our renewal with you is in February. That means sometime in December or January, I'm going to be in a room with our CFO making the case. And "the dispatchers love it" isn't going to be enough. He wants hard numbers. Cost per job, drive time, what we'd lose if we cut it.
+
+Rachel Moreno (Routelark): That makes sense. And I'd rather help you build that case now than have you scrambling in January.
+
+Madeline Delacruz (Lopez & Hodge Plumbing & HVAC): That's exactly what we were hoping.
+
+Rachel Moreno (Routelark): Do you know if the freeze could mean a reduction rather than a renewal-or-cancel decision? Like a seat count cut?
+
+Cynthia Robbins (Lopez & Hodge Plumbing & HVAC): Everything's on the table. I'm not going to pretend otherwise. They might ask us to cut seats, or move a tier down, or they might ask whether we need it at all. I don't think it'll come to that last one, but I can't promise.
+
+Madeline Delacruz (Lopez & Hodge Plumbing & HVAC): I'd fight hard for it. But I'm not the one who decides.
+
+Rachel Moreno (Routelark): Understood. Here's what I'd suggest. Let me set up an executive check-in — me, our VP of Customer Success, Cynthia, and if possible, your CFO. We'd come with an ROI summary: drive-time savings, jobs per tech per day, before-and-after. That way he hears it directly, with real numbers, before the renewal conversation even starts.
+
+Cynthia Robbins (Lopez & Hodge Plumbing & HVAC): I like that. I can't promise he'll attend, but I'll ask. At minimum, I'll be there.
+
+Rachel Moreno (Routelark): Great. I'll book the executive check-in by the twenty-ninth — this Thursday. That gives us time before the year-end budget cycle.
+
+Cynthia Robbins (Lopez & Hodge Plumbing & HVAC): Thursday works. My assistant can help with the calendar. Her email is t.nguyen@lopez.example.com, and if you can't get her, my direct line is 555-0176.
+
+Rachel Moreno (Routelark): Perfect — t.nguyen@lopez.example.com, and 555-0176. Got it.
+
+Madeline Delacruz (Lopez & Hodge Plumbing & HVAC): Rachel, if you need anything from us for the numbers, just ask. Our ops analyst has a lot of the before-and-after data from the pilot.
+
+Rachel Moreno (Routelark): That would be great. Pilot data makes a much stronger story.
+
+Cynthia Robbins (Lopez & Hodge Plumbing & HVAC): Rachel, I want to be clear — we want to keep Routelark. I think it's been one of our best implementations. But I don't get to decide this one alone this year.
+
+Rachel Moreno (Routelark): I appreciate you saying that. And I appreciate the heads-up. Most customers don't tell us until it's too late.
+
+Madeline Delacruz (Lopez & Hodge Plumbing & HVAC): We like you too much for that.
+
+Rachel Moreno (Routelark): Ha. Okay. Then let's make the case together. Thanks, both of you. Enjoy the cooler weather, Madeline.
+
+Madeline Delacruz (Lopez & Hodge Plumbing & HVAC): Will do. Bye, Rachel.

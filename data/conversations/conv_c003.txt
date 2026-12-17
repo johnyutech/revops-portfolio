@@ -1,0 +1,79 @@
+Ethan Cho (Routelark): Hi Laura, hi Yolanda. Thanks for making time. I know Saturdays aren't ideal.
+
+Laura Davis (Lee & Walker Vertical Transport): It's fine. We're both in catching up on paperwork anyway. Which is kind of the point of this call, honestly.
+
+Yolanda Hoffman (Lee & Walker Vertical Transport): Hi Ethan.
+
+Ethan Cho (Routelark): Okay, let's dig in. I pulled your usage before the call, and I'll be upfront — job completions in the app are down quite a bit from where they were in January. I wanted to understand what's going on.
+
+Laura Davis (Lee & Walker Vertical Transport): I can tell you exactly what's going on. It's the offline sync. Same thing we told you about in February. And in December, actually.
+
+Ethan Cho (Routelark): The mobile app not syncing when the techs are working offline.
+
+Laura Davis (Lee & Walker Vertical Transport): Right. Our techs work in machine rooms and elevator pits. Half of them are basements, a lot of them have zero signal. The tech closes out the job, takes the photos of the controller, gets the building engineer to sign, and then — nothing. Sometimes it shows up four hours later. Sometimes it just never shows up.
+
+Yolanda Hoffman (Lee & Walker Vertical Transport): Last week we lost the signature on an annual inspection at the Pemberton building. The tech swore he got it. It's not in the system. We had to send him back to get it signed again. That's a two-hour round trip for a signature.
+
+Ethan Cho (Routelark): That's frustrating, and I'm sorry. I know we logged the February ticket, and engineering had it on their list—
+
+Laura Davis (Lee & Walker Vertical Transport): "On their list." That's what we heard in February. It's April. It's still happening. I don't know how many times we have to report the same thing.
+
+Ethan Cho (Routelark): That's fair. I'm not going to make excuses for it.
+
+Yolanda Hoffman (Lee & Walker Vertical Transport): And here's the result. The techs don't trust it. So they've gone back to paper. They fill out the old inspection forms, snap a picture of the form with their phone, and text it to the office. Then someone in the office types it up.
+
+Laura Davis (Lee & Walker Vertical Transport): Which is exactly what we were doing before we bought Routelark.
+
+Ethan Cho (Routelark): How many of the techs are doing that now?
+
+Yolanda Hoffman (Lee & Walker Vertical Transport): Most of them, for anything in a basement. Which is most of our work. Maybe four or five of the seventeen still close jobs in the app regularly, and those are the ones who mostly do rooftop machine rooms.
+
+Laura Davis (Lee & Walker Vertical Transport): And the dispatchers have stopped trusting the board too, because if a job doesn't sync, it looks open, so they think the tech's still there. One of them is keeping a spreadsheet on the side again. So now we're paying for a system and running the old process next to it.
+
+Ethan Cho (Routelark): I hear you. That's the opposite of what you bought it for.
+
+Laura Davis (Lee & Walker Vertical Transport): Exactly.
+
+Ethan Cho (Routelark): Can I ask — is it all the techs or specific devices?
+
+Yolanda Hoffman (Lee & Walker Vertical Transport): All of them. Different phones, different carriers. We went through all that with your support people in February. Updated the app, cleared caches, everything. It still happens.
+
+Ethan Cho (Routelark): Okay. The Pemberton signature is exactly the kind of example engineering needs to see.
+
+Laura Davis (Lee & Walker Vertical Transport): They've had examples since December. I'll be honest, I'm tired of escalations. I need it to work.
+
+Ethan Cho (Routelark): Understood. Can I ask how you're thinking about the renewal? You're up at the end of June.
+
+Laura Davis (Lee & Walker Vertical Transport): I know when we're up.
+
+Yolanda Hoffman (Lee & Walker Vertical Transport): We haven't decided anything.
+
+Laura Davis (Lee & Walker Vertical Transport): We haven't. Right now, I'm looking at seven thousand a year for a system my techs aren't using. I'll let you do that math.
+
+Ethan Cho (Routelark): That's fair. What would help you make the decision? I don't want you making it without the full picture.
+
+Laura Davis (Lee & Walker Vertical Transport): Honestly, I'd like to see the actual numbers. What are the guys using, what aren't they. My ops lead — that's Yolanda — should see it too.
+
+Ethan Cho (Routelark): I can do that. I'll put together a usage report for Yolanda — job completions by tech, photo and signature capture, how many jobs synced late. I'll send it by Tuesday the twenty-ninth.
+
+Yolanda Hoffman (Lee & Walker Vertical Transport): That would be useful. I'd like to see the late syncs especially. I want to know if it's as bad as it feels.
+
+Ethan Cho (Routelark): And on the renewal — could we agree on a date by which you'll have a decision? Just so neither of us gets surprised.
+
+Laura Davis (Lee & Walker Vertical Transport): I'll confirm a decision date by next Saturday, the third. I need to talk to the owners first.
+
+Ethan Cho (Routelark): That's fine. So: I send the usage report to Yolanda by April twenty-ninth, and Laura confirms the renewal decision date by May third.
+
+Laura Davis (Lee & Walker Vertical Transport): Fine.
+
+Ethan Cho (Routelark): I know this isn't the call you wanted to have. I do appreciate you being direct about it.
+
+Yolanda Hoffman (Lee & Walker Vertical Transport): We're direct because we wanted this to work. We really did. The board was great the first couple of months.
+
+Laura Davis (Lee & Walker Vertical Transport): It was. Then the basement problem started and never went away.
+
+Ethan Cho (Routelark): Understood. You'll have the report Tuesday.
+
+Laura Davis (Lee & Walker Vertical Transport): Okay. Thanks, Ethan.
+
+Yolanda Hoffman (Lee & Walker Vertical Transport): Bye.

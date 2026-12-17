@@ -1,0 +1,55 @@
+Sofia Lindqvist (Routelark): Sheena, hi. Thanks for jumping on. I know you've got a lot going on with the regional consolidation.
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): Hi Sofia. Yeah, it's a week. Let's get into it, I've got a hard stop at three.
+
+Sofia Lindqvist (Routelark): Sure. So we sent over the revised Scale proposal last Thursday — 283 seats, about two hundred twenty-two thousand a year, with SSO, API, the named CSM and custom reporting. I wanted to hear where your team landed.
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): The number itself is in range. We had budgeted somewhere between two hundred and two-forty for dispatch software this fiscal year, so you're inside that. Price isn't what's holding us up.
+
+Sofia Lindqvist (Routelark): Good to hear. So what is?
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): Two things, and I flagged both in the demo. The first one's the big one. The arrival texts.
+
+Sofia Lindqvist (Routelark): The customer-facing SMS ETAs.
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): Right. Our install and service customers are homeowners and small businesses. When a tech is heading to a panel replacement or a camera install, the customer expects a text — "Your Morrow technician is on the way, arriving around 2:15." We promised that in our new service standard that rolled out in July. Every complaint survey we've run says no-shows and "I waited all day" are the top issue. And Routelark doesn't do that.
+
+Sofia Lindqvist (Routelark): That's correct. Today we don't send SMS arrival-time texts to your end customers. Your dispatchers see the live ETA on the board, and the tech has it in the app, but it doesn't go out to the homeowner.
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): And the last time we talked, you said you'd check on the roadmap.
+
+Sofia Lindqvist (Routelark): I did. It's on the roadmap, but there's no committed date I can put in a contract. I don't want to oversell it.
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): I appreciate that, but it puts me in a tough spot. I can't go to the operations leadership and say we're buying a system that undoes the service standard we just launched. That's a nonstarter for us.
+
+Sofia Lindqvist (Routelark): Could the API cover it in the meantime?
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): Which brings me to the second thing. Our IT group is already stretched. When we walked through implementation, the NetSuite piece came up. We run NetSuite for billing and inventory, and they looked at your connector docs and came back saying it's going to be weeks of mapping — our service agreements, our recurring monitoring billing, the parts inventory. They're worried about how much work it is. And now you're telling me they'd also need to build a texting workaround on the API? That's not happening.
+
+Sofia Lindqvist (Routelark): Our onboarding team does help with NetSuite mapping on Scale. It's not all on your side.
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): I told them that. They still think the mapping and testing would be a big lift with the consolidation going on. They've got three regions merging onto one NetSuite instance right now. Honestly, I don't think they've fully bought it.
+
+Sofia Lindqvist (Routelark): Understood. Can I ask about timing? Where does this need to land?
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): We wanted to make a decision by the end of October and be live in January, ahead of the spring install season. That was the plan.
+
+Sofia Lindqvist (Routelark): And who makes the final call on this?
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): Honestly? That's a moving target right now. With the consolidation, there's a new regional structure, and I'm not sure whether this ends up with me, with the new COO, or with some steering committee that doesn't exist yet. I'd been running the evaluation, but I don't know who signs.
+
+Sofia Lindqvist (Routelark): That's a lot of change at once.
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): It is. Look, Sofia, I'll be blunt. I liked the product. The board is good, the techs liked the app during the trial. But without the customer arrival texts, I can't recommend it. That's the deal-breaker. The NetSuite stuff, I might have been able to push through. The texts, no.
+
+Sofia Lindqvist (Routelark): I hear you. And I'd rather you tell me plainly than have this drag on.
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): I'm frustrated about it, to be honest. We spent two months on this evaluation. I really thought this was going to be the one.
+
+Sofia Lindqvist (Routelark): I'm sorry it came down to this. I'm not going to try to talk you out of it.
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): Thanks. I need to drop for my three o'clock.
+
+Sofia Lindqvist (Routelark): Of course. Thanks for your time, Sheena, and for being straight with me.
+
+Sheena Wilson (Morrow Alarm & Monitoring Group): Yep. Take care.

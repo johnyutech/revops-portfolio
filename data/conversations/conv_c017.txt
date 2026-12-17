@@ -1,0 +1,65 @@
+Ethan Cho (Routelark): Crystal, Jacqueline, good afternoon. Thanks for making the time. I know Thursdays are your crew planning day.
+
+Crystal Golden (Beck & Moss Energy Services): They are. We've got about half an hour.
+
+Jacqueline Peterson (Beck & Moss Energy Services): Hi Ethan.
+
+Ethan Cho (Routelark): Hi. So I'll be upfront about why I asked for this. I've been watching your usage, and since about mid-June it's been sliding. Mobile app job completions are down around forty percent, and Dispatch Board activity is down too. Three months in a row now. I wanted to hear from you directly instead of guessing.
+
+Crystal Golden (Beck & Moss Energy Services): Jacqueline, you want to take this?
+
+Jacqueline Peterson (Beck & Moss Energy Services): Sure. Ethan, it's the offline syncing. You know about it. We opened a ticket in May, we brought it up on the June call with you, and it's still happening.
+
+Ethan Cho (Routelark): I know. Tell me what it looks like right now, so I've got the current picture.
+
+Jacqueline Peterson (Beck & Moss Energy Services): Most of our work is out in rural territory. Gas line inspections, meter sets, pole work for the co-ops. A lot of it is in places with no cell service at all. Our crews finish a job, they take the photos, they fill out the inspection form, they get the sign-off from the landowner. And then the job either shows up hours later when they're back on the highway, or it just doesn't show up. Last week, we lost three inspection reports from the crew working out by Miller's Creek. Gone. Photos, forms, everything.
+
+Crystal Golden (Beck & Moss Energy Services): Which for us is not a minor thing. Those inspection reports go to the utility. If we can't produce them, we don't get paid for the work, and we look bad.
+
+Ethan Cho (Routelark): Understood. And I'm sorry. I know I told you in June that a fix was being worked on.
+
+Crystal Golden (Beck & Moss Energy Services): You did. And here we are in September.
+
+Ethan Cho (Routelark): Here we are.
+
+Jacqueline Peterson (Beck & Moss Energy Services): So, the drop you're seeing. After that started happening regularly, the foremen made a call. The crews in the rural areas went back to paper inspection forms. They fill out the paper, they take photos on their own phones, and they drop everything off at the yard at the end of the day. Somebody in the office scans it in. And honestly, it's working better than the app was out there.
+
+Ethan Cho (Routelark): And the board?
+
+Jacqueline Peterson (Beck & Moss Energy Services): The dispatchers still use the board for the in-town crews. But for the rural crews, they went back to the radio and the big wall map. Because if the crews aren't closing jobs in the app, the board doesn't know where anyone is or what's done.
+
+Ethan Cho (Routelark): That makes sense, unfortunately.
+
+Crystal Golden (Beck & Moss Energy Services): I'll be honest, Ethan, I'm frustrated. We spent a lot of time getting a hundred and seventeen people trained on this. Jacqueline's team did ride-alongs. We rewrote our inspection forms to fit the app. That's real work. And now half of them are back on clipboards.
+
+Ethan Cho (Routelark): I understand, and I don't want to minimize it. That's a lot of investment that's not paying off right now.
+
+Crystal Golden (Beck & Moss Energy Services): No, it isn't.
+
+Ethan Cho (Routelark): Can I ask about the renewal? I know it's not until March, but I'd rather understand where your head is now.
+
+Crystal Golden (Beck & Moss Energy Services): I don't know. That's the honest answer. I'm not going to tell you we're leaving, and I'm not going to tell you we're staying. It depends on whether this gets fixed. And I've heard "it's being worked on" enough times that I've stopped planning around it.
+
+Ethan Cho (Routelark): That's fair.
+
+Crystal Golden (Beck & Moss Energy Services): We'll look at it when we get closer. That's all I can say.
+
+Ethan Cho (Routelark): Okay. Here's what I'd like to do. I don't think another call with me is going to move this. I'd like to book an executive check-in, with our VP of Customer Success and someone from product who owns the mobile app, so they hear this from you directly. Crystal, would you be willing to be on that?
+
+Crystal Golden (Beck & Moss Energy Services): Sure. If it's someone who can actually make a decision. I don't want another "we hear you" meeting.
+
+Ethan Cho (Routelark): I'll make sure it's someone who owns it. I'll set that up.
+
+Jacqueline Peterson (Beck & Moss Energy Services): And Ethan, if they want to see it in action, my crews would be happy to show them. Come out to Miller's Creek and try to close a job.
+
+Ethan Cho (Routelark): Ha. I might take you up on that.
+
+Jacqueline Peterson (Beck & Moss Energy Services): I'm serious. Bring boots.
+
+Ethan Cho (Routelark): Noted. Anything else on your list today?
+
+Crystal Golden (Beck & Moss Energy Services): No. That's the list. It's a one-item list. Fix the offline syncing.
+
+Ethan Cho (Routelark): Understood. Thank you both for being straight with me.
+
+Crystal Golden (Beck & Moss Energy Services): Okay. Talk soon.

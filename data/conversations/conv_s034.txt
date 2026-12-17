@@ -1,0 +1,59 @@
+Marcus Bell (Routelark): Okay, I'm sharing my screen. You should see the Dispatch Board with your sample data loaded. Can you both see it?
+
+John Singh (Summers & Gonzalez Facility Services): Yep, I see it. Is that our Dallas region?
+
+Marcus Bell (Routelark): It is. I loaded the site list you sent last week, the hospital campus, the three office parks, and the school district buildings. These are fake jobs, but real addresses.
+
+Marcus Bell (Routelark): So let's say a chiller alarm comes in at Parkview. John, you're the dispatcher. I just drag it from the unassigned column onto a tech. The board shows who's closest, who's certified for chillers, and whether they're already on a priority job.
+
+John Singh (Summers & Gonzalez Facility Services): Wait, it filters by certification?
+
+Marcus Bell (Routelark): Yep. You tag techs with skills, and when a job has a required skill, only matching techs light up.
+
+John Singh (Summers & Gonzalez Facility Services): That's huge. Right now I keep that in my head. Or in a spreadsheet that's two years old.
+
+Marcus Bell (Routelark): Ha. Okay, now let me flip to the tech's view. This is the Mobile App. The tech gets the job, sees the site notes, the badge access instructions for the hospital, the photos from last visit. When they're done, they take photos and get a signature from the facility contact.
+
+Cheryl James (Summers & Gonzalez Facility Services): And for the school district, they need the custodian to sign. That works?
+
+Marcus Bell (Routelark): Any name, any person. They just type it in and sign on the glass.
+
+Cheryl James (Summers & Gonzalez Facility Services): Okay, great. And the custom reporting, that's what I care about. Our contracts have response-time SLAs. Two hours for emergency, next business day for routine.
+
+Marcus Bell (Routelark): That's on Scale. You can build a report on time from job created to tech on site, by client, by priority. You can schedule it weekly to go to your account managers.
+
+Cheryl James (Summers & Gonzalez Facility Services): Can I see one?
+
+Marcus Bell (Routelark): Sure. Here, this is a sample SLA report. Green is inside the window, red is outside.
+
+Cheryl James (Summers & Gonzalez Facility Services): This is exactly what I've been building by hand every month. John, this is it.
+
+John Singh (Summers & Gonzalez Facility Services): I'm sold. Honestly, I was sold at the certification filter.
+
+Marcus Bell (Routelark): I love that. So let's talk about what happens next. Who needs to sign off on this?
+
+Cheryl James (Summers & Gonzalez Facility Services): Pamela Ruiz, our COO. She signs anything at this size. But she's not new to this. She's been involved from the beginning, she was on your first discovery call, and she's the one who asked me to find something to replace our current mess. I'll be straight, she's expecting us to come back with a recommendation, and it's going to be you.
+
+Marcus Bell (Routelark): Great. And timing?
+
+Cheryl James (Summers & Gonzalez Facility Services): We want to be live across all regions by September first. Our biggest contract, the school district, renews in August and I want the SLA reporting in place when it does.
+
+Marcus Bell (Routelark): That's very doable for an enterprise rollout if we start in June. We'd phase it, one region at a time.
+
+Cheryl James (Summers & Gonzalez Facility Services): Phasing makes sense. Dallas first.
+
+John Singh (Summers & Gonzalez Facility Services): So what do you need from us?
+
+Marcus Bell (Routelark): The main thing is getting Pamela the recording and a quick summary so she can give the green light.
+
+John Singh (Summers & Gonzalez Facility Services): I'll do that. I'll loop Pamela in today, send her the recording and my notes. And Marcus, send anything you want her to see to me directly. It's john dot singh at summers dot example dot com. Or call my direct line, 555-0147.
+
+Marcus Bell (Routelark): Got it. John dot singh at summers dot example dot com, 555-0147.
+
+John Singh (Summers & Gonzalez Facility Services): That's it.
+
+Cheryl James (Summers & Gonzalez Facility Services): Marcus, this was great. Honestly, I think we're ready. Once Pamela sees this, we'll move.
+
+Marcus Bell (Routelark): Fantastic. Thanks, both of you. I'll watch for John's email.
+
+John Singh (Summers & Gonzalez Facility Services): Talk soon.

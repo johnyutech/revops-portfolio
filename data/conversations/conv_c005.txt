@@ -1,0 +1,63 @@
+Jasmine Patel (Routelark): Hi Susan, hi Chelsea. Thanks for keeping the check-in on the calendar, I know it's a short week with the Fourth coming up.
+
+Susan Weiss (Collins Alarm & Monitoring): Yeah. Hi.
+
+Chelsea Reyes (Collins Alarm & Monitoring): Hi Jasmine.
+
+Jasmine Patel (Routelark): So, I'll be upfront, I pulled your usage before the call and it's dropped quite a bit since April. Jobs created on the board are down by about half, and a lot of jobs aren't getting closed out in the mobile app. I wanted to hear from you what's going on.
+
+Susan Weiss (Collins Alarm & Monitoring): I can tell you exactly what's going on. It's the same thing I told you in March. And in April. The app loses stuff when the techs are offline.
+
+Chelsea Reyes (Collins Alarm & Monitoring): A lot of our installs are in basements. Panel's always in the basement, next to the furnace, no signal. So the tech finishes the install, takes the photos of the panel and the sensor placement, gets the homeowner's signature, and then... nothing. It doesn't show up. Sometimes it shows up four hours later. Sometimes it never shows up at all.
+
+Susan Weiss (Collins Alarm & Monitoring): Last week we had a commercial job, a warehouse out past Route 9, totally rural, and the tech did the whole fire panel inspection on the app. The report never came through. We had to send him back out to redo the photos because the customer needed them for their insurance. That's a two-hour drive each way.
+
+Jasmine Patel (Routelark): I'm really sorry. That's awful, and I know you've raised this before.
+
+Susan Weiss (Collins Alarm & Monitoring): Three times. Three times, and every time it's "engineering's looking at it." I don't know what they're looking at, but it's not fixed.
+
+Jasmine Patel (Routelark): That's fair. I won't give you the same line again.
+
+Chelsea Reyes (Collins Alarm & Monitoring): So, what's happened, and you're probably seeing it in your numbers, is the techs have gone back to paper. They carry the old carbon-copy work orders again. They take photos on their own phones and text them to me. And the signature is on paper.
+
+Susan Weiss (Collins Alarm & Monitoring): And honestly my dispatchers aren't really using the board much anymore either. If the jobs aren't closing out reliably in the app, the board's wrong half the time. So Diane's back on the whiteboard. I can't blame her. She'd rather have something she trusts.
+
+Jasmine Patel (Routelark): That makes sense. If the board's not reflecting reality, it's just extra work.
+
+Susan Weiss (Collins Alarm & Monitoring): Exactly. It's extra work. We're paying for software that's making extra work.
+
+Jasmine Patel (Routelark): I hear you.
+
+Chelsea Reyes (Collins Alarm & Monitoring): And I should tell you, it's gone above us now. Mr. Collins, Gary Collins, the owner, he found out about the warehouse redo. He was not happy. He asked me last week what we're paying for this and why we're still doing paper tickets. I didn't have a great answer.
+
+Susan Weiss (Collins Alarm & Monitoring): He's been asking a lot of questions. He wants to know why it was sold to us as working offline.
+
+Jasmine Patel (Routelark): Okay. That's important, thank you for telling me. I'd like to get in front of Gary directly, rather than have you two carry this for us.
+
+Chelsea Reyes (Collins Alarm & Monitoring): I think he'd want that. He's not going to take it from us much longer.
+
+Jasmine Patel (Routelark): So here's what I'd like to do. First, I'll go to our engineering lead today and get an actual timeline for the offline sync fix. Not "looking at it." A date, or at least a release. I'll get that to you by Monday the seventh.
+
+Susan Weiss (Collins Alarm & Monitoring): Okay. I'll believe it when I see it, but okay.
+
+Jasmine Patel (Routelark): Fair. Second, I want to book an executive check-in with Gary, with me and my director, by the ninth. So he hears it from us, and he can ask whatever he wants.
+
+Chelsea Reyes (Collins Alarm & Monitoring): I'll tell him to expect your email.
+
+Jasmine Patel (Routelark): And third, once we know where the fix stands, I'd like to run a retraining session for your dispatchers. Diane and the team. Partly to get the board set up the way you actually work, so when the sync piece is solid it's worth coming back to.
+
+Susan Weiss (Collins Alarm & Monitoring): I'll be honest, Jasmine, I'm not going to make Diane sit through a training on a tool that loses our jobs. If the sync's fixed, sure. If it's not, there's no point.
+
+Jasmine Patel (Routelark): That's fair. I'll set it up, and we'll time it for once the fix is confirmed.
+
+Chelsea Reyes (Collins Alarm & Monitoring): Okay.
+
+Jasmine Patel (Routelark): Anything else I should know before I go chase this down?
+
+Susan Weiss (Collins Alarm & Monitoring): Just that we've been patient. We really have. I wanted this to work. But I'm tired of explaining to my techs why they're doing everything twice.
+
+Jasmine Patel (Routelark): I understand. And thank you for being straight with me. I'll be in touch by Monday.
+
+Chelsea Reyes (Collins Alarm & Monitoring): Thanks, Jasmine. Have a good Fourth.
+
+Susan Weiss (Collins Alarm & Monitoring): Bye.

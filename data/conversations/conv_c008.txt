@@ -1,0 +1,59 @@
+Ethan Cho (Routelark): Donald, hi — and Christina, nice to meet you. I didn't know you'd be joining.
+
+Christina Montes (Silva Building Services): I asked to be on. I think it's time I heard this directly.
+
+Donald King (Silva Building Services): Christina's our GM. I gave her the background.
+
+Ethan Cho (Routelark): Of course. Happy to have you. So, I wanted to check in on how things are going, and I want to start with the QuickBooks sync, because I know that's been the sore spot.
+
+Donald King (Silva Building Services): It's not a sore spot, Ethan, it's a broken leg. We had another batch of invoices fail last week. Thirty-one jobs closed out in Routelark, and eleven of them never made it to QuickBooks. Two customers didn't sync at all — they're just not there. Our AR clerk found it when a property manager called asking why they hadn't been billed.
+
+Christina Montes (Silva Building Services): That's the part that got my attention. A customer calling us to ask why we haven't billed them. That's embarrassing.
+
+Ethan Cho (Routelark): That's not acceptable, and I'm sorry. We had the August ticket on this, and support thought the mapping change fixed it—
+
+Donald King (Silva Building Services): It fixed it for about three weeks. We raised it in July, again in August, and now it's November. It's the same problem. Invoices and customers not syncing.
+
+Ethan Cho (Routelark): Understood. What's the team doing in the meantime?
+
+Donald King (Silva Building Services): Doing it by hand. Our AR clerk exports the closed jobs every Friday and keys the invoices into QuickBooks herself. And honestly, it's spread. My dispatchers stopped trusting the board's job status because jobs that synced versus didn't looked the same, so two of them went back to the paper schedule on the wall. They update Routelark at the end of the day, if they remember.
+
+Christina Montes (Silva Building Services): So we're paying forty-eight thousand a year for software, and my people are working on paper and re-keying invoices. That's where we are. I don't love that.
+
+Ethan Cho (Routelark): I wouldn't either. Can I take the two pieces separately? On the sync, our integrations team already has last week's invoice examples, and they're digging into why those eleven failed.
+
+Christina Montes (Silva Building Services): I've heard "we're escalating it" from Donald three times now. I'm not trying to be difficult. But I need to see it fixed, not escalated.
+
+Ethan Cho (Routelark): That's fair. I won't promise a date I can't keep.
+
+Donald King (Silva Building Services): I appreciate that, at least.
+
+Ethan Cho (Routelark): On the dispatcher side — that I can do something about right now. If the dispatchers have drifted back to the paper schedule, part of that might be the sync, but part of it is just habit coming back. I'd like to run a retraining session with them. Short, hands-on, on the board. Show them how to see a job's sync status so they're not guessing.
+
+Donald King (Silva Building Services): There's a sync status?
+
+Ethan Cho (Routelark): There's a small icon on the job card. It's easy to miss. That might be part of why everything looked the same.
+
+Donald King (Silva Building Services): Huh. Nobody showed us that.
+
+Christina Montes (Silva Building Services): That's sort of my point. Nobody showed us that, and the sync doesn't work anyway.
+
+Ethan Cho (Routelark): Fair. Can I get on the calendar with the dispatchers? I'd like to do it by next Wednesday, the twelfth.
+
+Donald King (Silva Building Services): Mornings are better. Seven-thirty, before the calls start stacking up.
+
+Ethan Cho (Routelark): Seven-thirty works. I'll run the dispatcher retraining by November twelfth.
+
+Christina Montes (Silva Building Services): Look, Ethan. You seem like you're trying, and I appreciate it. But I'll be honest with you about where my head is. We renew in February. If I'm still having this conversation in January, I'm going to have a hard time justifying it to the owners.
+
+Ethan Cho (Routelark): I understand.
+
+Christina Montes (Silva Building Services): I'm not saying anything's decided. I'm saying the clock's running.
+
+Ethan Cho (Routelark): Heard. Donald, anything else from your side?
+
+Donald King (Silva Building Services): No. Just the sync. Everything else is secondary to the sync.
+
+Ethan Cho (Routelark): Okay. Thank you both. I'll see the dispatchers on the twelfth.
+
+Christina Montes (Silva Building Services): Thanks, Ethan.

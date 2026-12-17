@@ -1,0 +1,89 @@
+Derek Holloway (Routelark): Alright, everybody seeing my screen? This is the Dispatch Board.
+
+Erica Jefferson (Gonzalez Energy Services Co.): We see it. David, can you see it?
+
+David Martinez (Gonzalez Energy Services Co.): Yeah, I'm on. Sorry, I'm eating. It's been one of those mornings.
+
+Derek Holloway (Routelark): No judgment. What happened this morning?
+
+David Martinez (Gonzalez Energy Services Co.): Transformer down at a grain elevator out on Route 9. Had to pull two crews off scheduled meter jobs and send them out there, and then call fourteen customers to reschedule.
+
+Derek Holloway (Routelark): That's a perfect example, actually. Let me show you what that looks like here. So these are your crews, I set up a sample with fifty-two seats like we talked about. Say the transformer call comes in. You drop it on the board, and you can see who's closest and who has the right certifications. Drag it onto, say, the Hollis crew. Their meter jobs get flagged and bumped, and you can reassign them right here instead of starting from scratch.
+
+Erica Jefferson (Gonzalez Energy Services Co.): Okay, that's nice. Right now that's a whiteboard and me yelling.
+
+David Martinez (Gonzalez Energy Services Co.): She does yell.
+
+Erica Jefferson (Gonzalez Energy Services Co.): I yell professionally.
+
+Derek Holloway (Routelark): Ha. And on Growth you get route optimization, so each morning the meter routes get sequenced automatically. When you bump jobs, it re-optimizes what's left of the day.
+
+Erica Jefferson (Gonzalez Energy Services Co.): How do the crews see it?
+
+Derek Holloway (Routelark): Mobile App. Job details, map, photos of the meter or equipment, customer signature, and it works offline when they're out in the fields with no signal.
+
+David Martinez (Gonzalez Energy Services Co.): That's most of our service area. Okay. I'm going to jump to the stuff I'm worried about, if that's alright.
+
+Derek Holloway (Routelark): Please.
+
+David Martinez (Gonzalez Energy Services Co.): Price. Thirty-three five a year is more than we were thinking. We're not a big outfit. Our owner set aside about twenty-five thousand for this kind of tool. So we're eighty-five hundred over.
+
+Derek Holloway (Routelark): Understood. Can I ask how you got to fifty-two seats?
+
+David Martinez (Gonzalez Energy Services Co.): Honestly, I took our headcount from the payroll report. That includes some seasonal guys who are only on from April to October, and a couple of apprentices who ride with a lead and wouldn't need their own login.
+
+Derek Holloway (Routelark): That could change the number quite a bit. If it's more like forty, you're closer to twenty-six thousand.
+
+David Martinez (Gonzalez Energy Services Co.): Still over, but closer. I'd need to go through the list.
+
+Derek Holloway (Routelark): Okay. What's the second thing?
+
+Erica Jefferson (Gonzalez Energy Services Co.): QuickBooks. That's mine. We're on QuickBooks Desktop, and our office manager, Cheryl, runs all the billing out of it. Every job we do for the co-ops gets invoiced with specific item codes. If connecting your system means Cheryl has to rebuild anything, she's going to fight it.
+
+Derek Holloway (Routelark): The QuickBooks integration on Growth syncs completed jobs as invoices, and our onboarding team maps your item codes during setup.
+
+Erica Jefferson (Gonzalez Energy Services Co.): But how much of that is on Cheryl? She's one person, she does payroll too.
+
+Derek Holloway (Routelark): Some of it does need her. She knows which item codes go with which job types, so she'd need to sit with our onboarding team for the mapping.
+
+Erica Jefferson (Gonzalez Energy Services Co.): How long?
+
+Derek Holloway (Routelark): It depends on how many item codes you have and how clean they are.
+
+Erica Jefferson (Gonzalez Energy Services Co.): We have a lot. Like, a lot. Some of them date back to when Mr. Gonzalez's dad ran the company.
+
+David Martinez (Gonzalez Energy Services Co.): There's one called "misc pole thing."
+
+Derek Holloway (Routelark): Ha. Okay, that's helpful context. I don't want to wave this away. Let me get you the actual integration guide so Cheryl can see exactly what's involved.
+
+Erica Jefferson (Gonzalez Energy Services Co.): Yeah, I'd rather she read it herself. I'm still not sure how big a job this is.
+
+Derek Holloway (Routelark): Fair. Can I ask about the decision itself? Who signs off?
+
+David Martinez (Gonzalez Energy Services Co.): Mr. Gonzalez. Ray Gonzalez, the owner. He's involved, he's the one who asked us to look at software in the first place, and he wanted a report back after this call. Erica and I make the recommendation, he signs.
+
+Derek Holloway (Routelark): And your timing?
+
+David Martinez (Gonzalez Energy Services Co.): We want to decide by mid-January and be running by March first. That gives us a month before the seasonal guys come back.
+
+Derek Holloway (Routelark): That works. So, next steps. Can I suggest two things?
+
+David Martinez (Gonzalez Energy Services Co.): Go ahead.
+
+Derek Holloway (Routelark): First, I'll send you the QuickBooks integration guide by Wednesday the twenty-fifth, before the holiday, so Cheryl has it.
+
+Erica Jefferson (Gonzalez Energy Services Co.): Good.
+
+Derek Holloway (Routelark): And David, could you confirm the actual technician seat count? Who really needs a login?
+
+David Martinez (Gonzalez Energy Services Co.): Yeah. I'll go through the roster and get you a real number by the twenty-ninth.
+
+Derek Holloway (Routelark): Perfect. Then we'll see where the price lands.
+
+David Martinez (Gonzalez Energy Services Co.): Okay. I'm not promising anything. Even with fewer seats, it might still be more than Ray wants to spend. And the QuickBooks thing has to make sense for Cheryl.
+
+Derek Holloway (Routelark): Understood. I appreciate you being upfront.
+
+Erica Jefferson (Gonzalez Energy Services Co.): Thanks, Derek. The board does look good.
+
+David Martinez (Gonzalez Energy Services Co.): Yeah, it does. Talk soon.

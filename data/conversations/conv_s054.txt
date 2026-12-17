@@ -1,0 +1,63 @@
+Priya Raman (Routelark): Tyler, thanks for hopping on. Did you have a good week?
+
+Tyler Davis (Rodriguez Vertical Transport LLC): Busy. We had a hydraulic unit leak at a parking garage downtown and the whole thing turned into a two-day job. But fine. Let's do this.
+
+Priya Raman (Routelark): Okay. So, I set up a sandbox with your branches. Twenty-four seats, I used the mechanic names from the list you sent. I'll share my screen.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): Okay. I see it.
+
+Priya Raman (Routelark): This is the Dispatch Board. Each row is a mechanic, each block is a job. You've got maintenance visits in blue, callbacks in orange, and the one red one is a mock entrapment I put in at the hospital on Grant Street.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): You put an entrapment in the demo. Nice. Very realistic. Ha.
+
+Priya Raman (Routelark): I try. So if your dispatcher needs to move it, they just drag it to another mechanic, and the mechanic's phone updates in a few seconds. Let me show you the phone view.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): Is this the same app for helpers and mechanics?
+
+Priya Raman (Routelark): Same app. You can control what each role sees. A mechanic sees the full job, the equipment history for that car, past callbacks, and the notes. They close it out with photos and a signature from the building contact.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): Does it work in the pit? There's no signal down there half the time.
+
+Priya Raman (Routelark): Yes, there's offline mode. They can work the job, take the photos, get the signature, and it syncs when they're back in range.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): Okay. That's good. So the board looks good. The app looks good. My concern isn't really either of those.
+
+Priya Raman (Routelark): What's on your mind?
+
+Tyler Davis (Rodriguez Vertical Transport LLC): The money side. Billing. We're on QuickBooks right now. Every maintenance contract is billed monthly, callbacks are billed time and materials, and modernization jobs are billed by progress. Our office manager, Lorena, spends a good chunk of every week rekeying tickets from the mechanics' paper sheets into QuickBooks. If we switch, I don't want to trade rekeying paper for rekeying from your system.
+
+Priya Raman (Routelark): That's fair. So on Starter there's no direct QuickBooks sync. The way most Starter customers handle it is an export of completed jobs that gets imported into QuickBooks. If you want an automatic sync, that's on Growth.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): Right, that's what I thought. And the export, how much cleanup is that? Because Lorena's going to ask me, and I don't want to tell her it's easy and then have her be stuck.
+
+Priya Raman (Routelark): It depends on how your QuickBooks is set up. If your customers and items line up with how jobs are set up in Routelark, it's pretty clean. If not, there's some mapping work up front.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): See, that's the part I'm not sure about. Our QuickBooks is a little bit of a mess. Lorena's been doing it her way for a long time. I don't know how much work it'd take to get them to line up. And our modernization billing is weird. I don't know if your export can even handle progress billing.
+
+Priya Raman (Routelark): That's a good question, and I don't want to guess. Let me get you the integration guide, it covers the Starter export and the Growth sync, including how the field mapping works. Then you and Lorena can look at it with your actual setup.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): Okay. I'll be honest, until I see that, I can't say this works for us. The billing piece is a big deal.
+
+Priya Raman (Routelark): Understood. Can I ask, on the budget side, where are you?
+
+Tyler Davis (Rodriguez Vertical Transport LLC): We had about ten to twelve thousand set aside for this. Your number's in that range. So it's not about the price. It's about whether it actually saves Lorena time.
+
+Priya Raman (Routelark): Great. And who signs off on something like this?
+
+Tyler Davis (Rodriguez Vertical Transport LLC): Mr. Rodriguez. Hector Rodriguez, the owner. He signs everything. He's actually pretty involved, he was going to be on this call until the garage job came up. He's been asking me every week how this is going.
+
+Priya Raman (Routelark): That's great to hear. Would it help if I sent the materials to both of you?
+
+Tyler Davis (Rodriguez Vertical Transport LLC): Send it to me and I'll forward it. Actually, here, take Lorena's email too, she should see the integration piece directly. It's lorena dot ruiz at rodriguez dot example dot com.
+
+Priya Raman (Routelark): Got it. Lorena dot ruiz at rodriguez dot example dot com.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): Yep.
+
+Priya Raman (Routelark): Okay, so to sum up. I'll share the QuickBooks and NetSuite integration guide by November twenty-seventh, and I'll send a revised proposal by the twenty-seventh as well. I'll show the Growth sync as an option next to Starter, so you can see what the difference costs.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): That'd be helpful. I'm not saying yes or no yet. I need to see the billing piece first.
+
+Priya Raman (Routelark): Totally understand. Have a good Thanksgiving if I don't talk to you before.
+
+Tyler Davis (Rodriguez Vertical Transport LLC): You too, Priya. Thanks.

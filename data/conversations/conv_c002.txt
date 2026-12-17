@@ -1,0 +1,71 @@
+Jasmine Patel (Routelark): Hi Eric, hi Seth. Thanks for joining. I know it's been a little while since our last check-in, so I appreciate you making time this Wednesday.
+
+Eric Martin (Stanley Medical Systems Service): Yeah. Hi.
+
+Seth Elliott (Stanley Medical Systems Service): Hi Jasmine.
+
+Jasmine Patel (Routelark): So I usually start with what I'm seeing on our side, and then I want to hear from you. Looking at the usage numbers for the last month, the Dispatch Board logins are down quite a bit. In December your dispatchers were in there every day. In February, it's been two or three days a week. And on the mobile app side, about a third of the techs haven't completed a job in the app in the last couple of weeks.
+
+Eric Martin (Stanley Medical Systems Service): Yeah, that tracks.
+
+Jasmine Patel (Routelark): Can you help me understand what's going on?
+
+Eric Martin (Stanley Medical Systems Service): I mean, honestly, it's the same thing I told you in November. And in January. The app doesn't hold onto stuff when the guys are offline.
+
+Jasmine Patel (Routelark): The offline sync issue.
+
+Eric Martin (Stanley Medical Systems Service): The offline sync issue. A lot of our work is in hospital basements. Sterile processing, imaging suites, the biomed shops. There's no signal down there. The guys do a PM on an autoclave, take the photos, get the signature from the charge nurse, close out the job, and then the whole thing just... isn't there. Sometimes it shows up four hours later. Sometimes it never shows up.
+
+Seth Elliott (Stanley Medical Systems Service): Last week we had a whole PM report for an ultrasound unit just vanish. Photos, signature, readings. We had to send Kyle back to redo it, and the hospital was not thrilled, because they had to pull the machine out of service a second time.
+
+Jasmine Patel (Routelark): I'm really sorry. That's a real cost, and that's on us.
+
+Eric Martin (Stanley Medical Systems Service): And I know you logged it. You told me engineering was on it. That was November. It's almost March.
+
+Jasmine Patel (Routelark): You're right. I don't have a fix date for you today, and I know that's not what you want to hear.
+
+Eric Martin (Stanley Medical Systems Service): It's not.
+
+Seth Elliott (Stanley Medical Systems Service): So here's what's happened, and I want you to understand it's not because the guys are lazy. After the second or third time a job disappeared, the techs started doing paper backup. They fill out the old paper PM sheet in the truck, and then maybe they do the app later, maybe not. And honestly a lot of them just stopped bothering with the app part.
+
+Eric Martin (Stanley Medical Systems Service): And once the techs aren't updating jobs in the app, the board's wrong. So my dispatchers stopped trusting the board. They went back to the whiteboard and calling the guys. Leslie's literally got the whiteboard back up in the dispatch office. The one we took down in September.
+
+Jasmine Patel (Routelark): Oh, no.
+
+Eric Martin (Stanley Medical Systems Service): Yeah. Bob from purchasing walked by and made a joke about it.
+
+Jasmine Patel (Routelark): So it sounds like the offline issue kicked off the whole chain. Techs stopped trusting the app, the board's out of date, and dispatch went back to the old way.
+
+Eric Martin (Stanley Medical Systems Service): That's exactly it.
+
+Seth Elliott (Stanley Medical Systems Service): And look, Jasmine, you've been great. You always answer. I'm not mad at you. I'm frustrated with the product. We paid for something that was supposed to get us off paper and we're back on paper.
+
+Jasmine Patel (Routelark): I hear you, and I think that's fair. Can I ask, are there any techs for whom it's working? People in areas with better coverage?
+
+Eric Martin (Stanley Medical Systems Service): The guys doing the clinics and the outpatient surgery centers, mostly. Above ground, good signal. They're fine. But the hospital work is like sixty percent of our volume.
+
+Jasmine Patel (Routelark): Okay. Here's what I'd like to propose, and tell me if it's useless. Your dispatchers have basically stepped away from the board. If we can get them back on it, even while I'm pushing engineering on the sync issue, you'd at least have the scheduling side working again. I'd like to run a retraining session with Leslie and the dispatch team. Walk through the board fresh, show them how to flag jobs that are pending sync, so they can see when a tech has closed something offline that hasn't come through yet.
+
+Eric Martin (Stanley Medical Systems Service): There's a way to see that?
+
+Jasmine Patel (Routelark): There's a status for jobs the tech marked done but that haven't fully uploaded. It won't fix the data loss, but it'll make the board more honest.
+
+Eric Martin (Stanley Medical Systems Service): I mean, sure. We can do that. I'm not going to promise the team will be excited. Leslie's pretty attached to her whiteboard at this point.
+
+Jasmine Patel (Routelark): Understood. I'll set up the retraining with Leslie's team.
+
+Seth Elliott (Stanley Medical Systems Service): That's fine. I'll say this, though. The board was never the problem. The app is the problem. Training doesn't fix the basement.
+
+Jasmine Patel (Routelark): No, it doesn't. I know.
+
+Seth Elliott (Stanley Medical Systems Service): We've got the renewal coming up in May. I'm not going to say anything about that today. But I'm going to have to explain to our owner why we're paying fifty-six thousand dollars a year for a whiteboard.
+
+Jasmine Patel (Routelark): I understand. I'll do everything I can on my end.
+
+Seth Elliott (Stanley Medical Systems Service): Okay.
+
+Eric Martin (Stanley Medical Systems Service): Anything else?
+
+Jasmine Patel (Routelark): No, I think that's it for today. Thank you both for being honest. I'd rather hear it than not.
+
+Eric Martin (Stanley Medical Systems Service): Yeah. Talk soon.

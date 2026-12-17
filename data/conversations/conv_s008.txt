@@ -1,0 +1,67 @@
+Owen Gallagher (Routelark): Alan, Joshua, good afternoon. Thanks for getting back on with me. I know this one got rescheduled twice.
+
+Joshua Reyes (Romero Lift Services): That's on us. Quarter-end. Things are calmer now.
+
+Alan Lane (Romero Lift Services): Before we start, Gina says hi, by the way. She called me last night to check how things were going.
+
+Owen Gallagher (Routelark): Oh, good. Tell her hi back. We've done a lot of projects with Gina over the years — she really knows the lift and elevator world.
+
+Alan Lane (Romero Lift Services): She does. Honestly, she's the reason you're on our shortlist at all. She ran our dispatch assessment last spring, and when she said Routelark was the one she'd put her own name behind, we listened. Joshua and I trust her judgment.
+
+Joshua Reyes (Romero Lift Services): We've worked with Gina for six years. When she tells us something, it's usually right.
+
+Owen Gallagher (Routelark): That means a lot. So, where I'd like to land today: we've got the Scale proposal for 258 seats, named CSM, SSO, the API, custom reporting. I wanted to go through the commercial terms and anything still open on your side.
+
+Joshua Reyes (Romero Lift Services): Let me tell you where we are, because I'd rather be direct. The pricing isn't the issue. The proposal is fair, and Gina told us it would be. The issue is the thing Alan raised on the demo.
+
+Alan Lane (Romero Lift Services): The arrival texts.
+
+Owen Gallagher (Routelark): The customer-facing SMS ETAs.
+
+Alan Lane (Romero Lift Services): Right. So, our customers are building managers and property companies. When we have a tech heading to an entrapment call or even a routine inspection, the building manager wants a text: your technician is twenty minutes out. We committed to that in two of our biggest service contracts last year. It's in the contract language. Right now we do it by hand — dispatch sends texts from a shared phone, and it's a mess. The whole point of replacing our system was to automate it.
+
+Owen Gallagher (Routelark): I hear you. And I want to be straight with you, the same way you are with me. Routelark doesn't send customer-facing SMS arrival-time texts to end customers today. The ETA lives on the Dispatch Board and in the app, but it doesn't go out to your building managers automatically.
+
+Joshua Reyes (Romero Lift Services): And we asked last time whether it's coming.
+
+Owen Gallagher (Routelark): I went back to product after the demo. It's on the roadmap, but I can't give you a committed date, and I'm not going to make one up to get a signature.
+
+Alan Lane (Romero Lift Services): I appreciate that. I do. But that's kind of the answer that worries me.
+
+Owen Gallagher (Routelark): Could the API bridge it? On Scale you get full API access. Some teams pull the ETA and send texts through their own messaging setup.
+
+Alan Lane (Romero Lift Services): I looked at that. I have two people in IT. Building and maintaining our own texting service on top of a new dispatch system — that's not something I can take on. And if it breaks at two in the morning during an entrapment call, it's my phone that rings, not yours.
+
+Owen Gallagher (Routelark): That's fair.
+
+Joshua Reyes (Romero Lift Services): Here's our timeline, and why it matters. Our current system contract ends June 30th. We need to decide by the end of this month and be live by the first week of August, because we're adding the Harrington portfolio — that's about forty more buildings — and those contracts also have the arrival notification requirement. We can't go into that with dispatchers texting from a shared phone.
+
+Owen Gallagher (Routelark): Understood. So the decision is end of May, go-live early August.
+
+Joshua Reyes (Romero Lift Services): Right. And for what it's worth, I'm the one who signs. Alan makes the technical call and I sign the contract. We're both here, so you're hearing it from both of us.
+
+Owen Gallagher (Routelark): I appreciate you both being on.
+
+Alan Lane (Romero Lift Services): I'll be honest, Owen, this is frustrating. I really like the board. The techs who did the pilot liked the app. Our dispatcher Teresa said it was the first system she didn't want to throw out the window. If it weren't for this one thing, we'd be signing today.
+
+Owen Gallagher (Routelark): Is there any version of this where you go live without the texts at first and we revisit?
+
+Joshua Reyes (Romero Lift Services): We talked about that internally. We can't. It's a contract requirement with our two biggest clients, and the new portfolio. If we miss notifications, we're in breach. I can't sign a quarter-million-dollar software contract that puts our biggest service contracts at risk.
+
+Owen Gallagher (Routelark): No, I understand. I'd make the same call.
+
+Alan Lane (Romero Lift Services): I'm going to have to call Gina and tell her. She's going to be disappointed too. She really thought this would be a fit.
+
+Owen Gallagher (Routelark): She's been great to work with, and I don't want this to reflect badly on her recommendation. It was a good recommendation — it's one feature.
+
+Joshua Reyes (Romero Lift Services): It is one feature. It's just the one we can't live without.
+
+Owen Gallagher (Routelark): Okay. I'm not going to push you on this. If the SMS piece changes on our side, I'd like to be able to call you, even if it's next year.
+
+Alan Lane (Romero Lift Services): You can call. I just can't promise where we'll be by then.
+
+Joshua Reyes (Romero Lift Services): Thanks for being honest about the roadmap, Owen. Most vendors would have told us it's coming next quarter.
+
+Owen Gallagher (Routelark): I'd rather lose the deal than have you find out in October. Thanks, both of you. Take care.
+
+Alan Lane (Romero Lift Services): You too.

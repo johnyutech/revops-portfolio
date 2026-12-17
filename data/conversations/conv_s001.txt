@@ -1,0 +1,81 @@
+Owen Gallagher (Routelark): Okay, I think the screen share is up. Can you both see the Dispatch Board? It should be a grid with technician names down the left side.
+
+Rachel Mason (Fowler Elevator Inc.): Yep, we see it. Sorry, it's quiet here this week. Half the office is still out after Christmas, so if you hear a phone ringing in the background, ignore it.
+
+Owen Gallagher (Routelark): No problem at all. Thanks for taking a call the day after Christmas. Jonathan, I know you wanted to see the board with something close to your real setup, so I loaded about twenty sample technicians and a mix of maintenance visits and callbacks.
+
+Jonathan Morris (Fowler Elevator Inc.): Good. Our day is mostly preventive maintenance routes, then entrapment calls that blow the whole plan up. That second part is what I care about.
+
+Owen Gallagher (Routelark): Right. So say you get an entrapment call at a mid-rise on the east side. Rachel, you'd drop the job here, and the board shows who's closest and who's certified for that equipment. You drag it onto, let's say, Dave's row, and his maintenance visit at ten slides to the afternoon automatically. Dave gets a push notification on the Mobile App with the address, the elevator ID, the access notes, everything.
+
+Rachel Mason (Fowler Elevator Inc.): Okay, that's nicer than what we do now, which is me calling Dave and then calling the building manager and then updating a spreadsheet.
+
+Owen Gallagher (Routelark): And on the tech side, they can take photos of the controller, capture the building manager's signature, and it works offline, which I know matters in machine rooms and basements.
+
+Jonathan Morris (Fowler Elevator Inc.): It matters a lot. Half our guys lose signal the minute they walk into a hoistway.
+
+Owen Gallagher (Routelark): Then route optimization, which is part of Growth. For your maintenance routes it'll sequence the stops each morning based on location and time windows.
+
+Rachel Mason (Fowler Elevator Inc.): Can I ask about something on the board? When someone's on vacation, where does that show up? Like if Marco is out the whole week of the fourteenth?
+
+Owen Gallagher (Routelark): Today you'd block his row with an unavailable event for those days. It works, but it's a manual block.
+
+Rachel Mason (Fowler Elevator Inc.): Hm. Honestly what I'd love is a real time-off calendar right inside the Dispatch Board. Like the techs request PTO, I approve it, and it just greys out their row. Right now I keep a paper calendar on the wall for that.
+
+Owen Gallagher (Routelark): That's a really good request. I'll pass it to product, I've heard similar things from other dispatch teams.
+
+Rachel Mason (Fowler Elevator Inc.): Great. Then the other thing, and Jonathan you know I'm going to bring this up.
+
+Jonathan Morris (Fowler Elevator Inc.): Go ahead.
+
+Rachel Mason (Fowler Elevator Inc.): Our building managers want a text when the tech is on the way. Like, "your technician will arrive around 2:15." Can the system send that to the customer?
+
+Owen Gallagher (Routelark): So, today, no. We don't have customer-facing SMS arrival texts. The tech can update status in the app, and your office sees it, but we don't text the end customer directly.
+
+Rachel Mason (Fowler Elevator Inc.): Oh. Okay. That's, um, that's kind of a big one for us. I spend probably an hour a day answering "where's my tech" calls from property managers.
+
+Owen Gallagher (Routelark): I hear you. Some customers have the office send a quick text manually off the status change, but I won't pretend that's the same thing.
+
+Rachel Mason (Fowler Elevator Inc.): No, it's not the same thing.
+
+Jonathan Morris (Fowler Elevator Inc.): Let's park that for a minute. Owen, I want to talk numbers, because that's where this lives or dies, frankly.
+
+Owen Gallagher (Routelark): Sure. So based on the fifty-nine seats we scoped, on Growth at fifty-five per seat per month, annual, you're at roughly thirty-two thousand seven hundred a year.
+
+Jonathan Morris (Fowler Elevator Inc.): Yeah. That's what I saw on the proposal, and that's the problem. I went to our CFO before the holiday and the number I got approved for this whole category was twenty, maybe twenty-two thousand a year. That's the range. We're more than ten grand over.
+
+Owen Gallagher (Routelark): Okay. Can I ask, is the seat count firm? Some customers don't put office staff on full seats.
+
+Jonathan Morris (Fowler Elevator Inc.): The fifty-nine is technicians plus Rachel and two dispatchers. We already trimmed it. We're not putting fewer techs on it, that defeats the purpose.
+
+Owen Gallagher (Routelark): Understood. What about Starter? It's forty per seat, so you'd be around twenty-eight thousand. You'd lose route optimization and the QuickBooks integration, though.
+
+Jonathan Morris (Fowler Elevator Inc.): Still over. And then I'm paying for something without the routing piece, which was half of why we're looking.
+
+Rachel Mason (Fowler Elevator Inc.): And still no ETA texts either way.
+
+Owen Gallagher (Routelark): Right. Let me ask, who actually signs the contract on your end? Is that you, Jonathan, or does it go to the CFO?
+
+Jonathan Morris (Fowler Elevator Inc.): I sign anything operational. I'm the one who decides, and I'm right here on this call. But I don't sign something the CFO already told me is outside the budget. That's not how it works at Fowler.
+
+Owen Gallagher (Routelark): Fair. And when were you hoping to be live?
+
+Jonathan Morris (Fowler Elevator Inc.): We wanted a decision by end of January and to be running by March first, before the spring maintenance contracts renew. That was the plan.
+
+Owen Gallagher (Routelark): Okay. I can go back and see what kind of flexibility I have on a multi-year term. I don't want to promise anything I can't do, but there's sometimes room there.
+
+Jonathan Morris (Fowler Elevator Inc.): Look, I appreciate that, I do. But we're talking about a ten-thousand-dollar gap, and a small discount for locking in three years doesn't get me there. And I'm not going to go back to our CFO and ask for more money on something I already told him would fit. I've been in this job too long to burn that credibility.
+
+Rachel Mason (Fowler Elevator Inc.): I did like the board. I was just hoping the texting piece would be there.
+
+Jonathan Morris (Fowler Elevator Inc.): But the price is the deal-breaker. I can't get it approved. It's that simple.
+
+Owen Gallagher (Routelark): That's really clear, and I appreciate you being straight with me instead of letting this drag on.
+
+Jonathan Morris (Fowler Elevator Inc.): Yeah. I'm a little frustrated, to be honest, because we spent time on this in November and I sort of assumed the pricing would land closer to what we talked about early on.
+
+Owen Gallagher (Routelark): That's fair. I'm sorry to hear it. I'll make sure the PTO calendar and the ETA text feedback get to our product team either way.
+
+Jonathan Morris (Fowler Elevator Inc.): Sure. Thanks, Owen. Happy new year.
+
+Owen Gallagher (Routelark): Happy new year to you both.

@@ -1,0 +1,59 @@
+Priya Raman (Routelark): Hi Michael, hi Kristen. Thanks for jumping on. How's November treating you?
+
+Kristen Garrett (Eaton & Diaz Climate Services): Furnace season. Every tech we have is doing heat exchanger inspections and no-heat calls. So, you know, the usual.
+
+Michael Jones (Eaton & Diaz Climate Services): We had a guy do nine calls yesterday. Nine. I bought him lunch.
+
+Priya Raman (Routelark): That's a big day. Okay, so I know the main thing you wanted to cover today was the accounting side before you sign off.
+
+Michael Jones (Eaton & Diaz Climate Services): Yeah, that's the last thing holding us up, honestly. Kristen?
+
+Kristen Garrett (Eaton & Diaz Climate Services): So, we're on QuickBooks Online. Our bookkeeper, Sandra, has it set up exactly how she likes it, the customer list, the item codes for parts, all of it. My worry is that hooking Routelark up to it is going to be this huge project. Last time we connected something to QuickBooks it duplicated half our customers and Sandra almost quit.
+
+Priya Raman (Routelark): Oh no. Okay, that's a fair worry. Let me walk through how it actually works. First thing, on Starter, the QuickBooks integration isn't included out of the box, that's a Growth feature. But since you asked about it on the last call, I checked, and we can do a one-way export for invoicing on Starter. Completed jobs go into QuickBooks as draft invoices. Nothing touches your customer list unless Sandra approves it.
+
+Kristen Garrett (Eaton & Diaz Climate Services): So it doesn't create new customers on its own?
+
+Priya Raman (Routelark): Correct. It matches on the customer name and address you already have. If it can't find a match, it flags it for Sandra in a review queue instead of creating a duplicate.
+
+Kristen Garrett (Eaton & Diaz Climate Services): Okay. That's honestly the part I was scared of.
+
+Priya Raman (Routelark): And setup is usually about an hour with our onboarding team. They map your item codes once, you run a test batch with five or six jobs, and Sandra checks them before anything goes live.
+
+Michael Jones (Eaton & Diaz Climate Services): An hour. Kristen, that's less than the meeting we had about whether to have this meeting.
+
+Kristen Garrett (Eaton & Diaz Climate Services): Ha. Okay, fair. If Sandra gets to check a test batch first, I'm comfortable. That actually answers it.
+
+Priya Raman (Routelark): Great. I'll send over the written integration guide too, so Sandra can read through it ahead of time. It has screenshots of the review queue.
+
+Kristen Garrett (Eaton & Diaz Climate Services): Please do. She'll want it in writing.
+
+Priya Raman (Routelark): And I'd like to set up a short technical deep-dive with your IT person, just to confirm the login setup and the QuickBooks permissions. Who would that be?
+
+Michael Jones (Eaton & Diaz Climate Services): That's Tony, he's our outside IT guy. He's part-time, but he's good. His email is tony.reyes@eaton.example.com.
+
+Priya Raman (Routelark): Perfect, tony dot reyes at eaton dot example dot com. I'll reach out to him and get that on the calendar.
+
+Michael Jones (Eaton & Diaz Climate Services): Good. Now, the money side. We've got about twelve thousand a year set aside for this. Your number was eleven-eight for twenty-seven seats, right?
+
+Priya Raman (Routelark): That's right, twenty-seven seats on Starter, about eleven thousand eight hundred annually.
+
+Michael Jones (Eaton & Diaz Climate Services): So we're inside the budget. That's why I'm happy. I just want the revised proposal to show the QuickBooks export spelled out, so nobody's surprised later.
+
+Priya Raman (Routelark): Absolutely. I'll send a revised proposal with the export line included by November fifteenth.
+
+Michael Jones (Eaton & Diaz Climate Services): Good. And just so you know where this lands, I sign it. I'm the one approving the spend, and Mr. Diaz has already told me it's my decision. I've been in every call, so no surprises on our end.
+
+Priya Raman (Routelark): That's great. So, to make sure I have it right: I'll schedule the technical deep-dive with Tony, I'll send the QuickBooks integration guide for Sandra, and I'll get you a revised proposal by the fifteenth.
+
+Kristen Garrett (Eaton & Diaz Climate Services): That's it.
+
+Michael Jones (Eaton & Diaz Climate Services): And when that proposal shows up, I'll sign it. We're ready. I've been wanting to get off the whiteboard for two years.
+
+Priya Raman (Routelark): I love hearing that. Your techs are going to like the Mobile App, too. No more calling the office to ask for the next address.
+
+Michael Jones (Eaton & Diaz Climate Services): That alone is going to save Kristen an hour a day.
+
+Kristen Garrett (Eaton & Diaz Climate Services): At least. Okay, I have to run, someone's no-heat call just escalated. Thanks, Priya.
+
+Priya Raman (Routelark): Thanks, both of you. Talk soon.

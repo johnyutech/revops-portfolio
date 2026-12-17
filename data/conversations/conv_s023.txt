@@ -1,0 +1,59 @@
+Priya Raman (Routelark): Morning, Daniel. Is Ashley joining?
+
+Daniel Morgan (King Utility Services): She's walking in now. Ashley, it's Priya from Routelark.
+
+Ashley Turner (King Utility Services): Hey Priya. Sorry, the yard was chaos this morning. Two bucket trucks wouldn't start in the cold.
+
+Priya Raman (Routelark): December will do that. Thanks for making time. I wanted to go over the Growth proposal — 122 seats, Route Optimization, the NetSuite integration — and see where you're at.
+
+Ashley Turner (King Utility Services): I'll be straight with you, because you've been good to work with. We're not in a great place on this.
+
+Priya Raman (Routelark): Okay. Tell me what's going on.
+
+Ashley Turner (King Utility Services): Two things. First is price. Your proposal came in at about seventy-seven thousand a year. Our budget for this was sixty thousand, and that number came from finance, not me. Fifty-five a seat is a lot when two-thirds of our crew are linemen who only need to see the next pole location.
+
+Priya Raman (Routelark): I understand. We did come down on the onboarding fee in the last revision—
+
+Ashley Turner (King Utility Services): You did, and I appreciated it. But we're still seventeen thousand over. That's a gap I can't close by myself.
+
+Daniel Morgan (King Utility Services): And the second thing is on my side. The NetSuite integration. I walked our controller through your setup guide, and she came back pretty worried. We bill utilities on work orders with unit pricing — per pole, per span, per meter — and mapping all of that into NetSuite looks like a lot of work. She's one person. She's not going to have time to sit in workshops for six weeks.
+
+Priya Raman (Routelark): Our implementation team does a lot of that mapping. It's not all on her.
+
+Daniel Morgan (King Utility Services): I told her that. She read the guide anyway and said it still looks like a big lift on her end — testing, reconciling the first few billing cycles. She's not convinced.
+
+Priya Raman (Routelark): That's fair. Can I ask — is anything else in the picture? Are you looking at other options?
+
+Ashley Turner (King Utility Services): Yeah. We've been running an evaluation with Truvane in parallel. They came in under our sixty, and they're telling us their accounting connector is basically plug-and-play.
+
+Priya Raman (Routelark): Have you seen it running with your billing setup?
+
+Ashley Turner (King Utility Services): Not fully, but our controller felt better about their demo. And the price is the price.
+
+Daniel Morgan (King Utility Services): For what it's worth, Priya, I liked your route optimization better. The map was cleaner. But I'm not the one paying for it.
+
+Priya Raman (Routelark): Who is, ultimately? Who signs on this?
+
+Ashley Turner (King Utility Services): That's me. I own the budget for field ops and I sign the contract. Daniel's recommendation matters a lot, but I make the call, and I'm on this call.
+
+Priya Raman (Routelark): Okay. Is there any version of this where we could work with you? A smaller rollout, maybe starting with your dispatchers and crew leads?
+
+Ashley Turner (King Utility Services): We thought about splitting it. But then we're running two systems for the linemen, and that defeats the point. And it doesn't solve the NetSuite worry.
+
+Daniel Morgan (King Utility Services): Plus we'd still have the same integration work either way.
+
+Priya Raman (Routelark): That's true.
+
+Ashley Turner (King Utility Services): Look, I'm frustrated about it too. We spent a lot of time with you, and I don't love walking away from a product my service manager prefers. But between being seventeen grand over budget and our controller dreading the NetSuite work, we're going to go with Truvane. I wanted to tell you directly instead of letting it drift.
+
+Priya Raman (Routelark): I really appreciate that. It's not the news I wanted, but it's better than radio silence.
+
+Daniel Morgan (King Utility Services): Oh, one thing before you go — something I'd have asked for regardless. If you ever add a time-off calendar inside the Dispatch Board, so crews can see who's on PTO without me keeping a separate spreadsheet, that would be big for outfits like ours. Storm season, everybody's trying to bank days.
+
+Priya Raman (Routelark): That's great feedback. I'll pass the PTO calendar idea to our product team.
+
+Ashley Turner (King Utility Services): Thanks, Priya. Sorry it didn't work out.
+
+Priya Raman (Routelark): Me too. Good luck with the trucks.
+
+Daniel Morgan (King Utility Services): Ha. Thanks.

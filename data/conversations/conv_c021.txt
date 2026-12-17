@@ -1,0 +1,77 @@
+Stephanie Leonard (Coastal Communications): Ethan, hi. Richard's going to be a minute late, he's finishing up with a crew lead.
+
+Ethan Cho (Routelark): No problem. How are you, Stephanie?
+
+Stephanie Leonard (Coastal Communications): Good. Busy. We just started a fiber build-out for a county school district, about forty sites. So everyone's a little stretched.
+
+Ethan Cho (Routelark): Congratulations, that's a big job.
+
+Stephanie Leonard (Coastal Communications): It is. Oh, here's Richard.
+
+Richard Brown (Coastal Communications): Sorry, sorry. One of my crew leads had a question about a splice schedule. Hi, Ethan.
+
+Ethan Cho (Routelark): Hi Richard. No worries. So this is just our quarterly check-in. I pulled some numbers and wanted to walk through them, then hear what's on your minds.
+
+Stephanie Leonard (Coastal Communications): Sounds good.
+
+Ethan Cho (Routelark): So, overall, things look steady. You've got ninety-four of your ninety-eight seats active in the last thirty days. That's high. Dispatchers are on the board every day, and route optimization is being used for most of your residential install routes.
+
+Richard Brown (Coastal Communications): Yeah, the residential installs are where it really helps. Those are tight time windows and a lot of stops.
+
+Ethan Cho (Routelark): And your average jobs per tech per day went from four point one to four point six since spring.
+
+Stephanie Leonard (Coastal Communications): Nice. I'll put that in my board deck.
+
+Ethan Cho (Routelark): Please do. Anything you want me to break out differently for that?
+
+Stephanie Leonard (Coastal Communications): Maybe split residential and commercial. The board always asks about commercial separately.
+
+Ethan Cho (Routelark): I can do that. Easy.
+
+Richard Brown (Coastal Communications): Can I ask a question about the school district job?
+
+Ethan Cho (Routelark): Sure.
+
+Richard Brown (Coastal Communications): We're going to have crews in a bunch of these buildings for weeks. Is there a way to set up a recurring job on the board for a site, so we don't have to make a new one every day?
+
+Ethan Cho (Routelark): Yes. You can set up a recurring job template. Say Monday through Friday at the same site, it'll create the job automatically each day. I can send you the help article, or walk Richard through it.
+
+Richard Brown (Coastal Communications): The article's fine. I'll figure it out.
+
+Ethan Cho (Routelark): Okay. One other thing I wanted to mention. Our engineering team is working on an update to how the Mobile App syncs when techs are offline. It's a general improvement, not a response to anything you reported. But since a lot of your crews work in equipment rooms and new construction with spotty signal, I figured you'd want to know when it's coming.
+
+Stephanie Leonard (Coastal Communications): Yeah, that'd be useful. If there's any change to how the app behaves, I want to let the crew leads know before it shows up on their phones.
+
+Richard Brown (Coastal Communications): Same. If the screens look different, I'll get calls.
+
+Ethan Cho (Routelark): Makes sense. I'll get you the timeline for that update by next Tuesday, October sixth.
+
+Stephanie Leonard (Coastal Communications): Great.
+
+Ethan Cho (Routelark): Anything else on your side? Any frustrations?
+
+Richard Brown (Coastal Communications): Not really. Things are running fine. My dispatchers are used to it, the crews are used to it. Honestly, the less I think about the software, the better.
+
+Ethan Cho (Routelark): That's the best compliment I can get.
+
+Stephanie Leonard (Coastal Communications): Same here. It's working. The only thing on my list is that we're onboarding six new techs next month for the school district work, so we'll need seats.
+
+Ethan Cho (Routelark): No problem. You can add those anytime. Just let me know when they start, and I'll add them prorated.
+
+Stephanie Leonard (Coastal Communications): Okay. Actually, send that through Richard, he'll have the start dates. Richard, what's your email again, for Ethan's notes?
+
+Richard Brown (Coastal Communications): richard.brown@coastal.example.com.
+
+Ethan Cho (Routelark): Got it. Richard dot brown at coastal dot example dot com.
+
+Richard Brown (Coastal Communications): And if it's urgent, my direct line is 555-0163.
+
+Ethan Cho (Routelark): 555-0163. Perfect.
+
+Stephanie Leonard (Coastal Communications): Alright, that's it for me. Anything else on your list?
+
+Ethan Cho (Routelark): Nope. Just a recap: I'll send the offline-sync update timeline by October sixth. Otherwise, keep doing what you're doing.
+
+Richard Brown (Coastal Communications): Will do. Thanks, Ethan.
+
+Stephanie Leonard (Coastal Communications): Thanks. Talk next quarter.

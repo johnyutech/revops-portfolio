@@ -1,0 +1,91 @@
+From: Cynthia Jordan (Jimenez Mechanical) | 2026-11-10 08:22
+
+Subject: Configuring job checklists
+
+Hello,
+
+We'd like to set up required checklists on our preventive maintenance jobs for rooftop units. Right now the techs can close a PM job without completing the checklist. We want the checklist to be mandatory before the job can be closed, and we want different checklists for RTUs, chillers, and boilers.
+
+Is that possible, and how do we configure it? We'd want it applied across all regions.
+
+Thanks,
+Cynthia Jordan
+Service Manager, Jimenez Mechanical
+
+From: Nadia Kowalski (Routelark) | 2026-11-10 11:05
+
+Hi Cynthia,
+
+Yes, this is possible on Scale. Here's how:
+
+1. Go to Settings > Job Types and open (or create) a job type for each equipment class, e.g. "PM - RTU," "PM - Chiller," "PM - Boiler."
+2. Under the Checklist tab, add your checklist items. You can mark individual items as required and add photo-required items, for example a photo of the filter or the compressor nameplate.
+3. Toggle "Require checklist completion before close." The tech won't be able to close the job in the mobile app until every required item is checked.
+4. To apply this across regions, make sure all regions use these job types rather than their own local versions. You can see which regions have local job types under Settings > Job Types > Filter by region.
+
+If you'd like, send me your checklists as a spreadsheet and I can load them for you.
+
+Nadia Kowalski
+Support Engineer, Routelark
+
+From: Cynthia Jordan (Jimenez Mechanical) | 2026-11-11 14:40
+
+Nadia,
+
+Thank you, that's clear. Spreadsheet attached for all three. Please load them.
+
+One question before you do. If the checklist is required and has photo-required items, what happens when the tech is offline? Because if it's anything like what happens to our photos and signatures today, we're going to have a problem. Our techs are on rooftops and in mechanical rooms and basements all day. When they're offline, photos and signatures don't sync. Sometimes they show up hours later. Sometimes not at all. We've reported this more than once.
+
+Cynthia
+
+From: Nadia Kowalski (Routelark) | 2026-11-12 09:15
+
+Hi Cynthia,
+
+Checklists are loaded for all three job types. You'll see them under Settings > Job Types now.
+
+On your question: checklist answers are stored on the phone and sync when the device reconnects, the same way photos and signatures do. So I have to be honest, the offline sync delays you've been seeing with photos and signatures would apply to checklist photos too. I can see your two earlier tickets about it on the account. It's a known issue with engineering and still open.
+
+I'm copying Rachel Moreno, your Customer Success Manager.
+
+Nadia
+
+From: Ralph Burke (Jimenez Mechanical) | 2026-11-12 16:48
+
+Rachel, Nadia,
+
+I'm going to step into this thread because I think it needs to be said plainly.
+
+We've reported the offline sync problem twice in the last six months. First in May, again in August. Both times we were told it's known and being worked on. It's November. Nothing has changed.
+
+The effect on our operation is real. A good share of our technicians have quietly stopped relying on the app. They carry paper PM sheets again, take photos on their personal phones, and email them to the office at the end of the day. Our dispatchers in two regions have gone back to running the day on whiteboards and phone calls because they can't trust job status on the board. Cynthia has been trying to bring them back with things like these checklists, and I appreciate that, but a mandatory checklist that doesn't sync isn't going to help.
+
+We're paying for 406 seats. I'm told usage has been falling for three months, and I'm not surprised.
+
+Ralph Burke
+VP of Field Operations, Jimenez Mechanical
+
+From: Rachel Moreno (Routelark) | 2026-11-13 10:30
+
+Ralph, Cynthia,
+
+Thank you for saying it plainly. You're right on all of it. You've raised this twice, you were given the same answer twice, and it's still not fixed. I'm sorry.
+
+I've escalated the offline sync issue directly to our VP of Product this morning with your account details and the two earlier tickets, so it's in front of the people who set the mobile team's priorities.
+
+In the meantime, I'd like to run a dispatcher retraining session for the two regions that have gone back to whiteboards. Specifically, setting up the board to show which jobs are confirmed closed versus waiting on sync, so dispatchers can trust what they see even while the fix is pending.
+
+And I want to be direct about the other piece. Your renewal is March 17th. I'd rather we have an honest conversation about it now than in February. Is there a date by which you'll know how you're leaning?
+
+Rachel Moreno
+Customer Success Manager, Routelark
+
+From: Ralph Burke (Jimenez Mechanical) | 2026-11-15 09:02
+
+Rachel,
+
+Fine on the retraining. Cynthia will coordinate with you.
+
+On the renewal, I'm not going to commit either way right now. I'll confirm our renewal decision date by November 22nd, after I've talked with our leadership team. What I can tell you is the decision will depend heavily on whether we see real progress on offline sync before then.
+
+Ralph

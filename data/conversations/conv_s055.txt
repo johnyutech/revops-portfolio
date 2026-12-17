@@ -1,0 +1,69 @@
+Dale Kelly (Redline Line Contractors): Yeah, go ahead, I'm in the truck but I've got you on the dash. If I cut out, it's the valley.
+
+Sofia Lindqvist (Routelark): No problem, Dale. Thanks for doing this from the road. I mostly want to understand your operation today, so it's more you talking than me.
+
+Dale Kelly (Redline Line Contractors): That I can do.
+
+Sofia Lindqvist (Routelark): So, roughly how many people in the field, and what kind of work?
+
+Dale Kelly (Redline Line Contractors): Right around 300 field people. Line crews, mostly. Distribution work for three co-ops and one of the investor-owned utilities. Pole replacements, reconductoring, new service drops, some underground. And storm work, which is its own animal.
+
+Sofia Lindqvist (Routelark): Tell me about storm work.
+
+Dale Kelly (Redline Line Contractors): Storm comes through, the utility calls, and we mobilize. Sometimes forty crews in a day. Right now that's me, two other supervisors, and a whole lot of phone calls. We've got a shared spreadsheet with crew names, foremen, truck numbers. Bucket trucks, diggers, the pole trailers. It's a nightmare to keep current when you're moving crews two counties over at four in the morning.
+
+Sofia Lindqvist (Routelark): How do crews get their assignments?
+
+Dale Kelly (Redline Line Contractors): The foreman gets a phone call. Then he writes it down. Then he texts his guys. Then the utility calls me to ask where everybody is, and I call the foreman. You can see the problem.
+
+Sofia Lindqvist (Routelark): I can. So in Routelark, every crew or foreman is a row on the Dispatch Board. Storm work comes in as jobs, you drag them onto crews, the foreman sees it on the mobile app, his guys see it too if you want. And the board shows you where every crew is, so when the utility calls, you just look.
+
+Dale Kelly (Redline Line Contractors): That's the piece I want. Visibility. Okay. Day to day, outside of storms, it's steadier. Scheduled jobs, planned outages, that kind of thing.
+
+Sofia Lindqvist (Routelark): And on those planned jobs, who are you dealing with on the customer side? The utility, or the homeowners?
+
+Dale Kelly (Redline Line Contractors): Both. The utility's our customer, but for service drops and meter-base work, we're showing up at somebody's house. And the co-ops, they really want the member to know when we're coming. They've asked us, more than once, can we text the homeowner when the crew's on the way, with an arrival time. Does your system do that?
+
+Sofia Lindqvist (Routelark): Today, no. We don't send automated ETA texts to end customers. The foreman can tap "on my way" in the app and send a pre-filled text from his phone.
+
+Dale Kelly (Redline Line Contractors): From his personal phone. Yeah, that's not going to fly with the co-ops. They want it coming from a system, with a consistent message, not from Earl's cell phone. And I'm not going to ask forty foremen to text homeowners by hand during a planned outage.
+
+Sofia Lindqvist (Routelark): That's a fair point. It's on our roadmap, but I don't have a committed date I can give you.
+
+Dale Kelly (Redline Line Contractors): Alright. I'm not going to say it kills it. But it's a gap, and the co-ops will ask me about it. I'll have to figure out what to tell them.
+
+Sofia Lindqvist (Routelark): Understood. I'll note it as a gap for you specifically. What else?
+
+Dale Kelly (Redline Line Contractors): Scheduling people around time off. Linemen take vacation in blocks, hunting season especially, and in November I'm half-staffed some weeks. It'd be nice to have a PTO calendar built into the dispatch board, so I'm not scheduling a guy who's sitting in a deer stand.
+
+Sofia Lindqvist (Routelark): Ha. Today you'd block time off manually on the row. There isn't a separate PTO calendar. I'll put that in as a product request.
+
+Dale Kelly (Redline Line Contractors): Do that. Every supervisor I know would use it.
+
+Sofia Lindqvist (Routelark): Let me ask about the bigger picture. When are you looking to make a decision, and when would you want to be live?
+
+Dale Kelly (Redline Line Contractors): We want a decision by the end of February. Storm season really kicks off in spring, so I'd want to be running before April. I'm not trying to learn a new system with a derecho on the radar.
+
+Sofia Lindqvist (Routelark): Makes sense. And who signs on this?
+
+Dale Kelly (Redline Line Contractors): That'll be our VP of Operations, Gary Whitlock. He's the one who asked me to look into this in the first place. He's involved, he reads everything I send him, and he's the one whose signature goes on it.
+
+Sofia Lindqvist (Routelark): Great. Would it make sense to have Gary on a future call?
+
+Dale Kelly (Redline Line Contractors): Probably, once there's something concrete. He'll want a real proposal before he spends an hour on it.
+
+Sofia Lindqvist (Routelark): Okay. On the proposal side, I'd scoped you on Scale, because of the size and because you'll want the API for the utility reporting. But I'd sized it around 306 seats, assuming everyone in the field gets one. From what you've said, it sounds like it might be foremen and supervisors plus a subset of linemen?
+
+Dale Kelly (Redline Line Contractors): Some of the crews would share. The apprentices don't need their own. Honestly I'm not sure what the right number is. Every crew is different.
+
+Sofia Lindqvist (Routelark): Then let me rework it. I'll send you a revised proposal with a crew-based seat model, so you and Gary can look at it side by side with the per-person version. I can have that to you by the 27th.
+
+Dale Kelly (Redline Line Contractors): The 27th. That's Thanksgiving weekend, but fine, I'll read it with my leftovers.
+
+Sofia Lindqvist (Routelark): Ha. I'll make sure it's short.
+
+Dale Kelly (Redline Line Contractors): Appreciate it. And look, I'll be honest. The board, the visibility piece, that's what I need, and it looks good. The ETA texting is a question mark. I'll need to see where that lands.
+
+Sofia Lindqvist (Routelark): Understood. Thanks, Dale. Drive safe.
+
+Dale Kelly (Redline Line Contractors): Will do. Losing you in the valley anyway. Talk soon.

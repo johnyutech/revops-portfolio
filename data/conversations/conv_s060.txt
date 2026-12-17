@@ -1,0 +1,71 @@
+Priya Raman (Routelark): Hi Joseph, hi Nicole! Happy belated Thanksgiving. Did you both survive?
+
+Nicole Cooper (Edwards Elevator): Barely. I hosted fourteen people. I'm still finding pie plates.
+
+Joseph Pace (Edwards Elevator): I just ate. That was my contribution.
+
+Priya Raman (Routelark): Ha, that's the right role. Well, thanks for making time the day after. I know it's a quiet week for some folks, but I figure elevators don't take holidays.
+
+Joseph Pace (Edwards Elevator): They do not. We had two entrapment calls yesterday. Holiday shopping, malls full, escalators getting hammered.
+
+Priya Raman (Routelark): Oh wow. Okay, so this is a discovery call, so I'd love to just hear how you work today. Nicole, maybe start with dispatch?
+
+Nicole Cooper (Edwards Elevator): Sure. We've got 67 people in the field. Mechanics, apprentices, and a handful of adjusters who do the more complex modernization work. Our work is split into maintenance routes, callbacks, and repair or modernization jobs. Maintenance is the backbone. Every mechanic has a route of buildings they visit monthly or quarterly, depending on the contract and the state inspection schedule.
+
+Priya Raman (Routelark): And callbacks are the "elevator's stuck" calls?
+
+Nicole Cooper (Edwards Elevator): Exactly. Entrapments are top priority, obviously. Then shutdowns, then the "it's making a weird noise" calls. When a callback comes in, I need to find the closest mechanic who's qualified on that equipment. Some of our mechanics know hydraulics really well, some know the traction units, and a couple know the older relay-logic controllers that nobody else wants to touch.
+
+Priya Raman (Routelark): How do you figure out who's closest today?
+
+Nicole Cooper (Edwards Elevator): Honestly, I call around. "Where are you? What are you doing? Can you break away?" I've got a map on the wall with pins, but it's more of a vibe than a system.
+
+Joseph Pace (Edwards Elevator): She's very good at it. But it all lives in Nicole's head, and that's a risk for us. If Nicole's out sick, it gets ugly.
+
+Nicole Cooper (Edwards Elevator): It gets ugly.
+
+Priya Raman (Routelark): Okay, that's really helpful. So, very quickly, how this would look in Routelark: each mechanic is a row on the Dispatch Board, you tag them with skills, hydraulic, traction, relay logic, whatever you want. When the entrapment comes in, you filter to who's qualified, the board shows where they are and what they're on, and you drag the callback to them. Their phone buzzes with the building, the unit, the last service notes.
+
+Nicole Cooper (Edwards Elevator): The last service notes on the phone would be huge. The mechanics are always calling me asking, "what did Tony do on this car last time?"
+
+Priya Raman (Routelark): And they can take photos of the controller, log parts, and get the building engineer's signature right in the app.
+
+Joseph Pace (Edwards Elevator): What about the maintenance routes? Those are the bulk of our hours.
+
+Priya Raman (Routelark): That's where Route Optimization comes in, it's part of the Growth tier. You load in the buildings each mechanic covers and the visit frequency, and it builds the most efficient sequence for the week. And if a callback pulls someone off route, you can re-optimize the rest of their day.
+
+Joseph Pace (Edwards Elevator): That's interesting. We've never optimized anything, really. Routes are just whatever the mechanic has done for the last ten years.
+
+Nicole Cooper (Edwards Elevator): Some of those routes zig-zag across the whole county. I've always suspected it.
+
+Priya Raman (Routelark): Ha. We usually find some easy wins there. Joseph, on the business side, what's prompting the look now?
+
+Joseph Pace (Edwards Elevator): Growth, mostly. We picked up two big property management portfolios this year, and we've added about fifteen mechanics. The way we've been doing things worked at forty people. At sixty-seven it's straining, and we're planning to keep growing. I'd rather put the system in now than at a hundred.
+
+Priya Raman (Routelark): That makes a lot of sense. And how are you thinking about budget for something like this?
+
+Joseph Pace (Edwards Elevator): We've talked about forty to fifty thousand a year for scheduling and dispatch. That's the range I've been given.
+
+Priya Raman (Routelark): Okay, that lines up nicely. At 67 seats on Growth, you'd be around $44,000 a year, so comfortably in that range.
+
+Joseph Pace (Edwards Elevator): Good. That's what I hoped you'd say.
+
+Priya Raman (Routelark): And who would be the final sign-off on this?
+
+Joseph Pace (Edwards Elevator): That's our owner and CEO, Margaret Edwards. Third generation, her grandfather started the company. She's involved, she knows we're talking to you, and she'll be the one to sign. But she's going to want to hear it herself before she does. She doesn't sign things off a slide.
+
+Priya Raman (Routelark): I love that. Would it make sense to get her into the next conversation?
+
+Joseph Pace (Edwards Elevator): Yes. Let me be the one to bring her in. I'll get her looped in by the seventh, and we can find a time that works.
+
+Priya Raman (Routelark): Perfect. Nicole, anything else you want me to know before we wrap?
+
+Nicole Cooper (Edwards Elevator): Just that I'm really excited about the idea of not doing everything off a wall map. And the mechanics will like having the history on their phones. That's honestly the thing that'll sell them.
+
+Priya Raman (Routelark): That's great to hear. That's usually what wins the mechanics over, honestly. Nobody likes calling the office to ask what happened last time.
+
+Joseph Pace (Edwards Elevator): Exactly. Thanks, Priya. This was a good call.
+
+Nicole Cooper (Edwards Elevator): Thanks! Back to the pie plates.
+
+Priya Raman (Routelark): Ha! Enjoy the leftovers.

@@ -1,0 +1,102 @@
+From: Christine Ballard (Wiggins Elevator) | 2025-12-22 07:41
+
+Subject: Calendar view not loading (again)
+
+Hi,
+
+The calendar view on the Dispatch Board is not loading again. I open it and get the spinning wheel, then a blank grey screen. I tried Chrome and Edge, cleared the cache like I was told last time, logged out and back in. Same thing.
+
+This is the same problem I reported in October. It was supposed to be fixed. It worked for about two weeks after that and now it's back.
+
+I have 19 mechanics and I can't see the week. Please call me or fix it today.
+
+Christine Ballard
+Dispatch Manager, Wiggins Elevator
+
+From: Marcus Tran (Routelark) | 2025-12-22 10:15
+
+Hi Christine,
+
+Thanks for reporting this, and I'm sorry it's happening again. I can see the earlier ticket from October on your account.
+
+Could you send me a screenshot of the browser console (press F12, then the Console tab) while the calendar is trying to load? Also, roughly how many jobs do you have scheduled across the next two weeks? We've seen the calendar time out on accounts with a lot of recurring maintenance jobs, and I want to check whether that's what's going on.
+
+In the meantime, the list view under Dispatch > Jobs should still load and show the same jobs by day.
+
+Best,
+Marcus Tran
+Support Engineer, Routelark
+
+From: Christine Ballard (Wiggins Elevator) | 2025-12-22 14:02
+
+Marcus,
+
+Screenshot attached. It says something about a request timing out.
+
+We have every monthly maintenance visit for every building loaded as recurring jobs, which is what your onboarding person told us to do. So yes, there are a lot. Probably 400 or so in the next two weeks.
+
+The list view is not the same. I can't drag anything in the list view and I can't see who's free. The whole reason we bought this was to see the week.
+
+Honestly, I've stopped fighting it. Since the calendar went down I've gone back to my paper schedule book for the routes and I'm calling the mechanics in the morning like I used to. A couple of the mechanics have stopped opening the app at all, because half the time their jobs weren't up to date anyway. I'm only writing in because Stephanie asked me to.
+
+Christine
+
+From: Stephanie Moore (Wiggins Elevator) | 2025-12-23 09:30
+
+Hi Marcus, and I'm copying Jasmine since she's our account person.
+
+I want to add something, because this ticket isn't the only thing going wrong. Our QuickBooks sync has been failing on and off since November. Invoices from completed jobs either don't show up in QuickBooks, or they show up attached to the wrong customer. Last week three invoices for the Harbor Point building went over with no customer at all. I've been entering them by hand. I've opened two tickets about that and I'm not sure where they stand.
+
+Between the calendar and the invoices, we're doing more manual work now than before we had Routelark. Christine is back on paper, I'm re-keying invoices, and we're paying for 19 seats.
+
+I'd like someone to explain what's going on.
+
+Stephanie Moore
+Office Manager, Wiggins Elevator
+
+From: Marcus Tran (Routelark) | 2025-12-23 16:48
+
+Hi Stephanie and Christine,
+
+Thank you both, and I'm sorry for the frustration.
+
+On the calendar: the console screenshot confirms it. The calendar request is timing out because of the volume of recurring jobs it's trying to load at once. Engineering has a fix in progress for large recurring schedules, but it hasn't shipped yet, and I don't want to promise a date I can't keep. As a workaround, I've switched your default calendar range from two weeks to three days. It loaded for me just now in testing. Christine, could you try it when you have a moment?
+
+On QuickBooks: I found your two earlier tickets. The Harbor Point invoices failed because the customer record in QuickBooks was renamed after the original mapping. I've re-mapped Harbor Point and re-pushed those three invoices. The other failures look like a similar mapping issue and I'm working through them, but I'll be honest that we've seen sync errors on other accounts too and it's escalated.
+
+Marcus
+
+From: Christine Ballard (Wiggins Elevator) | 2025-12-24 08:05
+
+It loads with three days. Three days doesn't help me plan a week of routes, but fine, it loads.
+
+I'm going to keep using the book for now.
+
+Christine
+
+From: Jasmine Patel (Routelark) | 2025-12-26 11:20
+
+Hi Stephanie and Christine,
+
+I hope you both got some time off over the holiday. I've read the whole thread, plus the two QuickBooks tickets, and I want to say clearly: this isn't the experience you signed up for, and you shouldn't have had to raise the calendar issue twice.
+
+Two things I'd like to do:
+
+1. Book an executive check-in by January 9th with whoever oversees operations on your side, and with my director from Routelark, so we can walk through the calendar fix, the QuickBooks sync errors, and what we're doing about each. Stephanie, could you tell me who should be in that conversation?
+
+2. Run a dispatcher retraining session with Christine and anyone else who schedules, once the calendar is stable. Partly to set the board up so it doesn't try to load every recurring job at once, and partly so the board can actually replace the paper book again. I know that's a big ask after the last two months.
+
+Marcus will keep working the remaining QuickBooks mapping errors and will update this ticket as each is fixed.
+
+Jasmine Patel
+Customer Success Manager, Routelark
+
+From: Stephanie Moore (Wiggins Elevator) | 2025-12-26 15:52
+
+Jasmine,
+
+Fine on the check-in. It'll be Mr. Wiggins and me. Send some times for the first week of January.
+
+I'll be honest, I'm running out of ways to explain to him what we're getting for the money right now. Let's talk on the call.
+
+Stephanie

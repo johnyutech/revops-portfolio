@@ -1,0 +1,71 @@
+Priya Raman (Routelark): Okay, I think the recording's going. Kimberly, Amy, happy new year, and thanks for making time on January 7th of all days. I know the first week back is chaos.
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): Chaos is generous. We had two infusion pump recalls land on the 2nd, so my board has been, uh, a lot.
+
+Amy Rios (Hansen & Chambers Biomedical): She's not exaggerating. We moved forty-some PM visits just yesterday.
+
+Priya Raman (Routelark): Then this is a good day to look at the Dispatch Board. Let me share my screen. So what you're seeing is a sandbox I loaded with roughly your shape, about 370 techs split across regions. Each row is a technician, each block is a job. Kimberly, if a recall comes in and you need to pull, say, six techs in the Midwest off routine PMs, you'd filter by region and skill tag, here, "infusion certified," and then just drag.
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): And the PMs it bumps go where?
+
+Priya Raman (Routelark): Into the unassigned queue on the left, with the original SLA date still on them, so nothing quietly falls off. Then Route Optimization can re-slot them overnight on Scale.
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): Okay. That part's nicer than what we have, I'll say that.
+
+Amy Rios (Hansen & Chambers Biomedical): Can I ask the thing we talked about before the call? Kim, you want to?
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): Yeah. So when a tech is on the way to a hospital, does the hospital get a text? Like "your biomed tech is twenty minutes out"? The clinical engineering folks at our accounts expect that now.
+
+Priya Raman (Routelark): That's a fair question, and I want to be straight with you. Today Routelark doesn't send customer-facing SMS arrival-time texts to your end customers. Your dispatchers see live ETAs on the board, and the tech's app shows the route, but there's no automatic text going out to the hospital contact.
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): Huh. Not even a basic one?
+
+Priya Raman (Routelark): Not today. Some customers have the dispatcher call ahead, or...
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): Sorry, I'm going to cut you off, because that's exactly what we're trying to stop doing. My dispatchers make about three hundred call-aheads a day.
+
+Amy Rios (Hansen & Chambers Biomedical): And we've got two hospital systems that wrote arrival notifications into their service agreements at the last renewal. It's not a nice-to-have for us. It's in the contract.
+
+Priya Raman (Routelark): Understood. I'd rather you hear that from me now than after you've signed.
+
+Amy Rios (Hansen & Chambers Biomedical): I appreciate that. I do. It's just disappointing, because the board is good.
+
+Amy Rios (Hansen & Chambers Biomedical): Our other big question is finance. We're on NetSuite. Every closed work order has to turn into an invoice line with the right asset ID and the contract number, and today somebody rekeys that.
+
+Priya Raman (Routelark): So Scale includes the NetSuite integration. Out of the box it maps the customer, the work order, parts, and labor. Asset IDs and contract numbers usually go into custom fields, and that piece needs some mapping work on your side.
+
+Amy Rios (Hansen & Chambers Biomedical): How much work? Our NetSuite admin is one guy, Dev, and he's already underwater with the recall billing.
+
+Priya Raman (Routelark): For a setup with custom fields, typically your admin is involved for a few weeks during implementation. Our team does the configuration, but someone who knows your records has to own the mapping.
+
+Amy Rios (Hansen & Chambers Biomedical): A few weeks of Dev is a lot. We've been burned before. Our last system was supposed to sync to NetSuite and we spent six months with duplicate customer records.
+
+Priya Raman (Routelark): I hear you. I can't promise it's zero effort.
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): One small thing while you've got the board up. Is there a time-off calendar? Like, if Marcus in Columbus is on PTO next week, can I see it right on the board so I don't schedule him?
+
+Priya Raman (Routelark): Right now you'd block his row with an unavailable event. There's no dedicated PTO calendar built into the board.
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): That'd be nice to have. A real PTO calendar that the techs request into and it just shows up as grayed out. We track that in a spreadsheet today.
+
+Priya Raman (Routelark): Noted. That one comes up a fair bit, honestly.
+
+Amy Rios (Hansen & Chambers Biomedical): Let me be transparent about where we are. Budget-wise, we have roughly three hundred thousand a year set aside for this, so your number is in range. Commercially, you're fine.
+
+Amy Rios (Hansen & Chambers Biomedical): And our COO, Leonard Hayes, signs off on anything this size. He's been in on every review so far, and Kim and I brief him after each call. He's going to ask me one question first: does it text the hospitals. And the answer is no.
+
+Priya Raman (Routelark): Is there anything that would change that for him? If we could show a roadmap date?
+
+Amy Rios (Hansen & Chambers Biomedical): I don't think a roadmap date gets us past those two contracts. They're live now. We'd be in breach on day one.
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): Plus the NetSuite piece. Even if the texting showed up, I'd still be asking Dev to give up a month.
+
+Priya Raman (Routelark): That's fair. I'd rather lose this cleanly than sell you something that puts you out of compliance.
+
+Amy Rios (Hansen & Chambers Biomedical): Thank you. Honestly. I wish the answer were different, because Kim liked the board a lot.
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): I really did. The drag-and-drop with the SLA dates is exactly what I wanted.
+
+Priya Raman (Routelark): That means a lot. And good luck with the recalls this week.
+
+Kimberly Rodriguez (Hansen & Chambers Biomedical): Thanks. We'll need it.

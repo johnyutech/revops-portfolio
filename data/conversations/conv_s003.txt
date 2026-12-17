@@ -1,0 +1,55 @@
+Luis Fernandez (Routelark): Okay, looks like the recording's running. Mandy, Jennifer, thanks for squeezing this in on a Wednesday.
+
+Mandy Brown (Copperfield Clinical Engineering): Happy to. Jennifer just got back from a PM run at the surgical center, so if she sounds out of breath, that's why.
+
+Jennifer Gonzales (Copperfield Clinical Engineering): Three floors of infusion pumps. I'm fine. Mostly.
+
+Luis Fernandez (Routelark): So last time you told me you've got eighteen techs, a mix of biomed generalists and a couple of imaging specialists, and right now scheduling lives in a shared spreadsheet and a whiteboard. Still accurate?
+
+Mandy Brown (Copperfield Clinical Engineering): Still accurate. The whiteboard is mine. Nobody else is allowed to touch it.
+
+Luis Fernandez (Routelark): Then let me show you what replaces the whiteboard. This is the Dispatch Board. Down the left are your technicians, across the top is the day. Unassigned jobs sit in this tray. Say a clinic calls in a broken defibrillator — I create the job, pick the site, and drag it onto whoever's free. Done.
+
+Jennifer Gonzales (Copperfield Clinical Engineering): Can it tell me who's certified on what? Not everybody can touch the imaging equipment.
+
+Luis Fernandez (Routelark): Yes. You tag techs with skills, and when you drag an imaging job, the board greys out anyone without the tag. It won't stop you if you insist, but it warns you.
+
+Mandy Brown (Copperfield Clinical Engineering): Oh, I like that. That's literally a sticky note on my whiteboard right now.
+
+Luis Fernandez (Routelark): Now here's the tech's side. This is the Mobile App. They see their jobs for the day, the address, the asset history, and when they finish, they take photos, capture the biomed's signature right on the phone, and it closes out. If they're in a hospital basement with no signal, it works offline and syncs when they're back up.
+
+Luis Fernandez (Routelark): Any questions so far?
+
+Mandy Brown (Copperfield Clinical Engineering): One thing, and it's the thing our clinic customers ask about most. When a tech is on the way, can the system text the clinic manager an arrival time? Like a "your technician will be there at 10:40" message?
+
+Luis Fernandez (Routelark): Honest answer: not today. We don't send customer-facing SMS arrival-time texts to your end customers. What teams your size usually do is use the live ETA column here on the Dispatch Board — it updates from the tech's phone — and the office calls or emails the site contact for the jobs that matter. And customer ETA texting is on our product roadmap; I can keep you posted when it moves.
+
+Mandy Brown (Copperfield Clinical Engineering): Honestly, that's fine. Right now we don't even know where our people are, so having the ETA on my screen is already a big step up. I can make the call myself.
+
+Jennifer Gonzales (Copperfield Clinical Engineering): Agreed. It's a nice-to-have. The board and the app are the real problem we're solving.
+
+Luis Fernandez (Routelark): Great. Then let's talk numbers. You mentioned on our first call you had a figure in mind.
+
+Mandy Brown (Copperfield Clinical Engineering): We set aside roughly seven to eight thousand a year for this. That's what we told our accountant.
+
+Luis Fernandez (Routelark): That lines up well. Starter is forty dollars a seat a month on an annual contract. For eighteen seats with the small onboarding credit we talked about, you land right around seventy-four hundred a year.
+
+Jennifer Gonzales (Copperfield Clinical Engineering): That works for us.
+
+Luis Fernandez (Routelark): And just so I've got the paperwork right — who signs?
+
+Mandy Brown (Copperfield Clinical Engineering): It's the two of us. We're co-owners, Jennifer and I both sign anything over a few thousand dollars. And we're both on this call, so you're talking to the right people.
+
+Jennifer Gonzales (Copperfield Clinical Engineering): Yeah, there's no committee here. It's us.
+
+Luis Fernandez (Routelark): Perfect. The one thing I'd suggest before we send the order form is a short technical deep-dive with whoever handles your IT, just to walk through phone setup and logins. I'll set that up.
+
+Mandy Brown (Copperfield Clinical Engineering): That's my nephew, Kyle, technically. He does our IT part-time. Send the invite to me and I'll forward it — mandy.brown@copperfield.example.com. Or my direct line is 555-0147 if email gets buried.
+
+Luis Fernandez (Routelark): Got it, 555-0147. I'll schedule the deep-dive with Kyle and get the order form drafted so it's ready right after.
+
+Jennifer Gonzales (Copperfield Clinical Engineering): Sounds good. Honestly, we're ready. Let's do this.
+
+Mandy Brown (Copperfield Clinical Engineering): I'm already picturing erasing that whiteboard.
+
+Luis Fernandez (Routelark): Take a picture first. People like the before-and-after. Thanks, both of you — talk soon.

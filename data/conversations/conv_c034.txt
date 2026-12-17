@@ -1,0 +1,71 @@
+Samantha Sharp (Keystone Heating & Air): Ethan, hi, sorry, we're one minute late. Josh was finishing up a call with a tech.
+
+Joshua Bennett (Keystone Heating & Air): A guy locked his keys in the truck at a customer's house. In the driveway. With the truck running.
+
+Ethan Cho (Routelark): Oh no. Ha. Is he okay?
+
+Joshua Bennett (Keystone Heating & Air): He's fine. His pride isn't. Anyway, we're here.
+
+Ethan Cho (Routelark): Thanks for making time. So this is our regular check-in. I've got a few numbers, then I want to hear what's on your mind.
+
+Samantha Sharp (Keystone Heating & Air): Sounds good.
+
+Ethan Cho (Routelark): Overall, things look healthy. Your eighty-one techs are closing out about ninety-one percent of jobs in the app, the board's active every day, and your QuickBooks sync is running without errors. Route optimization is used on about seventy percent of days, which is solid for this time of year.
+
+Samantha Sharp (Keystone Heating & Air): That tracks. It's heating season, so the guys are flat out. The board's been a lifesaver with the no-heat calls coming in.
+
+Joshua Bennett (Keystone Heating & Air): Yeah, the board's good. I'm in it all day. My one gripe, and I've been meaning to raise it, is the offline thing.
+
+Ethan Cho (Routelark): Okay, tell me.
+
+Joshua Bennett (Keystone Heating & Air): So a lot of our furnace and boiler work is in basements. Older houses in the city, crawl spaces, mechanical rooms in apartment buildings. No signal. The techs close the job out in the app, they take the photos of the heat exchanger, they get the homeowner's signature. And then sometimes it shows up on my board two, three hours later. A couple of times, the photos just never came through.
+
+Samantha Sharp (Keystone Heating & Air): Which is a problem for us on warranty claims. The manufacturer wants the photos of the failed part. If we don't have them, we eat the cost.
+
+Ethan Cho (Routelark): That's the offline sync issue. I've heard it from a couple of other customers who work in basements and rural areas. Thanks for flagging it. How often would you say it happens?
+
+Joshua Bennett (Keystone Heating & Air): Maybe a few times a week across the whole team. Not every day. Most jobs are fine. But when it happens, it's annoying, because I'm calling the tech asking if he finished, and he's like, "I closed it two hours ago."
+
+Ethan Cho (Routelark): Got it. So it's not breaking your day, but it's real.
+
+Samantha Sharp (Keystone Heating & Air): That's fair. I'd say it's an irritation, not a crisis. But I want it on your radar before it becomes one, especially in the middle of winter when every job counts.
+
+Ethan Cho (Routelark): Absolutely. Let me do this. I'll get you the timeline for the offline-sync fix from our product team. I know they're working on it, and I'll send you what they're committing to, in writing.
+
+Samantha Sharp (Keystone Heating & Air): That would help. I like knowing what's coming.
+
+Joshua Bennett (Keystone Heating & Air): In the meantime, is there anything the techs should be doing differently?
+
+Ethan Cho (Routelark): A couple of things. If they open the app once they're back in signal and let it sit for a few seconds before closing, that forces the sync. And there's a little cloud icon on each job that shows if it's still waiting to upload.
+
+Joshua Bennett (Keystone Heating & Air): Oh. I didn't know about the cloud icon. I'll tell the guys at the Friday meeting.
+
+Ethan Cho (Routelark): Great. Anything else on your mind?
+
+Samantha Sharp (Keystone Heating & Air): Well, the renewal's coming up in January.
+
+Ethan Cho (Routelark): January twenty-eighth, yes.
+
+Samantha Sharp (Keystone Heating & Air): I don't expect any problems there. We're happy overall. But our owner, Phil, likes to meet with vendors before he signs anything over a certain size. He wants to hear about the roadmap. And honestly, the offline thing is something he'll ask about, because he's the one who sees the warranty write-offs.
+
+Ethan Cho (Routelark): That makes total sense. I'd love to set up an executive check-in. I can bring our VP of Customer Success, and we can talk roadmap, including the offline sync work.
+
+Samantha Sharp (Keystone Heating & Air): That would be great. Phil's pretty open next week.
+
+Ethan Cho (Routelark): Perfect. I'll book that by November sixteenth. I'll send a couple of times to you, and you can check with Phil.
+
+Samantha Sharp (Keystone Heating & Air): Sounds good.
+
+Joshua Bennett (Keystone Heating & Air): One more quick one. Can we add a new job type for the duct cleaning crew? We started offering it in October.
+
+Ethan Cho (Routelark): Yep, that's in your admin settings, under job types. You can add it yourself, and assign a default duration and checklist.
+
+Joshua Bennett (Keystone Heating & Air): Oh, easy. Okay.
+
+Ethan Cho (Routelark): So, to recap. I'll book the executive check-in with Phil by the sixteenth, and I'll send you the offline-sync fix timeline from product.
+
+Samantha Sharp (Keystone Heating & Air): Great. Thanks, Ethan.
+
+Joshua Bennett (Keystone Heating & Air): Thanks. I've got to go find out if that tech got back into his truck.
+
+Ethan Cho (Routelark): Ha. Good luck. Talk soon.

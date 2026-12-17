@@ -1,0 +1,57 @@
+Jasmine Patel (Routelark): Hi April, hi Sara. How are things at Bluewater?
+
+April Jenkins (Bluewater Facility Services): Busy, in a good way. We picked up two more office buildings downtown this month, so we're stretched, but we're not complaining.
+
+Sara George (Bluewater Facility Services): Speak for yourself. I'm complaining a little.
+
+Jasmine Patel (Routelark): Ha. Congrats on the new buildings. So this is just our regular quarterly check-in. I pulled your numbers — usage looks solid. Your techs are closing most jobs in the app, photos are coming through, and the dispatch board is getting used every day. Nothing alarming. I mostly wanted to hear how it's going from your side.
+
+April Jenkins (Bluewater Facility Services): It's going fine. Pretty much what we expected.
+
+Sara George (Bluewater Facility Services): The board's working for us. The techs are used to the app now. There was a learning curve in the beginning, but that was a year ago.
+
+Jasmine Patel (Routelark): Good. Anything that's bugging you?
+
+Sara George (Bluewater Facility Services): Not bugging, exactly. But we've got a few new dispatchers. Two people started in August when we picked up the new contracts, and they learned the board from the others, not from you. I think they're missing some things. Like, one of them didn't know you could drag a job to reassign it — she was deleting and recreating it.
+
+Jasmine Patel (Routelark): Oh no. That's a lot of extra clicking.
+
+Sara George (Bluewater Facility Services): It's a lot of extra clicking.
+
+Jasmine Patel (Routelark): Easy fix. I'll run a retraining session for your dispatch team. The new folks especially, but the veterans are welcome. Probably forty-five minutes. We'll cover reassigning, the map view, recurring jobs for the janitorial routes.
+
+Sara George (Bluewater Facility Services): That'd be great. I'll pick a morning that works.
+
+April Jenkins (Bluewater Facility Services): One thing I do want to bring up, because our property managers keep asking. Is there any way we can send the tenant or building contact a text when the tech's on the way? Like, "Your Bluewater technician is arriving at 2:30." The building managers love that kind of thing.
+
+Jasmine Patel (Routelark): Right — customer-facing SMS arrival-time texts. We don't have that today. It's a request we hear, and it's on the roadmap, but I don't have a date for it yet.
+
+April Jenkins (Bluewater Facility Services): It's not a deal-breaker. It would just be nice. Our building managers have started to mention it. It'd make us look more polished.
+
+Jasmine Patel (Routelark): Understood. Building managers asking for it is helpful context for the product team.
+
+April Jenkins (Bluewater Facility Services): Please do.
+
+Sara George (Bluewater Facility Services): Can I ask about something I saw in the release notes? There was something about offline sync improvements coming.
+
+Jasmine Patel (Routelark): Yes, there's an update to how the mobile app handles offline jobs — it's improving how data queues and uploads when a tech comes back into coverage.
+
+Sara George (Bluewater Facility Services): Is that going to change anything for the techs? We're onboarding a new crew next month for the downtown buildings, and I'd rather train them once, not twice.
+
+Jasmine Patel (Routelark): Smart. The changes are mostly behind the scenes, but I don't want to guess on the timing. I'll send you the release timeline for the offline-sync fix by next Wednesday, the thirtieth, so you can plan the new crew's training around it.
+
+Sara George (Bluewater Facility Services): Perfect. Thanks.
+
+April Jenkins (Bluewater Facility Services): Anything else you need from us?
+
+Jasmine Patel (Routelark): Not really. You're in good shape. Your renewal isn't until November of next year, so there's nothing pressing there. If you're still growing like this, we might talk about adding seats at some point, but that's your call.
+
+April Jenkins (Bluewater Facility Services): We'll probably add a couple when the new crew starts. We'll see how hiring goes.
+
+Jasmine Patel (Routelark): Great. So, to recap: I'll schedule the dispatcher retraining session, and I'll send the offline-sync fix timeline by September thirtieth.
+
+April Jenkins (Bluewater Facility Services): Sounds good.
+
+Sara George (Bluewater Facility Services): Thanks, Jasmine. Good talking to you.
+
+Jasmine Patel (Routelark): You too. Good luck with the downtown buildings.

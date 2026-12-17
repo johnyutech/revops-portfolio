@@ -1,0 +1,98 @@
+From: Stephen Reed (Kemp & Cunningham Mechanical) | 2026-11-16 06:48
+
+Subject: App down for all technicians (tkt_01397)
+
+The Routelark app is down. Not slow, down. Every technician who opens it gets a spinning wheel and then "Unable to load jobs." I've tried it on my own phone, same thing. The Dispatch Board in the browser loads but it's empty, no technicians, no jobs.
+
+It's Monday morning. I have 439 techs, about 380 of them starting between 6:30 and 7:30, and the first cold week of the year. We've got over 200 no-heat calls in the queue from the weekend. My guys are sitting in their trucks in the yard with no idea where to go.
+
+I need a phone call, not an email. My direct line is on file.
+
+Stephen Reed
+Dispatch Manager, Kemp & Cunningham Mechanical
+
+From: Tobias Wren (Routelark) | 2026-11-16 06:59
+
+Stephen,
+
+I'm Tobias on the support engineering team, and I just tried your line and left a voicemail. I'll keep trying.
+
+You're right that this is a full outage, and it's not specific to your account. At 6:31 Eastern the primary database that serves job data failed over to a backup, and the backup is not serving data correctly. Our infrastructure team is on it right now. This is the highest priority incident we have.
+
+I know this is the worst possible time for you. I'll update this thread every 20 minutes until it's resolved.
+
+Tobias Wren
+Routelark Support Engineering
+
+From: John Liu (Kemp & Cunningham Mechanical) | 2026-11-16 07:22
+
+Tobias, Rachel,
+
+John Liu, Director of Field Operations. I'm adding myself here.
+
+I want to be clear about the impact. Every hour my crews sit in the yard is about 380 technician-hours of payroll producing nothing, plus whatever we lose when customers with no heat call someone else. We have elderly customers on service agreements who are sitting in cold houses right now. Stephen's dispatchers are trying to rebuild the schedule from memory and whatever's on the whiteboard from Friday.
+
+We run a business on this system. This can't happen on a Monday morning in November. I need an ETA.
+
+John Liu
+Director of Field Operations, Kemp & Cunningham Mechanical
+
+From: Rachel Moreno (Routelark) | 2026-11-16 07:30
+
+John, Stephen,
+
+Rachel here. I'm so sorry. I'm on the incident bridge with Tobias and our infrastructure team. I don't have an ETA I can trust yet, and I'm not going to make one up. What I can tell you is that they've identified the problem with the backup database and are restoring service from the primary now.
+
+Stephen, one thing that might help in the meantime: I can export this morning's scheduled jobs for your account from our side as a spreadsheet, with the addresses and tech assignments as of Friday night. I'll send it to you right now so your dispatchers aren't working from memory.
+
+Rachel Moreno
+Customer Success Manager, Routelark
+
+From: Stephen Reed (Kemp & Cunningham Mechanical) | 2026-11-16 07:41
+
+Got the spreadsheet. That actually helps a lot. My team is calling it out to the crews now, starting with the no-heat calls for the service agreement customers over seventy-five. We're sending the closest trucks by zip code and sorting out the rest after. Still need the app back. Every minute counts this morning.
+
+From: Tobias Wren (Routelark) | 2026-11-16 08:09
+
+Stephen, John, Rachel,
+
+Service is restored. The Dispatch Board and mobile app are both loading jobs normally as of 8:04. We've checked your account specifically, all 439 technicians and every job from Friday and over the weekend are there. No data was lost.
+
+Technicians may need to pull down to refresh in the app, or close and reopen it. Any job your dispatchers reassign by phone this morning, they can update on the board now and it'll push straight to the tech.
+
+We'll keep monitoring closely through the day.
+
+Tobias Wren
+Routelark Support Engineering
+
+From: Stephen Reed (Kemp & Cunningham Mechanical) | 2026-11-16 08:31
+
+It's back. Crews are rolling. Thank you, Tobias. And Rachel, the spreadsheet saved us about half an hour.
+
+One thing I noticed this morning. When the board came back, a few of my newer dispatchers didn't know how to bulk-reassign jobs or re-run Route Optimization for the day. They were moving 200 no-heat calls one at a time. I had to walk around the room showing people. We need a proper refresher.
+
+From: Rachel Moreno (Routelark) | 2026-11-16 08:52
+
+Stephen,
+
+Absolutely. I'll run a dispatcher retraining session for your team by November 30th, covering bulk reassignment, re-running Route Optimization mid-day, and working from the board during a disruption. I'll send you some times.
+
+John, I'd also like to book an executive check-in with you and our VP of Customer Success, to go over this morning and anything else on your mind. I'll reach out to set that up.
+
+Again, I'm sorry about this morning.
+
+Rachel Moreno
+Customer Success Manager, Routelark
+
+From: John Liu (Kemp & Cunningham Mechanical) | 2026-11-16 09:15
+
+Rachel, Tobias,
+
+Thanks. I was hot this morning and I'm not going to pretend I wasn't. An hour and a half down on the first cold Monday of the year is about as bad as it gets for us.
+
+But you were honest, you didn't give us a fake ETA, and Rachel's spreadsheet kept us moving. That matters.
+
+For what it's worth, this doesn't change where we're headed. We're rolling Routelark out to our commercial service division in January, another 60 or so technicians, and we plan to be on this platform for a long time. I want the executive check-in, and I want Stephen's team trained up. Then let's move on.
+
+John Liu
+Director of Field Operations, Kemp & Cunningham Mechanical

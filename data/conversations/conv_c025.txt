@@ -1,0 +1,71 @@
+Steven Dyer (Keystone Mechanical): ...no, leave the door open, it's fine. Okay. Sorry, Jasmine, we're here.
+
+Jasmine Patel (Routelark): No problem! Hi Steven, hi Richard. How's everything going? Is the heating season starting to pick up for you?
+
+Richard Gibson (Keystone Mechanical): It's starting. We did fourteen furnace tune-ups yesterday. Next week it'll be twenty a day. So, busy.
+
+Jasmine Patel (Routelark): That's great to hear. So, I wanted to use today partly as a regular check-in and partly because, honestly, I've been watching your usage and I'm a little worried. Over the last three months, jobs completed in the mobile app have dropped by about forty percent, and logins on the board are down too. I wanted to understand what's behind that.
+
+Richard Gibson (Keystone Mechanical): Yeah. I'm not surprised you noticed.
+
+Steven Dyer (Keystone Mechanical): You want the honest version?
+
+Jasmine Patel (Routelark): Always.
+
+Steven Dyer (Keystone Mechanical): The app doesn't work when the guys are offline. Or, it sort of works, and then it doesn't. We do a lot of rural stuff, farmhouses out past the county line, and a lot of basements. Furnaces are always in the basement. So the tech's down there, no signal, he does the tune-up, takes his photos of the heat exchanger, gets the homeowner to sign, and closes the job. And then it just... sits. Sometimes it shows up at the end of the day. Sometimes the next morning. A couple of times, the photos never came through at all.
+
+Richard Gibson (Keystone Mechanical): And we flagged this. That's what bugs me. I put a ticket in back in June. Then I mentioned it on our last call with you, in July I think it was.
+
+Jasmine Patel (Routelark): You did. I remember.
+
+Richard Gibson (Keystone Mechanical): And it's still happening. Three months later. So I'm not sure what to tell my guys.
+
+Jasmine Patel (Routelark): I'm sorry, Richard. That's not okay, and you shouldn't have had to bring it up twice. Can I ask what the techs are doing now, in practice?
+
+Steven Dyer (Keystone Mechanical): Half of them went back to paper. The carbon-copy tickets. We still had a few boxes in the back. They fill those out, they take photos on their own phones and text them to Richard, and the office types it all up at the end of the day.
+
+Richard Gibson (Keystone Mechanical): Which is exactly what we bought Routelark to stop doing.
+
+Steven Dyer (Keystone Mechanical): And dispatch has kind of followed. If the board doesn't know whether a job's actually done, Tina doesn't trust it. So she's back on the whiteboard for the afternoon, and calling the guys to ask where they are. She uses the board in the morning to hand out the jobs and then pretty much ignores it.
+
+Jasmine Patel (Routelark): That makes sense. If the data's not reliable, the board just turns into one more thing to check.
+
+Steven Dyer (Keystone Mechanical): Right.
+
+Jasmine Patel (Routelark): Okay. So on the offline sync, here's where things stand, as honestly as I can put it. It's a known issue, engineering is working on it, and it's one of the top priorities for the mobile team. I don't have a ship date I can give you today, and I don't want to throw out a date and then miss it.
+
+Richard Gibson (Keystone Mechanical): I appreciate that, I guess. I'd rather not be promised something again.
+
+Jasmine Patel (Routelark): One thing that I've seen help some customers while the fix is in progress: having the techs open the job and load the photos section while they're still upstairs, before they go down. It's a workaround, not a fix.
+
+Steven Dyer (Keystone Mechanical): Some of my guys won't do an extra step. Some might.
+
+Jasmine Patel (Routelark): Fair enough. The other thing I'd like to offer is a retraining session for Tina and whoever else is dispatching. Not to tell her she's using it wrong, she isn't. More to set the board up so she can see at a glance which jobs are confirmed closed and which are still pending sync, so she's not flying blind in the afternoon. That's a setting most people don't know about.
+
+Steven Dyer (Keystone Mechanical): That could help. Tina would want to know about that. She hates calling the guys.
+
+Jasmine Patel (Routelark): Okay. I'll get that scheduled by the 21st, two weeks out, if that works around your busy season.
+
+Steven Dyer (Keystone Mechanical): Mornings are rough right now. Late afternoon, maybe around three thirty.
+
+Jasmine Patel (Routelark): Late afternoon works. I'll send a couple of options.
+
+Richard Gibson (Keystone Mechanical): Okay.
+
+Jasmine Patel (Routelark): I also wanted to touch on the renewal, just so it's not a surprise. You're up in January, the sixteenth. Seventeen seats on Starter. How are you thinking about it?
+
+Richard Gibson (Keystone Mechanical): Honestly? I don't know yet.
+
+Steven Dyer (Keystone Mechanical): Yeah, I'm not going to tell you yes on this call. I can't. If the offline thing gets fixed and the guys get back on the app, sure, we'd keep going. If it's still like this in December, I don't know what we'd be renewing for.
+
+Richard Gibson (Keystone Mechanical): We like the idea of it. The board, when it works, is great. It's just we're paying for seventeen seats and half the guys are on paper.
+
+Jasmine Patel (Routelark): I understand. And I'd rather you tell me that now than in January.
+
+Steven Dyer (Keystone Mechanical): Well, you asked for the honest version.
+
+Jasmine Patel (Routelark): I did. Thank you. I'll get the retraining on the calendar, and I'll keep pushing on the sync issue on my side.
+
+Richard Gibson (Keystone Mechanical): Alright. Thanks, Jasmine.
+
+Steven Dyer (Keystone Mechanical): Thanks. Talk soon.

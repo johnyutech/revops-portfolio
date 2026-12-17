@@ -1,0 +1,87 @@
+Sofia Lindqvist (Routelark): Good morning, Sarah, Stacy. Thanks for making time. I know Thanksgiving week is next week, so I'll try to keep us efficient.
+
+Stacy Brown (Lara Clinical Engineering Group): Appreciated. We've got about forty-five minutes. Sarah's going to do most of the talking on the day-to-day side, and I'll jump in on the bigger picture.
+
+Sofia Lindqvist (Routelark): Perfect. So this is a discovery call, I mostly want to listen. Can you start by telling me how your field operation works today?
+
+Sarah Stewart (Lara Clinical Engineering Group): Sure. We do clinical engineering for hospitals and outpatient networks across four states. Biomed techs, imaging specialists, a team that only does sterilizers and anesthesia machines. About four hundred and fifty people in the field, give or take. Some are embedded on-site at the big hospital systems, most are traveling between sites.
+
+Sofia Lindqvist (Routelark): And what are you scheduling and dispatching with today?
+
+Sarah Stewart (Lara Clinical Engineering Group): Crewmetric. We've been on it about four years.
+
+Sofia Lindqvist (Routelark): Okay. What's driving the look at something new?
+
+Stacy Brown (Lara Clinical Engineering Group): I'll take that one. We've outgrown it. When we signed, we were half this size and in two states. Crewmetric was fine for that. Now we've done two acquisitions, and it just doesn't hold up. We're replacing it, that decision's made. We're not going to renew with them. The question is what we move to.
+
+Sofia Lindqvist (Routelark): That's clear. What specifically isn't holding up?
+
+Sarah Stewart (Lara Clinical Engineering Group): Reporting is the big one. Our hospital contracts have uptime SLAs for imaging equipment. If an MRI is down, we have to show response time and time to repair, by site, every month. Today my coordinators export to spreadsheets and build it by hand. It takes three people about four days at month-end.
+
+Sofia Lindqvist (Routelark): Four days, three people. Okay. That's exactly what custom reporting on Scale is built for. You'd define the report once, by site, by equipment class, and it runs on a schedule.
+
+Sarah Stewart (Lara Clinical Engineering Group): That alone would be worth a lot. The other thing is single sign-on. The hospitals are pushing us on security. Our techs log into the hospital networks and our own systems, and our IT team wants everything behind one login.
+
+Sofia Lindqvist (Routelark): SSO is included on Scale. That one's easy.
+
+Stacy Brown (Lara Clinical Engineering Group): Good. Now, the thing I'm actually worried about.
+
+Sofia Lindqvist (Routelark): Go ahead.
+
+Stacy Brown (Lara Clinical Engineering Group): NetSuite. We're on NetSuite for finance, and it's heavily customized. Every acquisition we did, we brought their contracts into NetSuite with their own custom fields. Service contracts, parts billing, preventive maintenance schedules tied to the contract. Our controller, Gwen, says connecting anything to it is a project.
+
+Sofia Lindqvist (Routelark): That's very common with enterprise NetSuite setups. Our connector handles the standard objects out of the box: customers, work orders, invoices, parts.
+
+Stacy Brown (Lara Clinical Engineering Group): And the custom stuff?
+
+Sofia Lindqvist (Routelark): The custom fields need mapping, and that's done with your team. Our integration team leads it, but someone on your side who knows the NetSuite configuration needs to be involved.
+
+Stacy Brown (Lara Clinical Engineering Group): Right. And that's the part I don't love. Our IT team is small for our size. Six people. They've got two hospital network projects going. If this turns into a six-month NetSuite project, it's going to be a hard sell internally.
+
+Sofia Lindqvist (Routelark): That's fair. I'd rather not give you a time estimate before our team sees how your instance is built. I'd rather be accurate than fast.
+
+Stacy Brown (Lara Clinical Engineering Group): I appreciate that. But I'm going to be honest, until I have a sense of the effort, that's my biggest open question.
+
+Sarah Stewart (Lara Clinical Engineering Group): Can I ask a practical question? The techs. Will they need a lot of training? Some of our imaging people have been on Crewmetric the whole four years.
+
+Sofia Lindqvist (Routelark): Most techs are comfortable with the Mobile App within a day or two. Job details, photos, signatures, it works offline, which I'd imagine matters in hospital basements.
+
+Sarah Stewart (Lara Clinical Engineering Group): You have no idea. Every imaging suite is in a basement behind lead walls.
+
+Sofia Lindqvist (Routelark): I can imagine. Okay, let me ask a couple of planning questions. Who makes the final call on a decision like this?
+
+Stacy Brown (Lara Clinical Engineering Group): I do. I'm the executive sponsor and I'll sign. Our CFO, Raymond Okafor, has to approve the budget, and he's aware. He's been in the loop since we started looking. He asked to see a final proposal before anything gets signed.
+
+Sofia Lindqvist (Routelark): Got it. And do you have a budget range in mind?
+
+Stacy Brown (Lara Clinical Engineering Group): We've set aside between three hundred fifty and four hundred thousand a year for the platform. That includes what we'd pay for implementation in year one.
+
+Sofia Lindqvist (Routelark): Okay. For context, four hundred forty-nine seats on Scale lands around three sixty-seven a year before any implementation services, so we're in the neighborhood.
+
+Stacy Brown (Lara Clinical Engineering Group): In the neighborhood is fine for now. We'll see what the NetSuite piece adds.
+
+Sofia Lindqvist (Routelark): Fair. And timing?
+
+Stacy Brown (Lara Clinical Engineering Group): Our Crewmetric contract ends June thirtieth. We want to decide by the end of February and be live by June first, so we have a month of overlap.
+
+Sarah Stewart (Lara Clinical Engineering Group): I'd really like the overlap. I'm not cutting over four hundred techs on one day.
+
+Sofia Lindqvist (Routelark): Totally reasonable. Okay. Based on everything, here's what I'd suggest. First, I'll send you our NetSuite integration guide, including the section on custom fields, so Gwen and your IT team can look at it. I'll get that to you by the twenty-seventh.
+
+Stacy Brown (Lara Clinical Engineering Group): The twenty-seventh is the day after Thanksgiving.
+
+Sofia Lindqvist (Routelark): I'll send it early that week, but I'll commit to the twenty-seventh at the latest.
+
+Stacy Brown (Lara Clinical Engineering Group): Fine.
+
+Sofia Lindqvist (Routelark): And second, I'll schedule a technical deep-dive with your IT team and our integration lead, so they can look at your actual NetSuite setup and give you a real estimate.
+
+Stacy Brown (Lara Clinical Engineering Group): That's what I need. Until I see that estimate, I can't say whether this is realistic for us.
+
+Sofia Lindqvist (Routelark): Great. Sarah, anything else on your list?
+
+Sarah Stewart (Lara Clinical Engineering Group): No, I think that covers it. The reporting piece is really what I care about.
+
+Sofia Lindqvist (Routelark): Understood. Thanks to you both. I'll be in touch.
+
+Stacy Brown (Lara Clinical Engineering Group): Thanks, Sofia.

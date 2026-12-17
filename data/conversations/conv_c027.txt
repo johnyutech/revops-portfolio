@@ -1,0 +1,55 @@
+Jasmine Patel (Routelark): Hi Samuel, hi Lisa. Can you both hear me?
+
+Lisa Romero (Peck Imaging Service): We can. We're in Samuel's office, so excuse the boxes. He's moving desks.
+
+Samuel Scott (Peck Imaging Service): Finally getting a window. Three years.
+
+Jasmine Patel (Routelark): Congratulations, that's a big deal. Okay, so this is our regular check-in for October. I've got twenty-five minutes blocked. I'll share the numbers first and then it's your time.
+
+Lisa Romero (Peck Imaging Service): Sounds good.
+
+Jasmine Patel (Routelark): So overall, things look steady. All twenty-four seats active. Your engineers are closing almost every job in the mobile app, and the PM completion rate in the app is up a few points since July. The one thing I noticed is on the dispatch side. Since about mid-September, a lot of jobs are being created and then reassigned two or three times on the board before they stick.
+
+Samuel Scott (Peck Imaging Service): Yeah, that's us. We had turnover. Both of our dispatchers from last year left over the summer. One moved to Denver, the other went back to school. So we've got two new people, Ashley and Devon, and they're learning on the fly.
+
+Jasmine Patel (Routelark): Got it. That explains the pattern. Are they doing okay?
+
+Samuel Scott (Peck Imaging Service): They're doing fine. They're smart. But they were trained by me, for about two hours each, in between everything else. And I'm not exactly the board expert. I know how to do the things I do, but they're picking up my bad habits.
+
+Lisa Romero (Peck Imaging Service): Like dragging everything manually instead of using the skill filter.
+
+Samuel Scott (Peck Imaging Service): Like that, yes. Thank you, Lisa.
+
+Lisa Romero (Peck Imaging Service): Somebody had to say it.
+
+Jasmine Patel (Routelark): Ha. That's really common. So, honestly, that's the main thing I wanted to flag. Would it help if I ran a proper retraining session with Ashley and Devon? I'd cover the skill filters for your MRI and CT engineers, how to use the unassigned queue, recurring PMs, and the reassignment shortcuts. Probably an hour, hour and a half.
+
+Samuel Scott (Peck Imaging Service): That would be great. Seriously.
+
+Lisa Romero (Peck Imaging Service): Can we do it before the end of the month? We've got a big PM block coming in November with the hospital contract renewal.
+
+Jasmine Patel (Routelark): Absolutely. Let's say I'll run it by October 25th. I'll send a couple of time options to Samuel today.
+
+Samuel Scott (Peck Imaging Service): Perfect. Mornings are better for them. Afternoons, the phones are crazy.
+
+Jasmine Patel (Routelark): Noted, mornings. Okay, what else is on your mind? Anything from the engineers?
+
+Samuel Scott (Peck Imaging Service): Not really. They're used to it at this point. Rob did ask if he could put a picture of his dog as his profile photo. I said no.
+
+Jasmine Patel (Routelark): You can, technically.
+
+Lisa Romero (Peck Imaging Service): From my side, the only thing I'd ask is if you have any numbers on time saved, I'm presenting to our owners in December and I'd like to show what we've gotten out of it. Drive time, jobs per day, that kind of thing.
+
+Jasmine Patel (Routelark): I've actually got those up right now. Jobs per engineer per day are up about eight percent since you went live, and the time from job close to invoice went from about five days to under two.
+
+Lisa Romero (Peck Imaging Service): Oh, that's great. Five days to under two, that's exactly the kind of thing they want. I'm writing that down.
+
+Jasmine Patel (Routelark): Anything else?
+
+Lisa Romero (Peck Imaging Service): No, I think that's it. Honestly, it's working. We just need to get the new folks up to speed.
+
+Samuel Scott (Peck Imaging Service): Agreed.
+
+Jasmine Patel (Routelark): Great. Thanks, both. Enjoy the window, Samuel.
+
+Samuel Scott (Peck Imaging Service): Oh, I will.

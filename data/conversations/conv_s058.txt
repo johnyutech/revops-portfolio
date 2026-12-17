@@ -1,0 +1,69 @@
+Dean Moore (Coastal Comfort Systems): Luis! Hey, sorry I'm two minutes late. I was in the warehouse trying to figure out where we put forty condenser fan motors.
+
+Luis Fernandez (Routelark): Did you find them?
+
+Dean Moore (Coastal Comfort Systems): Found thirty-eight. The other two are a mystery for another day.
+
+Luis Fernandez (Routelark): Ha, the eternal warehouse mystery. How's your Thanksgiving prep going? You're doing the big family thing, right?
+
+Dean Moore (Coastal Comfort Systems): Twenty-two people at my sister's place. I'm on turkey duty. Smoked. So I'm going to be up at four in the morning on Thursday.
+
+Luis Fernandez (Routelark): Respect. Okay, I'll keep this tight so you can get back to your fan motors. First — Carla said you two talked last week?
+
+Dean Moore (Coastal Comfort Systems): We did. Carla's the reason I even called you. She's been helping us with our service operations for two years now, she redid our whole maintenance plan program, and she told me straight up, "Dean, you need to look at Routelark." When Carla says that, I pay attention. She hasn't been wrong yet.
+
+Luis Fernandez (Routelark): She's terrific. We've done several projects with her. Glad she sent you our way.
+
+Dean Moore (Coastal Comfort Systems): So am I. Look, I'll tell you where we are so you're not guessing. I liked the demo a lot. The guys in the trial liked the app. I'm also finishing up a look at Truvane — we had their demo last month and their trial runs through the end of this week. I don't want to blindside you.
+
+Luis Fernandez (Routelark): Appreciate that. How's that going?
+
+Dean Moore (Coastal Comfort Systems): It's going fine. I don't have a problem with them. But I think Carla's going to have a lot of influence on how we decide, and she already knows where she stands. I just want to make sure we do our homework.
+
+Luis Fernandez (Routelark): That's the right way to do it. So, what do you need from me to finish your homework?
+
+Dean Moore (Coastal Comfort Systems): A few things. First, I want to look at how the QuickBooks integration actually works. Even on Starter — we'd probably start there, maybe move to Growth later. I want to see what my office manager's going to be doing.
+
+Luis Fernandez (Routelark): Sure. On Starter, it's an export from Routelark that she'd import into QuickBooks. On Growth, there's a direct connector. I'll send you the integration guide — it covers both, with screenshots, so she can see the steps.
+
+Dean Moore (Coastal Comfort Systems): Perfect. When can you get that over?
+
+Luis Fernandez (Routelark): I'll have it to you by the twenty-sixth at the latest. I'll try to beat turkey world.
+
+Dean Moore (Coastal Comfort Systems): Ha. Good. Second thing — my nephew Tyler does our IT. He'd want to walk through setting up the phones, the logins, all that. Can we get him a session with someone technical?
+
+Luis Fernandez (Routelark): Absolutely. I'll set up a technical deep-dive with him and our solutions engineer. How about the first week of December? I'll lock it in by December third.
+
+Dean Moore (Coastal Comfort Systems): That works. He's around that week.
+
+Luis Fernandez (Routelark): Great. Now — seat count. The proposal assumed twenty-one technicians. Is that still right?
+
+Dean Moore (Coastal Comfort Systems): Close. We've got one guy retiring at the end of the year and I'm interviewing two. Let me confirm by the twenty-eighth. Probably twenty-one, could be twenty-two.
+
+Luis Fernandez (Routelark): No problem. And seats can be added mid-term, prorated, so you don't have to be exact.
+
+Dean Moore (Coastal Comfort Systems): Good to know. Okay, what else do you need from me?
+
+Luis Fernandez (Routelark): Just a sense of timing and who'll sign. When are you looking to make a decision?
+
+Dean Moore (Coastal Comfort Systems): We want to decide by mid-December and go live the first week of February. January's our slow month — post-holiday, before the spring tune-ups — so it's the best time to train everyone.
+
+Luis Fernandez (Routelark): That's a smart window. And who signs off on this?
+
+Dean Moore (Coastal Comfort Systems): That'd be me. I run operations, and the owner gave me the authority to sign on this. He trusts me and Carla to figure it out. I'm also the one who'll be living with it every day, so I'm very involved.
+
+Luis Fernandez (Routelark): Perfect. Anything else on your mind? Any concerns?
+
+Dean Moore (Coastal Comfort Systems): Honestly, no. I just want to finish my homework properly. Carla always tells me don't buy anything without comparing — even if you already like one. Which, between us, I kind of already do.
+
+Luis Fernandez (Routelark): I'll take it. Okay, let me recap. I send the QuickBooks integration guide by November twenty-sixth. I set up the technical deep-dive with Tyler by December third. And you confirm the seat count by November twenty-eighth.
+
+Dean Moore (Coastal Comfort Systems): Got it. And send the guide to my email, dean.moore@coastal.example.com. If you need me fast, my direct line is 555-0183. Cell service in the warehouse is terrible, so leave a voicemail.
+
+Luis Fernandez (Routelark): Got it, 555-0183. I'll send it over this week.
+
+Dean Moore (Coastal Comfort Systems): Great. And Luis — tell your team happy Thanksgiving from Coastal.
+
+Luis Fernandez (Routelark): Will do. Good luck with the turkey. And the fan motors.
+
+Dean Moore (Coastal Comfort Systems): Ha, I'll need it. Talk soon.

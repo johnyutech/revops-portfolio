@@ -1,0 +1,73 @@
+Nathan Johnson (Morris Comfort Systems): Hannah, hey! Richard's joining from the truck, he's between calls.
+
+Richard Roberts (Morris Comfort Systems): I'm parked, I'm parked. Hi Hannah.
+
+Hannah Brooks (Routelark): Hi both. Happy Friday. Thanks for squeezing this in, November 14th and I'm guessing furnace season has fully arrived for you?
+
+Richard Roberts (Morris Comfort Systems): Oh, it's here. First cold snap, everybody turns the heat on at once and finds out their igniter's dead.
+
+Nathan Johnson (Morris Comfort Systems): Before we dive in, I talked to Dale yesterday, he says hi.
+
+Hannah Brooks (Routelark): Ha, tell him hi back. Dale's great. How do you two know him again?
+
+Nathan Johnson (Morris Comfort Systems): He did our whole dispatch process review last spring. Spent three weeks riding along with our techs, and he basically told us, look, you're outgrowing the whiteboard and the spreadsheet. When he said Routelark was the one he'd put his name behind, honestly that carried a lot of weight. Dale doesn't recommend stuff lightly.
+
+Richard Roberts (Morris Comfort Systems): He told us not to buy the first two things we looked at. So when he likes something, we listen.
+
+Hannah Brooks (Routelark): Well, that's nice to hear. So, you've got the Growth proposal for 89 seats. What's still open on your side?
+
+Nathan Johnson (Morris Comfort Systems): Two things, really. I'll be upfront, we're also looking at Crewmetric right now. We had their demo last week. Dale said to look at both and decide, so we're doing that.
+
+Hannah Brooks (Routelark): Totally reasonable. What stood out from their demo?
+
+Nathan Johnson (Morris Comfort Systems): Honestly, they talked a lot about customer texting. Which brings me to my first thing. Our customers keep asking for a text when the tech is on the way. And from what we saw, Routelark doesn't do that?
+
+Hannah Brooks (Routelark): That's right, we don't have customer-facing SMS arrival-time texts today. But let me tell you what HVAC shops like yours actually do about it, because I don't want to just leave it at "no." On Growth, the tech taps "on my way" in the app, and the dispatcher sees the live ETA on the board. Most of our HVAC customers set up a one-click "call ahead" from the board so whoever's on the phones can give a real arrival time, not a window. And there's a tracking link the dispatcher can email from the job, it shows the tech's name, photo and ETA, the customer opens it on their phone.
+
+Richard Roberts (Morris Comfort Systems): Wait, so the customer can see the tech's face and when he's coming?
+
+Hannah Brooks (Routelark): Yep, the dispatcher emails the link from the job with one click.
+
+Richard Roberts (Morris Comfort Systems): Okay, honestly, that covers what we need. Our customers mostly want to know it's not some random guy showing up at the door.
+
+Nathan Johnson (Morris Comfort Systems): Yeah, that works. Good. Second thing is QuickBooks. Our office manager, Pam, runs QuickBooks Online and she's nervous. Last time we connected something to QuickBooks it made a mess of the customer list.
+
+Hannah Brooks (Routelark): Totally fair. So on Growth, the QuickBooks integration is native. Our onboarding team does the connection with Pam on a call. It pulls in your customer list, flags the possible duplicates for her to approve before anything syncs, and then completed jobs flow over as draft invoices. Nothing gets posted until she clicks approve.
+
+Nathan Johnson (Morris Comfort Systems): Draft invoices. So she still controls it.
+
+Hannah Brooks (Routelark): Exactly. Nothing touches her books without her.
+
+Nathan Johnson (Morris Comfort Systems): Okay, that's what she needed to hear. I think we're good there.
+
+Richard Roberts (Morris Comfort Systems): Can I add a wish? This one's not a blocker.
+
+Hannah Brooks (Routelark): Go for it.
+
+Richard Roberts (Morris Comfort Systems): A PTO calendar on the Dispatch Board. When my guys take time off, it'd be great if it was just on their row, grayed out, so Nathan doesn't put a no-heat call on somebody who's in Florida.
+
+Nathan Johnson (Morris Comfort Systems): That did happen. Once.
+
+Richard Roberts (Morris Comfort Systems): Twice.
+
+Hannah Brooks (Routelark): Ha. That's a great request. You're not the only ones asking.
+
+Nathan Johnson (Morris Comfort Systems): So timing. We'd like to be live by January 5th. Right after the holidays, before the next deep freeze.
+
+Hannah Brooks (Routelark): Very doable. Who else needs to bless this before we sign?
+
+Nathan Johnson (Morris Comfort Systems): Uh, that's a good question, actually. Could be our owner, could be the controller since it's a recurring spend. I'm honestly not sure how they'll want to split it. Let me loop in whoever it ends up being.
+
+Hannah Brooks (Routelark): Great. When do you think you can do that?
+
+Nathan Johnson (Morris Comfort Systems): By Wednesday, the 19th. I'll get them on an email with you.
+
+Hannah Brooks (Routelark): Perfect. And where's your head at with Crewmetric versus us?
+
+Nathan Johnson (Morris Comfort Systems): Honestly? After today, we're leaning hard your way. Dale's recommendation, the QuickBooks answer, the status link. I think we're ready to sign once we get the right signature on it.
+
+Richard Roberts (Morris Comfort Systems): Agreed. Let's do it.
+
+Hannah Brooks (Routelark): That's fantastic. I'll be watching my inbox Wednesday. Richard, go fix some igniters.
+
+Richard Roberts (Morris Comfort Systems): On it. Thanks, Hannah.

@@ -1,0 +1,75 @@
+Maya Okafor (Routelark): Hi Darin, hi George — can you hear me okay? I'm getting a little echo on my end.
+
+Darin Miller (Lakeshore Medical Systems Service): We're in the conference room, it's the speakerphone. Is that better?
+
+Maya Okafor (Routelark): Much better. Thanks for having me back. Happy belated Fourth, by the way. Did you get any time off?
+
+George Herrera (Lakeshore Medical Systems Service): I did. Darin didn't. Somebody's sterilizer at the surgery center went down on the third, naturally.
+
+Darin Miller (Lakeshore Medical Systems Service): Naturally.
+
+Maya Okafor (Routelark): Of course it did. Well, that's actually a good setup for the demo. Last time you told me you've got twenty-two techs covering hospitals, surgery centers and a lot of dental and dermatology offices, and Darin's doing dispatch off a whiteboard and his cell phone. Let me show you how that sterilizer call would look in Routelark.
+
+Darin Miller (Lakeshore Medical Systems Service): Go ahead.
+
+Maya Okafor (Routelark): This is the Dispatch Board. The call comes in, you create the job — site, asset, priority. It lands in this unassigned column. You can see every tech in rows, color blocks for what they're already booked on. Say Marcus is closest and certified on sterilizers — you drag the job onto him, and his phone buzzes with the details, the asset history, the last three service reports on that unit.
+
+Darin Miller (Lakeshore Medical Systems Service): Can I see who's out? Like, if somebody's on vacation?
+
+Maya Okafor (Routelark): Today you'd block their row out with an unavailable event for that day.
+
+Darin Miller (Lakeshore Medical Systems Service): Manually, every day though. What I'd really want is a proper time-off calendar right in the board — guys put in their PTO, it shows up, and I can't drag a job onto someone who's on a beach. Half my scheduling mistakes are somebody being out and me forgetting.
+
+Maya Okafor (Routelark): That's a really good piece of feedback. I'm writing it down for the product team — PTO calendar inside the Dispatch Board.
+
+George Herrera (Lakeshore Medical Systems Service): Write it in big letters.
+
+Maya Okafor (Routelark): Underlined. Let me show you the tech side. Here's the Mobile App. The tech gets the job, taps to start, and when they're done, they add photos of the unit, readings, and get a signature from whoever's on site. It works offline too, so if they're stuck in a basement mechanical room, it holds the data and sends it when they're back on signal.
+
+Darin Miller (Lakeshore Medical Systems Service): The signature part's nice. We still do paper sign-offs and I have a drawer full of them.
+
+Maya Okafor (Routelark): Everyone has the drawer. And then Route Optimization is something you'd get on Growth, but on Starter you still get the map view so you can see who's near what.
+
+George Herrera (Lakeshore Medical Systems Service): Okay. Can I jump to the money part? I want to be upfront with you.
+
+Maya Okafor (Routelark): Please.
+
+George Herrera (Lakeshore Medical Systems Service): So the quote you sent — twenty-two seats, Starter, comes out around ten and a half thousand a year. That's more than we expected for a shop our size. When we started looking, I honestly figured software like this would be a lot cheaper than that. Forty a seat a month adds up fast when most of those seats are guys who just need to see their next job.
+
+Maya Okafor (Routelark): I understand. Can I ask what you're comparing it to?
+
+George Herrera (Lakeshore Medical Systems Service): Sure. We've been looking at Truvane at the same time. Darin's had a demo with them, I sat in on part of it. Their number came in quite a bit lower.
+
+Darin Miller (Lakeshore Medical Systems Service): Their board's not as nice, I'll say that. Yours is cleaner. But it does the basics — drag jobs, the app, signatures.
+
+Maya Okafor (Routelark): That's helpful to know. The value we usually point to is the asset history and the offline mode — fewer return trips, less paperwork chasing. A lot of medical equipment shops find they save a truck roll or two a week.
+
+George Herrera (Lakeshore Medical Systems Service): Maybe. But I can't take "maybe a truck roll" to my accountant. I need the number to make sense up front, and right now it doesn't. The gap's too big.
+
+Maya Okafor (Routelark): Is there flexibility on seat count? Maybe not every tech needs a seat on day one?
+
+Darin Miller (Lakeshore Medical Systems Service): We thought about that. But the whole point is everybody's on it. If half the guys are still on texts and paper, I'm still running two systems.
+
+George Herrera (Lakeshore Medical Systems Service): And just so you know who you're dealing with — I'm the owner. I sign everything. Darin makes the recommendation, I make the call. We're both here today on purpose.
+
+Maya Okafor (Routelark): I appreciate that. What's your timeline looking like?
+
+George Herrera (Lakeshore Medical Systems Service): We want to make a decision by the end of July and be running on the new system by September first. We've got two new hospital contracts starting in the fall and I don't want Darin doing that off a whiteboard.
+
+Darin Miller (Lakeshore Medical Systems Service): Please don't make me do that off a whiteboard.
+
+Maya Okafor (Routelark): Okay. So end of July for the decision.
+
+George Herrera (Lakeshore Medical Systems Service): Here's the honest truth, Maya. I think your product is better. But Truvane is close enough on the basics and the price difference is real money for us. Unless something changes dramatically, we're going to go with them. I'd rather tell you now than string you along.
+
+Maya Okafor (Routelark): I appreciate the honesty, I really do. It's disappointing on my end, but I get it.
+
+Darin Miller (Lakeshore Medical Systems Service): It's disappointing on mine too, honestly. I liked your board better.
+
+George Herrera (Lakeshore Medical Systems Service): If you want to reach me down the road, my direct line is 555-0162, or george.herrera@lakeshore.example.com. But I don't want you to spend more time on this right now.
+
+Maya Okafor (Routelark): Understood. And I will pass the PTO calendar idea along either way — that one's a good one.
+
+Darin Miller (Lakeshore Medical Systems Service): Thanks, Maya.
+
+George Herrera (Lakeshore Medical Systems Service): Thanks for your time. Take care.

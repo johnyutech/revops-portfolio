@@ -153,4 +153,8 @@ def write_answer_key(*, accounts, opps, mess, team, star, weak) -> None:
     ]
     for label, key, _ in mess_rows[1:]:
         out += [f"**{label}** ({len(mess.get(key, []))})", "", _ids(mess.get(key, [])), ""]
-    ANSWER_KEY_PATH.write_text("\n".join(out))
+    # Keep the Week 5 section that src/generate_conversations.py appends (it is not derived from this data).
+    old = ANSWER_KEY_PATH.read_text() if ANSWER_KEY_PATH.exists() else ""
+    start = old.find("<!-- week5:start -->")
+    tail = "\n\n" + old[start:].rstrip() + "\n" if start >= 0 else ""
+    ANSWER_KEY_PATH.write_text("\n".join(out) + tail)

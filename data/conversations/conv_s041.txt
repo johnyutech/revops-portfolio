@@ -1,0 +1,53 @@
+Owen Gallagher (Routelark): Okay, I think we're recording. Lauren, Mathew, thanks for getting back on.
+
+Lauren Scott (Moreno Facility Services Group): Sure. I'll be quick, I've got a vendor review at eleven.
+
+Mathew Webb (Moreno Facility Services Group): And I've got a chiller down at the hospital campus, so if I disappear, that's why.
+
+Owen Gallagher (Routelark): Understood. I sent the revised pricing last week. Where did you land?
+
+Lauren Scott (Moreno Facility Services Group): So, we're going with Crewmetric. We've been evaluating them alongside you for the last month, and we made the call Monday. I wanted to tell you why, because you put a lot of work in.
+
+Owen Gallagher (Routelark): I appreciate that. What tipped it?
+
+Lauren Scott (Moreno Facility Services Group): Two things. Mathew, you take the first one.
+
+Mathew Webb (Moreno Facility Services Group): The arrival texts. Our clients are office buildings, a couple of hospitals, some school districts. Their facilities people want a text saying when our tech is going to show up. Crewmetric sends one automatically. You told us Routelark doesn't do customer-facing ETA texts.
+
+Owen Gallagher (Routelark): That's right, we don't today.
+
+Mathew Webb (Moreno Facility Services Group): So with you my dispatchers keep making those calls. A hundred-some techs, that's a lot of "your HVAC guy will be there by two." The school districts especially. They want to know before the kids are let out.
+
+Owen Gallagher (Routelark): Makes sense.
+
+Lauren Scott (Moreno Facility Services Group): And the second one is mine. NetSuite. We went through your integration docs and the sandbox, and it's a bigger lift than I expected. We've got custom fields on work orders, custom subsidiaries for the three regions, and the mapping looks like weeks of work for my team. I've got two people. They're already behind.
+
+Owen Gallagher (Routelark): Our onboarding team does a lot of the mapping, for what it's worth.
+
+Lauren Scott (Moreno Facility Services Group): I know, you said that. But when we got into the details, the custom subsidiaries still needed us to write and test the mapping on our side. I couldn't get a clear answer on how long. And I'm not going to sign up my team for an open-ended project.
+
+Owen Gallagher (Routelark): That's fair. I wish I'd gotten you a firmer estimate.
+
+Lauren Scott (Moreno Facility Services Group): Me too, honestly. I'm frustrated, because I think your dispatch board is better. But between the texting and the NetSuite work, Crewmetric just made more sense.
+
+Owen Gallagher (Routelark): Who made the final decision? Was that you?
+
+Lauren Scott (Moreno Facility Services Group): Our COO, Ramon Ortiz, signs. Mathew and I made the recommendation, and Ramon was in the room Monday when we made it. He agreed with both reasons.
+
+Mathew Webb (Moreno Facility Services Group): He asked me two questions. Does it text the customer, and how long until it's connected to NetSuite. That was the whole meeting.
+
+Owen Gallagher (Routelark): Got it. And when are you going live with them?
+
+Lauren Scott (Moreno Facility Services Group): We want to be live by October first. Our big service contracts renew then and we want the new system in place before they do.
+
+Owen Gallagher (Routelark): Understood. Is there anything I could have done differently?
+
+Lauren Scott (Moreno Facility Services Group): Not really. You were straightforward. If you had the texts and an easier NetSuite story, it would have been you. Those are product things.
+
+Mathew Webb (Moreno Facility Services Group): Yeah. Honestly, I'm a little bummed. My dispatchers liked your board way more.
+
+Owen Gallagher (Routelark): I'm sorry it didn't work out. I'll make sure both of those get back to our product team.
+
+Lauren Scott (Moreno Facility Services Group): Thanks, Owen. Good luck.
+
+Mathew Webb (Moreno Facility Services Group): Okay, I've got to go deal with this chiller. Take care.

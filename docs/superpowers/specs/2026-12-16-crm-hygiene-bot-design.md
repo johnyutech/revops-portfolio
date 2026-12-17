@@ -118,7 +118,7 @@ Each deal is counted once in the dollar line.
 
 ## Decisions (builder's calls, correct any)
 - **Fix HubSpot only, log to Supabase.** HubSpot is the system being cleaned; Supabase is the seed.
-- **Reset story: to be verified with the first real merge.** A merged-away contact's email may stay on the survivor as a secondary email, so `load_hubspot.py` may not be able to re-create it. The build tests one merge first; if re-creation fails, a reset step deletes and re-creates the affected survivors, and the README documents it.
+- **Reset story (verified 2026-12-16 with throwaway contacts):** a merge keeps the primary's `supabase_id`, moves the other email to `hs_additional_emails`, and returns a **new** HubSpot id for the survivor. Re-upserting the merged-away contact then fails with 409 "Contact already exists". So `hygiene_bot.py --reset-merges` archives each merged survivor (from `hygiene_queue`), after which `load_hubspot.py` re-creates both records. The bot stores the survivor's new id after every merge.
 - **Same rules, two implementations:** the Python normalizer mirrors Week 2's JavaScript maps (titles, states, acronyms). No cross-language parity test.
 - **Slack:** reuse the Week 2 webhook (`#lead-routing`); the README notes a real team would use `#revops`.
 - **README Week 3 section:** headline + three numbers (pipeline $ flagged, data quality before → after, duplicate recall/precision with 0 unapproved merges), the rule table with "why", "How the stack fits" (Week 2 stops mess at intake → Week 3 cleans the backlog → Week 4 dashboard and health score rely on clean data), the scorecard, a HubSpot task screenshot, a digest screenshot.

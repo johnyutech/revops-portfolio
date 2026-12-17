@@ -1,0 +1,501 @@
+id,account_id,account_name,rep,segment,source,tier,stage,amount,created_date,close_date,last_activity_date,is_closed,is_won,loss_reason,cycle_days,close_yq
+opp_0001,acc_0259,York & Peterson Communications,Maya Okafor,SMB,Outbound,Starter,Closed Lost,6600.00,2024-12-01,2024-12-17,2024-12-17,True,False,No Decision / Status Quo,16,2024-Q4
+opp_0002,acc_0198,Edwards Alarm & Monitoring Inc.,Sofia Lindqvist,Enterprise,Inbound Web,Growth,Closed Lost,41900.00,2024-12-03,2024-12-12,2024-12-12,True,False,No Decision / Status Quo,9,2024-Q4
+opp_0003,acc_0189,Hodges Plumbing & HVAC,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,73800.00,2024-12-03,2025-02-09,2025-02-09,True,True,,68,2025-Q1
+opp_0004,acc_0188,Metro Facilities Group,Owen Gallagher,Mid-Market,Paid,Scale,Closed Lost,287800.00,2024-12-03,2025-01-02,2025-01-02,True,False,,30,2025-Q1
+opp_0005,acc_0192,Harmon Utility Services LLC,Derek Holloway,SMB,Event,Growth,Closed Lost,47400.00,2024-12-04,2024-12-20,2024-12-20,True,False,Lost to Competitor,16,2024-Q4
+opp_0006,acc_0178,Northgate Network Services Inc.,Luis Fernandez,SMB,Partner,Starter,Closed Won,9300.00,2024-12-07,2024-12-24,2024-12-24,True,True,,17,2024-Q4
+opp_0007,acc_0183,Fowler Elevator Inc.,Owen Gallagher,Mid-Market,Outbound,Growth,Closed Lost,32700.00,2024-12-08,2025-01-14,2025-01-14,True,False,Price,37,2025-Q1
+opp_0008,acc_0197,Mccormick & Moss Vertical Transport Co.,Maya Okafor,SMB,Outbound,Starter,Closed Lost,8200.00,2024-12-09,2024-12-20,2024-12-20,True,False,No Decision / Status Quo,11,2024-Q4
+opp_0009,acc_0202,Silva Building Services,Priya Raman,Mid-Market,Partner,Growth,Closed Won,47900.00,2024-12-11,2025-02-03,2025-02-03,True,True,,54,2025-Q1
+opp_0010,acc_0199,Pinecrest Energy Services,Maya Okafor,SMB,Inbound Web,Starter,Closed Lost,6700.00,2024-12-11,2024-12-18,2024-12-18,True,False,Champion Left,7,2024-Q4
+opp_0011,acc_0179,Brown Plumbing & HVAC,Priya Raman,Mid-Market,Paid,Growth,Closed Won,56600.00,2024-12-12,2025-02-02,2025-02-02,True,True,,52,2025-Q1
+opp_0012,acc_0182,Hansen & Chambers Biomedical,Priya Raman,Mid-Market,Event,Scale,Closed Lost,306200.00,2024-12-12,2025-02-01,2025-02-01,True,False,,51,2025-Q1
+opp_0013,acc_0193,Perez & Maddox Fiber Services,Derek Holloway,SMB,Partner,Growth,Closed Lost,35000.00,2024-12-14,2024-12-26,2024-12-26,True,False,Price,12,2024-Q4
+opp_0014,acc_0206,Nguyen Telecom Contractors,Hannah Brooks,Mid-Market,Outbound,Starter,Closed Lost,9000.00,2024-12-20,2025-01-15,2025-01-15,True,False,Price,26,2025-Q1
+opp_0015,acc_0181,Humphrey Plumbing & HVAC Group,Luis Fernandez,SMB,Paid,Starter,Closed Won,6200.00,2024-12-21,2024-12-25,2024-12-25,True,True,,4,2024-Q4
+opp_0016,acc_0185,Benitez Comfort Systems,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,58900.00,2024-12-23,2025-02-28,2025-02-28,True,True,,67,2025-Q1
+opp_0017,acc_0212,Peterson & Olson Security,Owen Gallagher,Mid-Market,Inbound Web,Scale,Closed Lost,335200.00,2024-12-25,2025-03-24,2025-03-24,True,False,,89,2025-Q1
+opp_0018,acc_0186,Pierce & Nguyen Plumbing & HVAC,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,51800.00,2024-12-26,2025-02-21,2025-02-21,True,False,No Decision / Status Quo,57,2025-Q1
+opp_0019,acc_0210,Reese Mechanical Co.,Luis Fernandez,SMB,Paid,Growth,Closed Lost,41500.00,2024-12-27,2025-01-20,2025-01-20,True,False,No Decision / Status Quo,24,2025-Q1
+opp_0020,acc_0207,Patriot Elevator,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,7900.00,2024-12-29,2025-02-01,2025-02-01,True,False,No Decision / Status Quo,34,2025-Q1
+opp_0021,acc_0217,Sanchez Imaging Service,Marcus Bell,Enterprise,Outbound,Scale,Closed Lost,248900.00,2024-12-30,2025-03-08,2025-03-08,True,False,No Decision / Status Quo,68,2025-Q1
+opp_0022,acc_0187,Ironwood Property Maintenance Group,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,9000.00,2025-01-01,2025-01-24,2025-01-24,True,False,No Decision / Status Quo,23,2025-Q1
+opp_0023,acc_0196,Patton Comfort Systems Group,Hannah Brooks,Mid-Market,Inbound Web,Growth,Closed Lost,55100.00,2025-01-03,2025-04-13,2025-04-13,True,False,Timing / Budget,100,2025-Q2
+opp_0024,acc_0400,Summers & Gonzalez Facility Services,Sofia Lindqvist,Enterprise,Paid,Scale,Closed Lost,283000.00,2025-01-04,2025-03-30,2025-03-30,True,False,,85,2025-Q1
+opp_0025,acc_0208,Lara Clinical Engineering Group,Sofia Lindqvist,Enterprise,Paid,Scale,Closed Lost,135800.00,2025-01-05,2025-04-14,2025-04-14,True,False,Lost to Competitor,99,2025-Q2
+opp_0026,acc_0475,Reynolds & Gibson Fiber Services,Derek Holloway,SMB,Event,Growth,Closed Lost,40000.00,2025-01-07,2025-02-14,2025-02-14,True,False,Lost to Competitor,38,2025-Q1
+opp_0027,acc_0200,West Utility Services,Hannah Brooks,Mid-Market,Outbound,Starter,Closed Lost,9900.00,2025-01-08,2025-05-26,2025-05-26,True,False,No Decision / Status Quo,138,2025-Q2
+opp_0028,acc_0209,Guerrero Utility Services,Owen Gallagher,Mid-Market,Outbound,Growth,Closed Lost,63600.00,2025-01-08,2025-03-02,2025-03-02,True,False,No Decision / Status Quo,53,2025-Q1
+opp_0029,acc_0195,Patriot Facility Services,Marcus Bell,Enterprise,Outbound,Scale,Closed Won,186400.00,2025-01-10,2025-07-24,2025-07-24,True,True,,195,2025-Q3
+opp_0030,acc_0225,Keystone Facility Services Group,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,6100.00,2025-01-10,2025-01-23,2025-01-23,True,False,No Decision / Status Quo,13,2025-Q1
+opp_0031,acc_0216,Campos & Rowland Integrated Security Co.,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Lost,325500.00,2025-01-12,2025-06-09,2025-06-09,True,False,No Decision / Status Quo,148,2025-Q2
+opp_0032,acc_0204,Ironwood Fiber Services,Owen Gallagher,Mid-Market,Paid,Growth,Closed Lost,58600.00,2025-01-12,2025-05-07,2025-05-07,True,False,Price,115,2025-Q2
+opp_0033,acc_0308,Coastal Property Maintenance,Hannah Brooks,Mid-Market,Outbound,Growth,Closed Lost,53300.00,2025-01-13,2025-03-25,2025-03-25,True,False,No Decision / Status Quo,71,2025-Q1
+opp_0034,acc_0201,Morrow & Moore Building Services Inc.,Maya Okafor,SMB,Outbound,Starter,Closed Lost,9500.00,2025-01-13,2025-02-21,2025-02-21,True,False,,39,2025-Q1
+opp_0035,acc_0213,Frontier Comfort Systems LLC,Maya Okafor,SMB,Inbound Web,Starter,Closed Lost,9600.00,2025-01-14,2025-02-02,2025-02-02,True,False,,19,2025-Q1
+opp_0036,acc_0219,Cox & Douglas Security,Derek Holloway,SMB,Outbound,Starter,Closed Lost,12300.00,2025-01-16,2025-02-03,2025-02-03,True,False,No Decision / Status Quo,18,2025-Q1
+opp_0037,acc_0205,Morrow Alarm & Monitoring Group,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Lost,216300.00,2025-01-17,2025-04-26,2025-04-26,True,False,No Decision / Status Quo,99,2025-Q2
+opp_0038,acc_0194,Davis Network Services,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,30900.00,2025-01-17,2025-03-08,2025-03-08,True,True,,50,2025-Q1
+opp_0039,acc_0222,Frontier Heating & Air,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Lost,73000.00,2025-01-17,2025-03-02,2025-03-02,True,False,,44,2025-Q1
+opp_0040,acc_0203,King & Lowery Imaging Service,Derek Holloway,SMB,Outbound,Starter,Closed Lost,8200.00,2025-01-17,2025-02-01,2025-02-01,True,False,Timing / Budget,15,2025-Q1
+opp_0041,acc_0184,Beck & Moss Energy Services,Hannah Brooks,Mid-Market,Inbound Web,Growth,Closed Won,65900.00,2025-01-20,2025-03-10,2025-03-10,True,True,,49,2025-Q1
+opp_0042,acc_0211,Lewis & Winters Network Services,Derek Holloway,SMB,Paid,Starter,Closed Lost,8700.00,2025-01-20,2025-01-29,2025-01-29,True,False,No Decision / Status Quo,9,2025-Q1
+opp_0043,acc_0190,Copperfield Clinical Engineering,Luis Fernandez,SMB,Inbound Web,Starter,Closed Won,7400.00,2025-01-26,2025-02-27,2025-02-27,True,True,,32,2025-Q1
+opp_0044,acc_0224,Prairie Clinical Engineering,Derek Holloway,SMB,Event,Growth,Closed Lost,38600.00,2025-01-27,2025-04-10,2025-04-10,True,False,Lost to Competitor,73,2025-Q2
+opp_0045,acc_0230,Wiggins Elevator,Maya Okafor,SMB,Outbound,Starter,Closed Won,8600.00,2025-02-02,2025-03-15,2025-03-15,True,True,,41,2025-Q1
+opp_0046,acc_0220,Shepherd Fiber Services,Maya Okafor,SMB,Inbound Web,Starter,Closed Lost,8900.00,2025-02-02,2025-02-23,2025-02-23,True,False,Lost to Competitor,21,2025-Q1
+opp_0047,acc_0218,Hodges Mechanical,Hannah Brooks,Mid-Market,Inbound Web,Growth,Closed Lost,49400.00,2025-02-04,2025-04-07,2025-04-07,True,False,Lost to Competitor,62,2025-Q2
+opp_0048,acc_0226,Martinez Biomedical Co.,Derek Holloway,SMB,Paid,Growth,Closed Lost,34100.00,2025-02-05,2025-02-27,2025-02-27,True,False,,22,2025-Q1
+opp_0049,acc_0223,Curtis & Smith Mechanical,Derek Holloway,SMB,Outbound,Starter,Closed Lost,7600.00,2025-02-07,2025-02-26,2025-02-26,True,False,Price,19,2025-Q1
+opp_0050,acc_0239,Lane Power Services,Priya Raman,Mid-Market,Outbound,Growth,Closed Lost,59700.00,2025-02-08,2025-03-21,2025-03-21,True,False,No Decision / Status Quo,41,2025-Q1
+opp_0051,acc_0235,Pruitt Integrated Security,Derek Holloway,SMB,Event,Starter,Closed Lost,11700.00,2025-02-09,2025-03-11,2025-03-11,True,False,Timing / Budget,30,2025-Q1
+opp_0052,acc_0240,Pioneer Vertical Transport,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,32000.00,2025-02-10,2025-03-02,2025-03-02,True,False,Price,20,2025-Q1
+opp_0053,acc_0232,Prairie Energy Services Inc.,Hannah Brooks,Mid-Market,Event,Growth,Closed Lost,45100.00,2025-02-10,2025-03-26,2025-03-26,True,False,Missing Feature,44,2025-Q1
+opp_0054,acc_0228,Brightpath Plumbing & HVAC,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,7800.00,2025-02-12,2025-02-27,2025-02-27,True,False,Lost to Competitor,15,2025-Q1
+opp_0055,acc_0221,Pinecrest Plumbing & HVAC,Hannah Brooks,Mid-Market,Outbound,Growth,Closed Lost,58500.00,2025-02-13,2025-04-02,2025-04-02,True,False,Timing / Budget,48,2025-Q2
+opp_0056,acc_0227,Cunningham Property Maintenance,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,5700.00,2025-02-13,2025-03-19,2025-03-19,True,False,No Decision / Status Quo,34,2025-Q1
+opp_0057,acc_0238,Schwartz Utility Services,Marcus Bell,Enterprise,Partner,Growth,Closed Lost,68400.00,2025-02-14,2025-03-14,2025-03-14,True,False,Lost to Competitor,28,2025-Q1
+opp_0058,acc_0191,Brock Network Services,Luis Fernandez,SMB,Partner,Starter,Closed Won,11800.00,2025-02-16,2025-03-05,2025-03-05,True,True,,17,2025-Q1
+opp_0059,acc_0246,Jackson Facility Services Co.,Marcus Bell,Enterprise,Paid,Scale,Closed Won,232700.00,2025-02-18,2025-05-18,2025-05-18,True,True,,89,2025-Q2
+opp_0060,acc_0234,Garcia Climate Services,Derek Holloway,SMB,Paid,Starter,Closed Lost,11900.00,2025-02-20,2025-03-22,2025-03-22,True,False,Timing / Budget,30,2025-Q1
+opp_0061,acc_0245,Hayes & Abbott Comfort Systems LLC,Derek Holloway,SMB,Paid,Starter,Closed Lost,6500.00,2025-02-21,2025-03-26,2025-03-26,True,False,Price,33,2025-Q1
+opp_0062,acc_0388,Woods Alarm & Monitoring,Marcus Bell,Enterprise,Partner,Scale,Closed Lost,157500.00,2025-02-24,2025-07-10,2025-07-10,True,False,No Decision / Status Quo,136,2025-Q3
+opp_0063,acc_0244,Granite Energy Services,Priya Raman,Mid-Market,Paid,Growth,Closed Lost,46900.00,2025-02-24,2025-04-03,2025-04-03,True,False,Lost to Competitor,38,2025-Q2
+opp_0064,acc_0247,Pioneer Communications Inc.,Maya Okafor,SMB,Event,Growth,Closed Lost,47700.00,2025-02-25,2025-03-14,2025-03-14,True,False,Lost to Competitor,17,2025-Q1
+opp_0065,acc_0250,Ironwood Plumbing & HVAC LLC,Priya Raman,Mid-Market,Outbound,Growth,Closed Lost,51200.00,2025-02-27,2025-04-16,2025-04-16,True,False,,48,2025-Q2
+opp_0066,acc_0214,Riverbend Heating & Air,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,72000.00,2025-03-01,2025-05-22,2025-05-22,True,True,,82,2025-Q2
+opp_0067,acc_0243,Cruz Alarm & Monitoring,Marcus Bell,Enterprise,Partner,Growth,Closed Lost,31600.00,2025-03-02,2025-04-29,2025-04-29,True,False,Timing / Budget,58,2025-Q2
+opp_0068,acc_0229,Wilkerson & Bates Security,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,75700.00,2025-03-03,2025-04-09,2025-04-09,True,True,,37,2025-Q2
+opp_0069,acc_0249,Oliver Utility Services,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,15100.00,2025-03-05,2025-03-24,2025-03-24,True,False,Lost to Competitor,19,2025-Q1
+opp_0070,acc_0233,Green Building Services,Marcus Bell,Enterprise,Outbound,Scale,Closed Lost,282400.00,2025-03-08,2025-05-09,2025-05-09,True,False,No Decision / Status Quo,62,2025-Q2
+opp_0071,acc_0326,Pacheco Alarm & Monitoring Co.,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,35800.00,2025-03-08,2025-05-25,2025-05-25,True,False,Price,78,2025-Q2
+opp_0072,acc_0248,Granite Property Maintenance,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,47400.00,2025-03-09,2025-05-17,2025-05-17,True,True,,69,2025-Q2
+opp_0073,acc_0242,Evergreen Communications,Luis Fernandez,SMB,Partner,Starter,Closed Lost,9900.00,2025-03-10,2025-03-28,2025-03-28,True,False,No Decision / Status Quo,18,2025-Q1
+opp_0074,acc_0263,Warren Lift Services Group,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,6000.00,2025-03-16,2025-04-02,2025-04-02,True,False,Price,17,2025-Q2
+opp_0075,acc_0231,Garcia Mechanical Co.,Derek Holloway,SMB,Inbound Web,Starter,Closed Won,9800.00,2025-03-18,2025-04-08,2025-04-08,True,True,,21,2025-Q2
+opp_0076,acc_0183,Fowler Elevator Inc.,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Lost,46100.00,2025-03-23,2025-06-05,2025-06-05,True,False,Champion Left,74,2025-Q2
+opp_0077,acc_0251,Tri-County Facility Services,Marcus Bell,Enterprise,Outbound,Scale,Closed Lost,165200.00,2025-03-24,2025-08-04,2025-08-04,True,False,,133,2025-Q3
+opp_0078,acc_0257,Tri-County Communications LLC,Hannah Brooks,Mid-Market,Partner,Growth,Closed Lost,40600.00,2025-03-25,2025-04-24,2025-04-24,True,False,Lost to Competitor,30,2025-Q2
+opp_0079,acc_0215,Patriot Mechanical,Owen Gallagher,Mid-Market,Outbound,Growth,Closed Won,45600.00,2025-03-25,2025-04-19,2025-04-19,True,True,,25,2025-Q2
+opp_0080,acc_0255,Redline Heating & Air LLC,Marcus Bell,Enterprise,Event,Scale,Closed Lost,196200.00,2025-03-26,2025-07-24,2025-07-24,True,False,Lost to Competitor,120,2025-Q3
+opp_0081,acc_0188,Metro Facilities Group,Priya Raman,Mid-Market,Paid,Growth,Closed Lost,35500.00,2025-03-28,2025-06-04,2025-06-04,True,False,No Decision / Status Quo,68,2025-Q2
+opp_0082,acc_0261,Patriot Comfort Systems,Owen Gallagher,Mid-Market,Outbound,Growth,Closed Lost,57900.00,2025-03-28,2025-06-13,2025-06-13,True,False,,77,2025-Q2
+opp_0083,acc_0256,Paul Clinical Engineering Group,Hannah Brooks,Mid-Market,Event,Growth,Closed Lost,30900.00,2025-03-30,2025-04-25,2025-04-25,True,False,,26,2025-Q2
+opp_0084,acc_0241,Manning Property Maintenance,Derek Holloway,SMB,Inbound Web,Starter,Closed Won,7500.00,2025-03-30,2025-05-13,2025-05-13,True,True,,44,2025-Q2
+opp_0085,acc_0183,Fowler Elevator Inc.,Owen Gallagher,Mid-Market,Event,Growth,Closed Lost,38800.00,2025-03-31,2025-07-08,2025-07-08,True,False,No Decision / Status Quo,99,2025-Q3
+opp_0086,acc_0260,Hill Alarm & Monitoring,Derek Holloway,SMB,Outbound,Starter,Closed Lost,6500.00,2025-04-01,2025-04-13,2025-04-13,True,False,Lost to Competitor,12,2025-Q2
+opp_0087,acc_0395,Chen & Baker Climate Services,Derek Holloway,SMB,Outbound,Starter,Closed Lost,8000.00,2025-04-01,2025-04-23,2025-04-23,True,False,,22,2025-Q2
+opp_0088,acc_0259,York & Peterson Communications,Luis Fernandez,SMB,Paid,Growth,Closed Won,35400.00,2025-04-02,2025-05-06,2025-05-06,True,True,,34,2025-Q2
+opp_0089,acc_0370,Harborview Facilities Group,Hannah Brooks,Mid-Market,Partner,Growth,Closed Lost,39600.00,2025-04-05,2025-05-12,2025-05-12,True,False,No Decision / Status Quo,37,2025-Q2
+opp_0090,acc_0193,Perez & Maddox Fiber Services,Derek Holloway,SMB,Paid,Starter,Closed Lost,8200.00,2025-04-05,2025-04-12,2025-04-12,True,False,Price,7,2025-Q2
+opp_0091,acc_0262,Soto Integrated Security,Maya Okafor,SMB,Inbound Web,Starter,Closed Won,11200.00,2025-04-05,2025-05-02,2025-05-02,True,True,,27,2025-Q2
+opp_0092,acc_0187,Ironwood Property Maintenance Group,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,8700.00,2025-04-11,2025-05-01,2025-05-01,True,False,Lost to Competitor,20,2025-Q2
+opp_0093,acc_0268,Morris Climate Services Co.,Derek Holloway,SMB,Event,Growth,Closed Lost,35700.00,2025-04-11,2025-05-03,2025-05-03,True,False,Timing / Budget,22,2025-Q2
+opp_0094,acc_0236,Stonebridge Fire & Safety,Priya Raman,Mid-Market,Outbound,Growth,Closed Won,47800.00,2025-04-12,2025-06-12,2025-06-12,True,True,,61,2025-Q2
+opp_0095,acc_0203,King & Lowery Imaging Service,Derek Holloway,SMB,Outbound,Starter,Closed Lost,4800.00,2025-04-12,2025-05-15,2025-05-15,True,False,No Decision / Status Quo,33,2025-Q2
+opp_0096,acc_0188,Metro Facilities Group,Hannah Brooks,Mid-Market,Event,Growth,Closed Lost,43200.00,2025-04-15,2025-06-18,2025-06-18,True,False,Lost to Competitor,64,2025-Q2
+opp_0097,acc_0274,Silverline Biomedical,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,6300.00,2025-04-17,2025-05-17,2025-05-17,True,False,No Decision / Status Quo,30,2025-Q2
+opp_0098,acc_0265,Bluewater Mechanical LLC,Sofia Lindqvist,Enterprise,Partner,Growth,Closed Lost,37100.00,2025-04-19,2025-08-25,2025-08-25,True,False,Timing / Budget,128,2025-Q3
+opp_0099,acc_0396,Butler Fire & Safety Inc.,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,11800.00,2025-04-20,2025-05-05,2025-05-05,True,False,,15,2025-Q2
+opp_0100,acc_0360,Romero Lift Services,Owen Gallagher,Mid-Market,Partner,Scale,Closed Lost,198100.00,2025-04-23,2025-06-01,2025-06-01,True,False,Missing Feature,39,2025-Q2
+opp_0101,acc_0280,Bluewater Building Services Inc.,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,61300.00,2025-04-25,2025-07-20,2025-07-20,True,False,,86,2025-Q3
+opp_0102,acc_0276,United Security,Priya Raman,Mid-Market,Paid,Starter,Closed Won,9400.00,2025-04-26,2025-06-25,2025-06-25,True,True,,60,2025-Q2
+opp_0103,acc_0281,Freeman & Collins Telecom Contractors,Derek Holloway,SMB,Partner,Starter,Closed Lost,5600.00,2025-04-27,2025-05-14,2025-05-14,True,False,No Decision / Status Quo,17,2025-Q2
+opp_0104,acc_0237,Ritter Facilities Group,Luis Fernandez,SMB,Inbound Web,Growth,Closed Won,43500.00,2025-04-28,2025-06-03,2025-06-03,True,True,,36,2025-Q2
+opp_0105,acc_0264,Baker Plumbing & HVAC,Sofia Lindqvist,Enterprise,Partner,Scale,Closed Won,346300.00,2025-04-30,2025-06-25,2025-06-25,True,True,,56,2025-Q2
+opp_0106,acc_0273,Keystone Vertical Transport,Hannah Brooks,Mid-Market,Paid,Growth,Closed Lost,57500.00,2025-05-04,2025-06-09,2025-06-09,True,False,Timing / Budget,36,2025-Q2
+opp_0107,acc_0278,Allied Fiber Services,Maya Okafor,SMB,Outbound,Starter,Closed Lost,12400.00,2025-05-04,2025-05-18,2025-05-18,True,False,Price,14,2025-Q2
+opp_0108,acc_0252,Granite Building Services,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Won,66700.00,2025-05-05,2025-06-28,2025-06-28,True,True,,54,2025-Q2
+opp_0109,acc_0258,Frontier Energy Services,Maya Okafor,SMB,Partner,Starter,Closed Won,7500.00,2025-05-05,2025-05-27,2025-05-27,True,True,,22,2025-Q2
+opp_0110,acc_0286,Northgate Building Services,Maya Okafor,SMB,Outbound,Starter,Closed Lost,10900.00,2025-05-05,2025-06-24,2025-06-24,True,False,Price,50,2025-Q2
+opp_0111,acc_0254,Shepherd Building Services LLC,Maya Okafor,SMB,Partner,Growth,Closed Won,42400.00,2025-05-05,2025-05-12,2025-05-12,True,True,,7,2025-Q2
+opp_0112,acc_0253,Pinecrest Comfort Systems,Sofia Lindqvist,Enterprise,Outbound,Scale,Closed Won,276400.00,2025-05-08,2025-08-08,2025-08-08,True,True,,92,2025-Q3
+opp_0113,acc_0285,Pinecrest Biomedical Group,Hannah Brooks,Mid-Market,Outbound,Growth,Closed Lost,60900.00,2025-05-09,2025-06-09,2025-06-09,True,False,Champion Left,31,2025-Q2
+opp_0114,acc_0282,Riley Comfort Systems,Sofia Lindqvist,Enterprise,Partner,Scale,Closed Won,402500.00,2025-05-10,2025-09-03,2025-09-03,True,True,,116,2025-Q3
+opp_0115,acc_0283,Hicks Mechanical,Derek Holloway,SMB,Outbound,Starter,Closed Lost,4800.00,2025-05-12,2025-06-21,2025-06-21,True,False,Lost to Competitor,40,2025-Q2
+opp_0116,acc_0271,Brown Security LLC,Marcus Bell,Enterprise,Partner,Scale,Closed Lost,226600.00,2025-05-15,2025-07-01,2025-07-01,True,False,Champion Left,47,2025-Q3
+opp_0117,acc_0270,Hicks & Ford Facility Services Inc.,Derek Holloway,SMB,Event,Starter,Closed Lost,7000.00,2025-05-15,2025-06-14,2025-06-14,True,False,Lost to Competitor,30,2025-Q2
+opp_0118,acc_0266,Edwards Heating & Air,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Lost,37700.00,2025-05-18,2025-06-22,2025-06-22,True,False,,35,2025-Q2
+opp_0119,acc_0277,Hall & Dennis Medical Systems Service,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,8900.00,2025-05-19,2025-07-30,2025-07-30,True,False,Lost to Competitor,72,2025-Q3
+opp_0120,acc_0267,Ironwood Mechanical,Sofia Lindqvist,Enterprise,Event,Scale,Closed Won,239200.00,2025-05-20,2025-11-05,2025-11-05,True,True,,169,2025-Q4
+opp_0121,acc_0295,Patriot Climate Services,Derek Holloway,SMB,Outbound,Starter,Closed Lost,7200.00,2025-05-21,2025-06-15,2025-06-15,True,False,No Decision / Status Quo,25,2025-Q2
+opp_0122,acc_0292,Duncan Integrated Security,Luis Fernandez,SMB,Partner,Starter,Closed Won,9900.00,2025-05-21,2025-06-05,2025-06-05,True,True,,15,2025-Q2
+opp_0123,acc_0365,Cedar Facility Services,Luis Fernandez,SMB,Paid,Starter,Closed Lost,9800.00,2025-05-22,2025-06-25,2025-06-25,True,False,Champion Left,34,2025-Q2
+opp_0124,acc_0293,Summit Clinical Engineering,Derek Holloway,SMB,Outbound,Starter,Closed Lost,10500.00,2025-05-23,2025-06-23,2025-06-23,True,False,Lost to Competitor,31,2025-Q2
+opp_0125,acc_0288,Rivera & Lewis Communications,Luis Fernandez,SMB,Inbound Web,Growth,Closed Lost,51100.00,2025-05-24,2025-06-14,2025-06-14,True,False,No Decision / Status Quo,21,2025-Q2
+opp_0126,acc_0300,Ironwood Communications,Maya Okafor,SMB,Outbound,Starter,Closed Lost,7400.00,2025-05-29,2025-06-19,2025-06-19,True,False,Missing Feature,21,2025-Q2
+opp_0127,acc_0291,Mclaughlin Imaging Service,Derek Holloway,SMB,Paid,Starter,Closed Lost,8600.00,2025-05-30,2025-06-09,2025-06-09,True,False,No Decision / Status Quo,10,2025-Q2
+opp_0128,acc_0284,Ironwood Power Services,Hannah Brooks,Mid-Market,Partner,Growth,Closed Lost,32800.00,2025-05-31,2025-06-14,2025-06-14,True,False,Champion Left,14,2025-Q2
+opp_0129,acc_0279,Jones & Huang Alarm & Monitoring,Sofia Lindqvist,Enterprise,Outbound,Scale,Closed Lost,344900.00,2025-06-01,2025-10-20,2025-10-20,True,False,No Decision / Status Quo,141,2025-Q4
+opp_0130,acc_0301,Rivers Property Maintenance,Maya Okafor,SMB,Event,Starter,Closed Won,6000.00,2025-06-01,2025-06-20,2025-06-20,True,True,,19,2025-Q2
+opp_0131,acc_0211,Lewis & Winters Network Services,Maya Okafor,SMB,Event,Starter,Closed Lost,13200.00,2025-06-01,2025-06-29,2025-06-29,True,False,Missing Feature,28,2025-Q2
+opp_0132,acc_0296,Westbrook Alarm & Monitoring Inc.,Luis Fernandez,SMB,Outbound,Growth,Closed Won,57900.00,2025-06-01,2025-06-28,2025-06-28,True,True,,27,2025-Q2
+opp_0133,acc_0287,Johnson Vertical Transport,Priya Raman,Mid-Market,Partner,Growth,Closed Lost,48700.00,2025-06-04,2025-07-02,2025-07-02,True,False,Lost to Competitor,28,2025-Q3
+opp_0134,acc_0306,Redline Elevator,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,13000.00,2025-06-04,2025-06-21,2025-06-21,True,False,Timing / Budget,17,2025-Q2
+opp_0135,acc_0269,Jones & Foster Power Services Co.,Priya Raman,Mid-Market,Inbound Web,Starter,Closed Won,14600.00,2025-06-06,2025-08-31,2025-08-31,True,True,,86,2025-Q3
+opp_0136,acc_0299,Robinson Telecom Contractors,Priya Raman,Mid-Market,Partner,Starter,Closed Lost,12700.00,2025-06-08,2025-07-22,2025-07-22,True,False,Timing / Budget,44,2025-Q3
+opp_0137,acc_0200,West Utility Services,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,39000.00,2025-06-08,2025-07-19,2025-07-19,True,False,No Decision / Status Quo,41,2025-Q3
+opp_0138,acc_0434,Smith Communications,Priya Raman,Mid-Market,Paid,Growth,Closed Lost,45100.00,2025-06-08,2025-09-17,2025-09-17,True,False,Price,101,2025-Q3
+opp_0139,acc_0272,Murphy Telecom Contractors,Owen Gallagher,Mid-Market,Outbound,Growth,Closed Won,61100.00,2025-06-09,2025-08-09,2025-08-09,True,True,,61,2025-Q3
+opp_0140,acc_0275,Oakridge Communications,Luis Fernandez,SMB,Paid,Starter,Closed Won,5700.00,2025-06-09,2025-07-05,2025-07-05,True,True,,26,2025-Q3
+opp_0141,acc_0221,Pinecrest Plumbing & HVAC,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Lost,61200.00,2025-06-12,2025-07-09,2025-07-09,True,False,,27,2025-Q3
+opp_0142,acc_0239,Lane Power Services,Owen Gallagher,Mid-Market,Outbound,Growth,Closed Lost,68800.00,2025-06-14,2025-07-14,2025-07-14,True,False,Champion Left,30,2025-Q3
+opp_0143,acc_0294,Copperfield Biomedical,Luis Fernandez,SMB,Partner,Starter,Closed Won,7100.00,2025-06-15,2025-07-02,2025-07-02,True,True,,17,2025-Q3
+opp_0144,acc_0303,Lakeshore Medical Systems Service,Maya Okafor,SMB,Paid,Starter,Closed Lost,10500.00,2025-06-16,2025-07-22,2025-07-22,True,False,Lost to Competitor,36,2025-Q3
+opp_0145,acc_0305,King Line Contractors Co.,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,5000.00,2025-06-17,2025-06-29,2025-06-29,True,False,,12,2025-Q2
+opp_0146,acc_0297,Oakridge Network Services,Marcus Bell,Enterprise,Paid,Scale,Closed Lost,278000.00,2025-06-18,2025-08-24,2025-08-24,True,False,Missing Feature,67,2025-Q3
+opp_0147,acc_0290,Evergreen Lift Services,Derek Holloway,SMB,Paid,Starter,Closed Lost,5900.00,2025-06-18,2025-07-08,2025-07-08,True,False,No Decision / Status Quo,20,2025-Q3
+opp_0148,acc_0221,Pinecrest Plumbing & HVAC,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Lost,48000.00,2025-06-19,2025-08-08,2025-08-08,True,False,Timing / Budget,50,2025-Q3
+opp_0149,acc_0388,Woods Alarm & Monitoring,Marcus Bell,Enterprise,Outbound,Scale,Closed Lost,300000.00,2025-06-28,2025-10-05,2025-10-05,True,False,,99,2025-Q4
+opp_0150,acc_0309,Dillon & Lee Fiber Services,Maya Okafor,SMB,Paid,Starter,Closed Lost,7900.00,2025-06-28,2025-07-13,2025-07-13,True,False,Champion Left,15,2025-Q3
+opp_0151,acc_0302,Tri-County Lift Services,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Lost,52400.00,2025-06-30,2025-07-31,2025-07-31,True,False,Missing Feature,31,2025-Q3
+opp_0152,acc_0205,Morrow Alarm & Monitoring Group,Sofia Lindqvist,Enterprise,Paid,Scale,Closed Lost,222800.00,2025-07-02,2025-09-25,2025-09-25,True,False,Missing Feature,85,2025-Q3
+opp_0153,acc_0298,Lopez & Hodge Plumbing & HVAC,Marcus Bell,Enterprise,Paid,Scale,Closed Won,328500.00,2025-07-05,2026-02-16,2026-02-16,True,True,,226,2026-Q1
+opp_0154,acc_0250,Ironwood Plumbing & HVAC LLC,Hannah Brooks,Mid-Market,Outbound,Starter,Closed Lost,6100.00,2025-07-06,2025-09-05,2025-09-05,True,False,Price,61,2025-Q3
+opp_0155,acc_0307,White Facility Services Group,Maya Okafor,SMB,Paid,Starter,Closed Lost,6600.00,2025-07-07,2025-07-31,2025-07-31,True,False,Lost to Competitor,24,2025-Q3
+opp_0156,acc_0312,Owens Comfort Systems Group,Maya Okafor,SMB,Inbound Web,Growth,Closed Lost,45300.00,2025-07-07,2025-08-02,2025-08-02,True,False,Price,26,2025-Q3
+opp_0157,acc_0308,Coastal Property Maintenance,Priya Raman,Mid-Market,Partner,Starter,Closed Won,14700.00,2025-07-08,2025-09-07,2025-09-07,True,True,,61,2025-Q3
+opp_0158,acc_0310,Harris Communications,Hannah Brooks,Mid-Market,Inbound Web,Starter,Closed Lost,10100.00,2025-07-12,2025-08-29,2025-08-29,True,False,Price,48,2025-Q3
+opp_0159,acc_0313,Pinecrest Facilities Group,Maya Okafor,SMB,Inbound Web,Starter,Closed Lost,5800.00,2025-07-13,2025-07-29,2025-07-29,True,False,No Decision / Status Quo,16,2025-Q3
+opp_0160,acc_0316,Metro Energy Services,Hannah Brooks,Mid-Market,Inbound Web,Growth,Closed Lost,36500.00,2025-07-14,2025-09-03,2025-09-03,True,False,Price,51,2025-Q3
+opp_0161,acc_0263,Warren Lift Services Group,Derek Holloway,SMB,Outbound,Growth,Closed Lost,24700.00,2025-07-14,2025-08-11,2025-08-11,True,False,Champion Left,28,2025-Q3
+opp_0162,acc_0289,Patriot Property Maintenance,Marcus Bell,Enterprise,Outbound,Scale,Closed Won,184200.00,2025-07-15,2025-09-15,2025-09-15,True,True,,62,2025-Q3
+opp_0163,acc_0325,Scott & Combs Clinical Engineering,Luis Fernandez,SMB,Event,Growth,Closed Lost,46000.00,2025-07-16,2025-08-11,2025-08-11,True,False,,26,2025-Q3
+opp_0164,acc_0321,Garcia Facility Services,Luis Fernandez,SMB,Paid,Starter,Closed Lost,10000.00,2025-07-20,2025-08-01,2025-08-01,True,False,No Decision / Status Quo,12,2025-Q3
+opp_0165,acc_0227,Cunningham Property Maintenance,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,10000.00,2025-07-21,2025-08-29,2025-08-29,True,False,,39,2025-Q3
+opp_0166,acc_0327,Yang Facilities Group,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,10700.00,2025-07-22,2025-08-10,2025-08-10,True,False,Price,19,2025-Q3
+opp_0167,acc_0260,Hill Alarm & Monitoring,Maya Okafor,SMB,Outbound,Starter,Closed Lost,5300.00,2025-07-26,2025-08-17,2025-08-17,True,False,Lost to Competitor,22,2025-Q3
+opp_0168,acc_0332,Riverbend Integrated Security,Hannah Brooks,Mid-Market,Partner,Scale,Closed Lost,235100.00,2025-07-31,2025-08-25,2025-08-25,True,False,Missing Feature,25,2025-Q3
+opp_0169,acc_0311,Lewis Climate Services,Sofia Lindqvist,Enterprise,Outbound,Scale,Closed Won,261300.00,2025-08-01,2025-11-18,2025-11-18,True,True,,109,2025-Q4
+opp_0170,acc_0318,Metro Fire & Safety Inc.,Priya Raman,Mid-Market,Outbound,Growth,Closed Won,62800.00,2025-08-01,2025-09-24,2025-09-24,True,True,,54,2025-Q3
+opp_0171,acc_0198,Edwards Alarm & Monitoring Inc.,Marcus Bell,Enterprise,Event,Scale,Closed Lost,337600.00,2025-08-02,2026-01-26,2026-01-26,True,False,Price,177,2026-Q1
+opp_0172,acc_0304,Reed & Davis Line Contractors,Maya Okafor,SMB,Inbound Web,Starter,Closed Won,9500.00,2025-08-02,2025-09-11,2025-09-11,True,True,,40,2025-Q3
+opp_0173,acc_0315,Allen & Harrington Property Maintenance LLC,Marcus Bell,Enterprise,Outbound,Scale,Closed Lost,223900.00,2025-08-05,2025-10-31,2025-10-31,True,False,No Decision / Status Quo,87,2025-Q4
+opp_0174,acc_0333,Tran & Garrett Alarm & Monitoring,Hannah Brooks,Mid-Market,Inbound Web,Growth,Closed Lost,28400.00,2025-08-06,2025-10-27,2025-10-27,True,False,Champion Left,82,2025-Q4
+opp_0175,acc_0317,Ironwood Climate Services,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,7100.00,2025-08-07,2025-08-21,2025-08-21,True,False,,14,2025-Q3
+opp_0176,acc_0319,Silverline Utility Services,Owen Gallagher,Mid-Market,Outbound,Starter,Closed Lost,13300.00,2025-08-09,2025-10-07,2025-10-07,True,False,Lost to Competitor,59,2025-Q4
+opp_0177,acc_0328,Beard Elevator Co.,Priya Raman,Mid-Market,Partner,Growth,Closed Won,67400.00,2025-08-09,2025-09-22,2025-09-22,True,True,,44,2025-Q3
+opp_0178,acc_0329,King Climate Services,Hannah Brooks,Mid-Market,Inbound Web,Starter,Closed Lost,8500.00,2025-08-10,2025-09-22,2025-09-22,True,False,Missing Feature,43,2025-Q3
+opp_0179,acc_0322,Summit Climate Services Inc.,Hannah Brooks,Mid-Market,Inbound Web,Growth,Closed Lost,54700.00,2025-08-11,2025-09-14,2025-09-14,True,False,Missing Feature,34,2025-Q3
+opp_0180,acc_0187,Ironwood Property Maintenance Group,Maya Okafor,SMB,Inbound Web,Growth,Closed Lost,37100.00,2025-08-11,2025-09-14,2025-09-14,True,False,Lost to Competitor,34,2025-Q3
+opp_0181,acc_0323,Gallagher Utility Services,Hannah Brooks,Mid-Market,Event,Growth,Closed Lost,39300.00,2025-08-12,2025-10-22,2025-10-22,True,False,No Decision / Status Quo,71,2025-Q4
+opp_0182,acc_0244,Granite Energy Services,Owen Gallagher,Mid-Market,Paid,Starter,Closed Lost,13800.00,2025-08-13,2025-11-02,2025-11-02,True,False,,81,2025-Q4
+opp_0183,acc_0251,Tri-County Facility Services,Sofia Lindqvist,Enterprise,Paid,Growth,Closed Lost,55300.00,2025-08-17,2025-11-09,2025-11-09,True,False,Price,84,2025-Q4
+opp_0184,acc_0314,Salas Elevator,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,69900.00,2025-08-17,2025-11-05,2025-11-05,True,True,,80,2025-Q4
+opp_0185,acc_0337,Greene & Cooley Vertical Transport,Owen Gallagher,Mid-Market,Paid,Growth,Closed Lost,40700.00,2025-08-19,2025-09-19,2025-09-19,True,False,Lost to Competitor,31,2025-Q3
+opp_0186,acc_0334,Watkins Fire & Safety Group,Hannah Brooks,Mid-Market,Paid,Growth,Closed Lost,43400.00,2025-08-19,2025-09-02,2025-09-02,True,False,Timing / Budget,14,2025-Q3
+opp_0187,acc_0271,Brown Security LLC,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Lost,212900.00,2025-08-21,2025-11-23,2025-11-23,True,False,,94,2025-Q4
+opp_0188,acc_0277,Hall & Dennis Medical Systems Service,Derek Holloway,SMB,Partner,Starter,Closed Lost,8000.00,2025-08-22,2025-08-31,2025-08-31,True,False,No Decision / Status Quo,9,2025-Q3
+opp_0189,acc_0493,Kelley Integrated Security,Owen Gallagher,Mid-Market,Outbound,Starter,Closed Lost,8900.00,2025-08-24,2025-11-18,2025-11-18,True,False,Missing Feature,86,2025-Q4
+opp_0190,acc_0326,Pacheco Alarm & Monitoring Co.,Owen Gallagher,Mid-Market,Event,Growth,Closed Won,52500.00,2025-09-04,2025-10-19,2025-10-19,True,True,,45,2025-Q4
+opp_0191,acc_0341,Chapman Building Services Co.,Owen Gallagher,Mid-Market,Inbound Web,Scale,Closed Won,304100.00,2025-09-04,2025-11-03,2025-11-03,True,True,,60,2025-Q4
+opp_0192,acc_0324,Sweeney Vertical Transport,Luis Fernandez,SMB,Paid,Starter,Closed Won,7500.00,2025-09-06,2025-10-07,2025-10-07,True,True,,31,2025-Q4
+opp_0193,acc_0320,Westbrook Heating & Air Group,Priya Raman,Mid-Market,Outbound,Growth,Closed Won,73300.00,2025-09-09,2025-12-27,2025-12-27,True,True,,109,2025-Q4
+opp_0194,acc_0331,Cedar Power Services,Priya Raman,Mid-Market,Outbound,Starter,Closed Lost,11200.00,2025-09-10,2025-12-06,2025-12-06,True,False,Timing / Budget,87,2025-Q4
+opp_0195,acc_0462,Kemp & Cunningham Mechanical,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Lost,256800.00,2025-09-12,2025-12-15,2025-12-15,True,False,No Decision / Status Quo,94,2025-Q4
+opp_0196,acc_0330,Hill & Anderson Fiber Services Inc.,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Won,258300.00,2025-09-15,2025-12-21,2025-12-21,True,True,,97,2025-Q4
+opp_0197,acc_0351,Willis & Hansen Climate Services,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,5500.00,2025-09-16,2025-10-16,2025-10-16,True,False,Lost to Competitor,30,2025-Q4
+opp_0198,acc_0338,Riverbend Property Maintenance,Maya Okafor,SMB,Paid,Starter,Closed Won,8300.00,2025-09-16,2025-10-12,2025-10-12,True,True,,26,2025-Q4
+opp_0199,acc_0336,Miranda & Cisneros Mechanical Inc.,Maya Okafor,SMB,Outbound,Starter,Closed Lost,8500.00,2025-09-17,2025-10-25,2025-10-25,True,False,Champion Left,38,2025-Q4
+opp_0200,acc_0335,Evergreen Climate Services,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,8500.00,2025-09-18,2025-11-28,2025-11-28,True,False,Price,71,2025-Q4
+opp_0201,acc_0343,Bluewater Facility Services,Maya Okafor,SMB,Inbound Web,Starter,Closed Won,9900.00,2025-09-19,2025-11-02,2025-11-02,True,True,,44,2025-Q4
+opp_0202,acc_0344,Palmer & Haynes Security,Luis Fernandez,SMB,Partner,Starter,Closed Lost,9900.00,2025-09-23,2025-10-08,2025-10-08,True,False,Timing / Budget,15,2025-Q4
+opp_0203,acc_0353,Frontier Property Maintenance LLC,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,10500.00,2025-09-23,2025-10-06,2025-10-06,True,False,Missing Feature,13,2025-Q4
+opp_0204,acc_0345,Jones Network Services Co.,Maya Okafor,SMB,Event,Starter,Closed Won,11300.00,2025-09-23,2025-10-15,2025-10-15,True,True,,22,2025-Q4
+opp_0205,acc_0352,Pollard & Contreras Network Services Group,Hannah Brooks,Mid-Market,Inbound Web,Growth,Closed Won,27800.00,2025-09-24,2025-11-09,2025-11-09,True,True,,46,2025-Q4
+opp_0206,acc_0346,West Telecom Contractors,Maya Okafor,SMB,Event,Starter,Closed Won,6100.00,2025-09-24,2025-10-21,2025-10-21,True,True,,27,2025-Q4
+opp_0207,acc_0350,Sanchez Climate Services,Maya Okafor,SMB,Outbound,Starter,Closed Lost,12800.00,2025-09-25,2025-10-24,2025-10-24,True,False,Timing / Budget,29,2025-Q4
+opp_0208,acc_0239,Lane Power Services,Owen Gallagher,Mid-Market,Event,Scale,Closed Lost,419100.00,2025-09-28,2025-11-21,2025-11-21,True,False,Lost to Competitor,54,2025-Q4
+opp_0209,acc_0238,Schwartz Utility Services,Marcus Bell,Enterprise,Outbound,Scale,Closed Lost,192800.00,2025-09-29,2026-01-01,2026-01-01,True,False,Timing / Budget,94,2026-Q1
+opp_0210,acc_0358,Pinecrest Climate Services,Priya Raman,Mid-Market,Inbound Web,Starter,Closed Lost,12300.00,2025-09-30,2025-11-19,2025-11-19,True,False,No Decision / Status Quo,50,2025-Q4
+opp_0211,acc_0339,Granite Plumbing & HVAC,Hannah Brooks,Mid-Market,Inbound Web,Growth,Closed Lost,43300.00,2025-09-30,2025-11-17,2025-11-17,True,False,Missing Feature,48,2025-Q4
+opp_0212,acc_0462,Kemp & Cunningham Mechanical,Marcus Bell,Enterprise,Outbound,Scale,Closed Lost,238300.00,2025-10-02,2025-12-20,2025-12-20,True,False,No Decision / Status Quo,79,2025-Q4
+opp_0213,acc_0383,Oakridge Plumbing & HVAC Co.,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,12900.00,2025-10-02,2025-10-14,2025-10-14,True,False,No Decision / Status Quo,12,2025-Q4
+opp_0214,acc_0187,Ironwood Property Maintenance Group,Derek Holloway,SMB,Inbound Web,Growth,Closed Lost,23100.00,2025-10-03,2025-11-20,2025-11-20,True,False,Lost to Competitor,48,2025-Q4
+opp_0215,acc_0347,Butler Heating & Air,Marcus Bell,Enterprise,Inbound Web,Scale,Closed Lost,298100.00,2025-10-09,2026-02-21,2026-02-21,True,False,No Decision / Status Quo,135,2026-Q1
+opp_0216,acc_0400,Summers & Gonzalez Facility Services,Sofia Lindqvist,Enterprise,Outbound,Scale,Closed Lost,304300.00,2025-10-11,2025-11-22,2025-11-22,True,False,Missing Feature,42,2025-Q4
+opp_0217,acc_0369,Chandler Facilities Group,Hannah Brooks,Mid-Market,Outbound,Growth,Closed Lost,46300.00,2025-10-16,2026-03-23,2026-03-23,True,False,No Decision / Status Quo,158,2026-Q1
+opp_0218,acc_0349,Pioneer Medical Systems Service,Owen Gallagher,Mid-Market,Outbound,Growth,Closed Lost,26300.00,2025-10-17,2026-01-01,2026-01-01,True,False,Timing / Budget,76,2026-Q1
+opp_0219,acc_0373,Prairie Telecom Contractors,Hannah Brooks,Mid-Market,Paid,Growth,Closed Lost,33600.00,2025-10-18,2025-12-30,2025-12-30,True,False,Lost to Competitor,73,2025-Q4
+opp_0220,acc_0364,Morris Comfort Systems,Hannah Brooks,Mid-Market,Partner,Growth,Closed Won,53200.00,2025-10-18,2025-12-04,2025-12-04,True,True,,47,2025-Q4
+opp_0221,acc_0367,Morrison Climate Services,Hannah Brooks,Mid-Market,Paid,Scale,Closed Lost,301300.00,2025-10-18,2025-12-21,2025-12-21,True,False,No Decision / Status Quo,64,2025-Q4
+opp_0222,acc_0348,Miller & Gonzalez Alarm & Monitoring,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,6500.00,2025-10-18,2025-11-01,2025-11-01,True,False,Champion Left,14,2025-Q4
+opp_0223,acc_0366,Cross & Clark Heating & Air,Derek Holloway,SMB,Partner,Starter,Closed Lost,6100.00,2025-10-21,2025-10-29,2025-10-29,True,False,Price,8,2025-Q4
+opp_0224,acc_0361,Hester & Campbell Climate Services,Owen Gallagher,Mid-Market,Partner,Growth,Closed Won,57800.00,2025-10-22,2025-11-25,2025-11-25,True,True,,34,2025-Q4
+opp_0225,acc_0340,Eaton & Diaz Climate Services,Priya Raman,Mid-Market,Inbound Web,Starter,Closed Won,11800.00,2025-10-23,2025-11-18,2025-11-18,True,True,,26,2025-Q4
+opp_0226,acc_0355,Contreras Fire & Safety Co.,Marcus Bell,Enterprise,Inbound Web,Scale,Closed Lost,255900.00,2025-10-25,2026-01-22,2026-01-22,True,False,No Decision / Status Quo,89,2026-Q1
+opp_0227,acc_0470,Prairie Utility Services Co.,Priya Raman,Mid-Market,Event,Scale,Closed Lost,406400.00,2025-10-28,2025-12-08,2025-12-08,True,False,Lost to Competitor,41,2025-Q4
+opp_0228,acc_0507,Stewart & Woods Telecom Contractors Group,Owen Gallagher,Mid-Market,Event,Growth,Closed Lost,43500.00,2025-10-29,2025-12-12,2025-12-12,True,False,Lost to Competitor,44,2025-Q4
+opp_0229,acc_0370,Harborview Facilities Group,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,46300.00,2025-10-31,2025-12-28,2025-12-28,True,True,,58,2025-Q4
+opp_0230,acc_0379,United Heating & Air,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,59700.00,2025-11-02,2025-12-29,2025-12-29,True,False,Price,57,2025-Q4
+opp_0231,acc_0380,Silverline Building Services,Owen Gallagher,Mid-Market,Outbound,Scale,Closed Lost,206200.00,2025-11-03,2025-12-09,2025-12-09,True,False,No Decision / Status Quo,36,2025-Q4
+opp_0232,acc_0362,Smith Medical Systems Service,Hannah Brooks,Mid-Market,Outbound,Growth,Closed Lost,45300.00,2025-11-06,2026-03-20,2026-03-20,True,False,No Decision / Status Quo,134,2026-Q1
+opp_0233,acc_0378,United Clinical Engineering,Sofia Lindqvist,Enterprise,Outbound,Scale,Closed Lost,162900.00,2025-11-07,2026-05-05,2026-05-05,True,False,Timing / Budget,179,2026-Q2
+opp_0234,acc_0376,Dunn & Spencer Comfort Systems,Derek Holloway,SMB,Inbound Web,Growth,Closed Won,24000.00,2025-11-10,2025-12-13,2025-12-13,True,True,,33,2025-Q4
+opp_0235,acc_0377,Copperfield Line Contractors Co.,Sofia Lindqvist,Enterprise,Paid,Scale,Closed Lost,156600.00,2025-11-11,2026-01-26,2026-01-26,True,False,Price,76,2026-Q1
+opp_0236,acc_0273,Keystone Vertical Transport,Hannah Brooks,Mid-Market,Paid,Growth,Closed Lost,59600.00,2025-11-12,2026-01-22,2026-01-22,True,False,Missing Feature,71,2026-Q1
+opp_0237,acc_0368,Tri-County Network Services Group,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,6500.00,2025-11-14,2025-12-09,2025-12-09,True,False,Lost to Competitor,25,2025-Q4
+opp_0238,acc_0205,Morrow Alarm & Monitoring Group,Marcus Bell,Enterprise,Paid,Scale,Closed Lost,223700.00,2025-11-15,2026-02-11,2026-02-11,True,False,No Decision / Status Quo,88,2026-Q1
+opp_0239,acc_0186,Pierce & Nguyen Plumbing & HVAC,Hannah Brooks,Mid-Market,Outbound,Starter,Closed Lost,8400.00,2025-11-16,2026-01-23,2026-01-23,True,False,Missing Feature,68,2026-Q1
+opp_0240,acc_0372,Heath Plumbing & HVAC,Owen Gallagher,Mid-Market,Paid,Growth,Closed Lost,44600.00,2025-11-17,2026-01-29,2026-01-29,True,False,Lost to Competitor,73,2026-Q1
+opp_0241,acc_0374,Coastal Climate Services,Maya Okafor,SMB,Inbound Web,Starter,Closed Lost,13900.00,2025-11-19,2025-12-18,2025-12-18,True,False,Missing Feature,29,2025-Q4
+opp_0242,acc_0342,Frontier Clinical Engineering LLC,Maya Okafor,SMB,Outbound,Starter,Closed Won,5000.00,2025-11-21,2025-12-02,2025-12-02,True,True,,11,2025-Q4
+opp_0243,acc_0357,Silverline Property Maintenance,Derek Holloway,SMB,Inbound Web,Starter,Closed Won,8100.00,2025-11-21,2025-12-27,2025-12-27,True,True,,36,2025-Q4
+opp_0244,acc_0359,Perry & White Facility Services,Owen Gallagher,Mid-Market,Partner,Growth,Closed Won,26000.00,2025-11-23,2025-12-30,2025-12-30,True,True,,37,2025-Q4
+opp_0245,acc_0244,Granite Energy Services,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,45500.00,2025-11-23,2026-01-31,2026-01-31,True,False,Timing / Budget,69,2026-Q1
+opp_0246,acc_0381,King Utility Services,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Lost,76900.00,2025-11-24,2025-12-09,2025-12-09,True,False,Lost to Competitor,15,2025-Q4
+opp_0247,acc_0387,Johnson & Fletcher Security,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Lost,236000.00,2025-11-25,2026-03-09,2026-03-09,True,False,Price,104,2026-Q1
+opp_0248,acc_0386,Keystone Building Services,Luis Fernandez,SMB,Partner,Starter,Closed Lost,6000.00,2025-11-25,2025-12-05,2025-12-05,True,False,Timing / Budget,10,2025-Q4
+opp_0249,acc_0375,Zimmerman & Williams Property Maintenance,Maya Okafor,SMB,Inbound Web,Starter,Closed Lost,11000.00,2025-11-25,2025-12-06,2025-12-06,True,False,Champion Left,11,2025-Q4
+opp_0250,acc_0218,Hodges Mechanical,Owen Gallagher,Mid-Market,Partner,Growth,Closed Lost,34800.00,2025-11-29,2025-12-24,2025-12-24,True,False,Price,25,2025-Q4
+opp_0251,acc_0390,Ashley Fire & Safety,Hannah Brooks,Mid-Market,Paid,Starter,Closed Lost,7700.00,2025-11-30,2026-01-24,2026-01-24,True,False,No Decision / Status Quo,55,2026-Q1
+opp_0252,acc_0360,Romero Lift Services,Priya Raman,Mid-Market,Paid,Growth,Closed Won,50000.00,2025-11-30,2026-01-27,2026-01-27,True,True,,58,2026-Q1
+opp_0253,acc_0356,Harborview Lift Services,Derek Holloway,SMB,Outbound,Starter,Closed Won,11500.00,2025-11-30,2025-12-22,2025-12-22,True,True,,22,2025-Q4
+opp_0254,acc_0382,Keystone Heating & Air,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,52800.00,2025-12-07,2026-01-28,2026-01-28,True,True,,52,2026-Q1
+opp_0255,acc_0363,Le & Garcia Facility Services LLC,Derek Holloway,SMB,Paid,Growth,Closed Won,43300.00,2025-12-08,2025-12-31,2025-12-31,True,True,,23,2025-Q4
+opp_0256,acc_0462,Kemp & Cunningham Mechanical,Marcus Bell,Enterprise,Event,Scale,Closed Lost,197700.00,2025-12-09,2026-03-01,2026-03-01,True,False,Lost to Competitor,82,2026-Q1
+opp_0257,acc_0265,Bluewater Mechanical LLC,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Lost,244900.00,2025-12-09,2026-02-26,2026-02-26,True,False,Lost to Competitor,79,2026-Q1
+opp_0258,acc_0389,Thomas & Tucker Line Contractors,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,6500.00,2025-12-09,2025-12-16,2025-12-16,True,False,Lost to Competitor,7,2025-Q4
+opp_0259,acc_0476,Chambers & Marsh Power Services Inc.,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,7200.00,2025-12-09,2025-12-29,2025-12-29,True,False,Lost to Competitor,20,2025-Q4
+opp_0260,acc_0396,Butler Fire & Safety Inc.,Luis Fernandez,SMB,Outbound,Starter,Closed Won,13300.00,2025-12-09,2025-12-28,2025-12-28,True,True,,19,2025-Q4
+opp_0261,acc_0402,Miller Climate Services LLC,Derek Holloway,SMB,Event,Starter,Closed Lost,6100.00,2025-12-10,2025-12-26,2025-12-26,True,False,Missing Feature,16,2025-Q4
+opp_0262,acc_0354,Miller Plumbing & HVAC,Luis Fernandez,SMB,Inbound Web,Starter,Closed Won,10000.00,2025-12-13,2025-12-29,2025-12-29,True,True,,16,2025-Q4
+opp_0263,acc_0281,Freeman & Collins Telecom Contractors,Derek Holloway,SMB,Outbound,Starter,Closed Lost,7300.00,2025-12-15,2026-01-28,2026-01-28,True,False,No Decision / Status Quo,44,2026-Q1
+opp_0264,acc_0394,Brightpath Medical Systems Service,Maya Okafor,SMB,Partner,Starter,Closed Won,5600.00,2025-12-16,2025-12-22,2025-12-22,True,True,,6,2025-Q4
+opp_0265,acc_0365,Cedar Facility Services,Luis Fernandez,SMB,Event,Growth,Closed Won,54400.00,2025-12-16,2025-12-30,2025-12-30,True,True,,14,2025-Q4
+opp_0266,acc_0393,Hayden Power Services,Derek Holloway,SMB,Event,Starter,Closed Lost,8700.00,2025-12-17,2025-12-22,2025-12-22,True,False,Champion Left,5,2025-Q4
+opp_0267,acc_0385,Wang Property Maintenance Inc.,Maya Okafor,SMB,Inbound Web,Starter,Closed Lost,10400.00,2025-12-17,2026-01-19,2026-01-19,True,False,Timing / Budget,33,2026-Q1
+opp_0268,acc_0384,Coastal Energy Services,Marcus Bell,Enterprise,Event,Scale,Closed Lost,389600.00,2025-12-19,2026-03-08,2026-03-08,True,False,,79,2026-Q1
+opp_0269,acc_0371,Park & Kaufman Fire & Safety,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Won,291900.00,2025-12-20,2026-04-13,2026-04-13,True,True,,114,2026-Q2
+opp_0270,acc_0392,Brown & Carrillo Facilities Group,Priya Raman,Mid-Market,Paid,Starter,Closed Won,9900.00,2025-12-31,2026-04-05,2026-04-05,True,True,,95,2026-Q2
+opp_0271,acc_0401,Granite Fire & Safety,Derek Holloway,SMB,Outbound,Growth,Closed Lost,54400.00,2025-12-31,2026-01-28,2026-01-28,True,False,,28,2026-Q1
+opp_0272,acc_0388,Woods Alarm & Monitoring,Marcus Bell,Enterprise,Outbound,Growth,Closed Won,60000.00,2026-01-03,2026-03-25,2026-03-25,True,True,,81,2026-Q1
+opp_0273,acc_0462,Kemp & Cunningham Mechanical,Marcus Bell,Enterprise,Paid,Scale,Closed Lost,174600.00,2026-01-03,2026-04-18,2026-04-18,True,False,Price,105,2026-Q2
+opp_0274,acc_0383,Oakridge Plumbing & HVAC Co.,Maya Okafor,SMB,Partner,Starter,Closed Won,10100.00,2026-01-05,2026-02-01,2026-02-01,True,True,,27,2026-Q1
+opp_0275,acc_0397,Keystone Imaging Service Co.,Derek Holloway,SMB,Inbound Web,Growth,Closed Won,50100.00,2026-01-08,2026-02-03,2026-02-03,True,True,,26,2026-Q1
+opp_0276,acc_0233,Green Building Services,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Lost,283300.00,2026-01-12,2026-09-06,2026-09-06,True,False,No Decision / Status Quo,237,2026-Q3
+opp_0277,acc_0391,Frontier Communications,Luis Fernandez,SMB,Partner,Starter,Closed Won,10100.00,2026-01-13,2026-02-02,2026-02-02,True,True,,20,2026-Q1
+opp_0278,acc_0395,Chen & Baker Climate Services,Luis Fernandez,SMB,Outbound,Starter,Closed Won,9500.00,2026-01-15,2026-02-27,2026-02-27,True,True,,43,2026-Q1
+opp_0279,acc_0408,Wright Security,Owen Gallagher,Mid-Market,Outbound,Growth,Closed Lost,40000.00,2026-01-17,2026-03-03,2026-03-03,True,False,Lost to Competitor,45,2026-Q1
+opp_0280,acc_0399,Franklin Building Services,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Won,54100.00,2026-01-17,2026-04-22,2026-04-22,True,True,,95,2026-Q2
+opp_0281,acc_0405,Summit Power Services,Luis Fernandez,SMB,Paid,Starter,Proposal,10000.00,2026-01-19,2026-12-12,2026-10-21,False,False,,327,2026-Q4
+opp_0282,acc_0347,Butler Heating & Air,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Lost,291000.00,2026-01-23,2026-06-27,2026-06-27,True,False,Price,155,2026-Q2
+opp_0283,acc_0295,Patriot Climate Services,Maya Okafor,SMB,Partner,Starter,Closed Lost,11100.00,2026-01-28,2026-02-17,2026-02-17,True,False,,20,2026-Q1
+opp_0284,acc_0243,Cruz Alarm & Monitoring,Sofia Lindqvist,Enterprise,Event,Scale,Discovery,139900.00,2026-01-29,2026-10-14,2026-09-23,False,False,,258,2026-Q4
+opp_0285,acc_0412,Harborview Comfort Systems,Owen Gallagher,Mid-Market,Outbound,Starter,Discovery,9000.00,2026-01-29,2027-01-22,2026-09-25,False,False,,358,2027-Q1
+opp_0286,acc_0407,Snyder & Gutierrez Comfort Systems,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,35900.00,2026-01-29,2026-02-25,2026-02-25,True,False,Missing Feature,27,2026-Q1
+opp_0287,acc_0398,Bluewater Elevator,Marcus Bell,Enterprise,Paid,Scale,Closed Won,173800.00,2026-01-31,2026-05-25,2026-05-25,True,True,,114,2026-Q2
+opp_0288,acc_0409,Craig Facility Services,Sofia Lindqvist,Enterprise,Outbound,Scale,Closed Lost,376300.00,2026-02-01,2026-07-15,2026-07-15,True,False,Timing / Budget,164,2026-Q3
+opp_0289,acc_0414,Tri-County Climate Services Inc.,Owen Gallagher,Mid-Market,Partner,Starter,Closed Lost,6200.00,2026-02-01,2026-03-02,2026-03-02,True,False,Lost to Competitor,29,2026-Q1
+opp_0290,acc_0417,Cedar Power Services Group,Priya Raman,Mid-Market,Paid,Growth,Proposal,62100.00,2026-02-03,2026-12-31,2026-10-25,False,False,,331,2026-Q4
+opp_0291,acc_0234,Garcia Climate Services,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,11100.00,2026-02-04,2026-03-02,2026-03-02,True,False,Lost to Competitor,26,2026-Q1
+opp_0292,acc_0255,Redline Heating & Air LLC,Marcus Bell,Enterprise,Paid,Scale,Closed Lost,276000.00,2026-02-06,2026-05-09,2026-05-09,True,False,No Decision / Status Quo,92,2026-Q2
+opp_0293,acc_0410,Landry Clinical Engineering,Owen Gallagher,Mid-Market,Outbound,Starter,Closed Won,7400.00,2026-02-07,2026-04-11,2026-04-11,True,True,,63,2026-Q2
+opp_0294,acc_0406,Redline Line Contractors,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Proposal,171300.00,2026-02-11,2026-12-14,2026-09-25,False,False,,306,2026-Q4
+opp_0295,acc_0271,Brown Security LLC,Sofia Lindqvist,Enterprise,Paid,Scale,Closed Lost,316500.00,2026-02-12,2026-05-19,2026-05-19,True,False,No Decision / Status Quo,96,2026-Q2
+opp_0296,acc_0421,Allied Elevator,Sofia Lindqvist,Enterprise,Event,Growth,Closed Lost,36100.00,2026-02-16,2026-04-27,2026-04-27,True,False,Price,70,2026-Q2
+opp_0297,acc_0534,Schmidt & Cooper Comfort Systems Group,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,6400.00,2026-02-17,2026-03-26,2026-03-26,True,False,Lost to Competitor,37,2026-Q1
+opp_0298,acc_0418,Martinez Imaging Service Group,Marcus Bell,Enterprise,Inbound Web,Scale,Proposal,181200.00,2026-02-18,2027-01-14,2026-09-25,False,False,,330,2027-Q1
+opp_0299,acc_0287,Johnson Vertical Transport,Priya Raman,Mid-Market,Outbound,Scale,Closed Lost,284500.00,2026-02-18,2026-03-25,2026-03-25,True,False,Price,35,2026-Q1
+opp_0300,acc_0415,Stuart Biomedical,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,46700.00,2026-02-21,2026-03-23,2026-03-23,True,False,Timing / Budget,30,2026-Q1
+opp_0301,acc_0411,Butler & Thompson Power Services LLC,Hannah Brooks,Mid-Market,Partner,Scale,Demo,234800.00,2026-02-22,2026-09-11,2026-08-24,False,False,,201,2026-Q3
+opp_0302,acc_0273,Keystone Vertical Transport,Priya Raman,Mid-Market,Outbound,Scale,Closed Lost,261800.00,2026-02-24,2026-04-08,2026-04-08,True,False,No Decision / Status Quo,43,2026-Q2
+opp_0303,acc_0413,Andrews & Stevenson Heating & Air,Derek Holloway,SMB,Inbound Web,Growth,Discovery,34100.00,2026-02-24,2026-11-03,2026-09-23,False,False,,252,2026-Q4
+opp_0304,acc_0416,Redline Facilities Group,Owen Gallagher,Mid-Market,Inbound Web,Scale,Closed Won,146700.00,2026-02-27,2026-05-07,2026-05-07,True,True,,69,2026-Q2
+opp_0305,acc_0400,Summers & Gonzalez Facility Services,Marcus Bell,Enterprise,Inbound Web,Scale,Closed Won,373600.00,2026-03-01,2026-07-23,2026-07-23,True,True,,144,2026-Q3
+opp_0306,acc_0419,Northgate Elevator,Hannah Brooks,Mid-Market,Inbound Web,Growth,Closed Won,34300.00,2026-03-04,2026-04-07,2026-04-07,True,True,,34,2026-Q2
+opp_0307,acc_0404,Stone Building Services Inc.,Luis Fernandez,SMB,Inbound Web,Growth,Closed Won,30000.00,2026-03-04,2026-03-26,2026-03-26,True,True,,22,2026-Q1
+opp_0308,acc_0429,Pioneer Telecom Contractors,Sofia Lindqvist,Enterprise,Paid,Scale,Closed Lost,183300.00,2026-03-06,2026-08-06,2026-08-06,True,False,Champion Left,153,2026-Q3
+opp_0309,acc_0299,Robinson Telecom Contractors,Owen Gallagher,Mid-Market,Paid,Scale,Closed Lost,288600.00,2026-03-06,2026-05-14,2026-05-14,True,False,No Decision / Status Quo,69,2026-Q2
+opp_0310,acc_0424,Northgate Imaging Service,Derek Holloway,SMB,Outbound,Growth,Closed Lost,48200.00,2026-03-06,2026-04-06,2026-04-06,True,False,Lost to Competitor,31,2026-Q2
+opp_0311,acc_0403,Bluewater Medical Systems Service Inc.,Luis Fernandez,SMB,Outbound,Starter,Closed Won,5700.00,2026-03-12,2026-04-15,2026-04-15,True,True,,34,2026-Q2
+opp_0312,acc_0423,Cruz & Bailey Alarm & Monitoring,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,6900.00,2026-03-12,2026-04-08,2026-04-08,True,False,Timing / Budget,27,2026-Q2
+opp_0313,acc_0420,Dyer Fire & Safety Inc.,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,47900.00,2026-03-14,2026-05-20,2026-05-20,True,True,,67,2026-Q2
+opp_0314,acc_0436,Prairie Facility Services LLC,Priya Raman,Mid-Market,Event,Growth,Discovery,53700.00,2026-03-14,2026-09-11,2026-06-26,False,False,,181,2026-Q3
+opp_0315,acc_0428,Allied Climate Services Group,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,7600.00,2026-03-16,2026-04-23,2026-04-23,True,False,No Decision / Status Quo,38,2026-Q2
+opp_0316,acc_0431,Cummings Plumbing & HVAC,Derek Holloway,SMB,Outbound,Starter,Closed Lost,8600.00,2026-03-16,2026-04-17,2026-04-17,True,False,,32,2026-Q2
+opp_0317,acc_0422,Cedar Mechanical,Owen Gallagher,Mid-Market,Event,Growth,Closed Lost,43200.00,2026-03-18,2026-04-30,2026-04-30,True,False,No Decision / Status Quo,43,2026-Q2
+opp_0318,acc_0430,Castro Alarm & Monitoring Group,Hannah Brooks,Mid-Market,Paid,Growth,Closed Lost,42800.00,2026-03-19,2026-06-20,2026-06-20,True,False,No Decision / Status Quo,93,2026-Q2
+opp_0319,acc_0261,Patriot Comfort Systems,Owen Gallagher,Mid-Market,Paid,Scale,Closed Lost,376100.00,2026-03-19,2026-05-01,2026-05-01,True,False,,43,2026-Q2
+opp_0320,acc_0425,Vang Telecom Contractors,Maya Okafor,SMB,Event,Starter,Discovery,7100.00,2026-03-19,2027-01-15,2026-08-12,False,False,,302,2027-Q1
+opp_0321,acc_0427,Roberts & Ferguson Medical Systems Service,Marcus Bell,Enterprise,Partner,Scale,Closed Lost,167700.00,2026-03-20,2026-06-28,2026-06-28,True,False,Lost to Competitor,100,2026-Q2
+opp_0322,acc_0290,Evergreen Lift Services,Derek Holloway,SMB,Outbound,Starter,Demo,6900.00,2026-03-20,2026-09-23,2026-07-08,False,False,,187,2026-Q3
+opp_0323,acc_0433,Pioneer Lift Services,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Lost,161300.00,2026-03-27,2026-08-01,2026-08-01,True,False,,127,2026-Q3
+opp_0324,acc_0243,Cruz Alarm & Monitoring,Marcus Bell,Enterprise,Partner,Scale,Closed Lost,361100.00,2026-03-27,2026-08-19,2026-08-19,True,False,Missing Feature,145,2026-Q3
+opp_0325,acc_0441,Roberts Comfort Systems,Marcus Bell,Enterprise,Event,Scale,Closed Lost,238900.00,2026-03-28,2026-06-13,2026-06-13,True,False,Timing / Budget,77,2026-Q2
+opp_0326,acc_0439,Stonebridge Property Maintenance,Owen Gallagher,Mid-Market,Paid,Scale,Closed Won,378700.00,2026-03-29,2026-06-21,2026-06-21,True,True,,84,2026-Q2
+opp_0327,acc_0440,Alexander & Cervantes Climate Services,Hannah Brooks,Mid-Market,Event,Scale,Discovery,191800.00,2026-03-31,2026-11-13,2026-09-24,False,False,,227,2026-Q4
+opp_0328,acc_0438,Bray Telecom Contractors,Derek Holloway,SMB,Partner,Starter,Closed Lost,9600.00,2026-04-02,2026-04-24,2026-04-24,True,False,No Decision / Status Quo,22,2026-Q2
+opp_0329,acc_0435,Richardson & Velasquez Building Services Inc.,Owen Gallagher,Mid-Market,Partner,Starter,Closed Lost,8600.00,2026-04-03,2026-04-16,2026-04-16,True,False,Lost to Competitor,13,2026-Q2
+opp_0330,acc_0444,Moore Vertical Transport,Sofia Lindqvist,Enterprise,Inbound Web,Growth,Closed Lost,39200.00,2026-04-07,2026-07-10,2026-07-10,True,False,Champion Left,94,2026-Q3
+opp_0331,acc_0445,Powell Fiber Services,Maya Okafor,SMB,Paid,Starter,Closed Lost,11800.00,2026-04-07,2026-05-17,2026-05-17,True,False,Missing Feature,40,2026-Q2
+opp_0332,acc_0451,Richardson & Padilla Vertical Transport Inc.,Sofia Lindqvist,Enterprise,Outbound,Scale,Closed Lost,264400.00,2026-04-16,2026-06-11,2026-06-11,True,False,Lost to Competitor,56,2026-Q2
+opp_0333,acc_0232,Prairie Energy Services Inc.,Priya Raman,Mid-Market,Paid,Growth,Closed Lost,54300.00,2026-04-24,2026-07-09,2026-07-09,True,False,,76,2026-Q3
+opp_0334,acc_0448,Mckenzie Medical Systems Service,Derek Holloway,SMB,Outbound,Growth,Closed Lost,39900.00,2026-04-24,2026-05-31,2026-05-31,True,False,Champion Left,37,2026-Q2
+opp_0335,acc_0208,Lara Clinical Engineering Group,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Proposal,288500.00,2026-04-26,2026-11-22,2026-08-12,False,False,,210,2026-Q4
+opp_0336,acc_0450,Klein Utility Services,Hannah Brooks,Mid-Market,Outbound,Scale,Closed Lost,157000.00,2026-04-27,2026-07-01,2026-07-01,True,False,Timing / Budget,65,2026-Q3
+opp_0337,acc_0349,Pioneer Medical Systems Service,Owen Gallagher,Mid-Market,Paid,Growth,Closed Lost,62800.00,2026-04-28,2026-06-06,2026-06-06,True,False,No Decision / Status Quo,39,2026-Q2
+opp_0338,acc_0432,Silverline Alarm & Monitoring,Maya Okafor,SMB,Partner,Starter,Closed Won,12300.00,2026-05-02,2026-06-01,2026-06-01,True,True,,30,2026-Q2
+opp_0339,acc_0407,Snyder & Gutierrez Comfort Systems,Hannah Brooks,Mid-Market,Outbound,Growth,Closed Lost,42600.00,2026-05-08,2026-06-07,2026-06-07,True,False,No Decision / Status Quo,30,2026-Q2
+opp_0340,acc_0454,Gonzalez & Brown Imaging Service,Hannah Brooks,Mid-Market,Event,Growth,Closed Won,65000.00,2026-05-09,2026-06-30,2026-06-30,True,True,,52,2026-Q2
+opp_0341,acc_0452,Northgate Alarm & Monitoring,Luis Fernandez,SMB,Inbound Web,Growth,Closed Won,32100.00,2026-05-09,2026-06-20,2026-06-20,True,True,,42,2026-Q2
+opp_0342,acc_0458,Robinson Heating & Air,Priya Raman,Mid-Market,Outbound,Scale,Closed Lost,281000.00,2026-05-10,2026-06-12,2026-06-12,True,False,,33,2026-Q2
+opp_0343,acc_0453,Martinez Plumbing & HVAC,Derek Holloway,SMB,Paid,Starter,Closed Lost,7600.00,2026-05-10,2026-05-29,2026-05-29,True,False,No Decision / Status Quo,19,2026-Q2
+opp_0344,acc_0437,Potter & Anderson Building Services,Maya Okafor,SMB,Inbound Web,Starter,Closed Won,10500.00,2026-05-13,2026-06-14,2026-06-14,True,True,,32,2026-Q2
+opp_0345,acc_0464,Oakridge Medical Systems Service,Owen Gallagher,Mid-Market,Paid,Growth,Closed Lost,38500.00,2026-05-17,2026-07-14,2026-07-14,True,False,Missing Feature,58,2026-Q3
+opp_0346,acc_0426,Sanchez Energy Services Group,Luis Fernandez,SMB,Inbound Web,Starter,Closed Won,8000.00,2026-05-17,2026-06-08,2026-06-08,True,True,,22,2026-Q2
+opp_0347,acc_0455,Metro Lift Services,Hannah Brooks,Mid-Market,Partner,Scale,Demo,240500.00,2026-05-18,2026-09-30,2026-09-29,False,False,,135,2026-Q3
+opp_0348,acc_0434,Smith Communications,Hannah Brooks,Mid-Market,Inbound Web,Scale,Closed Won,234900.00,2026-05-19,2026-06-29,2026-06-29,True,True,,41,2026-Q2
+opp_0349,acc_0447,Copperfield Plumbing & HVAC,Marcus Bell,Enterprise,Paid,Scale,Closed Lost,291000.00,2026-05-20,2026-10-09,2026-10-09,True,False,Lost to Competitor,142,2026-Q4
+opp_0350,acc_0446,Suarez & Sellers Fiber Services Inc.,Owen Gallagher,Mid-Market,Partner,Growth,Closed Won,54500.00,2026-05-21,2026-06-19,2026-06-19,True,True,,29,2026-Q2
+opp_0351,acc_0459,Dominguez Climate Services,Priya Raman,Mid-Market,Event,Growth,Closed Won,73300.00,2026-05-22,2026-07-12,2026-07-12,True,True,,51,2026-Q3
+opp_0352,acc_0469,Barnes Biomedical LLC,Owen Gallagher,Mid-Market,Inbound Web,Growth,Demo,37700.00,2026-05-30,2026-12-18,2026-10-21,False,False,,202,2026-Q4
+opp_0353,acc_0468,Hess Elevator,Maya Okafor,SMB,Event,Growth,Closed Won,67800.00,2026-05-30,2026-06-20,2026-06-20,True,True,,21,2026-Q2
+opp_0354,acc_0418,Martinez Imaging Service Group,Marcus Bell,Enterprise,Inbound Web,Growth,Proposal,35800.00,2026-05-31,2027-01-27,2026-11-23,False,False,,241,2027-Q1
+opp_0355,acc_0417,Cedar Power Services Group,Owen Gallagher,Mid-Market,Paid,Growth,Closed Lost,41500.00,2026-06-01,2026-07-02,2026-07-02,True,False,Lost to Competitor,31,2026-Q3
+opp_0356,acc_0460,Henry & Sims Biomedical,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Won,43200.00,2026-06-01,2026-07-15,2026-07-15,True,True,,44,2026-Q3
+opp_0357,acc_0456,Lakeshore Line Contractors,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Lost,267800.00,2026-06-02,2026-08-07,2026-08-07,True,False,Lost to Competitor,66,2026-Q3
+opp_0358,acc_0443,Hayes Lift Services,Maya Okafor,SMB,Paid,Starter,Closed Won,9400.00,2026-06-05,2026-07-02,2026-07-02,True,True,,27,2026-Q3
+opp_0359,acc_0465,Frontier Facility Services Group,Derek Holloway,SMB,Outbound,Growth,Closed Lost,40400.00,2026-06-06,2026-06-16,2026-06-16,True,False,No Decision / Status Quo,10,2026-Q2
+opp_0360,acc_0470,Prairie Utility Services Co.,Priya Raman,Mid-Market,Event,Growth,Closed Won,43100.00,2026-06-07,2026-08-01,2026-08-01,True,True,,55,2026-Q3
+opp_0361,acc_0212,Peterson & Olson Security,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,59400.00,2026-06-07,2026-07-26,2026-07-26,True,False,,49,2026-Q3
+opp_0362,acc_0477,Sanders & Marquez Plumbing & HVAC,Sofia Lindqvist,Enterprise,Event,Scale,Closed Lost,386100.00,2026-06-10,2026-10-05,2026-10-05,True,False,Lost to Competitor,117,2026-Q4
+opp_0363,acc_0210,Reese Mechanical Co.,Maya Okafor,SMB,Partner,Starter,Closed Lost,9300.00,2026-06-10,2026-06-21,2026-06-21,True,False,No Decision / Status Quo,11,2026-Q2
+opp_0364,acc_0475,Reynolds & Gibson Fiber Services,Luis Fernandez,SMB,Inbound Web,Starter,Closed Won,6300.00,2026-06-11,2026-07-07,2026-07-07,True,True,,26,2026-Q3
+opp_0365,acc_0317,Ironwood Climate Services,Maya Okafor,SMB,Inbound Web,Starter,Closed Lost,5800.00,2026-06-12,2026-07-27,2026-07-27,True,False,Price,45,2026-Q3
+opp_0366,acc_0463,Brightpath Facility Services,Derek Holloway,SMB,Event,Starter,Closed Lost,7300.00,2026-06-12,2026-07-03,2026-07-03,True,False,Missing Feature,21,2026-Q3
+opp_0367,acc_0472,Harborview Network Services,Marcus Bell,Enterprise,Inbound Web,Scale,Proposal,240800.00,2026-06-14,2026-09-27,2026-08-04,False,False,,105,2026-Q3
+opp_0368,acc_0449,Porter Medical Systems Service,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Won,42000.00,2026-06-14,2026-09-10,2026-09-10,True,True,,88,2026-Q3
+opp_0369,acc_0461,Brewer & Williams Climate Services Co.,Maya Okafor,SMB,Inbound Web,Starter,Closed Lost,7900.00,2026-06-15,2026-08-03,2026-08-03,True,False,Price,49,2026-Q3
+opp_0370,acc_0471,Elliott Property Maintenance,Maya Okafor,SMB,Partner,Starter,Closed Lost,8100.00,2026-06-15,2026-06-28,2026-06-28,True,False,Price,13,2026-Q2
+opp_0371,acc_0442,Diaz & Powell Biomedical LLC,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Won,35400.00,2026-06-16,2026-09-06,2026-09-06,True,True,,82,2026-Q3
+opp_0372,acc_0380,Silverline Building Services,Hannah Brooks,Mid-Market,Inbound Web,Growth,Demo,65400.00,2026-06-16,2026-12-16,2026-08-15,False,False,,183,2026-Q4
+opp_0373,acc_0279,Jones & Huang Alarm & Monitoring,Marcus Bell,Enterprise,Outbound,Growth,Discovery,36900.00,2026-06-17,2026-11-16,2026-10-03,False,False,,152,2026-Q4
+opp_0374,acc_0325,Scott & Combs Clinical Engineering,Maya Okafor,SMB,Outbound,Starter,Discovery,5500.00,2026-06-19,2026-12-20,2026-10-03,False,False,,184,2026-Q4
+opp_0375,acc_0498,Cedar Climate Services Inc.,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,9200.00,2026-06-19,2026-07-10,2026-07-10,True,False,Lost to Competitor,21,2026-Q3
+opp_0376,acc_0347,Butler Heating & Air,Marcus Bell,Enterprise,Paid,Scale,Proposal,243800.00,2026-06-22,2026-07-10,2026-07-06,False,False,,18,2026-Q3
+opp_0377,acc_0467,Curry Building Services,Sofia Lindqvist,Enterprise,Outbound,Scale,Closed Lost,200000.00,2026-06-23,2026-09-08,2026-09-08,True,False,Timing / Budget,77,2026-Q3
+opp_0378,acc_0466,James Building Services,Maya Okafor,SMB,Inbound Web,Growth,Demo,39500.00,2026-06-23,2026-12-27,2026-08-01,False,False,,187,2026-Q4
+opp_0379,acc_0534,Schmidt & Cooper Comfort Systems Group,Luis Fernandez,SMB,Partner,Growth,Closed Lost,62200.00,2026-06-28,2026-07-10,2026-07-10,True,False,No Decision / Status Quo,12,2026-Q3
+opp_0380,acc_0480,Cedar Property Maintenance,Derek Holloway,SMB,Outbound,Starter,Closed Lost,6300.00,2026-06-30,2026-07-24,2026-07-24,True,False,No Decision / Status Quo,24,2026-Q3
+opp_0381,acc_0295,Patriot Climate Services,Luis Fernandez,SMB,Paid,Starter,Proposal,13200.00,2026-07-01,2026-10-25,2026-07-15,False,False,,116,2026-Q4
+opp_0382,acc_0478,Macdonald & Hart Energy Services,Maya Okafor,SMB,Partner,Starter,Closed Won,10000.00,2026-07-02,2026-07-19,2026-07-19,True,True,,17,2026-Q3
+opp_0383,acc_0481,Evergreen Biomedical,Sofia Lindqvist,Enterprise,Event,Scale,Demo,336500.00,2026-07-03,2027-04-04,2026-11-30,False,False,,275,2027-Q2
+opp_0384,acc_0299,Robinson Telecom Contractors,Owen Gallagher,Mid-Market,Paid,Starter,Closed Lost,13300.00,2026-07-04,2026-08-29,2026-08-29,True,False,,56,2026-Q3
+opp_0385,acc_0473,Lakeshore Power Services,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,8900.00,2026-07-05,2026-07-27,2026-07-27,True,False,Missing Feature,22,2026-Q3
+opp_0386,acc_0315,Allen & Harrington Property Maintenance LLC,Marcus Bell,Enterprise,Paid,Scale,Closed Lost,236500.00,2026-07-09,2026-08-25,2026-08-25,True,False,Timing / Budget,47,2026-Q3
+opp_0387,acc_0487,Waller Clinical Engineering,Marcus Bell,Enterprise,Inbound Web,Scale,Closed Lost,349000.00,2026-07-11,2026-11-24,2026-11-24,True,False,Price,136,2026-Q4
+opp_0388,acc_0457,Coastal Building Services,Priya Raman,Mid-Market,Inbound Web,Starter,Closed Won,10800.00,2026-07-11,2026-09-18,2026-09-18,True,True,,69,2026-Q3
+opp_0389,acc_0476,Chambers & Marsh Power Services Inc.,Luis Fernandez,SMB,Event,Growth,Closed Won,51500.00,2026-07-13,2026-08-17,2026-08-17,True,True,,35,2026-Q3
+opp_0390,acc_0495,Patterson & Ross Communications,Maya Okafor,SMB,Partner,Starter,Discovery,7500.00,2026-07-15,2027-01-16,2026-10-10,False,False,,185,2027-Q1
+opp_0391,acc_0494,Lakeshore Telecom Contractors,Maya Okafor,SMB,Inbound Web,Starter,Closed Won,11700.00,2026-07-22,2026-08-09,2026-08-09,True,True,,18,2026-Q3
+opp_0392,acc_0479,Brown & Taylor Line Contractors,Sofia Lindqvist,Enterprise,Inbound Web,Growth,Closed Lost,42900.00,2026-07-23,2026-09-29,2026-09-29,True,False,No Decision / Status Quo,68,2026-Q3
+opp_0393,acc_0402,Miller Climate Services LLC,Luis Fernandez,SMB,Paid,Starter,Closed Lost,11400.00,2026-07-23,2026-08-18,2026-08-18,True,False,No Decision / Status Quo,26,2026-Q3
+opp_0394,acc_0484,Barnes & Cruz Biomedical,Luis Fernandez,SMB,Paid,Starter,Closed Won,11300.00,2026-07-26,2026-08-27,2026-08-27,True,True,,32,2026-Q3
+opp_0395,acc_0462,Kemp & Cunningham Mechanical,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Closed Won,303800.00,2026-07-27,2026-10-17,2026-10-17,True,True,,82,2026-Q4
+opp_0396,acc_0485,Summit Facilities Group Co.,Derek Holloway,SMB,Outbound,Starter,Closed Lost,6900.00,2026-07-27,2026-08-25,2026-08-25,True,False,Missing Feature,29,2026-Q3
+opp_0397,acc_0482,Gordon Facility Services,Sofia Lindqvist,Enterprise,Paid,Scale,Demo,355600.00,2026-07-31,2026-10-30,2026-08-15,False,False,,91,2026-Q4
+opp_0398,acc_0483,Perez & Adams Energy Services Co.,Sofia Lindqvist,Enterprise,Paid,Scale,Closed Lost,373600.00,2026-08-01,2026-10-28,2026-10-28,True,False,Lost to Competitor,88,2026-Q4
+opp_0399,acc_0488,Summit Alarm & Monitoring Co.,Hannah Brooks,Mid-Market,Inbound Web,Scale,Demo,214800.00,2026-08-03,2026-10-14,2026-10-08,False,False,,72,2026-Q4
+opp_0400,acc_0373,Prairie Telecom Contractors,Priya Raman,Mid-Market,Paid,Growth,Proposal,31300.00,2026-08-04,2027-01-12,2026-10-10,False,False,,161,2027-Q1
+opp_0401,acc_0490,Moreno Facility Services Group,Owen Gallagher,Mid-Market,Paid,Growth,Closed Lost,59800.00,2026-08-04,2026-08-18,2026-08-18,True,False,Lost to Competitor,14,2026-Q3
+opp_0402,acc_0474,Coastal Communications,Owen Gallagher,Mid-Market,Event,Growth,Closed Won,53900.00,2026-08-05,2026-10-11,2026-10-11,True,True,,67,2026-Q4
+opp_0403,acc_0499,Kelly Network Services,Owen Gallagher,Mid-Market,Event,Scale,Closed Lost,215300.00,2026-08-05,2026-10-21,2026-10-21,True,False,Lost to Competitor,77,2026-Q4
+opp_0404,acc_0327,Yang Facilities Group,Maya Okafor,SMB,Paid,Starter,Closed Lost,9800.00,2026-08-08,2026-08-25,2026-08-25,True,False,Lost to Competitor,17,2026-Q3
+opp_0405,acc_0489,Boyle & Atkinson Communications,Maya Okafor,SMB,Outbound,Starter,Closed Lost,4900.00,2026-08-09,2026-08-28,2026-08-28,True,False,,19,2026-Q3
+opp_0406,acc_0208,Lara Clinical Engineering Group,Sofia Lindqvist,Enterprise,Event,Scale,Discovery,367000.00,2026-08-11,2026-10-26,2026-09-11,False,False,,76,2026-Q4
+opp_0407,acc_0249,Oliver Utility Services,Maya Okafor,SMB,Event,Starter,Proposal,10600.00,2026-08-12,2027-01-22,2026-09-11,False,False,,163,2027-Q1
+opp_0408,acc_0192,Harmon Utility Services LLC,Luis Fernandez,SMB,Inbound Web,Starter,Proposal,8000.00,2026-08-14,2026-10-09,2026-09-23,False,False,,56,2026-Q4
+opp_0409,acc_0506,Hernandez Medical Systems Service Inc.,Derek Holloway,SMB,Outbound,Growth,Closed Lost,29300.00,2026-08-15,2026-09-16,2026-09-16,True,False,,32,2026-Q3
+opp_0410,acc_0234,Garcia Climate Services,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,8800.00,2026-08-17,2026-09-11,2026-09-11,True,False,Price,25,2026-Q3
+opp_0411,acc_0486,Lakeshore Fiber Services Co.,Maya Okafor,SMB,Partner,Starter,Closed Won,9400.00,2026-08-17,2026-08-29,2026-08-29,True,True,,12,2026-Q3
+opp_0412,acc_0496,Perry Vertical Transport,Marcus Bell,Enterprise,Paid,Scale,Discovery,330100.00,2026-08-18,2026-09-21,2026-09-11,False,False,,34,2026-Q3
+opp_0413,acc_0503,Pioneer Alarm & Monitoring Co.,Hannah Brooks,Mid-Market,Partner,Growth,Closed Won,43800.00,2026-08-18,2026-09-14,2026-09-14,True,True,,27,2026-Q3
+opp_0414,acc_0509,Evergreen Security,Derek Holloway,SMB,Outbound,Starter,Closed Lost,6600.00,2026-08-19,2026-09-04,2026-09-04,True,False,No Decision / Status Quo,16,2026-Q3
+opp_0415,acc_0513,Brightpath Utility Services Co.,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Proposal,162700.00,2026-08-24,2027-02-03,2026-11-30,False,False,,163,2027-Q1
+opp_0416,acc_0492,Watson Heating & Air Inc.,Owen Gallagher,Mid-Market,Inbound Web,Starter,Closed Lost,8000.00,2026-08-24,2026-09-25,2026-09-25,True,False,Price,32,2026-Q3
+opp_0417,acc_0508,Howard Medical Systems Service,Priya Raman,Mid-Market,Inbound Web,Growth,Closed Lost,37500.00,2026-08-25,2026-10-18,2026-10-18,True,False,No Decision / Status Quo,54,2026-Q4
+opp_0418,acc_0504,Silverline Telecom Contractors,Maya Okafor,SMB,Outbound,Growth,Closed Lost,32700.00,2026-08-25,2026-09-06,2026-09-06,True,False,Timing / Budget,12,2026-Q3
+opp_0419,acc_0502,Burns Fiber Services,Hannah Brooks,Mid-Market,Event,Scale,Closed Lost,216400.00,2026-08-26,2026-11-17,2026-11-17,True,False,No Decision / Status Quo,83,2026-Q4
+opp_0420,acc_0514,Wallace Comfort Systems,Priya Raman,Mid-Market,Inbound Web,Scale,Closed Won,471000.00,2026-08-26,2026-10-22,2026-10-22,True,True,,57,2026-Q4
+opp_0421,acc_0491,Cook Facilities Group,Hannah Brooks,Mid-Market,Outbound,Growth,Closed Won,58800.00,2026-08-27,2026-11-16,2026-11-16,True,True,,81,2026-Q4
+opp_0422,acc_0505,Smith Fire & Safety,Hannah Brooks,Mid-Market,Paid,Scale,Closed Lost,359700.00,2026-08-27,2026-10-13,2026-10-13,True,False,Lost to Competitor,47,2026-Q4
+opp_0423,acc_0510,Cobb Fire & Safety,Derek Holloway,SMB,Partner,Starter,Closed Won,6100.00,2026-08-28,2026-09-17,2026-09-17,True,True,,20,2026-Q3
+opp_0424,acc_0493,Kelley Integrated Security,Priya Raman,Mid-Market,Partner,Starter,Closed Won,15200.00,2026-09-02,2026-09-27,2026-09-27,True,True,,25,2026-Q3
+opp_0425,acc_0519,Spencer Integrated Security,Priya Raman,Mid-Market,Inbound Web,Growth,Proposal,57400.00,2026-09-02,2026-12-30,2026-11-28,False,False,,119,2026-Q4
+opp_0426,acc_0512,Miller Building Services,Priya Raman,Mid-Market,Paid,Scale,Closed Lost,294500.00,2026-09-02,2026-11-14,2026-11-14,True,False,,73,2026-Q4
+opp_0427,acc_0517,Davis Fiber Services,Derek Holloway,SMB,Paid,Starter,Closed Lost,6200.00,2026-09-02,2026-09-27,2026-09-27,True,False,No Decision / Status Quo,25,2026-Q3
+opp_0428,acc_0507,Stewart & Woods Telecom Contractors Group,Hannah Brooks,Mid-Market,Paid,Starter,Closed Won,5900.00,2026-09-04,2026-10-24,2026-10-24,True,True,,50,2026-Q4
+opp_0429,acc_0500,Pacheco Facility Services,Owen Gallagher,Mid-Market,Event,Growth,Closed Lost,36600.00,2026-09-05,2026-11-18,2026-11-18,True,False,No Decision / Status Quo,74,2026-Q4
+opp_0430,acc_0405,Summit Power Services,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,7900.00,2026-09-05,2026-10-11,2026-10-11,True,False,Lost to Competitor,36,2026-Q4
+opp_0431,acc_0520,Garcia Facilities Group Group,Luis Fernandez,SMB,Paid,Starter,Closed Lost,8500.00,2026-09-05,2026-10-14,2026-10-14,True,False,No Decision / Status Quo,39,2026-Q4
+opp_0432,acc_0511,Wallace & Liu Mechanical,Maya Okafor,SMB,Paid,Growth,Closed Lost,25900.00,2026-09-05,2026-09-22,2026-09-22,True,False,Missing Feature,17,2026-Q3
+opp_0433,acc_0515,Ward & Martin Mechanical LLC,Marcus Bell,Enterprise,Inbound Web,Growth,Closed Lost,45600.00,2026-09-07,2026-10-27,2026-10-27,True,False,Price,50,2026-Q4
+opp_0434,acc_0501,Sexton Plumbing & HVAC,Sofia Lindqvist,Enterprise,Outbound,Scale,Discovery,193100.00,2026-09-08,2027-06-22,2026-11-16,False,False,,287,2027-Q2
+opp_0435,acc_0522,Collins Security Inc.,Derek Holloway,SMB,Outbound,Starter,Closed Lost,10100.00,2026-09-12,2026-11-04,2026-11-04,True,False,Lost to Competitor,53,2026-Q4
+opp_0436,acc_0498,Cedar Climate Services Inc.,Maya Okafor,SMB,Inbound Web,Starter,Closed Won,13800.00,2026-09-15,2026-10-13,2026-10-13,True,True,,28,2026-Q4
+opp_0437,acc_0527,Miller Facilities Group LLC,Derek Holloway,SMB,Outbound,Starter,Closed Lost,8600.00,2026-09-21,2026-10-16,2026-10-16,True,False,,25,2026-Q4
+opp_0438,acc_0525,Pena Mechanical,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Discovery,270000.00,2026-09-24,2027-03-11,2026-11-28,False,False,,168,2027-Q1
+opp_0439,acc_0530,Webb & Krueger Climate Services,Hannah Brooks,Mid-Market,Paid,Growth,Proposal,28800.00,2026-09-27,2026-12-26,2026-11-23,False,False,,90,2026-Q4
+opp_0440,acc_0521,United Network Services,Luis Fernandez,SMB,Inbound Web,Growth,Closed Lost,42800.00,2026-09-28,2026-10-12,2026-10-12,True,False,No Decision / Status Quo,14,2026-Q4
+opp_0441,acc_0516,Cruz & Smith Integrated Security,Marcus Bell,Enterprise,Paid,Growth,Discovery,41200.00,2026-09-29,2027-03-08,2026-11-29,False,False,,160,2027-Q1
+opp_0442,acc_0518,Lee & Johnson Building Services,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Demo,373400.00,2026-09-30,2027-02-12,2026-11-23,False,False,,135,2027-Q1
+opp_0443,acc_0433,Pioneer Lift Services,Sofia Lindqvist,Enterprise,Partner,Scale,Demo,212400.00,2026-10-05,2027-02-17,2026-11-24,False,False,,135,2027-Q1
+opp_0444,acc_0465,Frontier Facility Services Group,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,8200.00,2026-10-05,2026-11-10,2026-11-10,True,False,No Decision / Status Quo,36,2026-Q4
+opp_0445,acc_0539,Rodriguez Vertical Transport LLC,Priya Raman,Mid-Market,Inbound Web,Starter,Demo,11300.00,2026-10-06,2027-02-11,2026-10-06,False,False,,128,2027-Q1
+opp_0446,acc_0497,Howard Property Maintenance,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Won,34000.00,2026-10-09,2026-11-15,2026-11-15,True,True,,37,2026-Q4
+opp_0447,acc_0524,Harborview Fiber Services,Owen Gallagher,Mid-Market,Inbound Web,Growth,Closed Lost,54800.00,2026-10-09,2026-11-09,2026-11-09,True,False,Timing / Budget,31,2026-Q4
+opp_0448,acc_0529,Williams & Johnson Network Services,Maya Okafor,SMB,Inbound Web,Starter,Closed Lost,12300.00,2026-10-09,2026-10-20,2026-10-20,True,False,No Decision / Status Quo,11,2026-Q4
+opp_0449,acc_0260,Hill Alarm & Monitoring,Luis Fernandez,SMB,Outbound,Starter,Closed Lost,11900.00,2026-10-10,2026-10-28,2026-10-28,True,False,Lost to Competitor,18,2026-Q4
+opp_0450,acc_0523,Martinez & Thomas Utility Services,Sofia Lindqvist,Enterprise,Inbound Web,Growth,Discovery,54700.00,2026-10-11,2027-05-20,2026-11-28,False,False,,221,2027-Q2
+opp_0451,acc_0384,Coastal Energy Services,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Discovery,209700.00,2026-10-12,2027-05-22,2026-11-21,False,False,,222,2027-Q2
+opp_0452,acc_0538,Westbrook Integrated Security,Luis Fernandez,SMB,Event,Starter,Closed Lost,6000.00,2026-10-13,2026-11-01,2026-11-01,True,False,Missing Feature,19,2026-Q4
+opp_0453,acc_0537,Tri-County Facilities Group,Priya Raman,Mid-Market,Outbound,Starter,Closed Lost,7900.00,2026-10-14,2026-11-28,2026-11-28,True,False,No Decision / Status Quo,45,2026-Q4
+opp_0454,acc_0409,Craig Facility Services,Marcus Bell,Enterprise,Partner,Growth,Demo,32900.00,2026-10-15,2027-01-02,2026-11-19,False,False,,79,2027-Q1
+opp_0455,acc_0542,Cedar Facilities Group,Sofia Lindqvist,Enterprise,Outbound,Scale,Discovery,209500.00,2026-10-16,2027-02-09,2026-11-21,False,False,,116,2027-Q1
+opp_0456,acc_0528,Watson & Reed Telecom Contractors Co.,Marcus Bell,Enterprise,Inbound Web,Growth,Demo,65100.00,2026-10-18,2027-01-09,2026-11-28,False,False,,83,2027-Q1
+opp_0457,acc_0531,Hoffman Fiber Services,Priya Raman,Mid-Market,Paid,Growth,Negotiation,53800.00,2026-10-19,2026-12-02,2026-11-21,False,False,,44,2026-Q4
+opp_0458,acc_0526,Powers Facility Services,Maya Okafor,SMB,Outbound,Starter,Closed Lost,9900.00,2026-10-20,2026-11-02,2026-11-02,True,False,Champion Left,13,2026-Q4
+opp_0459,acc_0546,Tri-County Power Services,Sofia Lindqvist,Enterprise,Paid,Scale,Discovery,254500.00,2026-10-22,2027-04-14,2026-11-23,False,False,,174,2027-Q2
+opp_0460,acc_0540,Munoz Utility Services,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,10400.00,2026-10-23,2026-11-08,2026-11-08,True,False,Missing Feature,16,2026-Q4
+opp_0461,acc_0238,Schwartz Utility Services,Sofia Lindqvist,Enterprise,Outbound,Scale,Discovery,229000.00,2026-10-24,2027-02-04,2026-11-16,False,False,,103,2027-Q1
+opp_0462,acc_0544,Patterson Utility Services LLC,Derek Holloway,SMB,Outbound,Starter,Closed Lost,6400.00,2026-10-26,2026-11-18,2026-11-18,True,False,,23,2026-Q4
+opp_0463,acc_0545,Golden Comfort Systems Group,Sofia Lindqvist,Enterprise,Outbound,Scale,Discovery,,2026-10-27,2027-02-06,2026-11-30,False,False,,102,2027-Q1
+opp_0464,acc_0222,Frontier Heating & Air,Hannah Brooks,Mid-Market,Outbound,Starter,Discovery,7900.00,2026-10-27,2027-02-24,2026-11-25,False,False,,120,2027-Q1
+opp_0465,acc_0242,Evergreen Communications,Luis Fernandez,SMB,Inbound Web,Growth,Closed Lost,34200.00,2026-10-27,2026-11-09,2026-11-09,True,False,,13,2026-Q4
+opp_0466,acc_0384,Coastal Energy Services,Marcus Bell,Enterprise,Inbound Web,Scale,Discovery,244100.00,2026-10-30,2027-01-25,2026-11-24,False,False,,87,2027-Q1
+opp_0467,acc_0212,Peterson & Olson Security,Priya Raman,Mid-Market,Event,Growth,Proposal,52400.00,2026-10-31,2026-12-19,2026-11-22,False,False,,49,2026-Q4
+opp_0468,acc_0336,Miranda & Cisneros Mechanical Inc.,Luis Fernandez,SMB,Paid,Starter,Closed Lost,13200.00,2026-11-01,2026-11-23,2026-11-23,True,False,No Decision / Status Quo,22,2026-Q4
+opp_0469,acc_0534,Schmidt & Cooper Comfort Systems Group,Maya Okafor,SMB,Outbound,Growth,Closed Won,63200.00,2026-11-01,2026-11-24,2026-11-24,True,True,,23,2026-Q4
+opp_0470,acc_0556,Hamilton & Knight Vertical Transport,Luis Fernandez,SMB,Paid,Starter,Proposal,10600.00,2026-11-03,2026-12-10,2026-11-17,False,False,,37,2026-Q4
+opp_0471,acc_0265,Bluewater Mechanical LLC,Marcus Bell,Enterprise,Inbound Web,Scale,Prospecting,373500.00,2026-11-04,2027-05-05,2026-11-18,False,False,,182,2027-Q2
+opp_0472,acc_0532,Pinecrest Heating & Air,Luis Fernandez,SMB,Outbound,Starter,Closed Won,11100.00,2026-11-05,2026-11-29,2026-11-29,True,True,,24,2026-Q4
+opp_0473,acc_0536,Douglas Biomedical Co.,Priya Raman,Mid-Market,Event,Growth,Demo,50900.00,2026-11-06,2026-12-29,2026-11-18,False,False,,53,2026-Q4
+opp_0474,acc_0559,Tri-County Integrated Security,Priya Raman,Mid-Market,Event,Growth,Discovery,79100.00,2026-11-06,2027-01-27,2026-11-25,False,False,,82,2027-Q1
+opp_0475,acc_0315,Allen & Harrington Property Maintenance LLC,Marcus Bell,Enterprise,Inbound Web,Scale,Prospecting,398000.00,2026-11-07,2027-06-19,2026-11-21,False,False,,224,2027-Q2
+opp_0476,acc_0533,Carrillo Comfort Systems,Priya Raman,Mid-Market,Inbound Web,Growth,Proposal,36400.00,2026-11-08,2026-12-12,2026-11-25,False,False,,34,2026-Q4
+opp_0477,acc_0535,Northgate Power Services Group,Derek Holloway,SMB,Outbound,Starter,Demo,6000.00,2026-11-08,2026-12-20,2026-11-17,False,False,,42,2026-Q4
+opp_0478,acc_0551,Wood & Terry Line Contractors,Maya Okafor,SMB,Outbound,Starter,Closed Lost,8900.00,2026-11-08,2026-11-29,2026-11-29,True,False,Lost to Competitor,21,2026-Q4
+opp_0479,acc_0406,Redline Line Contractors,Sofia Lindqvist,Enterprise,Outbound,Scale,Discovery,253500.00,2026-11-09,2027-01-20,2026-11-18,False,False,,72,2027-Q1
+opp_0480,acc_0541,Northgate Plumbing & HVAC,Derek Holloway,SMB,Inbound Web,Starter,Closed Lost,11800.00,2026-11-10,2026-11-28,2026-11-28,True,False,Missing Feature,18,2026-Q4
+opp_0481,acc_0408,Wright Security,Priya Raman,Mid-Market,Event,Scale,Demo,174000.00,2026-11-11,2026-12-25,2026-11-22,False,False,,44,2026-Q4
+opp_0482,acc_0414,Tri-County Climate Services Inc.,Priya Raman,Mid-Market,Inbound Web,Scale,Discovery,298200.00,2026-11-12,2027-01-25,2026-11-23,False,False,,74,2027-Q1
+opp_0483,acc_0555,Frontier Biomedical,Luis Fernandez,SMB,Inbound Web,Starter,Closed Lost,6700.00,2026-11-12,2026-11-27,2026-11-27,True,False,No Decision / Status Quo,15,2026-Q4
+opp_0484,acc_0558,Garrison Security LLC,Sofia Lindqvist,Enterprise,Inbound Web,Scale,Prospecting,177900.00,2026-11-13,2027-02-17,2026-11-29,False,False,,96,2027-Q1
+opp_0485,acc_0560,Granite Security,Marcus Bell,Enterprise,Inbound Web,Scale,Prospecting,211500.00,2026-11-13,2027-04-10,2026-11-21,False,False,,148,2027-Q2
+opp_0486,acc_0547,Silverline Fiber Services Co.,Priya Raman,Mid-Market,Paid,Scale,Demo,422700.00,2026-11-15,2026-12-14,2026-11-29,False,False,,29,2026-Q4
+opp_0487,acc_0367,Morrison Climate Services,Hannah Brooks,Mid-Market,Partner,Growth,Demo,30200.00,2026-11-16,2026-12-19,2026-11-16,False,False,,33,2026-Q4
+opp_0488,acc_0196,Patton Comfort Systems Group,Owen Gallagher,Mid-Market,Inbound Web,Growth,Discovery,37700.00,2026-11-16,2027-01-04,2026-11-27,False,False,,49,2027-Q1
+opp_0489,acc_0430,Castro Alarm & Monitoring Group,Owen Gallagher,Mid-Market,Paid,Growth,Demo,46200.00,2026-11-19,2026-12-14,2026-11-30,False,False,,25,2026-Q4
+opp_0490,acc_0550,Davis & Hernandez Property Maintenance,Derek Holloway,SMB,Inbound Web,Growth,Demo,,2026-11-19,2026-12-16,2026-11-26,False,False,,27,2026-Q4
+opp_0491,acc_0553,Gonzalez Energy Services Co.,Derek Holloway,SMB,Inbound Web,Growth,Demo,33500.00,2026-11-20,2026-12-08,2026-11-21,False,False,,18,2026-Q4
+opp_0492,acc_0336,Miranda & Cisneros Mechanical Inc.,Maya Okafor,SMB,Inbound Web,Growth,Demo,,2026-11-20,2026-12-07,2026-11-20,False,False,,17,2026-Q4
+opp_0493,acc_0552,Evergreen Medical Systems Service,Derek Holloway,SMB,Inbound Web,Growth,Discovery,59900.00,2026-11-21,2026-12-20,2026-11-21,False,False,,29,2026-Q4
+opp_0494,acc_0561,Coastal Comfort Systems,Luis Fernandez,SMB,Partner,Starter,Negotiation,10000.00,2026-11-22,2026-12-02,2026-11-22,False,False,,10,2026-Q4
+opp_0495,acc_0543,Prince Facility Services,Derek Holloway,SMB,Inbound Web,Growth,Discovery,35900.00,2026-11-22,2026-12-16,2026-11-30,False,False,,24,2026-Q4
+opp_0496,acc_0548,Hayes Security Co.,Hannah Brooks,Mid-Market,Outbound,Growth,Prospecting,42800.00,2026-11-23,2027-01-14,2026-11-23,False,False,,52,2027-Q1
+opp_0497,acc_0279,Jones & Huang Alarm & Monitoring,Marcus Bell,Enterprise,Event,Growth,Prospecting,44800.00,2026-11-24,2027-03-01,2026-11-24,False,False,,97,2027-Q1
+opp_0498,acc_0549,Edwards Elevator,Priya Raman,Mid-Market,Outbound,Growth,Prospecting,44000.00,2026-11-24,2026-12-29,2026-11-24,False,False,,35,2026-Q4
+opp_0499,acc_0557,Williams Power Services Group,Derek Holloway,SMB,Event,Starter,Discovery,4800.00,2026-11-24,2026-12-21,2026-11-27,False,False,,27,2026-Q4
+opp_0500,acc_0554,Scott & Mccormick Utility Services,Luis Fernandez,SMB,Outbound,Starter,Discovery,11800.00,2026-11-26,2026-12-16,2026-11-26,False,False,,20,2026-Q4

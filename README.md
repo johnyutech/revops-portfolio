@@ -97,6 +97,8 @@ An [n8n](https://n8n.io) workflow ([n8n/lead_routing.json](n8n/lead_routing.json
 - **Web form:** a webhook receives a lead and routes it immediately.
 - **Backlog sweep:** every 15 minutes (or on demand), any contact with no owner and no routing history is picked up and routed.
 
+![The lead-routing workflow in the n8n editor](docs/n8n_workflow.png)
+
 ```mermaid
 flowchart LR
     A[Web form webhook] --> N

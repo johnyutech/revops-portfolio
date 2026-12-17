@@ -62,3 +62,14 @@ jobs:
           else
             python src/renewal_alert.py
           fi
+
+      # Reads the Week 5 views only: no model call, no API key, no cost.
+      - name: Post the Voice of the Customer digest to Slack
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.post_slack }}" != "true" ]; then
+            python src/voc_digest.py --dry-run
+          else
+            python src/voc_digest.py
+          fi

@@ -191,10 +191,14 @@ left join v_account_health h on h.account_id = v.account_id
 where v.kind <> 'sales_call'
 order by v.account_id, v.occurred_at desc;
 
--- What the CRM says lost each deal vs what the call says.
+-- What the CRM says lost each deal vs what the call says. Same rule as taxonomy.effective_loss_driver:
+-- a lost deal with a competitor under evaluation counts as lost to that competitor.
 create view v_loss_reason_audit as
 select conversation_id, opportunity_id, account_name, segment, amount, loss_reason as crm_loss_reason,
-       insight ->> 'loss_driver' as call_loss_driver,
+       case when insight ->> 'deal_outlook' = 'likely_loss' and exists (
+                 select 1 from jsonb_array_elements(insight -> 'competitors_mentioned') c where c ->> 'context' = 'evaluating')
+            then 'competitor' else insight ->> 'loss_driver' end as call_loss_driver,
+       insight ->> 'loss_driver' as call_stated_reason,
        case loss_reason when 'Price' then 'price' when 'Missing Feature' then 'missing_feature'
                         when 'Lost to Competitor' then 'competitor' when 'No Decision / Status Quo' then 'no_decision'
                         when 'Timing / Budget' then 'timing_budget' when 'Champion Left' then 'champion_left' end as crm_driver

@@ -32,3 +32,12 @@ FEEDBACK_THEMES = [OFFLINE_SYNC, "sms_eta_notifications", "integrations", CONTRO
 RISK_SIGNALS = ["champion_leaving", "budget_freeze", "evaluating_competitor", "low_adoption",
                 "unresolved_product_issue", "executive_escalation"]
 CHURN_RISK = ["low", "medium", "high"]
+
+
+def effective_loss_driver(insight: dict) -> str | None:
+    """The loss driver as the CRM picklist defines it: a lost deal with a competitor under evaluation was lost
+    to that competitor, whatever reason the customer gave for choosing it (that reason stays in loss_driver)."""
+    if insight.get("deal_outlook") == "likely_loss" and any(
+            c["context"] == "evaluating" for c in insight.get("competitors_mentioned", [])):
+        return "competitor"
+    return insight.get("loss_driver")

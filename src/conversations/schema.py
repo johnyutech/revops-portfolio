@@ -2,6 +2,7 @@
 category, extra field, sentiment outside -1..1), and the pipeline asks once more before giving up."""
 from __future__ import annotations
 
+import re
 from datetime import date
 from typing import Literal, Optional
 
@@ -16,6 +17,15 @@ RiskSignal = Literal[tuple(RISK_SIGNALS)]                         # type: ignore
 CompetitorContext = Literal[tuple(COMPETITOR_CONTEXTS)]           # type: ignore[valid-type]
 LossDriver = Literal[tuple(LOSS_DRIVERS)]                         # type: ignore[valid-type]
 ChurnRisk = Literal[tuple(CHURN_RISK)]                            # type: ignore[valid-type]
+
+
+ABBREVIATIONS = re.compile(r"\b(?:Inc|Co|Corp|Ltd|LLC|Mr|Mrs|Ms|Dr|St|vs|etc|approx|e\.g|i\.e)\.", re.I)
+
+
+def count_sentences(text: str) -> int:
+    """Sentence ends: . ! ? followed by whitespace or the end, ignoring abbreviations (Inc., Co.) and decimals ($32.7k)."""
+    text = ABBREVIATIONS.sub(lambda m: m.group(0)[:-1], text)
+    return len(re.findall(r"[.!?]+(?=\s|$)", text.strip()))
 
 
 class Strict(BaseModel):
@@ -72,8 +82,7 @@ class Insight(Strict):
     @field_validator("summary")
     @classmethod
     def two_or_three_sentences(cls, v: str) -> str:
-        n = sum(v.count(p) for p in ".!?")
-        if not 1 <= n <= 4:
+        if not 1 <= count_sentences(v) <= 4:
             raise ValueError("summary must be 2-3 sentences")
         return v
 

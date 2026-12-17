@@ -107,7 +107,9 @@ def export(conn, out: Path, limit: int | None) -> None:
         text, n = redact(c["transcript"])
         redactions += n
         (out / f"{c['id']}.task.md").write_text(task_text(c["id"], c["kind"], str(c["occurred_at"]), text, schema, m["error"]))
-        (out / f"{c['id']}.json").unlink(missing_ok=True)
+        prev = out / f"{c['id']}.json"
+        if prev.exists():   # keep a rejected answer for inspection, out of the way of the next one
+            prev.rename(out / f"{c['id']}.rejected-{m['attempts']}.json")
         manifest[c["id"]] = {**m, "kind": c["kind"]}
     (out / "manifest.json").write_text(json.dumps(manifest, indent=1))
     n_tasks = len(list(out.glob("*.task.md")))

@@ -310,7 +310,11 @@ def check_hubspot(d) -> None:
         expected = Counter(r["object_type"] for r in csv.DictReader(f))
     for obj, plural in [("company", "companies"), ("contact", "contacts"), ("deal", "deals"), ("ticket", "tickets")]:
         n = hs.count_with_property(plural, "supabase_id")
-        check(n == expected[obj], f"HubSpot {plural} with a supabase_id", f"{n} found, {expected[obj]} expected")
+        if obj == "contact":  # Week 2 lead routing adds the leads it assigns
+            check(n >= expected[obj], f"HubSpot {plural} with a supabase_id",
+                  f"{n} found: {expected[obj]} from Week 1 + {n - expected[obj]} added by lead routing")
+        else:
+            check(n == expected[obj], f"HubSpot {plural} with a supabase_id", f"{n} found, {expected[obj]} expected")
     account_of = {o["id"]: o["account_id"] for o in d["opportunities"]}
     sample = hs.sample_deals_with_companies(5)
     linked = sum(account_of.get(deal) in companies for deal, companies in sample)

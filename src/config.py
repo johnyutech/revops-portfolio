@@ -16,9 +16,9 @@ SEED = 20261130
 AS_OF = date(2026, 11, 30)
 WINDOW_START = date(2024, 12, 1)   # 24 months of history: Dec 2024 - Nov 2026
 
-# Fictional domains use the reserved .example TLD so no record points at a real
-# company or mailbox.
-EMAIL_TLD = "example"
+# Fictional domains are subdomains of the reserved example.com (RFC 2606), so no record points at a real
+# company or mailbox. (HubSpot rejects emails on the bare .example TLD.)
+EMAIL_TLD = "example.com"
 COMPANY_DOMAIN = f"routelark.{EMAIL_TLD}"
 
 # Tables in load order (parents before children) with their CSV files.

@@ -1,562 +1,562 @@
 id,name,domain,industry,employee_count,region,state,segment,status,tier,seats_purchased,arr,contract_start,renewal_date,churn_date,owner_id,csm_id,created_at
-acc_0001,Redline Mechanical,redlinemechanical.example,HVAC & Plumbing,52,Central,MI,SMB,active,Starter,24,11300,2021-06-02,2027-06-02,,tm_01,tm_09,2020-12-08
-acc_0002,Lee & Walker Vertical Transport,leewalkerverticaltransport.example,Elevator & Escalator,310,Central,TX,Mid-Market,churned,Starter,17,7000,2021-06-26,2025-06-26,2025-06-26,tm_05,tm_10,2020-12-15
-acc_0003,Evergreen Plumbing & HVAC,evergreenplumbinghvac.example,HVAC & Plumbing,131,Southeast,FL,SMB,active,Starter,24,9900,2021-06-10,2027-06-10,,tm_02,tm_09,2021-01-01
-acc_0004,Bluewater Biomedical,bluewaterbiomedical.example,Medical Equipment Service,48,Southeast,VA,SMB,active,Starter,27,12200,2021-07-20,2027-07-20,,tm_02,tm_09,2021-02-02
-acc_0005,Copperfield Heating & Air,copperfieldheatingair.example,HVAC & Plumbing,2675,Northeast,NJ,Enterprise,active,Scale,483,366500,2021-07-11,2027-07-11,,tm_08,tm_11,2021-02-21
-acc_0006,Bluewater Comfort Systems,bluewatercomfortsystems.example,HVAC & Plumbing,5201,Northeast,NJ,Enterprise,active,Scale,375,286600,2021-07-10,2027-07-10,,tm_07,tm_11,2021-03-18
-acc_0007,Rios Communications,rioscommunications.example,Telecom Field Services,9357,West,CO,Enterprise,active,Growth,138,90900,2021-06-29,2027-06-29,,tm_07,tm_11,2021-03-21
-acc_0008,Allied Communications,alliedcommunications.example,Telecom Field Services,4330,West,CA,Enterprise,active,Scale,308,249100,2021-08-17,2027-08-17,,tm_07,tm_11,2021-03-26
-acc_0009,Cedar Elevator,cedarelevator.example,Elevator & Escalator,97,Central,OH,SMB,churned,Starter,26,12200,2021-08-23,2025-08-23,2025-08-23,tm_02,tm_09,2021-03-31
-acc_0010,Pioneer Network Services Co.,pioneernetworkservices.example,Telecom Field Services,4748,Northeast,Massachusetts,Enterprise,active,Scale,205,161000,2021-07-25,2027-07-25,,tm_07,tm_11,2021-04-03
-acc_0011,Frontier Mechanical,frontiermechanical.example,HVAC & Plumbing,4955,West,OR,Enterprise,active,Scale,371,290700,2021-10-22,2027-10-22,,tm_08,tm_11,2021-04-12
-acc_0012,Henderson Facility Services,hendersonfacilityservices.example,Facilities Management,2407,Northeast,New York,Enterprise,active,Growth,144,90700,2021-06-20,2027-06-20,,tm_07,tm_11,2021-04-28
-acc_0013,Oakridge Clinical Engineering,oakridgeclinicalengineering.example,Medical Equipment Service,428,Northeast,PA,Mid-Market,active,Growth,74,45800,2021-11-02,2027-11-02,,tm_04,tm_10,2021-05-06
-acc_0014,Granite Communications,granitecommunications.example,Telecom Field Services,305,Northeast,NJ,Mid-Market,active,Growth,91,56000,2021-08-09,2027-08-09,,tm_06,tm_10,2021-05-09
-acc_0015,Hansen & Mahoney Building Services,hansenmahoneybuildingservices.example,Facilities Management,1079,Central,IL,Mid-Market,churned,Growth,115,64500,2021-10-20,2026-10-20,2026-10-20,tm_05,tm_10,2021-05-16
-acc_0016,Hickman & Mitchell Facility Services,hickmanmitchellfacilityservices.example,Facilities Management,3625,Central,TX.,Enterprise,active,Scale,443,328800,2021-06-28,2027-06-28,,tm_08,tm_11,2021-05-20
-acc_0017,Banks Property Maintenance LLC,bankspropertymaintenance.example,Facilities Management,111,Northeast,Pennsylvania,SMB,active,Starter,20,7900,2021-11-23,2027-11-23,,tm_01,tm_09,2021-06-03
-acc_0018,Quinn Property Maintenance,quinnpropertymaintenance.example,Facilities Management,57,West,CA,SMB,active,Starter,36,14900,2021-08-29,2027-08-29,,tm_03,tm_09,2021-06-04
-acc_0019,Nicholson Utility Services,nicholsonutilityservices.example,Utilities Contracting,1486,Central,MI,Mid-Market,churned,Starter,25,10500,2021-07-07,2025-07-07,2025-07-07,tm_05,tm_10,2021-06-07
-acc_0020,Lakeshore Heating & Air LLC,lakeshoreheatingair.example,HVAC & Plumbing,337,Northeast,New Jersey,Mid-Market,active,Starter,23,10900,2021-12-06,2026-12-06,,tm_04,tm_10,2021-06-09
-acc_0021,Flores Imaging Service Inc.,floresimagingservice.example,Medical Equipment Service,569,Northeast,NY,Mid-Market,active,Growth,103,66200,2021-07-29,2027-07-29,,tm_04,tm_10,2021-06-20
-acc_0022,Allied Property Maintenance,alliedpropertymaintenance.example,Facilities Management,2859,West,WA,Enterprise,active,Scale,524,382100,2021-08-05,2027-08-05,,,tm_11,2021-06-23
-acc_0023,Thompson & Davis Security Co.,thompsondavissecurity.example,Security Systems,61,Southeast,FL,SMB,active,Starter,21,9700,2021-08-18,2027-08-18,,tm_03,tm_09,2021-06-24
-acc_0024,Bluewater Alarm & Monitoring,bluewateralarmmonitoring.example,Security Systems,175,Northeast,MA,SMB,active,Starter,21,8800,2021-12-07,2026-12-07,,tm_02,tm_09,2021-07-16
-acc_0025,Jones Property Maintenance,jonespropertymaintenance.example,Facilities Management,70,Central,IL,SMB,churned,Starter,27,12800,2021-09-24,2026-09-24,2026-09-24,tm_03,tm_09,2021-08-19
-acc_0026,Garrett & Wolfe Mechanical,garrettwolfemechanical.example,HVAC & Plumbing,2817,Southeast,FL,Enterprise,active,Scale,566,444200,2021-12-29,2026-12-29,,tm_07,tm_11,2021-08-25
-acc_0027,Brown Energy Services,brownenergyservices.example,Utilities Contracting,339,Central,Texas,Mid-Market,active,Growth,79,50700,2021-12-19,2026-12-19,,tm_04,tm_10,2021-09-03
-acc_0028,Westbrook Facility Services LLC,westbrookfacilityservices.example,Facilities Management,427,Southeast,Florida,Mid-Market,active,Scale,369,272200,2022-01-10,2027-01-10,,tm_05,tm_10,2021-09-20
-acc_0029,Bridges & Ferrell Imaging Service Group,bridgesferrellimagingservicegroup.example,Medical Equipment Service,1031,Southeast,FL,Mid-Market,churned,Scale,351,254700,2022-04-04,2026-04-04,2026-04-04,tm_06,tm_10,2021-09-23
-acc_0030,Robinson Climate Services,robinsonclimateservices.example,HVAC & Plumbing,893,Northeast,New York,Mid-Market,active,Growth,109,71400,2022-01-17,2027-01-17,,tm_05,tm_10,2021-10-01
-acc_0031,Anderson Security,andersonsecurity.example,Security Systems,901,Southeast,GA,Mid-Market,active,Growth,78,49700,2022-02-13,2027-02-13,,tm_06,tm_10,2021-10-09
-acc_0032,Martin & Lucas Fire & Safety,martinlucasfiresafety.example,Security Systems,5264,Northeast,MA,Enterprise,active,Scale,447,357100,2022-01-02,2027-01-02,,tm_07,tm_11,2021-10-11
-acc_0033,Jordan Telecom Contractors,jordantelecomcontractors.example,Telecom Field Services,31,West,CA,SMB,active,Starter,24,11400,2022-03-29,2027-03-29,,tm_03,tm_09,2021-10-12
-acc_0034,Walker & Strong Line Contractors,walkerstronglinecontractors.example,Utilities Contracting,75,West,CA,SMB,active,Starter,27,11500,2022-02-12,2027-02-12,,tm_01,tm_09,2021-10-26
-acc_0035,Dominguez & Adams Property Maintenance,dominguezadamspropertymaintenance.example,Facilities Management,1999,Central,IL,Mid-Market,active,Growth,100,57600,2022-01-27,2027-01-27,,tm_04,tm_10,2021-11-02
-acc_0036,Rodriguez Biomedical,rodriguezbiomedical.example,Medical Equipment Service,118,Southeast,Florida,SMB,active,Starter,32,14300,2022-01-11,2027-01-11,,tm_03,tm_09,2021-11-13
-acc_0037,Harborview Climate Services,harborviewclimateservices.example,HVAC & Plumbing,48,Northeast,NJ,SMB,active,Starter,21,10000,2022-01-16,2027-01-16,,tm_02,tm_09,2021-11-19
-acc_0038,Gonzalez Network Services Co.,gonzaleznetworkservices.example,Telecom Field Services,90,Northeast,PA,SMB,active,Growth,108,62800,2022-02-05,2027-02-05,,tm_01,tm_09,2021-11-22
-acc_0039,Wagner & Bryant Fiber Services,wagnerbryantfiberservices.example,Telecom Field Services,44,Northeast,PA,SMB,churned,Starter,38,15900,2022-04-05,2025-04-05,2025-04-05,,tm_09,2021-11-27
-acc_0040,Johnson Fiber Services Inc.,johnsonfiberservices.example,Telecom Field Services,798,Central,Ohio,Mid-Market,active,Starter,16,7400,2022-02-05,2027-02-05,,tm_06,tm_10,2021-12-13
-acc_0041,Northgate Mechanical,northgatemechanical.example,HVAC & Plumbing,757,Southeast,FL,Mid-Market,churned,Starter,19,8900,2022-06-10,2025-06-10,2025-06-10,tm_06,tm_10,2021-12-17
-acc_0042,Roberts Facility Services LLC,robertsfacilityservices.example,Facilities Management,62,Southeast,Florida,SMB,active,Starter,23,10200,2022-01-22,2027-01-22,,tm_03,tm_09,2021-12-21
-acc_0043,Patriot Security,patriotsecurity.example,Security Systems,5569,Central,TX,Enterprise,active,Growth,84,54100,2022-05-08,2027-05-08,,tm_07,tm_11,2022-01-08
-acc_0044,Pioneer Comfort Systems Co.,pioneercomfortsystems.example,HVAC & Plumbing,105,Southeast,FL,SMB,active,Growth,88,56900,2022-05-24,2027-05-24,,tm_03,tm_09,2022-01-28
-acc_0045,Riverbend Climate Services,riverbendclimateservices.example,HVAC & Plumbing,8520,Northeast,NY,Enterprise,active,Scale,593,484100,2022-03-29,2027-03-29,,tm_08,tm_11,2022-01-31
-acc_0046,Gonzalez Property Maintenance Co.,gonzalezpropertymaintenance.example,Facilities Management,87,Southeast,FL,SMB,active,Starter,23,10300,2022-05-03,2027-05-03,,tm_01,tm_09,2022-02-04
-acc_0047,White Mechanical,whitemechanical.example,HVAC & Plumbing,260,Central,TX,Mid-Market,churned,Growth,90,57800,2022-03-27,2026-03-27,2026-03-27,tm_06,tm_10,2022-02-06
-acc_0048,Aguilar Line Contractors,aguilarlinecontractors.example,Utilities Contracting,760,West,CA,Mid-Market,active,Growth,75,45400,2022-06-20,2027-06-20,,tm_05,tm_10,2022-02-09
-acc_0049,Evergreen Fire & Safety,evergreenfiresafety.example,Security Systems,8082,Central,OH,Enterprise,active,Scale,303,220100,2022-08-30,2027-08-30,,tm_08,tm_11,2022-02-19
-acc_0050,Silverline Lift Services Group,silverlineliftservicesgroup.example,Elevator & Escalator,340,Southeast,FL,Mid-Market,active,Growth,94,60700,2022-05-03,2027-05-03,,,tm_10,2022-02-20
-acc_0051,Frontier Medical Systems Service,frontiermedicalsystemsservice.example,Medical Equipment Service,550,West,Arizona,Mid-Market,active,Growth,99,64300,2022-04-21,2027-04-21,,tm_05,tm_10,2022-03-01
-acc_0052,Pioneer Building Services,pioneerbuildingservices.example,Facilities Management,128,Southeast,NC,SMB,churned,Starter,25,11300,2022-09-16,2025-09-16,2025-09-16,tm_03,tm_09,2022-03-01
-acc_0053,Nelson Clinical Engineering,nelsonclinicalengineering.example,Medical Equipment Service,100,West,AZ,SMB,churned,Starter,30,13900,2022-08-21,2025-08-21,2025-08-21,tm_02,tm_09,2022-03-13
-acc_0054,Floyd & Warren Property Maintenance,floydwarrenpropertymaintenance.example,Facilities Management,5770,Northeast,NJ,Enterprise,active,Scale,551,452300,2022-04-18,2027-04-18,,tm_08,tm_11,2022-03-16
-acc_0055,Lakeshore Mechanical,lakeshoremechanical.example,HVAC & Plumbing,5129,Central,OH,Enterprise,churned,Growth,78,48200,2022-06-16,2026-06-16,2026-06-16,tm_07,tm_11,2022-03-31
-acc_0056,Espinoza Facilities Group Group,espinozafacilitiesgroupgroup.example,Facilities Management,9677,Central,Texas,Enterprise,active,Scale,364,297100,2022-10-03,2027-10-03,,tm_08,tm_11,2022-04-06
-acc_0057,Liu Network Services Co.,liunetworkservices.example,Telecom Field Services,1244,Central,TX,Mid-Market,churned,Starter,30,14400,2022-08-15,2025-08-15,2025-08-15,tm_04,tm_10,2022-04-07
-acc_0058,Patriot Heating & Air,patriotheatingair.example,HVAC & Plumbing,544,Northeast,NY,Mid-Market,churned,Growth,110,69900,2022-06-04,2026-06-04,2026-06-04,tm_06,tm_10,2022-04-10
-acc_0059,Mack Clinical Engineering,mackclinicalengineering.example,Medical Equipment Service,4016,West,California,Enterprise,active,Scale,508,417600,2022-08-04,2027-08-04,,tm_07,tm_11,2022-04-18
-acc_0060,Bowman & Ford Power Services,bowmanfordpowerservices.example,Utilities Contracting,55,Southeast,VA,SMB,churned,Starter,28,12900,2022-07-26,2026-07-26,2026-07-26,tm_01,tm_09,2022-04-21
-acc_0061,Chapman & Morgan Network Services Co.,chapmanmorgannetworkservices.example,Telecom Field Services,3713,West,CA,Enterprise,active,Growth,91,55300,2022-10-27,2027-10-27,,tm_08,tm_11,2022-04-24
-acc_0062,Perez & Brooks Lift Services,perezbrooksliftservices.example,Elevator & Escalator,3871,Northeast,NY,Enterprise,active,Scale,472,363600,2022-07-14,2027-07-14,,tm_08,tm_11,2022-04-24
-acc_0063,Stonebridge Heating & Air,stonebridgeheatingair.example,HVAC & Plumbing,602,Northeast,MA,Mid-Market,active,Scale,398,312500,2022-09-27,2027-09-27,,tm_04,tm_10,2022-05-05
-acc_0064,Chen & Smith Comfort Systems,chensmithcomfortsystems.example,HVAC & Plumbing,137,Central,tx,SMB,active,Starter,18,8400,2022-07-27,2027-07-27,,tm_01,tm_09,2022-05-08
-acc_0065,Collins Alarm & Monitoring,collinsalarmmonitoring.example,Security Systems,93,Northeast,NJ,SMB,churned,Starter,25,10500,2022-09-26,2025-09-26,2025-09-26,tm_03,tm_09,2022-05-21
-acc_0066,Stonebridge Integrated Security,stonebridgeintegratedsecurity.example,Security Systems,3502,Southeast,SC,Enterprise,active,Scale,392,312800,2022-11-03,2027-11-03,,tm_07,tm_11,2022-05-23
-acc_0067,Pioneer Fiber Services Group,pioneerfiberservicesgroup.example,Telecom Field Services,74,Northeast,PA,SMB,churned,Growth,77,46600,2022-09-21,2025-09-21,2025-09-21,tm_02,tm_09,2022-05-25
-acc_0068,Allied Building Services Group,alliedbuildingservicesgroup.example,Facilities Management,15157,West,CO,Enterprise,active,Growth,87,54300,2022-09-17,2027-09-17,,tm_07,tm_11,2022-06-01
-acc_0069,Morales & Nichols Plumbing & HVAC,moralesnicholsplumbinghvac.example,HVAC & Plumbing,23,Northeast,NY,SMB,active,Growth,112,72100,2022-11-26,2027-11-26,,tm_01,tm_09,2022-06-01
-acc_0070,Evergreen Comfort Systems,evergreencomfortsystems.example,HVAC & Plumbing,49,Northeast,NJ,SMB,active,Starter,20,9300,2022-08-14,2027-08-14,,tm_01,tm_09,2022-06-21
-acc_0071,Evergreen Property Maintenance Inc.,evergreenpropertymaintenance.example,Facilities Management,60,Southeast,FL,SMB,active,Growth,72,46500,2022-12-10,2026-12-10,,tm_03,tm_09,2022-06-24
-acc_0072,Allied Building Services,alliedbuildingservices.example,Facilities Management,931,West,Colorado,Mid-Market,active,Growth,72,44000,2022-08-23,2027-08-23,,tm_04,tm_10,2022-06-27
-acc_0073,Morris Biomedical,morrisbiomedical.example,Medical Equipment Service,362,Southeast,VA,Mid-Market,active,Growth,90,51900,2022-10-17,2027-10-17,,tm_06,tm_10,2022-06-28
-acc_0074,Stonebridge Fiber Services,stonebridgefiberservices.example,Telecom Field Services,30,West,AZ,SMB,active,Starter,21,8800,2022-10-15,2027-10-15,,tm_03,tm_09,2022-06-29
-acc_0075,Westbrook Facilities Group,westbrookfacilitiesgroup.example,Facilities Management,721,West,CA,Mid-Market,active,Starter,18,8200,2023-01-01,2027-01-01,,tm_06,tm_10,2022-07-10
-acc_0076,Neal & Wallace Heating & Air,nealwallaceheatingair.example,HVAC & Plumbing,540,Southeast,NC,Mid-Market,active,Scale,521,388300,2022-12-06,2026-12-06,,,tm_10,2022-07-27
-acc_0077,Guzman Vertical Transport,guzmanverticaltransport.example,Elevator & Escalator,287,Northeast,PA,Mid-Market,active,Growth,92,56400,2023-02-27,2027-02-27,,tm_04,tm_10,2022-08-16
-acc_0078,Silverline Network Services,silverlinenetworkservices.example,Telecom Field Services,1999,Central,IL,Mid-Market,churned,Growth,92,58700,2022-09-26,2026-09-26,2026-09-26,tm_05,tm_10,2022-08-20
-acc_0079,Brown & Carter Property Maintenance,browncarterpropertymaintenance.example,Facilities Management,701,West,CO,Mid-Market,active,Scale,283,222700,2022-12-12,2026-12-12,,tm_06,tm_10,2022-08-28
-acc_0080,Stevens & Morris Property Maintenance,stevensmorrispropertymaintenance.example,Facilities Management,54,Northeast,NY,SMB,active,Starter,20,8200,2023-01-31,2027-01-31,,tm_03,tm_09,2022-08-30
-acc_0081,Cunningham & Bush Heating & Air LLC,cunninghambushheatingair.example,HVAC & Plumbing,1007,Northeast,PA,Mid-Market,active,Scale,523,425500,2022-12-19,2026-12-19,,tm_05,tm_10,2022-09-14
-acc_0082,Mcfarland Alarm & Monitoring Inc.,mcfarlandalarmmonitoring.example,Security Systems,277,Southeast,TN,Mid-Market,active,Starter,17,8000,2023-01-14,2027-01-14,,tm_04,tm_10,2022-09-15
-acc_0083,Ayala Comfort Systems Co.,ayalacomfortsystems.example,HVAC & Plumbing,5405,West,CO,Enterprise,active,Growth,100,55400,2023-02-12,2027-02-12,,tm_08,tm_11,2022-09-18
-acc_0084,Harborview Facility Services,harborviewfacilityservices.example,Facilities Management,3463,Southeast,NC,Enterprise,active,Scale,282,198000,2023-01-02,2027-01-02,,tm_07,tm_11,2022-09-27
-acc_0085,Peck Imaging Service,peckimagingservice.example,Medical Equipment Service,114,West,CO,SMB,active,Starter,24,10300,2022-11-03,2027-11-03,,tm_03,tm_09,2022-09-28
-acc_0086,Metro Plumbing & HVAC,metroplumbinghvac.example,HVAC & Plumbing,89,West,OR,SMB,churned,Starter,16,7400,2023-03-08,2026-03-08,2026-03-08,tm_03,tm_09,2022-10-05
-acc_0087,Stonebridge Mechanical,stonebridgemechanical.example,HVAC & Plumbing,9536,Central,IL,Enterprise,active,Scale,216,170200,2023-02-12,2027-02-12,,tm_07,tm_11,2022-10-07
-acc_0088,Lopez & Williams Comfort Systems,lopezwilliamscomfortsystems.example,HVAC & Plumbing,424,Southeast,GA,Mid-Market,active,Growth,94,52900,2023-03-18,2027-03-18,,tm_06,tm_10,2022-10-13
-acc_0089,Skinner & Hernandez Property Maintenance Co.,skinnerhernandezpropertymaintenance.example,Facilities Management,1014,Central,Texas,Mid-Market,active,Scale,277,217400,2022-12-14,2026-12-14,,tm_06,tm_10,2022-10-15
-acc_0090,Tri-County Utility Services Inc.,tricountyutilityservices.example,Utilities Contracting,720,Central,TX,Mid-Market,active,Growth,89,56900,2023-01-03,2027-01-03,,tm_05,tm_10,2022-11-21
-acc_0091,Metro Clinical Engineering Co.,metroclinicalengineering.example,Medical Equipment Service,60,Central,MI,SMB,active,Growth,40,26200,2022-12-28,2026-12-28,,tm_02,tm_09,2022-11-22
-acc_0092,Hicks Alarm & Monitoring,hicksalarmmonitoring.example,Security Systems,7756,West,UT,Enterprise,active,Scale,372,268200,2023-02-04,2027-02-04,,tm_08,tm_11,2022-11-24
-acc_0093,Barnett Power Services,barnettpowerservices.example,Utilities Contracting,6520,West,CA,Enterprise,active,Scale,591,493400,2023-05-14,2027-05-14,,tm_08,tm_11,2022-11-27
-acc_0094,Brightpath Imaging Service,brightpathimagingservice.example,,465,Southeast,FL,Mid-Market,active,Growth,52,32000,2023-02-23,2027-02-23,,tm_06,tm_10,2022-11-28
-acc_0095,Mahoney Fiber Services,mahoneyfiberservices.example,Telecom Field Services,128,West,CA,SMB,active,Starter,32,14700,2023-06-26,2027-06-26,,tm_02,tm_09,2022-12-15
-acc_0096,Coastal Imaging Service Group,coastalimagingservicegroup.example,Medical Equipment Service,76,Central,TX,SMB,churned,Starter,18,8000,2023-06-24,2025-06-24,2025-06-24,tm_02,tm_09,2023-01-02
-acc_0097,Washington Utility Services,washingtonutilityservices.example,Utilities Contracting,5157,Northeast,PA.,Enterprise,active,Scale,571,422800,2023-08-04,2027-08-04,,tm_08,tm_11,2023-01-19
-acc_0098,Copperfield Vertical Transport,copperfieldverticaltransport.example,Elevator & Escalator,52,Southeast,NC,SMB,active,Starter,17,6900,2023-05-29,2027-05-29,,tm_01,tm_09,2023-02-02
-acc_0099,Redline Integrated Security,redlineintegratedsecurity.example,Security Systems,729,Central,MI,Mid-Market,active,Scale,723,601400,2023-08-06,2027-08-06,,tm_04,tm_10,2023-02-08
-acc_0100,Shields Line Contractors,shieldslinecontractors.example,Utilities Contracting,37,Southeast,FL,SMB,active,Growth,95,55800,2023-09-20,2027-09-20,,tm_01,tm_09,2023-03-05
-acc_0101,Huerta & Lane Mechanical Group,huertalanemechanicalgroup.example,HVAC & Plumbing,91,Northeast,Pennsylvania,SMB,active,Starter,19,8400,2023-05-30,2027-05-30,,tm_02,tm_09,2023-03-15
-acc_0102,Coleman & Williams Comfort Systems,colemanwilliamscomfortsystems.example,HVAC & Plumbing,9066,West,CA,Enterprise,active,Growth,73,43100,2023-09-30,2027-09-30,,tm_07,tm_11,2023-03-20
-acc_0103,Moore Security Inc.,mooresecurity.example,Security Systems,5203,Southeast,North Carolina,Enterprise,active,Growth,71,43800,2023-08-31,2027-08-31,,,tm_11,2023-03-28
-acc_0104,Morales Climate Services,moralesclimateservices.example,HVAC & Plumbing,604,West,CA,Mid-Market,churned,Growth,62,34100,2023-09-24,2025-09-24,2025-09-24,tm_06,tm_10,2023-03-30
-acc_0105,Smith Facilities Group Group,smithfacilitiesgroupgroup.example,Facilities Management,60,Southeast,FL,SMB,churned,Growth,50,31700,2023-05-05,2025-05-05,2025-05-05,tm_02,tm_09,2023-03-31
-acc_0106,Wagner & Hill Vertical Transport,wagnerhillverticaltransport.example,,522,Central,TX,Mid-Market,active,Growth,97,63600,2023-08-03,2027-08-03,,tm_05,tm_10,2023-04-08
-acc_0107,Copperfield Integrated Security,copperfieldintegratedsecurity.example,Security Systems,118,Southeast,VA,SMB,churned,Starter,26,11700,2023-08-10,2026-08-10,2026-08-10,tm_03,tm_09,2023-04-09
-acc_0108,Lakeshore Vertical Transport Co.,lakeshoreverticaltransport.example,Elevator & Escalator,56,Central,IL,SMB,active,Starter,48,22900,2023-07-13,2027-07-13,,tm_01,tm_09,2023-04-12
-acc_0109,Rodriguez & Williams Plumbing & HVAC Group,rodriguezwilliamsplumbinghvacgroup.example,,727,West,WA,Mid-Market,active,Growth,93,51600,2023-10-26,2027-10-26,,tm_06,tm_10,2023-04-15
-acc_0110,Oakridge Vertical Transport LLC,oakridgeverticaltransport.example,Elevator & Escalator,392,Northeast,NY,Mid-Market,active,Starter,40,17900,2023-07-18,2027-07-18,,tm_06,tm_10,2023-04-21
-acc_0111,Vargas Climate Services,vargasclimateservices.example,HVAC & Plumbing,108,West,AZ,SMB,churned,Starter,28,12200,2023-08-25,2026-08-25,2026-08-25,tm_01,tm_09,2023-04-21
-acc_0112,Lawson Imaging Service,lawsonimagingservice.example,Medical Equipment Service,370,Northeast,MA,Mid-Market,active,Growth,121,76800,2023-10-04,2027-10-04,,tm_04,tm_10,2023-04-26
-acc_0113,Granite Clinical Engineering Co.,graniteclinicalengineering.example,Medical Equipment Service,656,Northeast,NY,Mid-Market,active,Growth,133,87700,2023-07-12,2027-07-12,,tm_06,tm_10,2023-05-07
-acc_0114,Granite Biomedical LLC,granitebiomedical.example,Medical Equipment Service,40,Central,TX,SMB,churned,Starter,15,7000,2023-06-28,2026-06-28,2026-06-28,tm_03,tm_09,2023-05-21
-acc_0115,Summit Mechanical,summitmechanical.example,HVAC & Plumbing,80,Southeast,NC,SMB,active,Starter,17,7500,2023-10-22,2027-10-22,,tm_01,tm_09,2023-05-28
-acc_0116,Bluewater Vertical Transport,bluewaterverticaltransport.example,Elevator & Escalator,59,West,WA,SMB,active,Starter,22,9400,2023-08-15,2027-08-15,,tm_02,tm_09,2023-06-13
-acc_0117,Evans & Richardson Comfort Systems,evansrichardsoncomfortsystems.example,HVAC & Plumbing,86,Central,TX,SMB,active,Starter,23,10200,2023-09-25,2027-09-25,,tm_02,tm_09,2023-06-13
-acc_0118,Padilla & Gonzalez Heating & Air,padillagonzalezheatingair.example,HVAC & Plumbing,106,Northeast,MA,SMB,churned,Growth,68,42900,2023-10-16,2025-10-16,2025-10-16,tm_02,tm_09,2023-06-15
-acc_0119,Aguirre & Brown Vertical Transport,aguirrebrownverticaltransport.example,Elevator & Escalator,749,West,CA,Mid-Market,churned,Growth,79,51900,2023-10-05,2025-10-05,2025-10-05,tm_05,tm_10,2023-06-17
-acc_0120,Johnson Lift Services,johnsonliftservices.example,Elevator & Escalator,164,West,California,SMB,active,Starter,40,17600,2023-10-15,2027-10-15,,tm_02,tm_09,2023-06-20
-acc_0121,Anderson Alarm & Monitoring,andersonalarmmonitoring.example,Security Systems,108,Northeast,New York,SMB,churned,Starter,23,10500,2023-11-17,2025-11-17,2025-11-17,tm_01,tm_09,2023-06-28
-acc_0122,Turner Alarm & Monitoring Group,turneralarmmonitoringgroup.example,Security Systems,513,Southeast,FL,Mid-Market,active,Growth,93,60500,2023-08-12,2027-08-12,,tm_06,tm_10,2023-07-03
-acc_0123,Keystone Clinical Engineering,keystoneclinicalengineering.example,Medical Equipment Service,79,Central,Texas,SMB,active,Growth,91,56600,2023-12-08,2026-12-08,,,tm_09,2023-07-11
-acc_0124,Coastal Alarm & Monitoring,coastalalarmmonitoring.example,Security Systems,4453,Southeast,NC,Enterprise,active,Growth,69,45000,2023-11-26,2027-11-26,,tm_07,tm_11,2023-07-14
-acc_0125,Flores & Hughes Alarm & Monitoring,floreshughesalarmmonitoring.example,Security Systems,42,Central,TX,SMB,churned,Starter,16,6700,2024-01-21,2026-01-21,2026-01-21,tm_01,tm_09,2023-07-20
-acc_0126,Jones Elevator LLC,joneselevator.example,Elevator & Escalator,7190,Northeast,NY,Enterprise,churned,Scale,413,337300,2023-09-28,2026-09-28,2026-09-28,tm_08,tm_11,2023-07-25
-acc_0127,Tyler Medical Systems Service LLC,tylermedicalsystemsservice.example,Medical Equipment Service,16796,West,CA,Enterprise,active,Scale,327,261000,2024-02-14,2027-02-14,,tm_08,tm_11,2023-08-03
-acc_0128,Moran Facilities Group,moranfacilitiesgroup.example,Facilities Management,404,Southeast,VA,Mid-Market,active,Growth,63,35500,2023-12-10,2026-12-10,,tm_06,tm_10,2023-08-09
-acc_0129,Keystone Security LLC,keystonesecurity.example,Security Systems,564,West,CA,Mid-Market,active,Growth,105,63200,2023-10-30,2027-10-30,,tm_06,tm_10,2023-08-10
-acc_0130,Ironwood Alarm & Monitoring,ironwoodalarmmonitoring.example,Security Systems,600,Northeast,MA,Mid-Market,active,Growth,117,66000,2024-01-12,2027-01-12,,tm_05,tm_10,2023-08-13
-acc_0131,Williamson & Conway Imaging Service,williamsonconwayimagingservice.example,Medical Equipment Service,38,Northeast,PA,SMB,churned,Starter,15,6200,2024-01-12,2026-01-12,2026-01-12,tm_02,tm_09,2023-08-22
-acc_0132,Coastal Facilities Group,coastalfacilitiesgroup.example,Facilities Management,804,Southeast,Virginia,Mid-Market,active,Growth,113,65000,2024-02-06,2027-02-06,,tm_04,tm_10,2023-08-26
-acc_0133,Lewis Clinical Engineering,lewisclinicalengineering.example,Medical Equipment Service,770,Northeast,NY,Mid-Market,active,Growth,60,33200,2024-01-13,2027-01-13,,tm_05,tm_10,2023-08-27
-acc_0134,Morgan Elevator,morganelevator.example,,74,West,Oregon,SMB,active,Starter,16,7100,2023-10-05,2027-10-05,,tm_02,tm_09,2023-09-02
-acc_0135,Lakeshore Comfort Systems Inc.,lakeshorecomfortsystems.example,HVAC & Plumbing,76,Central,TX,SMB,active,Starter,19,7900,2024-01-13,2027-01-13,,tm_01,tm_09,2023-09-07
-acc_0136,Lester Property Maintenance,lesterpropertymaintenance.example,Facilities Management,62,Southeast,NC,SMB,active,Starter,20,8600,2023-10-31,2027-10-31,,tm_02,tm_09,2023-09-07
-acc_0137,Collins Facilities Group Group,collinsfacilitiesgroupgroup.example,Facilities Management,8220,Central,IL,Enterprise,active,Scale,404,294700,2024-03-28,2027-03-28,,tm_08,tm_11,2023-09-15
-acc_0138,Jimenez Mechanical,jimenezmechanical.example,HVAC & Plumbing,10990,Southeast,GA,Enterprise,active,Scale,406,337900,2024-03-17,2027-03-17,,tm_08,tm_11,2023-09-21
-acc_0139,Westbrook Mechanical,westbrookmechanical.example,HVAC & Plumbing,29,West,Washington,SMB,active,Starter,27,12500,2023-11-05,2027-11-05,,tm_02,tm_09,2023-09-21
-acc_0140,Summit Property Maintenance,summitpropertymaintenance.example,Facilities Management,1478,West,CA,Mid-Market,active,Scale,409,326900,2023-12-09,2026-12-09,,tm_05,tm_10,2023-09-29
-acc_0141,Bates Alarm & Monitoring Inc.,batesalarmmonitoring.example,Security Systems,1052,Central,MI,Mid-Market,active,Growth,70,38700,2024-01-28,2027-01-28,,tm_05,tm_10,2023-10-22
-acc_0142,Phillips & Nelson Utility Services,phillipsnelsonutilityservices.example,Utilities Contracting,72,West,CA,SMB,churned,Starter,19,7800,2024-01-18,2026-01-18,2026-01-18,tm_03,tm_09,2023-10-24
-acc_0143,Patriot Imaging Service,patriotimagingservice.example,Medical Equipment Service,352,Central,IL,Mid-Market,active,Scale,443,370900,2024-01-18,2027-01-18,,tm_04,tm_10,2023-10-27
-acc_0144,Westbrook Power Services,westbrookpowerservices.example,Utilities Contracting,145,West,Oregon,SMB,churned,Growth,63,37400,2024-01-07,2026-01-07,2026-01-07,tm_03,tm_09,2023-11-02
-acc_0145,Keystone Mechanical,keystonemechanical.example,HVAC & Plumbing,94,Southeast,NC,SMB,active,Starter,17,8100,2024-01-16,2027-01-16,,tm_03,tm_09,2023-11-04
-acc_0146,Hicks Security Group,hickssecuritygroup.example,Security Systems,8027,Southeast,FL,Enterprise,active,Scale,314,248100,2024-04-21,2027-04-21,,tm_07,tm_11,2023-11-06
-acc_0147,Keystone Facilities Group,keystonefacilitiesgroup.example,Facilities Management,5440,Southeast,NC,Enterprise,active,Scale,353,262500,2024-06-16,2027-06-16,,tm_07,tm_11,2023-12-12
-acc_0148,Keller Fire & Safety,kellerfiresafety.example,Security Systems,474,West,CA,Mid-Market,active,Starter,17,7500,2024-04-26,2027-04-26,,tm_05,tm_10,2023-12-16
-acc_0149,Collins Integrated Security,collinsintegratedsecurity.example,Security Systems,93,Central,Illinois,SMB,active,Growth,67,42400,2024-04-18,2027-04-18,,tm_02,tm_09,2024-01-11
-acc_0150,Silverline Imaging Service,silverlineimagingservice.example,Medical Equipment Service,29,West,CA,SMB,churned,Starter,22,10200,2024-03-14,2025-03-14,2025-03-14,tm_02,tm_09,2024-01-12
-acc_0151,Lee Comfort Systems Group,leecomfortsystemsgroup.example,HVAC & Plumbing,4791,Northeast,PA,Enterprise,churned,Scale,185,153700,2024-07-16,2026-07-16,2026-07-16,tm_07,tm_11,2024-01-13
-acc_0152,Frontier Security,frontiersecurity.example,Security Systems,65,Northeast,NY,SMB,churned,Starter,23,9400,2024-07-17,2025-07-17,2025-07-17,tm_02,tm_09,2024-01-20
-acc_0153,Scott Mechanical,scottmechanical.example,HVAC & Plumbing,73,Central,Michigan,SMB,churned,Starter,22,10300,2024-06-03,2026-06-03,2026-06-03,tm_03,tm_09,2024-01-30
-acc_0154,Oakridge Integrated Security,oakridgeintegratedsecurity.example,Security Systems,28,Central,MN,SMB,active,Starter,24,11100,2024-07-03,2027-07-03,,tm_01,tm_09,2024-01-31
-acc_0155,Brightpath Comfort Systems,brightpathcomfortsystems.example,HVAC & Plumbing,6623,West,AZ,Enterprise,active,Growth,114,62000,2024-08-22,2027-08-22,,tm_07,tm_11,2024-02-09
-acc_0156,Redline Property Maintenance,redlinepropertymaintenance.example,,537,Central,IL,Mid-Market,active,Scale,373,279900,2024-05-29,2027-05-29,,tm_05,tm_10,2024-02-12
-acc_0157,Serrano & Mueller Biomedical,serranomuellerbiomedical.example,Medical Equipment Service,863,Southeast,VA,Mid-Market,churned,Growth,48,30200,2024-03-25,2026-03-25,2026-03-25,tm_06,tm_10,2024-02-12
-acc_0158,Tri-County Plumbing & HVAC,tricountyplumbinghvac.example,HVAC & Plumbing,2000,West,CA,Enterprise,active,Scale,290,202000,2024-07-20,2027-07-20,,tm_08,tm_11,2024-02-17
-acc_0159,Scott & Goodwin Comfort Systems,scottgoodwincomfortsystems.example,HVAC & Plumbing,8367,Northeast,PA,Enterprise,active,Growth,61,37900,2024-03-30,2027-03-30,,tm_07,tm_11,2024-02-26
-acc_0160,Summit Comfort Systems,summitcomfortsystems.example,HVAC & Plumbing,7749,Central,Texas,Enterprise,active,Scale,350,276400,2024-07-11,2027-07-11,,tm_07,tm_11,2024-03-01
-acc_0161,Carroll & Gonzalez Power Services,carrollgonzalezpowerservices.example,Utilities Contracting,1890,West,CA,Mid-Market,active,Scale,341,263600,2024-08-02,2027-08-02,,tm_05,tm_10,2024-03-07
-acc_0162,Stanley Medical Systems Service,stanleymedicalsystemsservice.example,Medical Equipment Service,142,Southeast,FL,SMB,churned,Growth,95,56000,2024-05-02,2025-05-02,2025-05-02,tm_03,tm_09,2024-03-07
-acc_0163,United Vertical Transport,unitedverticaltransport.example,Elevator & Escalator,312,Southeast,Tennessee,Mid-Market,active,Growth,74,47400,2024-08-09,2027-08-09,,tm_05,tm_10,2024-03-21
-acc_0164,Berry & Cooley Energy Services,berrycooleyenergyservices.example,Utilities Contracting,8043,Central,MN,Enterprise,active,Growth,95,58700,2024-07-29,2027-07-29,,tm_08,tm_11,2024-03-26
-acc_0165,Williams Line Contractors,williamslinecontractors.example,Utilities Contracting,625,Central,MN,Mid-Market,active,Growth,56,32600,2024-06-10,2027-06-10,,tm_05,tm_10,2024-04-02
-acc_0166,Daniels Biomedical,danielsbiomedical.example,Medical Equipment Service,4813,Central,IL,Enterprise,churned,Scale,448,367200,2024-10-26,2026-10-26,2026-10-26,tm_08,tm_11,2024-04-10
-acc_0167,Redline Lift Services Group,redlineliftservicesgroup.example,Elevator & Escalator,63,Central,TX,SMB,active,Growth,86,55800,2024-08-09,2027-08-09,,tm_02,tm_09,2024-04-21
-acc_0168,Johnson Telecom Contractors Inc.,johnsontelecomcontractors.example,Telecom Field Services,10280,Northeast,MA,Enterprise,active,Scale,424,341700,2024-11-14,2027-11-14,,tm_07,tm_11,2024-05-02
-acc_0169,Garcia Security,garciasecurity.example,Security Systems,76,Northeast,NJ,SMB,active,Starter,27,12700,2024-06-29,2027-06-29,,tm_03,tm_09,2024-05-13
-acc_0170,Johnson & Pierce Fiber Services,johnsonpiercefiberservices.example,Telecom Field Services,539,West,CA,Mid-Market,active,Growth,78,44600,2024-11-26,2027-11-26,,tm_05,tm_10,2024-06-06
-acc_0171,Simpson & Riddle Security,simpsonriddlesecurity.example,Security Systems,8178,Northeast,MA,Enterprise,active,Scale,418,300800,2024-10-09,2027-10-09,,tm_07,tm_11,2024-06-07
-acc_0172,Porter Facilities Group Co.,porterfacilitiesgroup.example,Facilities Management,426,Southeast,NC,Mid-Market,active,Growth,60,36600,2024-08-19,2027-08-19,,tm_06,tm_10,2024-06-15
-acc_0173,Bennett & Roth Mechanical,bennettrothmechanical.example,HVAC & Plumbing,39,West,WA,SMB,churned,Growth,83,49900,2024-11-27,2025-11-27,2025-11-27,tm_03,tm_09,2024-06-20
-acc_0174,Turner & Hooper Fire & Safety,turnerhooperfiresafety.example,Security Systems,3571,West,CA,Enterprise,active,Scale,301,215400,2024-10-30,2027-10-30,,tm_08,tm_11,2024-06-26
-acc_0175,Brightpath Elevator,brightpathelevator.example,Elevator & Escalator,34,Northeast,PA,SMB,active,Starter,33,15000,2024-09-30,2027-09-30,,tm_03,tm_09,2024-06-28
-acc_0176,Smith Mechanical,smithmechanical.example,HVAC & Plumbing,65,Central,Texas,SMB,active,Growth,107,61000,2024-10-18,2027-10-18,,tm_03,tm_09,2024-07-18
-acc_0177,Pinecrest Telecom Contractors,pinecresttelecomcontractors.example,Telecom Field Services,199,Southeast,VA,SMB,churned,Starter,18,8000,2024-11-04,2026-11-04,2026-11-04,tm_02,tm_09,2024-08-21
-acc_0178,Northgate Network Services Inc.,northgatenetworkservices.example,Telecom Field Services,84,Central,IL,SMB,active,Starter,27,13000,2024-12-24,2026-12-24,,tm_03,tm_09,2024-09-10
-acc_0179,Brown Plumbing & HVAC,brownplumbinghvac.example,HVAC & Plumbing,1297,Central,TX,Mid-Market,active,Growth,109,63300,2025-02-02,2027-02-02,,tm_04,tm_10,2024-09-14
-acc_0180,Walsh & Smith Comfort Systems,walshsmithcomfortsystems.example,HVAC & Plumbing,470,West,CO,Mid-Market,active,Growth,106,66100,2024-11-16,2027-11-16,,tm_05,tm_10,2024-09-22
-acc_0181,Humphrey Plumbing & HVAC Group,humphreyplumbinghvacgroup.example,HVAC & Plumbing,37,West,CA,SMB,churned,Starter,15,6200,2024-12-25,2025-12-25,2025-12-25,tm_03,tm_09,2024-10-28
-acc_0182,Hansen & Chambers Biomedical,hansenchambersbiomedical.example,Medical Equipment Service,424,Northeast,NY,Mid-Market,prospect,,,,,,,tm_04,,2024-10-29
-acc_0183,Fowler Elevator Inc.,fowlerelevator.example,Elevator & Escalator,1211,Southeast,NC,Mid-Market,prospect,,,,,,,tm_05,,2024-10-31
-acc_0184,Beck & Moss Energy Services,beckmossenergyservices.example,Utilities Contracting,498,Central,MO,Mid-Market,active,Growth,117,73100,2025-03-10,2027-03-10,,tm_06,tm_10,2024-11-06
-acc_0185,Benitez Comfort Systems,benitezcomfortsystems.example,HVAC & Plumbing,1133,Central,MO,Mid-Market,active,Growth,94,58900,2025-02-28,2027-02-28,,tm_04,tm_10,2024-11-08
-acc_0186,Pierce & Nguyen Plumbing & HVAC,piercenguyenplumbinghvac.example,HVAC & Plumbing,616,Northeast,NY,Mid-Market,prospect,,,,,,,tm_05,,2024-11-17
-acc_0187,Ironwood Property Maintenance Group,ironwoodpropertymaintenancegroup.example,Facilities Management,77,West,CO,SMB,prospect,,,,,,,tm_03,,2024-11-20
-acc_0188,Metro Facilities Group,metrofacilitiesgroup.example,Facilities Management,857,Northeast,new york,Mid-Market,prospect,,,,,,,tm_05,,2024-11-20
-acc_0189,Hodges Plumbing & HVAC,hodgesplumbinghvac.example,HVAC & Plumbing,236,Southeast,GA,Mid-Market,active,Growth,136,82300,2025-02-09,2027-02-09,,tm_04,tm_10,2024-11-21
-acc_0190,Copperfield Clinical Engineering,copperfieldclinicalengineering.example,Medical Equipment Service,41,West,CA,SMB,active,Starter,22,10500,2025-02-27,2027-02-27,,tm_03,tm_09,2024-11-23
-acc_0191,Brock Network Services,brocknetworkservices.example,,69,Southeast,VA,SMB,active,Starter,27,11800,2025-03-05,2027-03-05,,tm_03,tm_09,2024-11-24
-acc_0192,Harmon Utility Services LLC,harmonutilityservices.example,Utilities Contracting,38,Central,Missouri,SMB,prospect,,,,,,,tm_02,,2024-11-25
-acc_0193,Perez & Maddox Fiber Services,perezmaddoxfiberservices.example,Telecom Field Services,24,Southeast,VA,SMB,prospect,,,,,,,tm_02,,2024-11-26
-acc_0194,Davis Network Services,davisnetworkservices.example,Telecom Field Services,509,West,CA.,Mid-Market,active,Growth,48,30900,2025-03-08,2027-03-08,,tm_04,tm_10,2024-11-28
-acc_0195,Patriot Facility Services,patriotfacilityservices.example,,3336,Southeast,FL,Enterprise,active,Scale,229,186400,2025-07-24,2027-07-24,,tm_07,tm_11,2024-11-28
-acc_0196,Patton Comfort Systems Group,pattoncomfortsystemsgroup.example,HVAC & Plumbing,333,Southeast,TN,Mid-Market,prospect,,,,,,,tm_06,,2024-11-29
-acc_0197,Mccormick & Moss Vertical Transport Co.,mccormickmossverticaltransport.example,Elevator & Escalator,87,Southeast,GA,SMB,prospect,,,,,,,tm_01,,2024-11-30
-acc_0198,Edwards Alarm & Monitoring Inc.,edwardsalarmmonitoring.example,Security Systems,4288,West,Nevada,Enterprise,prospect,,,,,,,tm_08,,2024-12-01
-acc_0199,Pinecrest Energy Services,pinecrestenergyservices.example,Utilities Contracting,43,Southeast,VA,SMB,prospect,,,,,,,tm_01,,2024-12-01
-acc_0200,West Utility Services,westutilityservices.example,Utilities Contracting,496,Central,TX,Mid-Market,prospect,,,,,,,tm_06,,2024-12-01
-acc_0201,Morrow & Moore Building Services Inc.,morrowmoorebuildingservices.example,Facilities Management,45,Southeast,GA,SMB,prospect,,,,,,,tm_01,,2024-12-06
-acc_0202,Silva Building Services,silvabuildingservices.example,Facilities Management,332,West,California,Mid-Market,churned,Growth,76,47900,2025-02-03,2026-02-03,2026-02-03,tm_04,tm_10,2024-12-06
-acc_0203,King & Lowery Imaging Service,kingloweryimagingservice.example,Medical Equipment Service,64,West,AZ,SMB,prospect,,,,,,,tm_02,,2024-12-09
-acc_0204,Ironwood Fiber Services,ironwoodfiberservices.example,,321,Northeast,New York,Mid-Market,prospect,,,,,,,tm_05,,2024-12-11
-acc_0205,Morrow Alarm & Monitoring Group,morrowalarmmonitoringgroup.example,Security Systems,2056,Central,Illinois,Enterprise,prospect,,,,,,,tm_08,,2024-12-11
-acc_0206,Nguyen Telecom Contractors,nguyentelecomcontractors.example,Telecom Field Services,235,Northeast,PA,Mid-Market,prospect,,,,,,,tm_06,,2024-12-12
-acc_0207,Patriot Elevator,patriotelevator.example,Elevator & Escalator,98,Central,OH,SMB,prospect,,,,,,,tm_03,,2024-12-14
-acc_0208,Lara Clinical Engineering Group,laraclinicalengineeringgroup.example,Medical Equipment Service,4270,Northeast,PA,Enterprise,prospect,,,,,,,tm_08,,2024-12-17
-acc_0209,Guerrero Utility Services,guerreroutilityservices.example,,315,West,WA,Mid-Market,prospect,,,,,,,tm_05,,2024-12-18
-acc_0210,Reese Mechanical Co.,reesemechanical.example,HVAC & Plumbing,190,Central,MO,SMB,prospect,,,,,,,tm_03,,2024-12-19
-acc_0211,Lewis & Winters Network Services,lewiswintersnetworkservices.example,Telecom Field Services,114,Central,TX,SMB,prospect,,,,,,,tm_02,,2024-12-20
-acc_0212,Peterson & Olson Security,petersonolsonsecurity.example,Security Systems,835,West,Arizona,Mid-Market,prospect,,,,,,,tm_05,,2024-12-20
-acc_0213,Frontier Comfort Systems LLC,frontiercomfortsystems.example,HVAC & Plumbing,104,Northeast,NY,SMB,prospect,,,,,,,tm_01,,2024-12-25
-acc_0214,Riverbend Heating & Air,riverbendheatingair.example,HVAC & Plumbing,813,Central,OH,Mid-Market,active,Growth,125,71400,2025-05-22,2027-05-22,,tm_04,tm_10,2024-12-25
-acc_0215,Patriot Mechanical,patriotmechanical.example,HVAC & Plumbing,870,West,WA,Mid-Market,active,Growth,83,45600,2025-04-19,2027-04-19,,tm_05,tm_10,2024-12-26
-acc_0216,Campos & Rowland Integrated Security Co.,camposrowlandintegratedsecurity.example,Security Systems,15727,West,WA,Enterprise,prospect,,,,,,,tm_08,,2024-12-28
-acc_0217,Sanchez Imaging Service,sanchezimagingservice.example,Medical Equipment Service,7712,West,CA,Enterprise,prospect,,,,,,,tm_07,,2024-12-28
-acc_0218,Hodges Mechanical,hodgesmechanical.example,HVAC & Plumbing,727,West,WA,Mid-Market,prospect,,,,,,,tm_06,,2024-12-31
-acc_0219,Cox & Douglas Security,coxdouglassecurity.example,Security Systems,154,Central,TX,SMB,prospect,,,,,,,tm_02,,2025-01-01
-acc_0220,Shepherd Fiber Services,shepherdfiberservices.example,Telecom Field Services,96,Central,TX,SMB,prospect,,,,,,,tm_01,,2025-01-05
-acc_0221,Pinecrest Plumbing & HVAC,pinecrestplumbinghvac.example,HVAC & Plumbing,794,Central,MN,Mid-Market,prospect,,,,,,,tm_06,,2025-01-06
-acc_0222,Frontier Heating & Air,frontierheatingair.example,HVAC & Plumbing,365,Central,Wisconsin,Mid-Market,prospect,,,,,,,tm_04,,2025-01-07
-acc_0223,Curtis & Smith Mechanical,curtissmithmechanical.example,HVAC & Plumbing,146,Southeast,FL,SMB,prospect,,,,,,,tm_02,,2025-01-09
-acc_0224,Prairie Clinical Engineering,prairieclinicalengineering.example,Medical Equipment Service,72,West,CA,SMB,prospect,,,,,,,tm_02,,2025-01-09
-acc_0225,Keystone Facility Services Group,keystonefacilityservicesgroup.example,Facilities Management,39,West,CA,SMB,prospect,,,,,,,tm_03,,2025-01-10
-acc_0226,Martinez Biomedical Co.,martinezbiomedical.example,Medical Equipment Service,199,West,Utah,SMB,prospect,,,,,,,tm_02,,2025-01-12
-acc_0227,Cunningham Property Maintenance,cunninghampropertymaintenance.example,Facilities Management,59,West,AZ,SMB,prospect,,,,,,,tm_03,,2025-01-16
-acc_0228,Brightpath Plumbing & HVAC,brightpathplumbinghvac.example,HVAC & Plumbing,72,Central,TX,SMB,prospect,,,,,,,tm_03,,2025-01-17
-acc_0229,Wilkerson & Bates Security,wilkersonbatessecurity.example,Security Systems,348,Southeast,Florida,Mid-Market,active,Growth,124,75700,2025-04-09,2027-04-09,,tm_04,tm_10,2025-01-17
-acc_0230,Wiggins Elevator,wigginselevator.example,Elevator & Escalator,83,Southeast,FL,SMB,churned,Starter,19,8600,2025-03-15,2026-03-15,2026-03-15,tm_01,tm_09,2025-01-20
-acc_0231,Garcia Mechanical Co.,garciamechanical.example,HVAC & Plumbing,62,Northeast,PA,SMB,churned,Starter,24,9800,2025-04-08,2026-04-08,2026-04-08,tm_02,tm_09,2025-01-23
-acc_0232,Prairie Energy Services Inc.,prairieenergyservices.example,Utilities Contracting,511,West,NV,Mid-Market,prospect,,,,,,,tm_06,,2025-01-24
-acc_0233,Green Building Services,greenbuildingservices.example,Facilities Management,10392,Central,IL,Enterprise,prospect,,,,,,,tm_07,,2025-01-27
-acc_0234,Garcia Climate Services,garciaclimateservices.example,HVAC & Plumbing,62,West,california,SMB,prospect,,,,,,,tm_02,,2025-01-29
-acc_0235,Pruitt Integrated Security,pruittintegratedsecurity.example,Security Systems,129,Southeast,NC,SMB,prospect,,,,,,,tm_02,,2025-01-31
-acc_0236,Stonebridge Fire & Safety,stonebridgefiresafety.example,Security Systems,482,West,CA,Mid-Market,active,Growth,78,47800,2025-06-12,2027-06-12,,tm_04,tm_10,2025-01-31
-acc_0237,Ritter Facilities Group,ritterfacilitiesgroup.example,Facilities Management,103,West,AZ,SMB,churned,Growth,76,43500,2025-06-03,2026-06-03,2026-06-03,tm_03,tm_09,2025-02-01
-acc_0238,Schwartz Utility Services,schwartzutilityservices.example,Utilities Contracting,3549,Central,OH,Enterprise,prospect,,,,,,,tm_07,,2025-02-01
-acc_0239,Lane Power Services,lanepowerservices.example,Utilities Contracting,563,Northeast,NY,Mid-Market,prospect,,,,,,,tm_04,,2025-02-03
-acc_0240,Pioneer Vertical Transport,pioneerverticaltransport.example,Elevator & Escalator,1411,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2025-02-03
-acc_0241,Manning Property Maintenance,manningpropertymaintenance.example,Facilities Management,62,Central,TX,SMB,active,Starter,16,7500,2025-05-13,2027-05-13,,tm_02,tm_09,2025-02-05
-acc_0242,Evergreen Communications,evergreencommunications.example,Telecom Field Services,144,West,CO,SMB,prospect,,,,,,,tm_03,,2025-02-06
-acc_0243,Cruz Alarm & Monitoring,cruzalarmmonitoring.example,Security Systems,8631,Central,TX,Enterprise,prospect,,,,,,,tm_07,,2025-02-07
-acc_0244,Granite Energy Services,graniteenergyservices.example,Utilities Contracting,629,Central,IL,Mid-Market,prospect,,,,,,,tm_04,,2025-02-09
-acc_0245,Hayes & Abbott Comfort Systems LLC,hayesabbottcomfortsystems.example,HVAC & Plumbing,152,Northeast,Pennsylvania,SMB,prospect,,,,,,,tm_02,,2025-02-09
-acc_0246,Jackson Facility Services Co.,jacksonfacilityservices.example,Facilities Management,9083,West,CA,Enterprise,active,Scale,393,324800,2025-05-18,2027-05-18,,tm_07,tm_11,2025-02-13
-acc_0247,Pioneer Communications Inc.,pioneercommunications.example,Telecom Field Services,56,Northeast,NY,SMB,prospect,,,,,,,tm_01,,2025-02-13
-acc_0248,Granite Property Maintenance,granitepropertymaintenance.example,Facilities Management,263,Central,TX,Mid-Market,active,Growth,72,47400,2025-05-17,2027-05-17,,tm_04,tm_10,2025-02-15
-acc_0249,Oliver Utility Services,oliverutilityservices.example,Utilities Contracting,40,Northeast,NY,SMB,prospect,,,,,,,tm_03,,2025-02-16
-acc_0250,Ironwood Plumbing & HVAC LLC,ironwoodplumbinghvac.example,HVAC & Plumbing,975,Central,MO,Mid-Market,prospect,,,,,,,tm_04,,2025-02-18
-acc_0251,Tri-County Facility Services,tricountyfacilityservices.example,Facilities Management,13399,Central,MN,Enterprise,prospect,,,,,,,tm_07,,2025-02-18
-acc_0252,Granite Building Services,granitebuildingservices.example,Facilities Management,943,Southeast,FL,Mid-Market,active,Growth,102,66700,2025-06-28,2027-06-28,,tm_05,tm_10,2025-02-20
-acc_0253,Pinecrest Comfort Systems,pinecrestcomfortsystems.example,HVAC & Plumbing,11448,West,CA,Enterprise,active,Scale,404,294800,2025-08-08,2027-08-08,,tm_08,tm_11,2025-02-23
-acc_0254,Shepherd Building Services LLC,shepherdbuildingservices.example,Facilities Management,148,West,AZ,SMB,active,Growth,79,49500,2025-05-12,2027-05-12,,tm_01,tm_09,2025-02-28
-acc_0255,Redline Heating & Air LLC,redlineheatingair.example,HVAC & Plumbing,4763,Central,TX,Enterprise,prospect,,,,,,,tm_07,,2025-03-02
-acc_0256,Paul Clinical Engineering Group,paulclinicalengineeringgroup.example,Medical Equipment Service,559,West,WA,Mid-Market,prospect,,,,,,,tm_06,,2025-03-06
-acc_0257,Tri-County Communications LLC,tricountycommunications.example,Telecom Field Services,562,Southeast,Virginia,Mid-Market,prospect,,,,,,,tm_06,,2025-03-06
-acc_0258,Frontier Energy Services,frontierenergyservices.example,Utilities Contracting,56,Southeast,FL,SMB,active,Starter,17,7500,2025-05-27,2027-05-27,,tm_01,tm_09,2025-03-07
-acc_0259,York & Peterson Communications,yorkpetersoncommunications.example,Telecom Field Services,52,Southeast,Florida,SMB,active,Growth,68,38300,2025-05-06,2027-05-06,,tm_03,tm_09,2025-03-07
-acc_0260,Hill Alarm & Monitoring,hillalarmmonitoring.example,Security Systems,199,Central,IL,SMB,prospect,,,,,,,tm_02,,2025-03-09
-acc_0261,Patriot Comfort Systems,patriotcomfortsystems.example,,1999,West,CA.,Mid-Market,prospect,,,,,,,tm_05,,2025-03-09
-acc_0262,Soto Integrated Security,sotointegratedsecurity.example,Security Systems,46,Northeast,NY,SMB,active,Starter,26,11200,2025-05-02,2027-05-02,,tm_01,tm_09,2025-03-12
-acc_0263,Warren Lift Services Group,warrenliftservicesgroup.example,Elevator & Escalator,68,Southeast,SC,SMB,prospect,,,,,,,tm_03,,2025-03-14
-acc_0264,Baker Plumbing & HVAC,bakerplumbinghvac.example,HVAC & Plumbing,2329,West,Arizona,Enterprise,active,Scale,580,421800,2025-06-25,2027-06-25,,tm_08,tm_11,2025-03-22
-acc_0265,Bluewater Mechanical LLC,bluewatermechanical.example,HVAC & Plumbing,6248,West,CA,Enterprise,prospect,,,,,,,tm_08,,2025-03-29
-acc_0266,Edwards Heating & Air,edwardsheatingair.example,HVAC & Plumbing,1256,Northeast,New Jersey,Mid-Market,prospect,,,,,,,tm_04,,2025-04-05
-acc_0267,Ironwood Mechanical,ironwoodmechanical.example,HVAC & Plumbing,22920,West,CA,Enterprise,active,Scale,313,239200,2025-11-05,2027-11-05,,tm_08,tm_11,2025-04-05
-acc_0268,Morris Climate Services Co.,morrisclimateservices.example,HVAC & Plumbing,101,Central,OH,SMB,prospect,,,,,,,tm_02,,2025-04-06
-acc_0269,Jones & Foster Power Services Co.,jonesfosterpowerservices.example,Utilities Contracting,654,West,CA,Mid-Market,active,Starter,40,17700,2025-08-31,2027-08-31,,tm_04,tm_10,2025-04-07
-acc_0270,Hicks & Ford Facility Services Inc.,hicksfordfacilityservices.example,Facilities Management,64,Southeast,NC,SMB,prospect,,,,,,,tm_02,,2025-04-08
-acc_0271,Brown Security LLC,brownsecurity.example,Security Systems,5230,Central,IL,Enterprise,prospect,,,,,,,tm_07,,2025-04-10
-acc_0272,Murphy Telecom Contractors,murphytelecomcontractors.example,Telecom Field Services,658,Southeast,Florida,Mid-Market,churned,Growth,93,61100,2025-08-09,2026-08-09,2026-08-09,tm_05,tm_10,2025-04-13
-acc_0273,Keystone Vertical Transport,keystoneverticaltransport.example,Elevator & Escalator,698,West,CA,Mid-Market,prospect,,,,,,,tm_06,,2025-04-14
-acc_0274,Silverline Biomedical,silverlinebiomedical.example,Medical Equipment Service,92,Southeast,North Carolina,SMB,prospect,,,,,,,tm_03,,2025-04-14
-acc_0275,Oakridge Communications,oakridgecommunications.example,Telecom Field Services,61,Central,IL,SMB,active,Starter,16,7000,2025-07-05,2027-07-05,,tm_03,tm_09,2025-04-16
-acc_0276,United Security,unitedsecurity.example,Security Systems,481,Southeast,FL,Mid-Market,active,Starter,21,9400,2025-06-25,2027-06-25,,tm_04,tm_10,2025-04-17
-acc_0277,Hall & Dennis Medical Systems Service,halldennismedicalsystemsservice.example,Medical Equipment Service,64,Southeast,NC,SMB,prospect,,,,,,,tm_03,,2025-04-19
-acc_0278,Allied Fiber Services,alliedfiberservices.example,Telecom Field Services,108,Northeast,MA,SMB,prospect,,,,,,,tm_01,,2025-04-20
-acc_0279,Jones & Huang Alarm & Monitoring,joneshuangalarmmonitoring.example,Security Systems,9716,West,WA,Enterprise,prospect,,,,,,,tm_08,,2025-04-22
-acc_0280,Bluewater Building Services Inc.,bluewaterbuildingservices.example,Facilities Management,384,Northeast,NY,Mid-Market,prospect,,,,,,,tm_05,,2025-04-24
-acc_0281,Freeman & Collins Telecom Contractors,freemancollinstelecomcontractors.example,Telecom Field Services,199,West,WA,SMB,prospect,,,,,,,tm_02,,2025-04-24
-acc_0282,Riley Comfort Systems,rileycomfortsystems.example,HVAC & Plumbing,11276,West,WA,Enterprise,active,Scale,566,405000,2025-09-03,2027-09-03,,tm_08,tm_11,2025-04-25
-acc_0283,Hicks Mechanical,hicksmechanical.example,HVAC & Plumbing,69,Southeast,NC,SMB,prospect,,,,,,,tm_02,,2025-04-26
-acc_0284,Ironwood Power Services,ironwoodpowerservices.example,Utilities Contracting,664,Northeast,MA,Mid-Market,prospect,,,,,,,tm_06,,2025-04-26
-acc_0285,Pinecrest Biomedical Group,pinecrestbiomedicalgroup.example,Medical Equipment Service,1184,Northeast,NY,Mid-Market,prospect,,,,,,,tm_06,,2025-04-29
-acc_0286,Northgate Building Services,northgatebuildingservices.example,Facilities Management,21,Southeast,VA,SMB,prospect,,,,,,,tm_01,,2025-05-01
-acc_0287,Johnson Vertical Transport,johnsonverticaltransport.example,Elevator & Escalator,200,Central,Michigan,Mid-Market,prospect,,,,,,,tm_04,,2025-05-06
-acc_0288,Rivera & Lewis Communications,riveralewiscommunications.example,Telecom Field Services,85,West,WA,SMB,prospect,,,,,,,tm_03,,2025-05-06
-acc_0289,Patriot Property Maintenance,patriotpropertymaintenance.example,Facilities Management,4237,Southeast,TN,Enterprise,active,Scale,307,225300,2025-09-15,2027-09-15,,tm_07,tm_11,2025-05-07
-acc_0290,Evergreen Lift Services,evergreenliftservices.example,Elevator & Escalator,128,West,AZ,SMB,prospect,,,,,,,tm_02,,2025-05-10
-acc_0291,Mclaughlin Imaging Service,mclaughlinimagingservice.example,Medical Equipment Service,72,Central,Texas,SMB,prospect,,,,,,,tm_02,,2025-05-10
-acc_0292,Duncan Integrated Security,duncanintegratedsecurity.example,Security Systems,75,Northeast,NJ,SMB,active,Starter,24,9900,2025-06-05,2027-06-05,,tm_03,tm_09,2025-05-11
-acc_0293,Summit Clinical Engineering,summitclinicalengineering.example,Medical Equipment Service,58,Southeast,GA,SMB,prospect,,,,,,,tm_02,,2025-05-13
-acc_0294,Copperfield Biomedical,copperfieldbiomedical.example,Medical Equipment Service,65,Northeast,NY,SMB,active,Starter,17,7200,2025-07-02,2027-07-02,,tm_03,tm_09,2025-05-14
-acc_0295,Patriot Climate Services,patriotclimateservices.example,HVAC & Plumbing,37,West,OR,SMB,prospect,,,,,,,tm_02,,2025-05-19
-acc_0296,Westbrook Alarm & Monitoring Inc.,westbrookalarmmonitoring.example,Security Systems,102,West,CO,SMB,active,Growth,89,57900,2025-06-28,2027-06-28,,tm_03,tm_09,2025-05-19
-acc_0297,Oakridge Network Services,oakridgenetworkservices.example,Telecom Field Services,8020,Northeast,MA,Enterprise,prospect,,,,,,,tm_07,,2025-05-21
-acc_0298,Lopez & Hodge Plumbing & HVAC,lopezhodgeplumbinghvac.example,HVAC & Plumbing,5884,West,CA,Enterprise,active,Scale,413,328500,2026-02-16,2027-02-16,,tm_07,tm_11,2025-05-23
-acc_0299,Robinson Telecom Contractors,robinsontelecomcontractors.example,Telecom Field Services,669,Southeast,SC,Mid-Market,prospect,,,,,,,tm_04,,2025-05-26
-acc_0300,Ironwood Communications,ironwoodcommunications.example,Telecom Field Services,73,Central,MN,SMB,prospect,,,,,,,tm_01,,2025-05-27
-acc_0301,Rivers Property Maintenance,riverspropertymaintenance.example,Facilities Management,65,Southeast,FL,SMB,active,Starter,15,6900,2025-06-20,2027-06-20,,tm_01,tm_09,2025-05-27
-acc_0302,Tri-County Lift Services,tricountyliftservices.example,Elevator & Escalator,694,Southeast,FL,Mid-Market,prospect,,,,,,,tm_04,,2025-05-29
-acc_0303,Lakeshore Medical Systems Service,lakeshoremedicalsystemsservice.example,Medical Equipment Service,137,Central,IL,SMB,prospect,,,,,,,tm_01,,2025-05-30
-acc_0304,Reed & Davis Line Contractors,reeddavislinecontractors.example,Utilities Contracting,61,West,CA,SMB,active,Starter,21,9500,2025-09-11,2027-09-11,,tm_01,tm_09,2025-05-30
-acc_0305,King Line Contractors Co.,kinglinecontractors.example,Utilities Contracting,193,Central,Texas,SMB,prospect,,,,,,,tm_03,,2025-06-02
-acc_0306,Redline Elevator,redlineelevator.example,Elevator & Escalator,56,Central,TX,SMB,prospect,,,,,,,tm_03,,2025-06-02
-acc_0307,White Facility Services Group,whitefacilityservicesgroup.example,Facilities Management,34,Central,TX,SMB,prospect,,,,,,,tm_01,,2025-06-04
-acc_0308,Coastal Property Maintenance,coastalpropertymaintenance.example,Facilities Management,902,Northeast,NJ,Mid-Market,churned,Starter,33,14700,2025-09-07,2026-09-07,2026-09-07,tm_04,tm_10,2025-06-05
-acc_0309,Dillon & Lee Fiber Services,dillonleefiberservices.example,Telecom Field Services,40,Northeast,MA,SMB,prospect,,,,,,,tm_01,,2025-06-06
-acc_0310,Harris Communications,harriscommunications.example,Telecom Field Services,597,Central,MI,Mid-Market,prospect,,,,,,,tm_06,,2025-06-07
-acc_0311,Lewis Climate Services,lewisclimateservices.example,HVAC & Plumbing,5885,Southeast,NC,Enterprise,active,Scale,322,261300,2025-11-18,2027-11-18,,tm_08,tm_11,2025-06-07
-acc_0312,Owens Comfort Systems Group,owenscomfortsystemsgroup.example,HVAC & Plumbing,75,West,OR,SMB,prospect,,,,,,,tm_01,,2025-06-08
-acc_0313,Pinecrest Facilities Group,pinecrestfacilitiesgroup.example,Facilities Management,48,Central,IL,SMB,prospect,,,,,,,tm_01,,2025-06-17
-acc_0314,Salas Elevator,salaselevator.example,Elevator & Escalator,411,Central,TX,Mid-Market,active,Growth,106,69900,2025-11-05,2027-11-05,,tm_04,tm_10,2025-06-23
-acc_0315,Allen & Harrington Property Maintenance LLC,allenharringtonpropertymaintenance.example,Facilities Management,2000,Southeast,va,Enterprise,prospect,,,,,,,tm_07,,2025-06-25
-acc_0316,Metro Energy Services,metroenergyservices.example,Utilities Contracting,330,Central,TX,Mid-Market,prospect,,,,,,,tm_06,,2025-06-28
-acc_0317,Ironwood Climate Services,ironwoodclimateservices.example,HVAC & Plumbing,70,Southeast,Florida,SMB,prospect,,,,,,,tm_03,,2025-07-03
-acc_0318,Metro Fire & Safety Inc.,metrofiresafety.example,Security Systems,577,Central,MI,Mid-Market,active,Growth,101,62800,2025-09-24,2027-09-24,,tm_04,tm_10,2025-07-04
-acc_0319,Silverline Utility Services,silverlineutilityservices.example,Utilities Contracting,706,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2025-07-04
-acc_0320,Westbrook Heating & Air Group,westbrookheatingairgroup.example,HVAC & Plumbing,615,West,CA,Mid-Market,active,Growth,117,73300,2025-12-27,2026-12-27,,tm_04,tm_10,2025-07-04
-acc_0321,Garcia Facility Services,garciafacilityservices.example,Facilities Management,199,Southeast,GA,SMB,prospect,,,,,,,tm_03,,2025-07-06
-acc_0322,Summit Climate Services Inc.,summitclimateservices.example,HVAC & Plumbing,355,West,CA,Mid-Market,prospect,,,,,,,tm_06,,2025-07-08
-acc_0323,Gallagher Utility Services,gallagherutilityservices.example,Utilities Contracting,971,West,NV,Mid-Market,prospect,,,,,,,tm_06,,2025-07-10
-acc_0324,Sweeney Vertical Transport,sweeneyverticaltransport.example,Elevator & Escalator,39,Central,TX,SMB,active,Starter,20,8400,2025-10-07,2027-10-07,,tm_03,tm_09,2025-07-10
-acc_0325,Scott & Combs Clinical Engineering,scottcombsclinicalengineering.example,Medical Equipment Service,79,Central,TX,SMB,prospect,,,,,,,tm_03,,2025-07-12
-acc_0326,Pacheco Alarm & Monitoring Co.,pachecoalarmmonitoring.example,Security Systems,550,West,CA,Mid-Market,active,Growth,85,52500,2025-10-19,2027-10-19,,tm_05,tm_10,2025-07-19
-acc_0327,Yang Facilities Group,yangfacilitiesgroup.example,Facilities Management,38,Central,TX,SMB,prospect,,,,,,,tm_02,,2025-07-19
-acc_0328,Beard Elevator Co.,beardelevator.example,Elevator & Escalator,218,West,AZ,Mid-Market,active,Growth,103,67400,2025-09-22,2027-09-22,,tm_04,tm_10,2025-07-20
-acc_0329,King Climate Services,kingclimateservices.example,HVAC & Plumbing,497,Northeast,NY,Mid-Market,prospect,,,,,,,tm_06,,2025-07-21
-acc_0330,Hill & Anderson Fiber Services Inc.,hillandersonfiberservices.example,Telecom Field Services,3060,Southeast,GA,Enterprise,active,Scale,324,258300,2025-12-21,2026-12-21,,tm_08,tm_11,2025-07-24
-acc_0331,Cedar Power Services,cedarpowerservices.example,Utilities Contracting,429,Central,IL,Mid-Market,prospect,,,,,,,tm_04,,2025-07-28
-acc_0332,Riverbend Integrated Security,riverbendintegratedsecurity.example,Security Systems,362,Northeast,NY,Mid-Market,prospect,,,,,,,tm_06,,2025-07-30
-acc_0333,Tran & Garrett Alarm & Monitoring,trangarrettalarmmonitoring.example,Security Systems,571,Southeast,FL,Mid-Market,prospect,,,,,,,tm_06,,2025-07-30
-acc_0334,Watkins Fire & Safety Group,watkinsfiresafetygroup.example,,512,Central,Texas,Mid-Market,prospect,,,,,,,tm_06,,2025-08-02
-acc_0335,Evergreen Climate Services,evergreenclimateservices.example,HVAC & Plumbing,16,Central,MO,SMB,prospect,,,,,,,tm_03,,2025-08-07
-acc_0336,Miranda & Cisneros Mechanical Inc.,mirandacisnerosmechanical.example,HVAC & Plumbing,53,Northeast,NY,SMB,prospect,,,,,,,tm_01,,2025-08-07
-acc_0337,Greene & Cooley Vertical Transport,greenecooleyverticaltransport.example,Elevator & Escalator,806,Central,MI,Mid-Market,prospect,,,,,,,tm_05,,2025-08-11
-acc_0338,Riverbend Property Maintenance,riverbendpropertymaintenance.example,Facilities Management,74,Central,MI,SMB,churned,Starter,18,8300,2025-10-12,2026-10-12,2026-10-12,tm_01,tm_09,2025-08-13
-acc_0339,Granite Plumbing & HVAC,graniteplumbinghvac.example,HVAC & Plumbing,667,Northeast,NJ,Mid-Market,prospect,,,,,,,tm_06,,2025-08-19
-acc_0340,Eaton & Diaz Climate Services,eatondiazclimateservices.example,HVAC & Plumbing,200,Northeast,NY,Mid-Market,active,Starter,31,13400,2025-11-18,2027-11-18,,tm_04,tm_10,2025-08-23
-acc_0341,Chapman Building Services Co.,chapmanbuildingservices.example,Facilities Management,501,Central,OH,Mid-Market,active,Scale,387,304100,2025-11-03,2027-11-03,,tm_05,tm_10,2025-08-25
-acc_0342,Frontier Clinical Engineering LLC,frontierclinicalengineering.example,Medical Equipment Service,46,Northeast,NY,SMB,active,Starter,11,5000,2025-12-02,2026-12-02,,tm_01,tm_09,2025-08-27
-acc_0343,Bluewater Facility Services,bluewaterfacilityservices.example,Facilities Management,58,Southeast,NC,SMB,active,Starter,21,9900,2025-11-02,2027-11-02,,tm_01,tm_09,2025-08-30
-acc_0344,Palmer & Haynes Security,palmerhaynessecurity.example,Security Systems,93,Northeast,NY,SMB,prospect,,,,,,,tm_03,,2025-08-31
-acc_0345,Jones Network Services Co.,jonesnetworkservices.example,Telecom Field Services,83,Central,MI,SMB,active,Starter,25,11300,2025-10-15,2027-10-15,,tm_01,tm_09,2025-09-01
-acc_0346,West Telecom Contractors,westtelecomcontractors.example,Telecom Field Services,164,Central,IL,SMB,active,Starter,15,6100,2025-10-21,2027-10-21,,tm_01,tm_09,2025-09-02
-acc_0347,Butler Heating & Air,butlerheatingair.example,HVAC & Plumbing,2000,Northeast,NY,Enterprise,prospect,,,,,,,tm_07,,2025-09-03
-acc_0348,Miller & Gonzalez Alarm & Monitoring,millergonzalezalarmmonitoring.example,Security Systems,103,Northeast,MA,SMB,prospect,,,,,,,tm_03,,2025-09-05
-acc_0349,Pioneer Medical Systems Service,pioneermedicalsystemsservice.example,Medical Equipment Service,1047,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2025-09-09
-acc_0350,Sanchez Climate Services,sanchezclimateservices.example,HVAC & Plumbing,31,Central,TX,SMB,prospect,,,,,,,tm_01,,2025-09-13
-acc_0351,Willis & Hansen Climate Services,willishansenclimateservices.example,HVAC & Plumbing,99,Southeast,GA,SMB,prospect,,,,,,,tm_02,,2025-09-14
-acc_0352,Pollard & Contreras Network Services Group,pollardcontrerasnetworkservicesgroup.example,Telecom Field Services,297,Central,OH,Mid-Market,active,Growth,46,27800,2025-11-09,2027-11-09,,tm_06,tm_10,2025-09-16
-acc_0353,Frontier Property Maintenance LLC,frontierpropertymaintenance.example,Facilities Management,45,West,CA,SMB,prospect,,,,,,,tm_03,,2025-09-17
-acc_0354,Miller Plumbing & HVAC,millerplumbinghvac.example,HVAC & Plumbing,108,Central,TX,SMB,active,Starter,22,10000,2025-12-29,2026-12-29,,tm_03,tm_09,2025-09-17
-acc_0355,Contreras Fire & Safety Co.,contrerasfiresafety.example,Security Systems,2000,West,Colorado,Enterprise,prospect,,,,,,,tm_07,,2025-09-19
-acc_0356,Harborview Lift Services,harborviewliftservices.example,Elevator & Escalator,32,Southeast,NC,SMB,active,Starter,26,11500,2025-12-22,2026-12-22,,tm_02,tm_09,2025-09-19
-acc_0357,Silverline Property Maintenance,silverlinepropertymaintenance.example,Facilities Management,150,Northeast,MA,SMB,active,Starter,18,8100,2025-12-27,2026-12-27,,tm_02,tm_09,2025-09-21
-acc_0358,Pinecrest Climate Services,pinecrestclimateservices.example,HVAC & Plumbing,484,West,Colorado,Mid-Market,prospect,,,,,,,tm_04,,2025-09-22
-acc_0359,Perry & White Facility Services,perrywhitefacilityservices.example,Facilities Management,1299,Central,TX,Mid-Market,active,Growth,43,26000,2025-12-30,2026-12-30,,tm_05,tm_10,2025-09-23
-acc_0360,Romero Lift Services,romeroliftservices.example,,555,Northeast,MA,Mid-Market,active,Growth,77,50000,2026-01-27,2027-01-27,,tm_04,tm_10,2025-09-23
-acc_0361,Hester & Campbell Climate Services,hestercampbellclimateservices.example,HVAC & Plumbing,312,Central,OH,Mid-Market,active,Growth,111,64700,2025-11-25,2027-11-25,,tm_05,tm_10,2025-09-25
-acc_0362,Smith Medical Systems Service,smithmedicalsystemsservice.example,Medical Equipment Service,1483,Northeast,NY,Mid-Market,prospect,,,,,,,tm_06,,2025-09-29
-acc_0363,Le & Garcia Facility Services LLC,legarciafacilityservices.example,Facilities Management,65,Southeast,Georgia,SMB,active,Growth,75,43300,2025-12-31,2026-12-31,,tm_02,tm_09,2025-10-06
-acc_0364,Morris Comfort Systems,morriscomfortsystems.example,HVAC & Plumbing,396,Central,TX,Mid-Market,active,Growth,89,53200,2025-12-04,2026-12-04,,tm_06,tm_10,2025-10-06
-acc_0365,Cedar Facility Services,cedarfacilityservices.example,Facilities Management,71,Southeast,NC,SMB,active,Growth,83,54400,2025-12-30,2026-12-30,,tm_03,tm_09,2025-10-08
-acc_0366,Cross & Clark Heating & Air,crossclarkheatingair.example,HVAC & Plumbing,51,Northeast,MA,SMB,prospect,,,,,,,tm_02,,2025-10-08
-acc_0367,Morrison Climate Services,morrisonclimateservices.example,HVAC & Plumbing,1505,Southeast,GA,Mid-Market,prospect,,,,,,,tm_06,,2025-10-10
-acc_0368,Tri-County Network Services Group,tricountynetworkservicesgroup.example,Telecom Field Services,74,Central,IL,SMB,prospect,,,,,,,tm_03,,2025-10-10
-acc_0369,Chandler Facilities Group,chandlerfacilitiesgroup.example,Facilities Management,295,West,OR,Mid-Market,prospect,,,,,,,tm_06,,2025-10-13
-acc_0370,Harborview Facilities Group,harborviewfacilitiesgroup.example,Facilities Management,1490,Southeast,NC,Mid-Market,active,Growth,76,46300,2025-12-28,2026-12-28,,tm_04,tm_10,2025-10-13
-acc_0371,Park & Kaufman Fire & Safety,parkkaufmanfiresafety.example,Security Systems,2234,Southeast,GA,Enterprise,active,Scale,367,291900,2026-04-13,2027-04-13,,tm_08,tm_11,2025-10-13
-acc_0372,Heath Plumbing & HVAC,heathplumbinghvac.example,HVAC & Plumbing,384,West,AZ,Mid-Market,prospect,,,,,,,tm_05,,2025-10-16
-acc_0373,Prairie Telecom Contractors,prairietelecomcontractors.example,Telecom Field Services,1237,Southeast,GA,Mid-Market,prospect,,,,,,,tm_06,,2025-10-18
-acc_0374,Coastal Climate Services,coastalclimateservices.example,HVAC & Plumbing,91,West,CA,SMB,prospect,,,,,,,tm_01,,2025-10-19
-acc_0375,Zimmerman & Williams Property Maintenance,zimmermanwilliamspropertymaintenance.example,Facilities Management,46,Central,Texas,SMB,prospect,,,,,,,tm_01,,2025-10-23
-acc_0376,Dunn & Spencer Comfort Systems,dunnspencercomfortsystems.example,HVAC & Plumbing,60,Central,TX,SMB,active,Growth,43,24000,2025-12-13,2026-12-13,,tm_02,tm_09,2025-10-24
-acc_0377,Copperfield Line Contractors Co.,copperfieldlinecontractors.example,Utilities Contracting,2284,West,WA,Enterprise,prospect,,,,,,,tm_08,,2025-10-29
-acc_0378,United Clinical Engineering,unitedclinicalengineering.example,Medical Equipment Service,9569,West,CA,Enterprise,prospect,,,,,,,tm_08,,2025-10-29
-acc_0379,United Heating & Air,unitedheatingair.example,HVAC & Plumbing,244,Northeast,PA,Mid-Market,prospect,,,,,,,tm_05,,2025-10-29
-acc_0380,Silverline Building Services,silverlinebuildingservices.example,Facilities Management,650,Central,Texas,Mid-Market,prospect,,,,,,,tm_05,,2025-10-30
-acc_0381,King Utility Services,kingutilityservices.example,Utilities Contracting,1336,Central,WI,Mid-Market,prospect,,,,,,,tm_04,,2025-11-02
-acc_0382,Keystone Heating & Air,keystoneheatingair.example,HVAC & Plumbing,710,Central,TX,Mid-Market,active,Growth,81,52800,2026-01-28,2027-01-28,,tm_04,tm_10,2025-11-06
-acc_0383,Oakridge Plumbing & HVAC Co.,oakridgeplumbinghvac.example,HVAC & Plumbing,68,Southeast,VA,SMB,active,Starter,25,10100,2026-02-01,2027-02-01,,tm_01,tm_09,2025-11-06
-acc_0384,Coastal Energy Services,coastalenergyservices.example,Utilities Contracting,3715,Central,TX,Enterprise,prospect,,,,,,,tm_07,,2025-11-07
-acc_0385,Wang Property Maintenance Inc.,wangpropertymaintenance.example,Facilities Management,65,Northeast,new jersey,SMB,prospect,,,,,,,tm_01,,2025-11-07
-acc_0386,Keystone Building Services,keystonebuildingservices.example,Facilities Management,79,Central,OH,SMB,prospect,,,,,,,tm_03,,2025-11-09
-acc_0387,Johnson & Fletcher Security,johnsonfletchersecurity.example,Security Systems,7097,Northeast,NJ,Enterprise,prospect,,,,,,,tm_08,,2025-11-11
-acc_0388,Woods Alarm & Monitoring,woodsalarmmonitoring.example,Security Systems,3395,Southeast,South Carolina,Enterprise,active,Growth,91,60000,2026-03-25,2027-03-25,,tm_07,tm_11,2025-11-12
-acc_0389,Thomas & Tucker Line Contractors,thomastuckerlinecontractors.example,Utilities Contracting,51,West,CA,SMB,prospect,,,,,,,tm_02,,2025-11-13
-acc_0390,Ashley Fire & Safety,ashleyfiresafety.example,,797,Northeast,NJ,Mid-Market,prospect,,,,,,,tm_06,,2025-11-15
-acc_0391,Frontier Communications,frontiercommunications.example,Telecom Field Services,34,Central,IL,SMB,active,Starter,23,10100,2026-02-02,2027-02-02,,tm_03,tm_09,2025-11-16
-acc_0392,Brown & Carrillo Facilities Group,browncarrillofacilitiesgroup.example,Facilities Management,678,West,CA,Mid-Market,active,Starter,21,9900,2026-04-05,2027-04-05,,tm_04,tm_10,2025-11-17
-acc_0393,Hayden Power Services,haydenpowerservices.example,Utilities Contracting,100,West,CA,SMB,prospect,,,,,,,tm_02,,2025-11-20
-acc_0394,Brightpath Medical Systems Service,brightpathmedicalsystemsservice.example,Medical Equipment Service,74,West,CA,SMB,active,Starter,14,5600,2025-12-22,2026-12-22,,tm_01,tm_09,2025-11-26
-acc_0395,Chen & Baker Climate Services,chenbakerclimateservices.example,HVAC & Plumbing,199,Central,MN,SMB,active,Starter,23,9500,2026-02-27,2027-02-27,,,tm_09,2025-11-29
-acc_0396,Butler Fire & Safety Inc.,butlerfiresafety.example,Security Systems,56,Central,MN,SMB,active,Starter,28,13300,2025-12-28,2026-12-28,,tm_03,tm_09,2025-11-30
-acc_0397,Keystone Imaging Service Co.,keystoneimagingservice.example,Medical Equipment Service,30,Central,WI,SMB,active,Growth,89,50100,2026-02-03,2027-02-03,,tm_02,tm_09,2025-11-30
-acc_0398,Bluewater Elevator,bluewaterelevator.example,Elevator & Escalator,2167,Central,TX,Enterprise,active,Scale,224,173800,2026-05-25,2027-05-25,,tm_07,tm_11,2025-12-04
-acc_0399,Franklin Building Services,franklinbuildingservices.example,Facilities Management,473,Central,MN,Mid-Market,active,Growth,97,54100,2026-04-22,2027-04-22,,tm_05,tm_10,2025-12-04
-acc_0400,Summers & Gonzalez Facility Services,summersgonzalezfacilityservices.example,Facilities Management,5209,West,CA,Enterprise,active,Scale,485,373600,2026-07-23,2027-07-23,,tm_07,tm_11,2025-12-05
-acc_0401,Granite Fire & Safety,granitefiresafety.example,Security Systems,54,West,AZ,SMB,prospect,,,,,,,tm_02,,2025-12-08
-acc_0402,Miller Climate Services LLC,millerclimateservices.example,HVAC & Plumbing,67,Northeast,NJ,SMB,prospect,,,,,,,tm_02,,2025-12-09
-acc_0403,Bluewater Medical Systems Service Inc.,bluewatermedicalsystemsservice.example,Medical Equipment Service,85,Northeast,new york,SMB,active,Starter,14,5700,2026-04-15,2027-04-15,,tm_03,tm_09,2025-12-23
-acc_0404,Stone Building Services Inc.,stonebuildingservices.example,Facilities Management,45,Northeast,MA,SMB,active,Growth,54,30000,2026-03-26,2027-03-26,,tm_03,tm_09,2025-12-25
-acc_0405,Summit Power Services,summitpowerservices.example,Utilities Contracting,110,Central,TX,SMB,prospect,,,,,,,tm_03,,2025-12-27
-acc_0406,Redline Line Contractors,redlinelinecontractors.example,Utilities Contracting,12502,Northeast,Pennsylvania,Enterprise,prospect,,,,,,,tm_08,,2026-01-03
-acc_0407,Snyder & Gutierrez Comfort Systems,snydergutierrezcomfortsystems.example,HVAC & Plumbing,610,Southeast,FL,Mid-Market,prospect,,,,,,,tm_05,,2026-01-05
-acc_0408,Wright Security,wrightsecurity.example,Security Systems,438,Northeast,PA,Mid-Market,prospect,,,,,,,tm_05,,2026-01-06
-acc_0409,Craig Facility Services,craigfacilityservices.example,Facilities Management,2000,Southeast,GA,Enterprise,prospect,,,,,,,tm_08,,2026-01-12
-acc_0410,Landry Clinical Engineering,landryclinicalengineering.example,Medical Equipment Service,604,West,CA,Mid-Market,active,Starter,16,7400,2026-04-11,2027-04-11,,tm_05,tm_10,2026-01-12
-acc_0411,Butler & Thompson Power Services LLC,butlerthompsonpowerservices.example,Utilities Contracting,660,West,WA,Mid-Market,prospect,,,,,,,tm_06,,2026-01-17
-acc_0412,Harborview Comfort Systems,harborviewcomfortsystems.example,HVAC & Plumbing,1704,West,California,Mid-Market,prospect,,,,,,,tm_05,,2026-01-20
-acc_0413,Andrews & Stevenson Heating & Air,andrewsstevensonheatingair.example,HVAC & Plumbing,151,Central,OH,SMB,prospect,,,,,,,tm_02,,2026-01-21
-acc_0414,Tri-County Climate Services Inc.,tricountyclimateservices.example,HVAC & Plumbing,579,Northeast,PA,Mid-Market,prospect,,,,,,,tm_05,,2026-01-21
-acc_0415,Stuart Biomedical,stuartbiomedical.example,Medical Equipment Service,892,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2026-01-25
-acc_0416,Redline Facilities Group,redlinefacilitiesgroup.example,Facilities Management,487,Southeast,GA,Mid-Market,active,Scale,187,146700,2026-05-07,2027-05-07,,tm_05,tm_10,2026-01-26
-acc_0417,Cedar Power Services Group,cedarpowerservicesgroup.example,Utilities Contracting,824,Northeast,PA,Mid-Market,prospect,,,,,,,tm_04,,2026-01-29
-acc_0418,Martinez Imaging Service Group,martinezimagingservicegroup.example,Medical Equipment Service,2906,Southeast,FL,Enterprise,prospect,,,,,,,tm_07,,2026-01-29
-acc_0419,Northgate Elevator,northgateelevator.example,Elevator & Escalator,837,Northeast,NY,Mid-Market,active,Growth,56,34300,2026-04-07,2027-04-07,,tm_06,tm_10,2026-01-31
-acc_0420,Dyer Fire & Safety Inc.,dyerfiresafety.example,Security Systems,456,West,CA,Mid-Market,active,Growth,79,47900,2026-05-20,2027-05-20,,tm_04,tm_10,2026-02-02
-acc_0421,Allied Elevator,alliedelevator.example,Elevator & Escalator,11782,Central,MO,Enterprise,prospect,,,,,,,tm_08,,2026-02-06
-acc_0422,Cedar Mechanical,cedarmechanical.example,HVAC & Plumbing,415,West,California,Mid-Market,prospect,,,,,,,tm_05,,2026-02-10
-acc_0423,Cruz & Bailey Alarm & Monitoring,cruzbaileyalarmmonitoring.example,Security Systems,78,Northeast,MA,SMB,prospect,,,,,,,tm_02,,2026-02-11
-acc_0424,Northgate Imaging Service,northgateimagingservice.example,Medical Equipment Service,27,Southeast,GA,SMB,prospect,,,,,,,tm_02,,2026-02-14
-acc_0425,Vang Telecom Contractors,vangtelecomcontractors.example,Telecom Field Services,32,West,CA,SMB,prospect,,,,,,,tm_01,,2026-02-16
-acc_0426,Sanchez Energy Services Group,sanchezenergyservicesgroup.example,Utilities Contracting,32,West,WA,SMB,active,Starter,20,8000,2026-06-08,2027-06-08,,tm_03,tm_09,2026-02-20
-acc_0427,Roberts & Ferguson Medical Systems Service,robertsfergusonmedicalsystemsservice.example,Medical Equipment Service,6594,Central,TX,Enterprise,prospect,,,,,,,tm_07,,2026-02-22
-acc_0428,Allied Climate Services Group,alliedclimateservicesgroup.example,HVAC & Plumbing,131,Northeast,NY,SMB,prospect,,,,,,,tm_03,,2026-02-23
-acc_0429,Pioneer Telecom Contractors,pioneertelecomcontractors.example,Telecom Field Services,6032,Central,Ohio,Enterprise,prospect,,,,,,,tm_08,,2026-02-23
-acc_0430,Castro Alarm & Monitoring Group,castroalarmmonitoringgroup.example,Security Systems,284,West,CA,Mid-Market,prospect,,,,,,,tm_06,,2026-03-02
-acc_0431,Cummings Plumbing & HVAC,cummingsplumbinghvac.example,HVAC & Plumbing,49,Southeast,FL,SMB,prospect,,,,,,,tm_02,,2026-03-05
-acc_0432,Silverline Alarm & Monitoring,silverlinealarmmonitoring.example,Security Systems,117,Northeast,ny,SMB,active,Starter,31,12300,2026-06-01,2027-06-01,,tm_01,tm_09,2026-03-05
-acc_0433,Pioneer Lift Services,pioneerliftservices.example,Elevator & Escalator,6186,Central,Illinois,Enterprise,prospect,,,,,,,tm_08,,2026-03-08
-acc_0434,Smith Communications,smithcommunications.example,Telecom Field Services,718,Central,IL,Mid-Market,active,Scale,286,234900,2026-06-29,2027-06-29,,tm_06,tm_10,2026-03-08
-acc_0435,Richardson & Velasquez Building Services Inc.,richardsonvelasquezbuildingservices.example,Facilities Management,232,Southeast,FL,Mid-Market,prospect,,,,,,,tm_05,,2026-03-09
-acc_0436,Prairie Facility Services LLC,prairiefacilityservices.example,Facilities Management,1999,Central,MO,Mid-Market,prospect,,,,,,,tm_04,,2026-03-13
-acc_0437,Potter & Anderson Building Services,potterandersonbuildingservices.example,Facilities Management,22,West,CA,SMB,active,Starter,25,10500,2026-06-14,2027-06-14,,tm_01,tm_09,2026-03-14
-acc_0438,Bray Telecom Contractors,braytelecomcontractors.example,Telecom Field Services,50,Central,MI,SMB,prospect,,,,,,,tm_02,,2026-03-18
-acc_0439,Stonebridge Property Maintenance,stonebridgepropertymaintenance.example,Facilities Management,476,Northeast,NY,Mid-Market,active,Scale,456,378700,2026-06-21,2027-06-21,,tm_05,tm_10,2026-03-18
-acc_0440,Alexander & Cervantes Climate Services,alexandercervantesclimateservices.example,HVAC & Plumbing,941,Southeast,FL,Mid-Market,prospect,,,,,,,tm_06,,2026-03-22
-acc_0441,Roberts Comfort Systems,robertscomfortsystems.example,HVAC & Plumbing,7031,West,CA,Enterprise,prospect,,,,,,,tm_07,,2026-03-22
-acc_0442,Diaz & Powell Biomedical LLC,diazpowellbiomedical.example,Medical Equipment Service,779,West,CA,Mid-Market,active,Growth,54,35400,2026-09-06,2027-09-06,,tm_04,tm_10,2026-03-24
-acc_0443,Hayes Lift Services,hayesliftservices.example,Elevator & Escalator,28,West,CA,SMB,active,Starter,20,9400,2026-07-02,2027-07-02,,tm_01,tm_09,2026-03-27
-acc_0444,Moore Vertical Transport,mooreverticaltransport.example,Elevator & Escalator,5107,Northeast,NJ,Enterprise,prospect,,,,,,,tm_08,,2026-03-28
-acc_0445,Powell Fiber Services,powellfiberservices.example,Telecom Field Services,59,West,CA,SMB,prospect,,,,,,,tm_01,,2026-03-31
-acc_0446,Suarez & Sellers Fiber Services Inc.,suarezsellersfiberservices.example,Telecom Field Services,728,Central,IL,Mid-Market,active,Growth,85,54500,2026-06-19,2027-06-19,,tm_05,tm_10,2026-04-06
-acc_0447,Copperfield Plumbing & HVAC,copperfieldplumbinghvac.example,HVAC & Plumbing,4299,West,Washington,Enterprise,prospect,,,,,,,tm_07,,2026-04-10
-acc_0448,Mckenzie Medical Systems Service,mckenziemedicalsystemsservice.example,Medical Equipment Service,98,Southeast,GA,SMB,prospect,,,,,,,tm_02,,2026-04-10
-acc_0449,Porter Medical Systems Service,portermedicalsystemsservice.example,Medical Equipment Service,577,Southeast,FL,Mid-Market,active,Growth,64,42000,2026-09-10,2027-09-10,,tm_05,tm_10,2026-04-13
-acc_0450,Klein Utility Services,kleinutilityservices.example,Utilities Contracting,333,West,CA,Mid-Market,prospect,,,,,,,tm_06,,2026-04-14
-acc_0451,Richardson & Padilla Vertical Transport Inc.,richardsonpadillaverticaltransport.example,Elevator & Escalator,5516,Central,TX,Enterprise,prospect,,,,,,,tm_08,,2026-04-14
-acc_0452,Northgate Alarm & Monitoring,northgatealarmmonitoring.example,Security Systems,35,Central,TX,SMB,active,Growth,49,32100,2026-06-20,2027-06-20,,tm_03,tm_09,2026-04-15
-acc_0453,Martinez Plumbing & HVAC,martinezplumbinghvac.example,HVAC & Plumbing,80,Central,IL,SMB,prospect,,,,,,,tm_02,,2026-04-16
-acc_0454,Gonzalez & Brown Imaging Service,gonzalezbrownimagingservice.example,Medical Equipment Service,1106,Northeast,PA,Mid-Market,active,Growth,111,65000,2026-06-30,2027-06-30,,tm_06,tm_10,2026-04-21
-acc_0455,Metro Lift Services,metroliftservices.example,Elevator & Escalator,886,Central,IL,Mid-Market,prospect,,,,,,,tm_06,,2026-04-21
-acc_0456,Lakeshore Line Contractors,lakeshorelinecontractors.example,Utilities Contracting,10362,Southeast,NC,Enterprise,prospect,,,,,,,tm_08,,2026-04-25
-acc_0457,Coastal Building Services,coastalbuildingservices.example,Facilities Management,628,West,CA,Mid-Market,active,Starter,24,10800,2026-09-18,2027-09-18,,tm_04,tm_10,2026-04-29
-acc_0458,Robinson Heating & Air,robinsonheatingair.example,HVAC & Plumbing,760,West,WA,Mid-Market,prospect,,,,,,,tm_04,,2026-05-01
-acc_0459,Dominguez Climate Services,dominguezclimateservices.example,HVAC & Plumbing,352,Southeast,GA,Mid-Market,active,Growth,117,73300,2026-07-12,2027-07-12,,tm_04,tm_10,2026-05-03
-acc_0460,Henry & Sims Biomedical,henrysimsbiomedical.example,Medical Equipment Service,559,Central,TX,Mid-Market,active,Growth,71,43200,2026-07-15,2027-07-15,,tm_05,tm_10,2026-05-05
-acc_0461,Brewer & Williams Climate Services Co.,brewerwilliamsclimateservices.example,HVAC & Plumbing,165,Central,OH,SMB,prospect,,,,,,,tm_01,,2026-05-06
-acc_0462,Kemp & Cunningham Mechanical,kempcunninghammechanical.example,HVAC & Plumbing,2507,West,CA,Enterprise,active,Scale,439,303800,2026-10-17,2027-10-17,,tm_08,tm_11,2026-05-06
-acc_0463,Brightpath Facility Services,brightpathfacilityservices.example,Facilities Management,84,West,CA,SMB,prospect,,,,,,,tm_02,,2026-05-07
-acc_0464,Oakridge Medical Systems Service,oakridgemedicalsystemsservice.example,Medical Equipment Service,581,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2026-05-08
-acc_0465,Frontier Facility Services Group,frontierfacilityservicesgroup.example,Facilities Management,76,Northeast,New Jersey,SMB,prospect,,,,,,,tm_02,,2026-05-14
-acc_0466,James Building Services,jamesbuildingservices.example,Facilities Management,39,Central,Illinois,SMB,prospect,,,,,,,tm_01,,2026-05-21
-acc_0467,Curry Building Services,currybuildingservices.example,Facilities Management,3508,Central,Texas,Enterprise,prospect,,,,,,,tm_08,,2026-05-24
-acc_0468,Hess Elevator,hesselevator.example,Elevator & Escalator,44,Central,TX,SMB,active,Growth,110,67800,2026-06-20,2027-06-20,,tm_01,tm_09,2026-05-24
-acc_0469,Barnes Biomedical LLC,barnesbiomedical.example,Medical Equipment Service,291,West,UT,Mid-Market,prospect,,,,,,,tm_05,,2026-05-25
-acc_0470,Prairie Utility Services Co.,prairieutilityservices.example,Utilities Contracting,933,Central,OH,Mid-Market,active,Growth,70,43100,2026-08-01,2027-08-01,,tm_04,tm_10,2026-05-27
-acc_0471,Elliott Property Maintenance,elliottpropertymaintenance.example,Facilities Management,80,Northeast,NJ,SMB,prospect,,,,,,,tm_01,,2026-05-29
-acc_0472,Harborview Network Services,harborviewnetworkservices.example,Telecom Field Services,3663,Central,MN,Enterprise,prospect,,,,,,,tm_07,,2026-05-30
-acc_0473,Lakeshore Power Services,lakeshorepowerservices.example,Utilities Contracting,64,Central,OH,SMB,prospect,,,,,,,tm_03,,2026-05-31
-acc_0474,Coastal Communications,coastalcommunications.example,Telecom Field Services,684,Central,IL,Mid-Market,active,Growth,98,53900,2026-10-11,2027-10-11,,tm_05,tm_10,2026-06-01
-acc_0475,Reynolds & Gibson Fiber Services,reynoldsgibsonfiberservices.example,Telecom Field Services,67,Northeast,PA,SMB,active,Starter,15,6300,2026-07-07,2027-07-07,,tm_03,tm_09,2026-06-04
-acc_0476,Chambers & Marsh Power Services Inc.,chambersmarshpowerservices.example,Utilities Contracting,36,Northeast,MA,SMB,active,Growth,81,51500,2026-08-17,2027-08-17,,tm_03,tm_09,2026-06-05
-acc_0477,Sanders & Marquez Plumbing & HVAC,sandersmarquezplumbinghvac.example,HVAC & Plumbing,4410,Southeast,FL,Enterprise,prospect,,,,,,,tm_08,,2026-06-08
-acc_0478,Macdonald & Hart Energy Services,macdonaldhartenergyservices.example,Utilities Contracting,88,Central,TX,SMB,active,Starter,21,10000,2026-07-19,2027-07-19,,tm_01,tm_09,2026-06-14
-acc_0479,Brown & Taylor Line Contractors,browntaylorlinecontractors.example,,5080,Northeast,NJ,Enterprise,prospect,,,,,,,tm_08,,2026-06-15
-acc_0480,Cedar Property Maintenance,cedarpropertymaintenance.example,Facilities Management,123,Southeast,North Carolina,SMB,prospect,,,,,,,tm_02,,2026-06-16
-acc_0481,Evergreen Biomedical,evergreenbiomedical.example,Medical Equipment Service,7179,West,CA,Enterprise,prospect,,,,,,,tm_08,,2026-06-17
-acc_0482,Gordon Facility Services,gordonfacilityservices.example,Facilities Management,5241,Northeast,PA,Enterprise,prospect,,,,,,,tm_08,,2026-06-17
-acc_0483,Perez & Adams Energy Services Co.,perezadamsenergyservices.example,Utilities Contracting,6278,Central,TX,Enterprise,prospect,,,,,,,tm_08,,2026-06-23
-acc_0484,Barnes & Cruz Biomedical,barnescruzbiomedical.example,Medical Equipment Service,76,West,WA,SMB,active,Starter,25,11300,2026-08-27,2027-08-27,,tm_03,tm_09,2026-06-25
-acc_0485,Summit Facilities Group Co.,summitfacilitiesgroup.example,Facilities Management,50,Northeast,NY,SMB,prospect,,,,,,,tm_02,,2026-06-26
-acc_0486,Lakeshore Fiber Services Co.,lakeshorefiberservices.example,Telecom Field Services,89,West,CA,SMB,active,Starter,21,9400,2026-08-29,2027-08-29,,tm_01,tm_09,2026-06-29
-acc_0487,Waller Clinical Engineering,wallerclinicalengineering.example,Medical Equipment Service,5972,Northeast,NY,Enterprise,prospect,,,,,,,tm_07,,2026-07-04
-acc_0488,Summit Alarm & Monitoring Co.,summitalarmmonitoring.example,Security Systems,702,Central,TX,Mid-Market,prospect,,,,,,,tm_06,,2026-07-06
-acc_0489,Boyle & Atkinson Communications,boyleatkinsoncommunications.example,Telecom Field Services,49,West,CA,SMB,prospect,,,,,,,tm_01,,2026-07-09
-acc_0490,Moreno Facility Services Group,morenofacilityservicesgroup.example,Facilities Management,564,Northeast,NY,Mid-Market,prospect,,,,,,,tm_05,,2026-07-09
-acc_0491,Cook Facilities Group,cookfacilitiesgroup.example,Facilities Management,1511,Central,IL,Mid-Market,active,Growth,107,58800,2026-11-16,2027-11-16,,tm_06,tm_10,2026-07-10
-acc_0492,Watson Heating & Air Inc.,watsonheatingair.example,HVAC & Plumbing,927,Northeast,NY,Mid-Market,prospect,,,,,,,tm_05,,2026-07-11
-acc_0493,Kelley Integrated Security,kelleyintegratedsecurity.example,Security Systems,636,West,California,Mid-Market,active,Starter,33,15200,2026-09-27,2027-09-27,,tm_04,tm_10,2026-07-12
-acc_0494,Lakeshore Telecom Contractors,lakeshoretelecomcontractors.example,Telecom Field Services,64,Central,TX.,SMB,active,Starter,27,11700,2026-08-09,2027-08-09,,tm_01,tm_09,2026-07-12
-acc_0495,Patterson & Ross Communications,pattersonrosscommunications.example,Telecom Field Services,86,Southeast,Tennessee,SMB,prospect,,,,,,,tm_01,,2026-07-14
-acc_0496,Perry Vertical Transport,perryverticaltransport.example,Elevator & Escalator,8809,West,CA,Enterprise,prospect,,,,,,,tm_07,,2026-07-15
-acc_0497,Howard Property Maintenance,howardpropertymaintenance.example,Facilities Management,357,Northeast,NY,Mid-Market,active,Growth,52,34000,2026-11-15,2027-11-15,,tm_05,tm_10,2026-07-18
-acc_0498,Cedar Climate Services Inc.,cedarclimateservices.example,HVAC & Plumbing,53,Southeast,VA,SMB,active,Starter,33,13800,2026-10-13,2027-10-13,,tm_01,tm_09,2026-07-23
-acc_0499,Kelly Network Services,kellynetworkservices.example,Telecom Field Services,442,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2026-07-23
-acc_0500,Pacheco Facility Services,pachecofacilityservices.example,Facilities Management,1297,Southeast,NC,Mid-Market,prospect,,,,,,,tm_05,,2026-07-24
-acc_0501,Sexton Plumbing & HVAC,sextonplumbinghvac.example,HVAC & Plumbing,15342,Southeast,NC,Enterprise,prospect,,,,,,,tm_08,,2026-07-26
-acc_0502,Burns Fiber Services,burnsfiberservices.example,Telecom Field Services,201,Southeast,VA,Mid-Market,prospect,,,,,,,tm_06,,2026-07-29
-acc_0503,Pioneer Alarm & Monitoring Co.,pioneeralarmmonitoring.example,Security Systems,709,West,WA,Mid-Market,active,Growth,78,43800,2026-09-14,2027-09-14,,tm_06,tm_10,2026-08-01
-acc_0504,Silverline Telecom Contractors,silverlinetelecomcontractors.example,Telecom Field Services,82,Southeast,GA,SMB,prospect,,,,,,,tm_01,,2026-08-01
-acc_0505,Smith Fire & Safety,smithfiresafety.example,Security Systems,518,West,CA,Mid-Market,prospect,,,,,,,tm_06,,2026-08-01
-acc_0506,Hernandez Medical Systems Service Inc.,hernandezmedicalsystemsservice.example,Medical Equipment Service,47,Northeast,PA,SMB,prospect,,,,,,,tm_02,,2026-08-02
-acc_0507,Stewart & Woods Telecom Contractors Group,stewartwoodstelecomcontractorsgroup.example,Telecom Field Services,787,Southeast,FL,Mid-Market,active,Starter,14,5900,2026-10-24,2027-10-24,,tm_06,tm_10,2026-08-02
-acc_0508,Howard Medical Systems Service,howardmedicalsystemsservice.example,Medical Equipment Service,893,Northeast,nj,Mid-Market,prospect,,,,,,,tm_04,,2026-08-09
-acc_0509,Evergreen Security,evergreensecurity.example,Security Systems,96,Northeast,NY,SMB,prospect,,,,,,,tm_02,,2026-08-11
-acc_0510,Cobb Fire & Safety,cobbfiresafety.example,Security Systems,31,Southeast,florida,SMB,active,Starter,15,6100,2026-09-17,2027-09-17,,tm_02,tm_09,2026-08-14
-acc_0511,Wallace & Liu Mechanical,wallaceliumechanical.example,HVAC & Plumbing,96,Central,OH,SMB,prospect,,,,,,,tm_01,,2026-08-14
-acc_0512,Miller Building Services,millerbuildingservices.example,Facilities Management,1446,Northeast,NJ,Mid-Market,prospect,,,,,,,tm_04,,2026-08-17
-acc_0513,Brightpath Utility Services Co.,brightpathutilityservices.example,Utilities Contracting,2000,Central,MN,Enterprise,prospect,,,,,,,tm_08,,2026-08-18
-acc_0514,Wallace Comfort Systems,wallacecomfortsystems.example,HVAC & Plumbing,582,West,ca,Mid-Market,active,Scale,579,471000,2026-10-22,2027-10-22,,tm_04,tm_10,2026-08-19
-acc_0515,Ward & Martin Mechanical LLC,wardmartinmechanical.example,HVAC & Plumbing,3405,West,CA,Enterprise,prospect,,,,,,,tm_07,,2026-08-23
-acc_0516,Cruz & Smith Integrated Security,cruzsmithintegratedsecurity.example,Security Systems,8127,Southeast,Virginia,Enterprise,prospect,,,,,,,tm_07,,2026-08-24
-acc_0517,Davis Fiber Services,davisfiberservices.example,Telecom Field Services,112,West,CA,SMB,prospect,,,,,,,tm_02,,2026-08-27
-acc_0518,Lee & Johnson Building Services,leejohnsonbuildingservices.example,Facilities Management,4636,West,CA,Enterprise,prospect,,,,,,,tm_08,,2026-08-27
-acc_0519,Spencer Integrated Security,spencerintegratedsecurity.example,Security Systems,359,Central,MI,Mid-Market,prospect,,,,,,,tm_04,,2026-08-30
-acc_0520,Garcia Facilities Group Group,garciafacilitiesgroupgroup.example,Facilities Management,93,Central,TX,SMB,prospect,,,,,,,tm_03,,2026-09-04
-acc_0521,United Network Services,unitednetworkservices.example,Telecom Field Services,47,West,Oregon,SMB,prospect,,,,,,,tm_03,,2026-09-04
-acc_0522,Collins Security Inc.,collinssecurity.example,Security Systems,55,Southeast,VA,SMB,prospect,,,,,,,tm_02,,2026-09-05
-acc_0523,Martinez & Thomas Utility Services,martinezthomasutilityservices.example,Utilities Contracting,6803,Central,MI,Enterprise,prospect,,,,,,,tm_08,,2026-09-10
-acc_0524,Harborview Fiber Services,harborviewfiberservices.example,Telecom Field Services,384,Southeast,FL,Mid-Market,prospect,,,,,,,tm_05,,2026-09-11
-acc_0525,Pena Mechanical,penamechanical.example,HVAC & Plumbing,2695,Southeast,TN,Enterprise,prospect,,,,,,,tm_08,,2026-09-12
-acc_0526,Powers Facility Services,powersfacilityservices.example,Facilities Management,164,Southeast,FL,SMB,prospect,,,,,,,tm_01,,2026-09-12
-acc_0527,Miller Facilities Group LLC,millerfacilitiesgroup.example,Facilities Management,43,Southeast,VA,SMB,prospect,,,,,,,tm_02,,2026-09-14
-acc_0528,Watson & Reed Telecom Contractors Co.,watsonreedtelecomcontractors.example,Telecom Field Services,3151,Southeast,FL,Enterprise,prospect,,,,,,,tm_07,,2026-09-18
-acc_0529,Williams & Johnson Network Services,williamsjohnsonnetworkservices.example,Telecom Field Services,76,West,OR,SMB,prospect,,,,,,,tm_01,,2026-09-20
-acc_0530,Webb & Krueger Climate Services,webbkruegerclimateservices.example,HVAC & Plumbing,1023,Central,TX,Mid-Market,prospect,,,,,,,tm_06,,2026-09-22
-acc_0531,Hoffman Fiber Services,hoffmanfiberservices.example,Telecom Field Services,217,Northeast,PA,Mid-Market,prospect,,,,,,,tm_04,,2026-09-23
-acc_0532,Pinecrest Heating & Air,pinecrestheatingair.example,HVAC & Plumbing,99,Southeast,TN,SMB,active,Starter,26,11100,2026-11-29,2027-11-29,,tm_03,tm_09,2026-09-23
-acc_0533,Carrillo Comfort Systems,carrillocomfortsystems.example,HVAC & Plumbing,593,Southeast,NC,Mid-Market,prospect,,,,,,,tm_04,,2026-09-27
-acc_0534,Schmidt & Cooper Comfort Systems Group,schmidtcoopercomfortsystemsgroup.example,HVAC & Plumbing,61,Northeast,NY,SMB,active,Growth,104,63200,2026-11-24,2027-11-24,,tm_01,tm_09,2026-09-28
-acc_0535,Northgate Power Services Group,northgatepowerservicesgroup.example,Utilities Contracting,55,Southeast,FL,SMB,prospect,,,,,,,tm_02,,2026-09-29
-acc_0536,Douglas Biomedical Co.,douglasbiomedical.example,Medical Equipment Service,595,Central,OH,Mid-Market,prospect,,,,,,,tm_04,,2026-10-03
-acc_0537,Tri-County Facilities Group,tricountyfacilitiesgroup.example,Facilities Management,270,West,OR,Mid-Market,prospect,,,,,,,tm_04,,2026-10-04
-acc_0538,Westbrook Integrated Security,westbrookintegratedsecurity.example,Security Systems,42,Central,IL,SMB,prospect,,,,,,,tm_03,,2026-10-04
-acc_0539,Rodriguez Vertical Transport LLC,rodriguezverticaltransport.example,Elevator & Escalator,318,Northeast,New York,Mid-Market,prospect,,,,,,,tm_04,,2026-10-06
-acc_0540,Munoz Utility Services,munozutilityservices.example,Utilities Contracting,51,West,CO,SMB,prospect,,,,,,,tm_03,,2026-10-07
-acc_0541,Northgate Plumbing & HVAC,northgateplumbinghvac.example,HVAC & Plumbing,104,Northeast,Pennsylvania,SMB,prospect,,,,,,,tm_02,,2026-10-07
-acc_0542,Cedar Facilities Group,cedarfacilitiesgroup.example,Facilities Management,9035,West,CA,Enterprise,prospect,,,,,,,tm_08,,2026-10-12
-acc_0543,Prince Facility Services,princefacilityservices.example,Facilities Management,32,Central,TX,SMB,prospect,,,,,,,tm_02,,2026-10-12
-acc_0544,Patterson Utility Services LLC,pattersonutilityservices.example,Utilities Contracting,60,Northeast,MA,SMB,prospect,,,,,,,tm_02,,2026-10-13
-acc_0545,Golden Comfort Systems Group,goldencomfortsystemsgroup.example,HVAC & Plumbing,3971,Southeast,VA,Enterprise,prospect,,,,,,,tm_08,,2026-10-14
-acc_0546,Tri-County Power Services,tricountypowerservices.example,Utilities Contracting,3648,Northeast,PA,Enterprise,prospect,,,,,,,tm_08,,2026-10-14
-acc_0547,Silverline Fiber Services Co.,silverlinefiberservices.example,Telecom Field Services,366,Northeast,NY,Mid-Market,prospect,,,,,,,tm_04,,2026-10-15
-acc_0548,Hayes Security Co.,hayessecurity.example,Security Systems,564,Southeast,GA,Mid-Market,prospect,,,,,,,tm_06,,2026-10-16
-acc_0549,Edwards Elevator,edwardselevator.example,Elevator & Escalator,664,Northeast,NY,Mid-Market,prospect,,,,,,,tm_04,,2026-10-17
-acc_0550,Davis & Hernandez Property Maintenance,davishernandezpropertymaintenance.example,Facilities Management,41,Northeast,NY,SMB,prospect,,,,,,,tm_02,,2026-10-24
-acc_0551,Wood & Terry Line Contractors,woodterrylinecontractors.example,,43,Southeast,GA,SMB,prospect,,,,,,,tm_01,,2026-10-26
-acc_0552,Evergreen Medical Systems Service,evergreenmedicalsystemsservice.example,Medical Equipment Service,143,Northeast,NJ,SMB,prospect,,,,,,,tm_02,,2026-10-28
-acc_0553,Gonzalez Energy Services Co.,gonzalezenergyservices.example,Utilities Contracting,73,Southeast,GA,SMB,prospect,,,,,,,tm_02,,2026-10-28
-acc_0554,Scott & Mccormick Utility Services,scottmccormickutilityservices.example,Utilities Contracting,70,West,WA,SMB,prospect,,,,,,,tm_03,,2026-11-01
-acc_0555,Frontier Biomedical,frontierbiomedical.example,Medical Equipment Service,60,Central,Illinois,SMB,prospect,,,,,,,tm_03,,2026-11-02
-acc_0556,Hamilton & Knight Vertical Transport,hamiltonknightverticaltransport.example,Elevator & Escalator,48,Central,MN,SMB,prospect,,,,,,,tm_03,,2026-11-03
-acc_0557,Williams Power Services Group,williamspowerservicesgroup.example,Utilities Contracting,89,Central,IL,SMB,prospect,,,,,,,tm_02,,2026-11-03
-acc_0558,Garrison Security LLC,garrisonsecurity.example,Security Systems,4401,Central,tx,Enterprise,prospect,,,,,,,tm_08,,2026-11-04
-acc_0559,Tri-County Integrated Security,tricountyintegratedsecurity.example,Security Systems,694,Central,MI,Mid-Market,prospect,,,,,,,tm_04,,2026-11-05
-acc_0560,Granite Security,granitesecurity.example,Security Systems,7103,West,CA,Enterprise,prospect,,,,,,,tm_07,,2026-11-11
-acc_0561,Coastal Comfort Systems,coastalcomfortsystems.example,HVAC & Plumbing,112,Northeast,PA,SMB,prospect,,,,,,,tm_03,,2026-11-13
+acc_0001,Redline Mechanical,redlinemechanical.example.com,HVAC & Plumbing,52,Central,MI,SMB,active,Starter,24,11300,2021-06-02,2027-06-02,,tm_01,tm_09,2020-12-08
+acc_0002,Lee & Walker Vertical Transport,leewalkerverticaltransport.example.com,Elevator & Escalator,310,Central,TX,Mid-Market,churned,Starter,17,7000,2021-06-26,2025-06-26,2025-06-26,tm_05,tm_10,2020-12-15
+acc_0003,Evergreen Plumbing & HVAC,evergreenplumbinghvac.example.com,HVAC & Plumbing,131,Southeast,FL,SMB,active,Starter,24,9900,2021-06-10,2027-06-10,,tm_02,tm_09,2021-01-01
+acc_0004,Bluewater Biomedical,bluewaterbiomedical.example.com,Medical Equipment Service,48,Southeast,VA,SMB,active,Starter,27,12200,2021-07-20,2027-07-20,,tm_02,tm_09,2021-02-02
+acc_0005,Copperfield Heating & Air,copperfieldheatingair.example.com,HVAC & Plumbing,2675,Northeast,NJ,Enterprise,active,Scale,483,366500,2021-07-11,2027-07-11,,tm_08,tm_11,2021-02-21
+acc_0006,Bluewater Comfort Systems,bluewatercomfortsystems.example.com,HVAC & Plumbing,5201,Northeast,NJ,Enterprise,active,Scale,375,286600,2021-07-10,2027-07-10,,tm_07,tm_11,2021-03-18
+acc_0007,Rios Communications,rioscommunications.example.com,Telecom Field Services,9357,West,CO,Enterprise,active,Growth,138,90900,2021-06-29,2027-06-29,,tm_07,tm_11,2021-03-21
+acc_0008,Allied Communications,alliedcommunications.example.com,Telecom Field Services,4330,West,CA,Enterprise,active,Scale,308,249100,2021-08-17,2027-08-17,,tm_07,tm_11,2021-03-26
+acc_0009,Cedar Elevator,cedarelevator.example.com,Elevator & Escalator,97,Central,OH,SMB,churned,Starter,26,12200,2021-08-23,2025-08-23,2025-08-23,tm_02,tm_09,2021-03-31
+acc_0010,Pioneer Network Services Co.,pioneernetworkservices.example.com,Telecom Field Services,4748,Northeast,Massachusetts,Enterprise,active,Scale,205,161000,2021-07-25,2027-07-25,,tm_07,tm_11,2021-04-03
+acc_0011,Frontier Mechanical,frontiermechanical.example.com,HVAC & Plumbing,4955,West,OR,Enterprise,active,Scale,371,290700,2021-10-22,2027-10-22,,tm_08,tm_11,2021-04-12
+acc_0012,Henderson Facility Services,hendersonfacilityservices.example.com,Facilities Management,2407,Northeast,New York,Enterprise,active,Growth,144,90700,2021-06-20,2027-06-20,,tm_07,tm_11,2021-04-28
+acc_0013,Oakridge Clinical Engineering,oakridgeclinicalengineering.example.com,Medical Equipment Service,428,Northeast,PA,Mid-Market,active,Growth,74,45800,2021-11-02,2027-11-02,,tm_04,tm_10,2021-05-06
+acc_0014,Granite Communications,granitecommunications.example.com,Telecom Field Services,305,Northeast,NJ,Mid-Market,active,Growth,91,56000,2021-08-09,2027-08-09,,tm_06,tm_10,2021-05-09
+acc_0015,Hansen & Mahoney Building Services,hansenmahoneybuildingservices.example.com,Facilities Management,1079,Central,IL,Mid-Market,churned,Growth,115,64500,2021-10-20,2026-10-20,2026-10-20,tm_05,tm_10,2021-05-16
+acc_0016,Hickman & Mitchell Facility Services,hickmanmitchellfacilityservices.example.com,Facilities Management,3625,Central,TX.,Enterprise,active,Scale,443,328800,2021-06-28,2027-06-28,,tm_08,tm_11,2021-05-20
+acc_0017,Banks Property Maintenance LLC,bankspropertymaintenance.example.com,Facilities Management,111,Northeast,Pennsylvania,SMB,active,Starter,20,7900,2021-11-23,2027-11-23,,tm_01,tm_09,2021-06-03
+acc_0018,Quinn Property Maintenance,quinnpropertymaintenance.example.com,Facilities Management,57,West,CA,SMB,active,Starter,36,14900,2021-08-29,2027-08-29,,tm_03,tm_09,2021-06-04
+acc_0019,Nicholson Utility Services,nicholsonutilityservices.example.com,Utilities Contracting,1486,Central,MI,Mid-Market,churned,Starter,25,10500,2021-07-07,2025-07-07,2025-07-07,tm_05,tm_10,2021-06-07
+acc_0020,Lakeshore Heating & Air LLC,lakeshoreheatingair.example.com,HVAC & Plumbing,337,Northeast,New Jersey,Mid-Market,active,Starter,23,10900,2021-12-06,2026-12-06,,tm_04,tm_10,2021-06-09
+acc_0021,Flores Imaging Service Inc.,floresimagingservice.example.com,Medical Equipment Service,569,Northeast,NY,Mid-Market,active,Growth,103,66200,2021-07-29,2027-07-29,,tm_04,tm_10,2021-06-20
+acc_0022,Allied Property Maintenance,alliedpropertymaintenance.example.com,Facilities Management,2859,West,WA,Enterprise,active,Scale,524,382100,2021-08-05,2027-08-05,,,tm_11,2021-06-23
+acc_0023,Thompson & Davis Security Co.,thompsondavissecurity.example.com,Security Systems,61,Southeast,FL,SMB,active,Starter,21,9700,2021-08-18,2027-08-18,,tm_03,tm_09,2021-06-24
+acc_0024,Bluewater Alarm & Monitoring,bluewateralarmmonitoring.example.com,Security Systems,175,Northeast,MA,SMB,active,Starter,21,8800,2021-12-07,2026-12-07,,tm_02,tm_09,2021-07-16
+acc_0025,Jones Property Maintenance,jonespropertymaintenance.example.com,Facilities Management,70,Central,IL,SMB,churned,Starter,27,12800,2021-09-24,2026-09-24,2026-09-24,tm_03,tm_09,2021-08-19
+acc_0026,Garrett & Wolfe Mechanical,garrettwolfemechanical.example.com,HVAC & Plumbing,2817,Southeast,FL,Enterprise,active,Scale,566,444200,2021-12-29,2026-12-29,,tm_07,tm_11,2021-08-25
+acc_0027,Brown Energy Services,brownenergyservices.example.com,Utilities Contracting,339,Central,Texas,Mid-Market,active,Growth,79,50700,2021-12-19,2026-12-19,,tm_04,tm_10,2021-09-03
+acc_0028,Westbrook Facility Services LLC,westbrookfacilityservices.example.com,Facilities Management,427,Southeast,Florida,Mid-Market,active,Scale,369,272200,2022-01-10,2027-01-10,,tm_05,tm_10,2021-09-20
+acc_0029,Bridges & Ferrell Imaging Service Group,bridgesferrellimagingservicegroup.example.com,Medical Equipment Service,1031,Southeast,FL,Mid-Market,churned,Scale,351,254700,2022-04-04,2026-04-04,2026-04-04,tm_06,tm_10,2021-09-23
+acc_0030,Robinson Climate Services,robinsonclimateservices.example.com,HVAC & Plumbing,893,Northeast,New York,Mid-Market,active,Growth,109,71400,2022-01-17,2027-01-17,,tm_05,tm_10,2021-10-01
+acc_0031,Anderson Security,andersonsecurity.example.com,Security Systems,901,Southeast,GA,Mid-Market,active,Growth,78,49700,2022-02-13,2027-02-13,,tm_06,tm_10,2021-10-09
+acc_0032,Martin & Lucas Fire & Safety,martinlucasfiresafety.example.com,Security Systems,5264,Northeast,MA,Enterprise,active,Scale,447,357100,2022-01-02,2027-01-02,,tm_07,tm_11,2021-10-11
+acc_0033,Jordan Telecom Contractors,jordantelecomcontractors.example.com,Telecom Field Services,31,West,CA,SMB,active,Starter,24,11400,2022-03-29,2027-03-29,,tm_03,tm_09,2021-10-12
+acc_0034,Walker & Strong Line Contractors,walkerstronglinecontractors.example.com,Utilities Contracting,75,West,CA,SMB,active,Starter,27,11500,2022-02-12,2027-02-12,,tm_01,tm_09,2021-10-26
+acc_0035,Dominguez & Adams Property Maintenance,dominguezadamspropertymaintenance.example.com,Facilities Management,1999,Central,IL,Mid-Market,active,Growth,100,57600,2022-01-27,2027-01-27,,tm_04,tm_10,2021-11-02
+acc_0036,Rodriguez Biomedical,rodriguezbiomedical.example.com,Medical Equipment Service,118,Southeast,Florida,SMB,active,Starter,32,14300,2022-01-11,2027-01-11,,tm_03,tm_09,2021-11-13
+acc_0037,Harborview Climate Services,harborviewclimateservices.example.com,HVAC & Plumbing,48,Northeast,NJ,SMB,active,Starter,21,10000,2022-01-16,2027-01-16,,tm_02,tm_09,2021-11-19
+acc_0038,Gonzalez Network Services Co.,gonzaleznetworkservices.example.com,Telecom Field Services,90,Northeast,PA,SMB,active,Growth,108,62800,2022-02-05,2027-02-05,,tm_01,tm_09,2021-11-22
+acc_0039,Wagner & Bryant Fiber Services,wagnerbryantfiberservices.example.com,Telecom Field Services,44,Northeast,PA,SMB,churned,Starter,38,15900,2022-04-05,2025-04-05,2025-04-05,,tm_09,2021-11-27
+acc_0040,Johnson Fiber Services Inc.,johnsonfiberservices.example.com,Telecom Field Services,798,Central,Ohio,Mid-Market,active,Starter,16,7400,2022-02-05,2027-02-05,,tm_06,tm_10,2021-12-13
+acc_0041,Northgate Mechanical,northgatemechanical.example.com,HVAC & Plumbing,757,Southeast,FL,Mid-Market,churned,Starter,19,8900,2022-06-10,2025-06-10,2025-06-10,tm_06,tm_10,2021-12-17
+acc_0042,Roberts Facility Services LLC,robertsfacilityservices.example.com,Facilities Management,62,Southeast,Florida,SMB,active,Starter,23,10200,2022-01-22,2027-01-22,,tm_03,tm_09,2021-12-21
+acc_0043,Patriot Security,patriotsecurity.example.com,Security Systems,5569,Central,TX,Enterprise,active,Growth,84,54100,2022-05-08,2027-05-08,,tm_07,tm_11,2022-01-08
+acc_0044,Pioneer Comfort Systems Co.,pioneercomfortsystems.example.com,HVAC & Plumbing,105,Southeast,FL,SMB,active,Growth,88,56900,2022-05-24,2027-05-24,,tm_03,tm_09,2022-01-28
+acc_0045,Riverbend Climate Services,riverbendclimateservices.example.com,HVAC & Plumbing,8520,Northeast,NY,Enterprise,active,Scale,593,484100,2022-03-29,2027-03-29,,tm_08,tm_11,2022-01-31
+acc_0046,Gonzalez Property Maintenance Co.,gonzalezpropertymaintenance.example.com,Facilities Management,87,Southeast,FL,SMB,active,Starter,23,10300,2022-05-03,2027-05-03,,tm_01,tm_09,2022-02-04
+acc_0047,White Mechanical,whitemechanical.example.com,HVAC & Plumbing,260,Central,TX,Mid-Market,churned,Growth,90,57800,2022-03-27,2026-03-27,2026-03-27,tm_06,tm_10,2022-02-06
+acc_0048,Aguilar Line Contractors,aguilarlinecontractors.example.com,Utilities Contracting,760,West,CA,Mid-Market,active,Growth,75,45400,2022-06-20,2027-06-20,,tm_05,tm_10,2022-02-09
+acc_0049,Evergreen Fire & Safety,evergreenfiresafety.example.com,Security Systems,8082,Central,OH,Enterprise,active,Scale,303,220100,2022-08-30,2027-08-30,,tm_08,tm_11,2022-02-19
+acc_0050,Silverline Lift Services Group,silverlineliftservicesgroup.example.com,Elevator & Escalator,340,Southeast,FL,Mid-Market,active,Growth,94,60700,2022-05-03,2027-05-03,,,tm_10,2022-02-20
+acc_0051,Frontier Medical Systems Service,frontiermedicalsystemsservice.example.com,Medical Equipment Service,550,West,Arizona,Mid-Market,active,Growth,99,64300,2022-04-21,2027-04-21,,tm_05,tm_10,2022-03-01
+acc_0052,Pioneer Building Services,pioneerbuildingservices.example.com,Facilities Management,128,Southeast,NC,SMB,churned,Starter,25,11300,2022-09-16,2025-09-16,2025-09-16,tm_03,tm_09,2022-03-01
+acc_0053,Nelson Clinical Engineering,nelsonclinicalengineering.example.com,Medical Equipment Service,100,West,AZ,SMB,churned,Starter,30,13900,2022-08-21,2025-08-21,2025-08-21,tm_02,tm_09,2022-03-13
+acc_0054,Floyd & Warren Property Maintenance,floydwarrenpropertymaintenance.example.com,Facilities Management,5770,Northeast,NJ,Enterprise,active,Scale,551,452300,2022-04-18,2027-04-18,,tm_08,tm_11,2022-03-16
+acc_0055,Lakeshore Mechanical,lakeshoremechanical.example.com,HVAC & Plumbing,5129,Central,OH,Enterprise,churned,Growth,78,48200,2022-06-16,2026-06-16,2026-06-16,tm_07,tm_11,2022-03-31
+acc_0056,Espinoza Facilities Group Group,espinozafacilitiesgroupgroup.example.com,Facilities Management,9677,Central,Texas,Enterprise,active,Scale,364,297100,2022-10-03,2027-10-03,,tm_08,tm_11,2022-04-06
+acc_0057,Liu Network Services Co.,liunetworkservices.example.com,Telecom Field Services,1244,Central,TX,Mid-Market,churned,Starter,30,14400,2022-08-15,2025-08-15,2025-08-15,tm_04,tm_10,2022-04-07
+acc_0058,Patriot Heating & Air,patriotheatingair.example.com,HVAC & Plumbing,544,Northeast,NY,Mid-Market,churned,Growth,110,69900,2022-06-04,2026-06-04,2026-06-04,tm_06,tm_10,2022-04-10
+acc_0059,Mack Clinical Engineering,mackclinicalengineering.example.com,Medical Equipment Service,4016,West,California,Enterprise,active,Scale,508,417600,2022-08-04,2027-08-04,,tm_07,tm_11,2022-04-18
+acc_0060,Bowman & Ford Power Services,bowmanfordpowerservices.example.com,Utilities Contracting,55,Southeast,VA,SMB,churned,Starter,28,12900,2022-07-26,2026-07-26,2026-07-26,tm_01,tm_09,2022-04-21
+acc_0061,Chapman & Morgan Network Services Co.,chapmanmorgannetworkservices.example.com,Telecom Field Services,3713,West,CA,Enterprise,active,Growth,91,55300,2022-10-27,2027-10-27,,tm_08,tm_11,2022-04-24
+acc_0062,Perez & Brooks Lift Services,perezbrooksliftservices.example.com,Elevator & Escalator,3871,Northeast,NY,Enterprise,active,Scale,472,363600,2022-07-14,2027-07-14,,tm_08,tm_11,2022-04-24
+acc_0063,Stonebridge Heating & Air,stonebridgeheatingair.example.com,HVAC & Plumbing,602,Northeast,MA,Mid-Market,active,Scale,398,312500,2022-09-27,2027-09-27,,tm_04,tm_10,2022-05-05
+acc_0064,Chen & Smith Comfort Systems,chensmithcomfortsystems.example.com,HVAC & Plumbing,137,Central,tx,SMB,active,Starter,18,8400,2022-07-27,2027-07-27,,tm_01,tm_09,2022-05-08
+acc_0065,Collins Alarm & Monitoring,collinsalarmmonitoring.example.com,Security Systems,93,Northeast,NJ,SMB,churned,Starter,25,10500,2022-09-26,2025-09-26,2025-09-26,tm_03,tm_09,2022-05-21
+acc_0066,Stonebridge Integrated Security,stonebridgeintegratedsecurity.example.com,Security Systems,3502,Southeast,SC,Enterprise,active,Scale,392,312800,2022-11-03,2027-11-03,,tm_07,tm_11,2022-05-23
+acc_0067,Pioneer Fiber Services Group,pioneerfiberservicesgroup.example.com,Telecom Field Services,74,Northeast,PA,SMB,churned,Growth,77,46600,2022-09-21,2025-09-21,2025-09-21,tm_02,tm_09,2022-05-25
+acc_0068,Allied Building Services Group,alliedbuildingservicesgroup.example.com,Facilities Management,15157,West,CO,Enterprise,active,Growth,87,54300,2022-09-17,2027-09-17,,tm_07,tm_11,2022-06-01
+acc_0069,Morales & Nichols Plumbing & HVAC,moralesnicholsplumbinghvac.example.com,HVAC & Plumbing,23,Northeast,NY,SMB,active,Growth,112,72100,2022-11-26,2027-11-26,,tm_01,tm_09,2022-06-01
+acc_0070,Evergreen Comfort Systems,evergreencomfortsystems.example.com,HVAC & Plumbing,49,Northeast,NJ,SMB,active,Starter,20,9300,2022-08-14,2027-08-14,,tm_01,tm_09,2022-06-21
+acc_0071,Evergreen Property Maintenance Inc.,evergreenpropertymaintenance.example.com,Facilities Management,60,Southeast,FL,SMB,active,Growth,72,46500,2022-12-10,2026-12-10,,tm_03,tm_09,2022-06-24
+acc_0072,Allied Building Services,alliedbuildingservices.example.com,Facilities Management,931,West,Colorado,Mid-Market,active,Growth,72,44000,2022-08-23,2027-08-23,,tm_04,tm_10,2022-06-27
+acc_0073,Morris Biomedical,morrisbiomedical.example.com,Medical Equipment Service,362,Southeast,VA,Mid-Market,active,Growth,90,51900,2022-10-17,2027-10-17,,tm_06,tm_10,2022-06-28
+acc_0074,Stonebridge Fiber Services,stonebridgefiberservices.example.com,Telecom Field Services,30,West,AZ,SMB,active,Starter,21,8800,2022-10-15,2027-10-15,,tm_03,tm_09,2022-06-29
+acc_0075,Westbrook Facilities Group,westbrookfacilitiesgroup.example.com,Facilities Management,721,West,CA,Mid-Market,active,Starter,18,8200,2023-01-01,2027-01-01,,tm_06,tm_10,2022-07-10
+acc_0076,Neal & Wallace Heating & Air,nealwallaceheatingair.example.com,HVAC & Plumbing,540,Southeast,NC,Mid-Market,active,Scale,521,388300,2022-12-06,2026-12-06,,,tm_10,2022-07-27
+acc_0077,Guzman Vertical Transport,guzmanverticaltransport.example.com,Elevator & Escalator,287,Northeast,PA,Mid-Market,active,Growth,92,56400,2023-02-27,2027-02-27,,tm_04,tm_10,2022-08-16
+acc_0078,Silverline Network Services,silverlinenetworkservices.example.com,Telecom Field Services,1999,Central,IL,Mid-Market,churned,Growth,92,58700,2022-09-26,2026-09-26,2026-09-26,tm_05,tm_10,2022-08-20
+acc_0079,Brown & Carter Property Maintenance,browncarterpropertymaintenance.example.com,Facilities Management,701,West,CO,Mid-Market,active,Scale,283,222700,2022-12-12,2026-12-12,,tm_06,tm_10,2022-08-28
+acc_0080,Stevens & Morris Property Maintenance,stevensmorrispropertymaintenance.example.com,Facilities Management,54,Northeast,NY,SMB,active,Starter,20,8200,2023-01-31,2027-01-31,,tm_03,tm_09,2022-08-30
+acc_0081,Cunningham & Bush Heating & Air LLC,cunninghambushheatingair.example.com,HVAC & Plumbing,1007,Northeast,PA,Mid-Market,active,Scale,523,425500,2022-12-19,2026-12-19,,tm_05,tm_10,2022-09-14
+acc_0082,Mcfarland Alarm & Monitoring Inc.,mcfarlandalarmmonitoring.example.com,Security Systems,277,Southeast,TN,Mid-Market,active,Starter,17,8000,2023-01-14,2027-01-14,,tm_04,tm_10,2022-09-15
+acc_0083,Ayala Comfort Systems Co.,ayalacomfortsystems.example.com,HVAC & Plumbing,5405,West,CO,Enterprise,active,Growth,100,55400,2023-02-12,2027-02-12,,tm_08,tm_11,2022-09-18
+acc_0084,Harborview Facility Services,harborviewfacilityservices.example.com,Facilities Management,3463,Southeast,NC,Enterprise,active,Scale,282,198000,2023-01-02,2027-01-02,,tm_07,tm_11,2022-09-27
+acc_0085,Peck Imaging Service,peckimagingservice.example.com,Medical Equipment Service,114,West,CO,SMB,active,Starter,24,10300,2022-11-03,2027-11-03,,tm_03,tm_09,2022-09-28
+acc_0086,Metro Plumbing & HVAC,metroplumbinghvac.example.com,HVAC & Plumbing,89,West,OR,SMB,churned,Starter,16,7400,2023-03-08,2026-03-08,2026-03-08,tm_03,tm_09,2022-10-05
+acc_0087,Stonebridge Mechanical,stonebridgemechanical.example.com,HVAC & Plumbing,9536,Central,IL,Enterprise,active,Scale,216,170200,2023-02-12,2027-02-12,,tm_07,tm_11,2022-10-07
+acc_0088,Lopez & Williams Comfort Systems,lopezwilliamscomfortsystems.example.com,HVAC & Plumbing,424,Southeast,GA,Mid-Market,active,Growth,94,52900,2023-03-18,2027-03-18,,tm_06,tm_10,2022-10-13
+acc_0089,Skinner & Hernandez Property Maintenance Co.,skinnerhernandezpropertymaintenance.example.com,Facilities Management,1014,Central,Texas,Mid-Market,active,Scale,277,217400,2022-12-14,2026-12-14,,tm_06,tm_10,2022-10-15
+acc_0090,Tri-County Utility Services Inc.,tricountyutilityservices.example.com,Utilities Contracting,720,Central,TX,Mid-Market,active,Growth,89,56900,2023-01-03,2027-01-03,,tm_05,tm_10,2022-11-21
+acc_0091,Metro Clinical Engineering Co.,metroclinicalengineering.example.com,Medical Equipment Service,60,Central,MI,SMB,active,Growth,40,26200,2022-12-28,2026-12-28,,tm_02,tm_09,2022-11-22
+acc_0092,Hicks Alarm & Monitoring,hicksalarmmonitoring.example.com,Security Systems,7756,West,UT,Enterprise,active,Scale,372,268200,2023-02-04,2027-02-04,,tm_08,tm_11,2022-11-24
+acc_0093,Barnett Power Services,barnettpowerservices.example.com,Utilities Contracting,6520,West,CA,Enterprise,active,Scale,591,493400,2023-05-14,2027-05-14,,tm_08,tm_11,2022-11-27
+acc_0094,Brightpath Imaging Service,brightpathimagingservice.example.com,,465,Southeast,FL,Mid-Market,active,Growth,52,32000,2023-02-23,2027-02-23,,tm_06,tm_10,2022-11-28
+acc_0095,Mahoney Fiber Services,mahoneyfiberservices.example.com,Telecom Field Services,128,West,CA,SMB,active,Starter,32,14700,2023-06-26,2027-06-26,,tm_02,tm_09,2022-12-15
+acc_0096,Coastal Imaging Service Group,coastalimagingservicegroup.example.com,Medical Equipment Service,76,Central,TX,SMB,churned,Starter,18,8000,2023-06-24,2025-06-24,2025-06-24,tm_02,tm_09,2023-01-02
+acc_0097,Washington Utility Services,washingtonutilityservices.example.com,Utilities Contracting,5157,Northeast,PA.,Enterprise,active,Scale,571,422800,2023-08-04,2027-08-04,,tm_08,tm_11,2023-01-19
+acc_0098,Copperfield Vertical Transport,copperfieldverticaltransport.example.com,Elevator & Escalator,52,Southeast,NC,SMB,active,Starter,17,6900,2023-05-29,2027-05-29,,tm_01,tm_09,2023-02-02
+acc_0099,Redline Integrated Security,redlineintegratedsecurity.example.com,Security Systems,729,Central,MI,Mid-Market,active,Scale,723,601400,2023-08-06,2027-08-06,,tm_04,tm_10,2023-02-08
+acc_0100,Shields Line Contractors,shieldslinecontractors.example.com,Utilities Contracting,37,Southeast,FL,SMB,active,Growth,95,55800,2023-09-20,2027-09-20,,tm_01,tm_09,2023-03-05
+acc_0101,Huerta & Lane Mechanical Group,huertalanemechanicalgroup.example.com,HVAC & Plumbing,91,Northeast,Pennsylvania,SMB,active,Starter,19,8400,2023-05-30,2027-05-30,,tm_02,tm_09,2023-03-15
+acc_0102,Coleman & Williams Comfort Systems,colemanwilliamscomfortsystems.example.com,HVAC & Plumbing,9066,West,CA,Enterprise,active,Growth,73,43100,2023-09-30,2027-09-30,,tm_07,tm_11,2023-03-20
+acc_0103,Moore Security Inc.,mooresecurity.example.com,Security Systems,5203,Southeast,North Carolina,Enterprise,active,Growth,71,43800,2023-08-31,2027-08-31,,,tm_11,2023-03-28
+acc_0104,Morales Climate Services,moralesclimateservices.example.com,HVAC & Plumbing,604,West,CA,Mid-Market,churned,Growth,62,34100,2023-09-24,2025-09-24,2025-09-24,tm_06,tm_10,2023-03-30
+acc_0105,Smith Facilities Group Group,smithfacilitiesgroupgroup.example.com,Facilities Management,60,Southeast,FL,SMB,churned,Growth,50,31700,2023-05-05,2025-05-05,2025-05-05,tm_02,tm_09,2023-03-31
+acc_0106,Wagner & Hill Vertical Transport,wagnerhillverticaltransport.example.com,,522,Central,TX,Mid-Market,active,Growth,97,63600,2023-08-03,2027-08-03,,tm_05,tm_10,2023-04-08
+acc_0107,Copperfield Integrated Security,copperfieldintegratedsecurity.example.com,Security Systems,118,Southeast,VA,SMB,churned,Starter,26,11700,2023-08-10,2026-08-10,2026-08-10,tm_03,tm_09,2023-04-09
+acc_0108,Lakeshore Vertical Transport Co.,lakeshoreverticaltransport.example.com,Elevator & Escalator,56,Central,IL,SMB,active,Starter,48,22900,2023-07-13,2027-07-13,,tm_01,tm_09,2023-04-12
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,rodriguezwilliamsplumbinghvacgroup.example.com,,727,West,WA,Mid-Market,active,Growth,93,51600,2023-10-26,2027-10-26,,tm_06,tm_10,2023-04-15
+acc_0110,Oakridge Vertical Transport LLC,oakridgeverticaltransport.example.com,Elevator & Escalator,392,Northeast,NY,Mid-Market,active,Starter,40,17900,2023-07-18,2027-07-18,,tm_06,tm_10,2023-04-21
+acc_0111,Vargas Climate Services,vargasclimateservices.example.com,HVAC & Plumbing,108,West,AZ,SMB,churned,Starter,28,12200,2023-08-25,2026-08-25,2026-08-25,tm_01,tm_09,2023-04-21
+acc_0112,Lawson Imaging Service,lawsonimagingservice.example.com,Medical Equipment Service,370,Northeast,MA,Mid-Market,active,Growth,121,76800,2023-10-04,2027-10-04,,tm_04,tm_10,2023-04-26
+acc_0113,Granite Clinical Engineering Co.,graniteclinicalengineering.example.com,Medical Equipment Service,656,Northeast,NY,Mid-Market,active,Growth,133,87700,2023-07-12,2027-07-12,,tm_06,tm_10,2023-05-07
+acc_0114,Granite Biomedical LLC,granitebiomedical.example.com,Medical Equipment Service,40,Central,TX,SMB,churned,Starter,15,7000,2023-06-28,2026-06-28,2026-06-28,tm_03,tm_09,2023-05-21
+acc_0115,Summit Mechanical,summitmechanical.example.com,HVAC & Plumbing,80,Southeast,NC,SMB,active,Starter,17,7500,2023-10-22,2027-10-22,,tm_01,tm_09,2023-05-28
+acc_0116,Bluewater Vertical Transport,bluewaterverticaltransport.example.com,Elevator & Escalator,59,West,WA,SMB,active,Starter,22,9400,2023-08-15,2027-08-15,,tm_02,tm_09,2023-06-13
+acc_0117,Evans & Richardson Comfort Systems,evansrichardsoncomfortsystems.example.com,HVAC & Plumbing,86,Central,TX,SMB,active,Starter,23,10200,2023-09-25,2027-09-25,,tm_02,tm_09,2023-06-13
+acc_0118,Padilla & Gonzalez Heating & Air,padillagonzalezheatingair.example.com,HVAC & Plumbing,106,Northeast,MA,SMB,churned,Growth,68,42900,2023-10-16,2025-10-16,2025-10-16,tm_02,tm_09,2023-06-15
+acc_0119,Aguirre & Brown Vertical Transport,aguirrebrownverticaltransport.example.com,Elevator & Escalator,749,West,CA,Mid-Market,churned,Growth,79,51900,2023-10-05,2025-10-05,2025-10-05,tm_05,tm_10,2023-06-17
+acc_0120,Johnson Lift Services,johnsonliftservices.example.com,Elevator & Escalator,164,West,California,SMB,active,Starter,40,17600,2023-10-15,2027-10-15,,tm_02,tm_09,2023-06-20
+acc_0121,Anderson Alarm & Monitoring,andersonalarmmonitoring.example.com,Security Systems,108,Northeast,New York,SMB,churned,Starter,23,10500,2023-11-17,2025-11-17,2025-11-17,tm_01,tm_09,2023-06-28
+acc_0122,Turner Alarm & Monitoring Group,turneralarmmonitoringgroup.example.com,Security Systems,513,Southeast,FL,Mid-Market,active,Growth,93,60500,2023-08-12,2027-08-12,,tm_06,tm_10,2023-07-03
+acc_0123,Keystone Clinical Engineering,keystoneclinicalengineering.example.com,Medical Equipment Service,79,Central,Texas,SMB,active,Growth,91,56600,2023-12-08,2026-12-08,,,tm_09,2023-07-11
+acc_0124,Coastal Alarm & Monitoring,coastalalarmmonitoring.example.com,Security Systems,4453,Southeast,NC,Enterprise,active,Growth,69,45000,2023-11-26,2027-11-26,,tm_07,tm_11,2023-07-14
+acc_0125,Flores & Hughes Alarm & Monitoring,floreshughesalarmmonitoring.example.com,Security Systems,42,Central,TX,SMB,churned,Starter,16,6700,2024-01-21,2026-01-21,2026-01-21,tm_01,tm_09,2023-07-20
+acc_0126,Jones Elevator LLC,joneselevator.example.com,Elevator & Escalator,7190,Northeast,NY,Enterprise,churned,Scale,413,337300,2023-09-28,2026-09-28,2026-09-28,tm_08,tm_11,2023-07-25
+acc_0127,Tyler Medical Systems Service LLC,tylermedicalsystemsservice.example.com,Medical Equipment Service,16796,West,CA,Enterprise,active,Scale,327,261000,2024-02-14,2027-02-14,,tm_08,tm_11,2023-08-03
+acc_0128,Moran Facilities Group,moranfacilitiesgroup.example.com,Facilities Management,404,Southeast,VA,Mid-Market,active,Growth,63,35500,2023-12-10,2026-12-10,,tm_06,tm_10,2023-08-09
+acc_0129,Keystone Security LLC,keystonesecurity.example.com,Security Systems,564,West,CA,Mid-Market,active,Growth,105,63200,2023-10-30,2027-10-30,,tm_06,tm_10,2023-08-10
+acc_0130,Ironwood Alarm & Monitoring,ironwoodalarmmonitoring.example.com,Security Systems,600,Northeast,MA,Mid-Market,active,Growth,117,66000,2024-01-12,2027-01-12,,tm_05,tm_10,2023-08-13
+acc_0131,Williamson & Conway Imaging Service,williamsonconwayimagingservice.example.com,Medical Equipment Service,38,Northeast,PA,SMB,churned,Starter,15,6200,2024-01-12,2026-01-12,2026-01-12,tm_02,tm_09,2023-08-22
+acc_0132,Coastal Facilities Group,coastalfacilitiesgroup.example.com,Facilities Management,804,Southeast,Virginia,Mid-Market,active,Growth,113,65000,2024-02-06,2027-02-06,,tm_04,tm_10,2023-08-26
+acc_0133,Lewis Clinical Engineering,lewisclinicalengineering.example.com,Medical Equipment Service,770,Northeast,NY,Mid-Market,active,Growth,60,33200,2024-01-13,2027-01-13,,tm_05,tm_10,2023-08-27
+acc_0134,Morgan Elevator,morganelevator.example.com,,74,West,Oregon,SMB,active,Starter,16,7100,2023-10-05,2027-10-05,,tm_02,tm_09,2023-09-02
+acc_0135,Lakeshore Comfort Systems Inc.,lakeshorecomfortsystems.example.com,HVAC & Plumbing,76,Central,TX,SMB,active,Starter,19,7900,2024-01-13,2027-01-13,,tm_01,tm_09,2023-09-07
+acc_0136,Lester Property Maintenance,lesterpropertymaintenance.example.com,Facilities Management,62,Southeast,NC,SMB,active,Starter,20,8600,2023-10-31,2027-10-31,,tm_02,tm_09,2023-09-07
+acc_0137,Collins Facilities Group Group,collinsfacilitiesgroupgroup.example.com,Facilities Management,8220,Central,IL,Enterprise,active,Scale,404,294700,2024-03-28,2027-03-28,,tm_08,tm_11,2023-09-15
+acc_0138,Jimenez Mechanical,jimenezmechanical.example.com,HVAC & Plumbing,10990,Southeast,GA,Enterprise,active,Scale,406,337900,2024-03-17,2027-03-17,,tm_08,tm_11,2023-09-21
+acc_0139,Westbrook Mechanical,westbrookmechanical.example.com,HVAC & Plumbing,29,West,Washington,SMB,active,Starter,27,12500,2023-11-05,2027-11-05,,tm_02,tm_09,2023-09-21
+acc_0140,Summit Property Maintenance,summitpropertymaintenance.example.com,Facilities Management,1478,West,CA,Mid-Market,active,Scale,409,326900,2023-12-09,2026-12-09,,tm_05,tm_10,2023-09-29
+acc_0141,Bates Alarm & Monitoring Inc.,batesalarmmonitoring.example.com,Security Systems,1052,Central,MI,Mid-Market,active,Growth,70,38700,2024-01-28,2027-01-28,,tm_05,tm_10,2023-10-22
+acc_0142,Phillips & Nelson Utility Services,phillipsnelsonutilityservices.example.com,Utilities Contracting,72,West,CA,SMB,churned,Starter,19,7800,2024-01-18,2026-01-18,2026-01-18,tm_03,tm_09,2023-10-24
+acc_0143,Patriot Imaging Service,patriotimagingservice.example.com,Medical Equipment Service,352,Central,IL,Mid-Market,active,Scale,443,370900,2024-01-18,2027-01-18,,tm_04,tm_10,2023-10-27
+acc_0144,Westbrook Power Services,westbrookpowerservices.example.com,Utilities Contracting,145,West,Oregon,SMB,churned,Growth,63,37400,2024-01-07,2026-01-07,2026-01-07,tm_03,tm_09,2023-11-02
+acc_0145,Keystone Mechanical,keystonemechanical.example.com,HVAC & Plumbing,94,Southeast,NC,SMB,active,Starter,17,8100,2024-01-16,2027-01-16,,tm_03,tm_09,2023-11-04
+acc_0146,Hicks Security Group,hickssecuritygroup.example.com,Security Systems,8027,Southeast,FL,Enterprise,active,Scale,314,248100,2024-04-21,2027-04-21,,tm_07,tm_11,2023-11-06
+acc_0147,Keystone Facilities Group,keystonefacilitiesgroup.example.com,Facilities Management,5440,Southeast,NC,Enterprise,active,Scale,353,262500,2024-06-16,2027-06-16,,tm_07,tm_11,2023-12-12
+acc_0148,Keller Fire & Safety,kellerfiresafety.example.com,Security Systems,474,West,CA,Mid-Market,active,Starter,17,7500,2024-04-26,2027-04-26,,tm_05,tm_10,2023-12-16
+acc_0149,Collins Integrated Security,collinsintegratedsecurity.example.com,Security Systems,93,Central,Illinois,SMB,active,Growth,67,42400,2024-04-18,2027-04-18,,tm_02,tm_09,2024-01-11
+acc_0150,Silverline Imaging Service,silverlineimagingservice.example.com,Medical Equipment Service,29,West,CA,SMB,churned,Starter,22,10200,2024-03-14,2025-03-14,2025-03-14,tm_02,tm_09,2024-01-12
+acc_0151,Lee Comfort Systems Group,leecomfortsystemsgroup.example.com,HVAC & Plumbing,4791,Northeast,PA,Enterprise,churned,Scale,185,153700,2024-07-16,2026-07-16,2026-07-16,tm_07,tm_11,2024-01-13
+acc_0152,Frontier Security,frontiersecurity.example.com,Security Systems,65,Northeast,NY,SMB,churned,Starter,23,9400,2024-07-17,2025-07-17,2025-07-17,tm_02,tm_09,2024-01-20
+acc_0153,Scott Mechanical,scottmechanical.example.com,HVAC & Plumbing,73,Central,Michigan,SMB,churned,Starter,22,10300,2024-06-03,2026-06-03,2026-06-03,tm_03,tm_09,2024-01-30
+acc_0154,Oakridge Integrated Security,oakridgeintegratedsecurity.example.com,Security Systems,28,Central,MN,SMB,active,Starter,24,11100,2024-07-03,2027-07-03,,tm_01,tm_09,2024-01-31
+acc_0155,Brightpath Comfort Systems,brightpathcomfortsystems.example.com,HVAC & Plumbing,6623,West,AZ,Enterprise,active,Growth,114,62000,2024-08-22,2027-08-22,,tm_07,tm_11,2024-02-09
+acc_0156,Redline Property Maintenance,redlinepropertymaintenance.example.com,,537,Central,IL,Mid-Market,active,Scale,373,279900,2024-05-29,2027-05-29,,tm_05,tm_10,2024-02-12
+acc_0157,Serrano & Mueller Biomedical,serranomuellerbiomedical.example.com,Medical Equipment Service,863,Southeast,VA,Mid-Market,churned,Growth,48,30200,2024-03-25,2026-03-25,2026-03-25,tm_06,tm_10,2024-02-12
+acc_0158,Tri-County Plumbing & HVAC,tricountyplumbinghvac.example.com,HVAC & Plumbing,2000,West,CA,Enterprise,active,Scale,290,202000,2024-07-20,2027-07-20,,tm_08,tm_11,2024-02-17
+acc_0159,Scott & Goodwin Comfort Systems,scottgoodwincomfortsystems.example.com,HVAC & Plumbing,8367,Northeast,PA,Enterprise,active,Growth,61,37900,2024-03-30,2027-03-30,,tm_07,tm_11,2024-02-26
+acc_0160,Summit Comfort Systems,summitcomfortsystems.example.com,HVAC & Plumbing,7749,Central,Texas,Enterprise,active,Scale,350,276400,2024-07-11,2027-07-11,,tm_07,tm_11,2024-03-01
+acc_0161,Carroll & Gonzalez Power Services,carrollgonzalezpowerservices.example.com,Utilities Contracting,1890,West,CA,Mid-Market,active,Scale,341,263600,2024-08-02,2027-08-02,,tm_05,tm_10,2024-03-07
+acc_0162,Stanley Medical Systems Service,stanleymedicalsystemsservice.example.com,Medical Equipment Service,142,Southeast,FL,SMB,churned,Growth,95,56000,2024-05-02,2025-05-02,2025-05-02,tm_03,tm_09,2024-03-07
+acc_0163,United Vertical Transport,unitedverticaltransport.example.com,Elevator & Escalator,312,Southeast,Tennessee,Mid-Market,active,Growth,74,47400,2024-08-09,2027-08-09,,tm_05,tm_10,2024-03-21
+acc_0164,Berry & Cooley Energy Services,berrycooleyenergyservices.example.com,Utilities Contracting,8043,Central,MN,Enterprise,active,Growth,95,58700,2024-07-29,2027-07-29,,tm_08,tm_11,2024-03-26
+acc_0165,Williams Line Contractors,williamslinecontractors.example.com,Utilities Contracting,625,Central,MN,Mid-Market,active,Growth,56,32600,2024-06-10,2027-06-10,,tm_05,tm_10,2024-04-02
+acc_0166,Daniels Biomedical,danielsbiomedical.example.com,Medical Equipment Service,4813,Central,IL,Enterprise,churned,Scale,448,367200,2024-10-26,2026-10-26,2026-10-26,tm_08,tm_11,2024-04-10
+acc_0167,Redline Lift Services Group,redlineliftservicesgroup.example.com,Elevator & Escalator,63,Central,TX,SMB,active,Growth,86,55800,2024-08-09,2027-08-09,,tm_02,tm_09,2024-04-21
+acc_0168,Johnson Telecom Contractors Inc.,johnsontelecomcontractors.example.com,Telecom Field Services,10280,Northeast,MA,Enterprise,active,Scale,424,341700,2024-11-14,2027-11-14,,tm_07,tm_11,2024-05-02
+acc_0169,Garcia Security,garciasecurity.example.com,Security Systems,76,Northeast,NJ,SMB,active,Starter,27,12700,2024-06-29,2027-06-29,,tm_03,tm_09,2024-05-13
+acc_0170,Johnson & Pierce Fiber Services,johnsonpiercefiberservices.example.com,Telecom Field Services,539,West,CA,Mid-Market,active,Growth,78,44600,2024-11-26,2027-11-26,,tm_05,tm_10,2024-06-06
+acc_0171,Simpson & Riddle Security,simpsonriddlesecurity.example.com,Security Systems,8178,Northeast,MA,Enterprise,active,Scale,418,300800,2024-10-09,2027-10-09,,tm_07,tm_11,2024-06-07
+acc_0172,Porter Facilities Group Co.,porterfacilitiesgroup.example.com,Facilities Management,426,Southeast,NC,Mid-Market,active,Growth,60,36600,2024-08-19,2027-08-19,,tm_06,tm_10,2024-06-15
+acc_0173,Bennett & Roth Mechanical,bennettrothmechanical.example.com,HVAC & Plumbing,39,West,WA,SMB,churned,Growth,83,49900,2024-11-27,2025-11-27,2025-11-27,tm_03,tm_09,2024-06-20
+acc_0174,Turner & Hooper Fire & Safety,turnerhooperfiresafety.example.com,Security Systems,3571,West,CA,Enterprise,active,Scale,301,215400,2024-10-30,2027-10-30,,tm_08,tm_11,2024-06-26
+acc_0175,Brightpath Elevator,brightpathelevator.example.com,Elevator & Escalator,34,Northeast,PA,SMB,active,Starter,33,15000,2024-09-30,2027-09-30,,tm_03,tm_09,2024-06-28
+acc_0176,Smith Mechanical,smithmechanical.example.com,HVAC & Plumbing,65,Central,Texas,SMB,active,Growth,107,61000,2024-10-18,2027-10-18,,tm_03,tm_09,2024-07-18
+acc_0177,Pinecrest Telecom Contractors,pinecresttelecomcontractors.example.com,Telecom Field Services,199,Southeast,VA,SMB,churned,Starter,18,8000,2024-11-04,2026-11-04,2026-11-04,tm_02,tm_09,2024-08-21
+acc_0178,Northgate Network Services Inc.,northgatenetworkservices.example.com,Telecom Field Services,84,Central,IL,SMB,active,Starter,27,13000,2024-12-24,2026-12-24,,tm_03,tm_09,2024-09-10
+acc_0179,Brown Plumbing & HVAC,brownplumbinghvac.example.com,HVAC & Plumbing,1297,Central,TX,Mid-Market,active,Growth,109,63300,2025-02-02,2027-02-02,,tm_04,tm_10,2024-09-14
+acc_0180,Walsh & Smith Comfort Systems,walshsmithcomfortsystems.example.com,HVAC & Plumbing,470,West,CO,Mid-Market,active,Growth,106,66100,2024-11-16,2027-11-16,,tm_05,tm_10,2024-09-22
+acc_0181,Humphrey Plumbing & HVAC Group,humphreyplumbinghvacgroup.example.com,HVAC & Plumbing,37,West,CA,SMB,churned,Starter,15,6200,2024-12-25,2025-12-25,2025-12-25,tm_03,tm_09,2024-10-28
+acc_0182,Hansen & Chambers Biomedical,hansenchambersbiomedical.example.com,Medical Equipment Service,424,Northeast,NY,Mid-Market,prospect,,,,,,,tm_04,,2024-10-29
+acc_0183,Fowler Elevator Inc.,fowlerelevator.example.com,Elevator & Escalator,1211,Southeast,NC,Mid-Market,prospect,,,,,,,tm_05,,2024-10-31
+acc_0184,Beck & Moss Energy Services,beckmossenergyservices.example.com,Utilities Contracting,498,Central,MO,Mid-Market,active,Growth,117,73100,2025-03-10,2027-03-10,,tm_06,tm_10,2024-11-06
+acc_0185,Benitez Comfort Systems,benitezcomfortsystems.example.com,HVAC & Plumbing,1133,Central,MO,Mid-Market,active,Growth,94,58900,2025-02-28,2027-02-28,,tm_04,tm_10,2024-11-08
+acc_0186,Pierce & Nguyen Plumbing & HVAC,piercenguyenplumbinghvac.example.com,HVAC & Plumbing,616,Northeast,NY,Mid-Market,prospect,,,,,,,tm_05,,2024-11-17
+acc_0187,Ironwood Property Maintenance Group,ironwoodpropertymaintenancegroup.example.com,Facilities Management,77,West,CO,SMB,prospect,,,,,,,tm_03,,2024-11-20
+acc_0188,Metro Facilities Group,metrofacilitiesgroup.example.com,Facilities Management,857,Northeast,new york,Mid-Market,prospect,,,,,,,tm_05,,2024-11-20
+acc_0189,Hodges Plumbing & HVAC,hodgesplumbinghvac.example.com,HVAC & Plumbing,236,Southeast,GA,Mid-Market,active,Growth,136,82300,2025-02-09,2027-02-09,,tm_04,tm_10,2024-11-21
+acc_0190,Copperfield Clinical Engineering,copperfieldclinicalengineering.example.com,Medical Equipment Service,41,West,CA,SMB,active,Starter,22,10500,2025-02-27,2027-02-27,,tm_03,tm_09,2024-11-23
+acc_0191,Brock Network Services,brocknetworkservices.example.com,,69,Southeast,VA,SMB,active,Starter,27,11800,2025-03-05,2027-03-05,,tm_03,tm_09,2024-11-24
+acc_0192,Harmon Utility Services LLC,harmonutilityservices.example.com,Utilities Contracting,38,Central,Missouri,SMB,prospect,,,,,,,tm_02,,2024-11-25
+acc_0193,Perez & Maddox Fiber Services,perezmaddoxfiberservices.example.com,Telecom Field Services,24,Southeast,VA,SMB,prospect,,,,,,,tm_02,,2024-11-26
+acc_0194,Davis Network Services,davisnetworkservices.example.com,Telecom Field Services,509,West,CA.,Mid-Market,active,Growth,48,30900,2025-03-08,2027-03-08,,tm_04,tm_10,2024-11-28
+acc_0195,Patriot Facility Services,patriotfacilityservices.example.com,,3336,Southeast,FL,Enterprise,active,Scale,229,186400,2025-07-24,2027-07-24,,tm_07,tm_11,2024-11-28
+acc_0196,Patton Comfort Systems Group,pattoncomfortsystemsgroup.example.com,HVAC & Plumbing,333,Southeast,TN,Mid-Market,prospect,,,,,,,tm_06,,2024-11-29
+acc_0197,Mccormick & Moss Vertical Transport Co.,mccormickmossverticaltransport.example.com,Elevator & Escalator,87,Southeast,GA,SMB,prospect,,,,,,,tm_01,,2024-11-30
+acc_0198,Edwards Alarm & Monitoring Inc.,edwardsalarmmonitoring.example.com,Security Systems,4288,West,Nevada,Enterprise,prospect,,,,,,,tm_08,,2024-12-01
+acc_0199,Pinecrest Energy Services,pinecrestenergyservices.example.com,Utilities Contracting,43,Southeast,VA,SMB,prospect,,,,,,,tm_01,,2024-12-01
+acc_0200,West Utility Services,westutilityservices.example.com,Utilities Contracting,496,Central,TX,Mid-Market,prospect,,,,,,,tm_06,,2024-12-01
+acc_0201,Morrow & Moore Building Services Inc.,morrowmoorebuildingservices.example.com,Facilities Management,45,Southeast,GA,SMB,prospect,,,,,,,tm_01,,2024-12-06
+acc_0202,Silva Building Services,silvabuildingservices.example.com,Facilities Management,332,West,California,Mid-Market,churned,Growth,76,47900,2025-02-03,2026-02-03,2026-02-03,tm_04,tm_10,2024-12-06
+acc_0203,King & Lowery Imaging Service,kingloweryimagingservice.example.com,Medical Equipment Service,64,West,AZ,SMB,prospect,,,,,,,tm_02,,2024-12-09
+acc_0204,Ironwood Fiber Services,ironwoodfiberservices.example.com,,321,Northeast,New York,Mid-Market,prospect,,,,,,,tm_05,,2024-12-11
+acc_0205,Morrow Alarm & Monitoring Group,morrowalarmmonitoringgroup.example.com,Security Systems,2056,Central,Illinois,Enterprise,prospect,,,,,,,tm_08,,2024-12-11
+acc_0206,Nguyen Telecom Contractors,nguyentelecomcontractors.example.com,Telecom Field Services,235,Northeast,PA,Mid-Market,prospect,,,,,,,tm_06,,2024-12-12
+acc_0207,Patriot Elevator,patriotelevator.example.com,Elevator & Escalator,98,Central,OH,SMB,prospect,,,,,,,tm_03,,2024-12-14
+acc_0208,Lara Clinical Engineering Group,laraclinicalengineeringgroup.example.com,Medical Equipment Service,4270,Northeast,PA,Enterprise,prospect,,,,,,,tm_08,,2024-12-17
+acc_0209,Guerrero Utility Services,guerreroutilityservices.example.com,,315,West,WA,Mid-Market,prospect,,,,,,,tm_05,,2024-12-18
+acc_0210,Reese Mechanical Co.,reesemechanical.example.com,HVAC & Plumbing,190,Central,MO,SMB,prospect,,,,,,,tm_03,,2024-12-19
+acc_0211,Lewis & Winters Network Services,lewiswintersnetworkservices.example.com,Telecom Field Services,114,Central,TX,SMB,prospect,,,,,,,tm_02,,2024-12-20
+acc_0212,Peterson & Olson Security,petersonolsonsecurity.example.com,Security Systems,835,West,Arizona,Mid-Market,prospect,,,,,,,tm_05,,2024-12-20
+acc_0213,Frontier Comfort Systems LLC,frontiercomfortsystems.example.com,HVAC & Plumbing,104,Northeast,NY,SMB,prospect,,,,,,,tm_01,,2024-12-25
+acc_0214,Riverbend Heating & Air,riverbendheatingair.example.com,HVAC & Plumbing,813,Central,OH,Mid-Market,active,Growth,125,71400,2025-05-22,2027-05-22,,tm_04,tm_10,2024-12-25
+acc_0215,Patriot Mechanical,patriotmechanical.example.com,HVAC & Plumbing,870,West,WA,Mid-Market,active,Growth,83,45600,2025-04-19,2027-04-19,,tm_05,tm_10,2024-12-26
+acc_0216,Campos & Rowland Integrated Security Co.,camposrowlandintegratedsecurity.example.com,Security Systems,15727,West,WA,Enterprise,prospect,,,,,,,tm_08,,2024-12-28
+acc_0217,Sanchez Imaging Service,sanchezimagingservice.example.com,Medical Equipment Service,7712,West,CA,Enterprise,prospect,,,,,,,tm_07,,2024-12-28
+acc_0218,Hodges Mechanical,hodgesmechanical.example.com,HVAC & Plumbing,727,West,WA,Mid-Market,prospect,,,,,,,tm_06,,2024-12-31
+acc_0219,Cox & Douglas Security,coxdouglassecurity.example.com,Security Systems,154,Central,TX,SMB,prospect,,,,,,,tm_02,,2025-01-01
+acc_0220,Shepherd Fiber Services,shepherdfiberservices.example.com,Telecom Field Services,96,Central,TX,SMB,prospect,,,,,,,tm_01,,2025-01-05
+acc_0221,Pinecrest Plumbing & HVAC,pinecrestplumbinghvac.example.com,HVAC & Plumbing,794,Central,MN,Mid-Market,prospect,,,,,,,tm_06,,2025-01-06
+acc_0222,Frontier Heating & Air,frontierheatingair.example.com,HVAC & Plumbing,365,Central,Wisconsin,Mid-Market,prospect,,,,,,,tm_04,,2025-01-07
+acc_0223,Curtis & Smith Mechanical,curtissmithmechanical.example.com,HVAC & Plumbing,146,Southeast,FL,SMB,prospect,,,,,,,tm_02,,2025-01-09
+acc_0224,Prairie Clinical Engineering,prairieclinicalengineering.example.com,Medical Equipment Service,72,West,CA,SMB,prospect,,,,,,,tm_02,,2025-01-09
+acc_0225,Keystone Facility Services Group,keystonefacilityservicesgroup.example.com,Facilities Management,39,West,CA,SMB,prospect,,,,,,,tm_03,,2025-01-10
+acc_0226,Martinez Biomedical Co.,martinezbiomedical.example.com,Medical Equipment Service,199,West,Utah,SMB,prospect,,,,,,,tm_02,,2025-01-12
+acc_0227,Cunningham Property Maintenance,cunninghampropertymaintenance.example.com,Facilities Management,59,West,AZ,SMB,prospect,,,,,,,tm_03,,2025-01-16
+acc_0228,Brightpath Plumbing & HVAC,brightpathplumbinghvac.example.com,HVAC & Plumbing,72,Central,TX,SMB,prospect,,,,,,,tm_03,,2025-01-17
+acc_0229,Wilkerson & Bates Security,wilkersonbatessecurity.example.com,Security Systems,348,Southeast,Florida,Mid-Market,active,Growth,124,75700,2025-04-09,2027-04-09,,tm_04,tm_10,2025-01-17
+acc_0230,Wiggins Elevator,wigginselevator.example.com,Elevator & Escalator,83,Southeast,FL,SMB,churned,Starter,19,8600,2025-03-15,2026-03-15,2026-03-15,tm_01,tm_09,2025-01-20
+acc_0231,Garcia Mechanical Co.,garciamechanical.example.com,HVAC & Plumbing,62,Northeast,PA,SMB,churned,Starter,24,9800,2025-04-08,2026-04-08,2026-04-08,tm_02,tm_09,2025-01-23
+acc_0232,Prairie Energy Services Inc.,prairieenergyservices.example.com,Utilities Contracting,511,West,NV,Mid-Market,prospect,,,,,,,tm_06,,2025-01-24
+acc_0233,Green Building Services,greenbuildingservices.example.com,Facilities Management,10392,Central,IL,Enterprise,prospect,,,,,,,tm_07,,2025-01-27
+acc_0234,Garcia Climate Services,garciaclimateservices.example.com,HVAC & Plumbing,62,West,california,SMB,prospect,,,,,,,tm_02,,2025-01-29
+acc_0235,Pruitt Integrated Security,pruittintegratedsecurity.example.com,Security Systems,129,Southeast,NC,SMB,prospect,,,,,,,tm_02,,2025-01-31
+acc_0236,Stonebridge Fire & Safety,stonebridgefiresafety.example.com,Security Systems,482,West,CA,Mid-Market,active,Growth,78,47800,2025-06-12,2027-06-12,,tm_04,tm_10,2025-01-31
+acc_0237,Ritter Facilities Group,ritterfacilitiesgroup.example.com,Facilities Management,103,West,AZ,SMB,churned,Growth,76,43500,2025-06-03,2026-06-03,2026-06-03,tm_03,tm_09,2025-02-01
+acc_0238,Schwartz Utility Services,schwartzutilityservices.example.com,Utilities Contracting,3549,Central,OH,Enterprise,prospect,,,,,,,tm_07,,2025-02-01
+acc_0239,Lane Power Services,lanepowerservices.example.com,Utilities Contracting,563,Northeast,NY,Mid-Market,prospect,,,,,,,tm_04,,2025-02-03
+acc_0240,Pioneer Vertical Transport,pioneerverticaltransport.example.com,Elevator & Escalator,1411,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2025-02-03
+acc_0241,Manning Property Maintenance,manningpropertymaintenance.example.com,Facilities Management,62,Central,TX,SMB,active,Starter,16,7500,2025-05-13,2027-05-13,,tm_02,tm_09,2025-02-05
+acc_0242,Evergreen Communications,evergreencommunications.example.com,Telecom Field Services,144,West,CO,SMB,prospect,,,,,,,tm_03,,2025-02-06
+acc_0243,Cruz Alarm & Monitoring,cruzalarmmonitoring.example.com,Security Systems,8631,Central,TX,Enterprise,prospect,,,,,,,tm_07,,2025-02-07
+acc_0244,Granite Energy Services,graniteenergyservices.example.com,Utilities Contracting,629,Central,IL,Mid-Market,prospect,,,,,,,tm_04,,2025-02-09
+acc_0245,Hayes & Abbott Comfort Systems LLC,hayesabbottcomfortsystems.example.com,HVAC & Plumbing,152,Northeast,Pennsylvania,SMB,prospect,,,,,,,tm_02,,2025-02-09
+acc_0246,Jackson Facility Services Co.,jacksonfacilityservices.example.com,Facilities Management,9083,West,CA,Enterprise,active,Scale,393,324800,2025-05-18,2027-05-18,,tm_07,tm_11,2025-02-13
+acc_0247,Pioneer Communications Inc.,pioneercommunications.example.com,Telecom Field Services,56,Northeast,NY,SMB,prospect,,,,,,,tm_01,,2025-02-13
+acc_0248,Granite Property Maintenance,granitepropertymaintenance.example.com,Facilities Management,263,Central,TX,Mid-Market,active,Growth,72,47400,2025-05-17,2027-05-17,,tm_04,tm_10,2025-02-15
+acc_0249,Oliver Utility Services,oliverutilityservices.example.com,Utilities Contracting,40,Northeast,NY,SMB,prospect,,,,,,,tm_03,,2025-02-16
+acc_0250,Ironwood Plumbing & HVAC LLC,ironwoodplumbinghvac.example.com,HVAC & Plumbing,975,Central,MO,Mid-Market,prospect,,,,,,,tm_04,,2025-02-18
+acc_0251,Tri-County Facility Services,tricountyfacilityservices.example.com,Facilities Management,13399,Central,MN,Enterprise,prospect,,,,,,,tm_07,,2025-02-18
+acc_0252,Granite Building Services,granitebuildingservices.example.com,Facilities Management,943,Southeast,FL,Mid-Market,active,Growth,102,66700,2025-06-28,2027-06-28,,tm_05,tm_10,2025-02-20
+acc_0253,Pinecrest Comfort Systems,pinecrestcomfortsystems.example.com,HVAC & Plumbing,11448,West,CA,Enterprise,active,Scale,404,294800,2025-08-08,2027-08-08,,tm_08,tm_11,2025-02-23
+acc_0254,Shepherd Building Services LLC,shepherdbuildingservices.example.com,Facilities Management,148,West,AZ,SMB,active,Growth,79,49500,2025-05-12,2027-05-12,,tm_01,tm_09,2025-02-28
+acc_0255,Redline Heating & Air LLC,redlineheatingair.example.com,HVAC & Plumbing,4763,Central,TX,Enterprise,prospect,,,,,,,tm_07,,2025-03-02
+acc_0256,Paul Clinical Engineering Group,paulclinicalengineeringgroup.example.com,Medical Equipment Service,559,West,WA,Mid-Market,prospect,,,,,,,tm_06,,2025-03-06
+acc_0257,Tri-County Communications LLC,tricountycommunications.example.com,Telecom Field Services,562,Southeast,Virginia,Mid-Market,prospect,,,,,,,tm_06,,2025-03-06
+acc_0258,Frontier Energy Services,frontierenergyservices.example.com,Utilities Contracting,56,Southeast,FL,SMB,active,Starter,17,7500,2025-05-27,2027-05-27,,tm_01,tm_09,2025-03-07
+acc_0259,York & Peterson Communications,yorkpetersoncommunications.example.com,Telecom Field Services,52,Southeast,Florida,SMB,active,Growth,68,38300,2025-05-06,2027-05-06,,tm_03,tm_09,2025-03-07
+acc_0260,Hill Alarm & Monitoring,hillalarmmonitoring.example.com,Security Systems,199,Central,IL,SMB,prospect,,,,,,,tm_02,,2025-03-09
+acc_0261,Patriot Comfort Systems,patriotcomfortsystems.example.com,,1999,West,CA.,Mid-Market,prospect,,,,,,,tm_05,,2025-03-09
+acc_0262,Soto Integrated Security,sotointegratedsecurity.example.com,Security Systems,46,Northeast,NY,SMB,active,Starter,26,11200,2025-05-02,2027-05-02,,tm_01,tm_09,2025-03-12
+acc_0263,Warren Lift Services Group,warrenliftservicesgroup.example.com,Elevator & Escalator,68,Southeast,SC,SMB,prospect,,,,,,,tm_03,,2025-03-14
+acc_0264,Baker Plumbing & HVAC,bakerplumbinghvac.example.com,HVAC & Plumbing,2329,West,Arizona,Enterprise,active,Scale,580,421800,2025-06-25,2027-06-25,,tm_08,tm_11,2025-03-22
+acc_0265,Bluewater Mechanical LLC,bluewatermechanical.example.com,HVAC & Plumbing,6248,West,CA,Enterprise,prospect,,,,,,,tm_08,,2025-03-29
+acc_0266,Edwards Heating & Air,edwardsheatingair.example.com,HVAC & Plumbing,1256,Northeast,New Jersey,Mid-Market,prospect,,,,,,,tm_04,,2025-04-05
+acc_0267,Ironwood Mechanical,ironwoodmechanical.example.com,HVAC & Plumbing,22920,West,CA,Enterprise,active,Scale,313,239200,2025-11-05,2027-11-05,,tm_08,tm_11,2025-04-05
+acc_0268,Morris Climate Services Co.,morrisclimateservices.example.com,HVAC & Plumbing,101,Central,OH,SMB,prospect,,,,,,,tm_02,,2025-04-06
+acc_0269,Jones & Foster Power Services Co.,jonesfosterpowerservices.example.com,Utilities Contracting,654,West,CA,Mid-Market,active,Starter,40,17700,2025-08-31,2027-08-31,,tm_04,tm_10,2025-04-07
+acc_0270,Hicks & Ford Facility Services Inc.,hicksfordfacilityservices.example.com,Facilities Management,64,Southeast,NC,SMB,prospect,,,,,,,tm_02,,2025-04-08
+acc_0271,Brown Security LLC,brownsecurity.example.com,Security Systems,5230,Central,IL,Enterprise,prospect,,,,,,,tm_07,,2025-04-10
+acc_0272,Murphy Telecom Contractors,murphytelecomcontractors.example.com,Telecom Field Services,658,Southeast,Florida,Mid-Market,churned,Growth,93,61100,2025-08-09,2026-08-09,2026-08-09,tm_05,tm_10,2025-04-13
+acc_0273,Keystone Vertical Transport,keystoneverticaltransport.example.com,Elevator & Escalator,698,West,CA,Mid-Market,prospect,,,,,,,tm_06,,2025-04-14
+acc_0274,Silverline Biomedical,silverlinebiomedical.example.com,Medical Equipment Service,92,Southeast,North Carolina,SMB,prospect,,,,,,,tm_03,,2025-04-14
+acc_0275,Oakridge Communications,oakridgecommunications.example.com,Telecom Field Services,61,Central,IL,SMB,active,Starter,16,7000,2025-07-05,2027-07-05,,tm_03,tm_09,2025-04-16
+acc_0276,United Security,unitedsecurity.example.com,Security Systems,481,Southeast,FL,Mid-Market,active,Starter,21,9400,2025-06-25,2027-06-25,,tm_04,tm_10,2025-04-17
+acc_0277,Hall & Dennis Medical Systems Service,halldennismedicalsystemsservice.example.com,Medical Equipment Service,64,Southeast,NC,SMB,prospect,,,,,,,tm_03,,2025-04-19
+acc_0278,Allied Fiber Services,alliedfiberservices.example.com,Telecom Field Services,108,Northeast,MA,SMB,prospect,,,,,,,tm_01,,2025-04-20
+acc_0279,Jones & Huang Alarm & Monitoring,joneshuangalarmmonitoring.example.com,Security Systems,9716,West,WA,Enterprise,prospect,,,,,,,tm_08,,2025-04-22
+acc_0280,Bluewater Building Services Inc.,bluewaterbuildingservices.example.com,Facilities Management,384,Northeast,NY,Mid-Market,prospect,,,,,,,tm_05,,2025-04-24
+acc_0281,Freeman & Collins Telecom Contractors,freemancollinstelecomcontractors.example.com,Telecom Field Services,199,West,WA,SMB,prospect,,,,,,,tm_02,,2025-04-24
+acc_0282,Riley Comfort Systems,rileycomfortsystems.example.com,HVAC & Plumbing,11276,West,WA,Enterprise,active,Scale,566,405000,2025-09-03,2027-09-03,,tm_08,tm_11,2025-04-25
+acc_0283,Hicks Mechanical,hicksmechanical.example.com,HVAC & Plumbing,69,Southeast,NC,SMB,prospect,,,,,,,tm_02,,2025-04-26
+acc_0284,Ironwood Power Services,ironwoodpowerservices.example.com,Utilities Contracting,664,Northeast,MA,Mid-Market,prospect,,,,,,,tm_06,,2025-04-26
+acc_0285,Pinecrest Biomedical Group,pinecrestbiomedicalgroup.example.com,Medical Equipment Service,1184,Northeast,NY,Mid-Market,prospect,,,,,,,tm_06,,2025-04-29
+acc_0286,Northgate Building Services,northgatebuildingservices.example.com,Facilities Management,21,Southeast,VA,SMB,prospect,,,,,,,tm_01,,2025-05-01
+acc_0287,Johnson Vertical Transport,johnsonverticaltransport.example.com,Elevator & Escalator,200,Central,Michigan,Mid-Market,prospect,,,,,,,tm_04,,2025-05-06
+acc_0288,Rivera & Lewis Communications,riveralewiscommunications.example.com,Telecom Field Services,85,West,WA,SMB,prospect,,,,,,,tm_03,,2025-05-06
+acc_0289,Patriot Property Maintenance,patriotpropertymaintenance.example.com,Facilities Management,4237,Southeast,TN,Enterprise,active,Scale,307,225300,2025-09-15,2027-09-15,,tm_07,tm_11,2025-05-07
+acc_0290,Evergreen Lift Services,evergreenliftservices.example.com,Elevator & Escalator,128,West,AZ,SMB,prospect,,,,,,,tm_02,,2025-05-10
+acc_0291,Mclaughlin Imaging Service,mclaughlinimagingservice.example.com,Medical Equipment Service,72,Central,Texas,SMB,prospect,,,,,,,tm_02,,2025-05-10
+acc_0292,Duncan Integrated Security,duncanintegratedsecurity.example.com,Security Systems,75,Northeast,NJ,SMB,active,Starter,24,9900,2025-06-05,2027-06-05,,tm_03,tm_09,2025-05-11
+acc_0293,Summit Clinical Engineering,summitclinicalengineering.example.com,Medical Equipment Service,58,Southeast,GA,SMB,prospect,,,,,,,tm_02,,2025-05-13
+acc_0294,Copperfield Biomedical,copperfieldbiomedical.example.com,Medical Equipment Service,65,Northeast,NY,SMB,active,Starter,17,7200,2025-07-02,2027-07-02,,tm_03,tm_09,2025-05-14
+acc_0295,Patriot Climate Services,patriotclimateservices.example.com,HVAC & Plumbing,37,West,OR,SMB,prospect,,,,,,,tm_02,,2025-05-19
+acc_0296,Westbrook Alarm & Monitoring Inc.,westbrookalarmmonitoring.example.com,Security Systems,102,West,CO,SMB,active,Growth,89,57900,2025-06-28,2027-06-28,,tm_03,tm_09,2025-05-19
+acc_0297,Oakridge Network Services,oakridgenetworkservices.example.com,Telecom Field Services,8020,Northeast,MA,Enterprise,prospect,,,,,,,tm_07,,2025-05-21
+acc_0298,Lopez & Hodge Plumbing & HVAC,lopezhodgeplumbinghvac.example.com,HVAC & Plumbing,5884,West,CA,Enterprise,active,Scale,413,328500,2026-02-16,2027-02-16,,tm_07,tm_11,2025-05-23
+acc_0299,Robinson Telecom Contractors,robinsontelecomcontractors.example.com,Telecom Field Services,669,Southeast,SC,Mid-Market,prospect,,,,,,,tm_04,,2025-05-26
+acc_0300,Ironwood Communications,ironwoodcommunications.example.com,Telecom Field Services,73,Central,MN,SMB,prospect,,,,,,,tm_01,,2025-05-27
+acc_0301,Rivers Property Maintenance,riverspropertymaintenance.example.com,Facilities Management,65,Southeast,FL,SMB,active,Starter,15,6900,2025-06-20,2027-06-20,,tm_01,tm_09,2025-05-27
+acc_0302,Tri-County Lift Services,tricountyliftservices.example.com,Elevator & Escalator,694,Southeast,FL,Mid-Market,prospect,,,,,,,tm_04,,2025-05-29
+acc_0303,Lakeshore Medical Systems Service,lakeshoremedicalsystemsservice.example.com,Medical Equipment Service,137,Central,IL,SMB,prospect,,,,,,,tm_01,,2025-05-30
+acc_0304,Reed & Davis Line Contractors,reeddavislinecontractors.example.com,Utilities Contracting,61,West,CA,SMB,active,Starter,21,9500,2025-09-11,2027-09-11,,tm_01,tm_09,2025-05-30
+acc_0305,King Line Contractors Co.,kinglinecontractors.example.com,Utilities Contracting,193,Central,Texas,SMB,prospect,,,,,,,tm_03,,2025-06-02
+acc_0306,Redline Elevator,redlineelevator.example.com,Elevator & Escalator,56,Central,TX,SMB,prospect,,,,,,,tm_03,,2025-06-02
+acc_0307,White Facility Services Group,whitefacilityservicesgroup.example.com,Facilities Management,34,Central,TX,SMB,prospect,,,,,,,tm_01,,2025-06-04
+acc_0308,Coastal Property Maintenance,coastalpropertymaintenance.example.com,Facilities Management,902,Northeast,NJ,Mid-Market,churned,Starter,33,14700,2025-09-07,2026-09-07,2026-09-07,tm_04,tm_10,2025-06-05
+acc_0309,Dillon & Lee Fiber Services,dillonleefiberservices.example.com,Telecom Field Services,40,Northeast,MA,SMB,prospect,,,,,,,tm_01,,2025-06-06
+acc_0310,Harris Communications,harriscommunications.example.com,Telecom Field Services,597,Central,MI,Mid-Market,prospect,,,,,,,tm_06,,2025-06-07
+acc_0311,Lewis Climate Services,lewisclimateservices.example.com,HVAC & Plumbing,5885,Southeast,NC,Enterprise,active,Scale,322,261300,2025-11-18,2027-11-18,,tm_08,tm_11,2025-06-07
+acc_0312,Owens Comfort Systems Group,owenscomfortsystemsgroup.example.com,HVAC & Plumbing,75,West,OR,SMB,prospect,,,,,,,tm_01,,2025-06-08
+acc_0313,Pinecrest Facilities Group,pinecrestfacilitiesgroup.example.com,Facilities Management,48,Central,IL,SMB,prospect,,,,,,,tm_01,,2025-06-17
+acc_0314,Salas Elevator,salaselevator.example.com,Elevator & Escalator,411,Central,TX,Mid-Market,active,Growth,106,69900,2025-11-05,2027-11-05,,tm_04,tm_10,2025-06-23
+acc_0315,Allen & Harrington Property Maintenance LLC,allenharringtonpropertymaintenance.example.com,Facilities Management,2000,Southeast,va,Enterprise,prospect,,,,,,,tm_07,,2025-06-25
+acc_0316,Metro Energy Services,metroenergyservices.example.com,Utilities Contracting,330,Central,TX,Mid-Market,prospect,,,,,,,tm_06,,2025-06-28
+acc_0317,Ironwood Climate Services,ironwoodclimateservices.example.com,HVAC & Plumbing,70,Southeast,Florida,SMB,prospect,,,,,,,tm_03,,2025-07-03
+acc_0318,Metro Fire & Safety Inc.,metrofiresafety.example.com,Security Systems,577,Central,MI,Mid-Market,active,Growth,101,62800,2025-09-24,2027-09-24,,tm_04,tm_10,2025-07-04
+acc_0319,Silverline Utility Services,silverlineutilityservices.example.com,Utilities Contracting,706,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2025-07-04
+acc_0320,Westbrook Heating & Air Group,westbrookheatingairgroup.example.com,HVAC & Plumbing,615,West,CA,Mid-Market,active,Growth,117,73300,2025-12-27,2026-12-27,,tm_04,tm_10,2025-07-04
+acc_0321,Garcia Facility Services,garciafacilityservices.example.com,Facilities Management,199,Southeast,GA,SMB,prospect,,,,,,,tm_03,,2025-07-06
+acc_0322,Summit Climate Services Inc.,summitclimateservices.example.com,HVAC & Plumbing,355,West,CA,Mid-Market,prospect,,,,,,,tm_06,,2025-07-08
+acc_0323,Gallagher Utility Services,gallagherutilityservices.example.com,Utilities Contracting,971,West,NV,Mid-Market,prospect,,,,,,,tm_06,,2025-07-10
+acc_0324,Sweeney Vertical Transport,sweeneyverticaltransport.example.com,Elevator & Escalator,39,Central,TX,SMB,active,Starter,20,8400,2025-10-07,2027-10-07,,tm_03,tm_09,2025-07-10
+acc_0325,Scott & Combs Clinical Engineering,scottcombsclinicalengineering.example.com,Medical Equipment Service,79,Central,TX,SMB,prospect,,,,,,,tm_03,,2025-07-12
+acc_0326,Pacheco Alarm & Monitoring Co.,pachecoalarmmonitoring.example.com,Security Systems,550,West,CA,Mid-Market,active,Growth,85,52500,2025-10-19,2027-10-19,,tm_05,tm_10,2025-07-19
+acc_0327,Yang Facilities Group,yangfacilitiesgroup.example.com,Facilities Management,38,Central,TX,SMB,prospect,,,,,,,tm_02,,2025-07-19
+acc_0328,Beard Elevator Co.,beardelevator.example.com,Elevator & Escalator,218,West,AZ,Mid-Market,active,Growth,103,67400,2025-09-22,2027-09-22,,tm_04,tm_10,2025-07-20
+acc_0329,King Climate Services,kingclimateservices.example.com,HVAC & Plumbing,497,Northeast,NY,Mid-Market,prospect,,,,,,,tm_06,,2025-07-21
+acc_0330,Hill & Anderson Fiber Services Inc.,hillandersonfiberservices.example.com,Telecom Field Services,3060,Southeast,GA,Enterprise,active,Scale,324,258300,2025-12-21,2026-12-21,,tm_08,tm_11,2025-07-24
+acc_0331,Cedar Power Services,cedarpowerservices.example.com,Utilities Contracting,429,Central,IL,Mid-Market,prospect,,,,,,,tm_04,,2025-07-28
+acc_0332,Riverbend Integrated Security,riverbendintegratedsecurity.example.com,Security Systems,362,Northeast,NY,Mid-Market,prospect,,,,,,,tm_06,,2025-07-30
+acc_0333,Tran & Garrett Alarm & Monitoring,trangarrettalarmmonitoring.example.com,Security Systems,571,Southeast,FL,Mid-Market,prospect,,,,,,,tm_06,,2025-07-30
+acc_0334,Watkins Fire & Safety Group,watkinsfiresafetygroup.example.com,,512,Central,Texas,Mid-Market,prospect,,,,,,,tm_06,,2025-08-02
+acc_0335,Evergreen Climate Services,evergreenclimateservices.example.com,HVAC & Plumbing,16,Central,MO,SMB,prospect,,,,,,,tm_03,,2025-08-07
+acc_0336,Miranda & Cisneros Mechanical Inc.,mirandacisnerosmechanical.example.com,HVAC & Plumbing,53,Northeast,NY,SMB,prospect,,,,,,,tm_01,,2025-08-07
+acc_0337,Greene & Cooley Vertical Transport,greenecooleyverticaltransport.example.com,Elevator & Escalator,806,Central,MI,Mid-Market,prospect,,,,,,,tm_05,,2025-08-11
+acc_0338,Riverbend Property Maintenance,riverbendpropertymaintenance.example.com,Facilities Management,74,Central,MI,SMB,churned,Starter,18,8300,2025-10-12,2026-10-12,2026-10-12,tm_01,tm_09,2025-08-13
+acc_0339,Granite Plumbing & HVAC,graniteplumbinghvac.example.com,HVAC & Plumbing,667,Northeast,NJ,Mid-Market,prospect,,,,,,,tm_06,,2025-08-19
+acc_0340,Eaton & Diaz Climate Services,eatondiazclimateservices.example.com,HVAC & Plumbing,200,Northeast,NY,Mid-Market,active,Starter,31,13400,2025-11-18,2027-11-18,,tm_04,tm_10,2025-08-23
+acc_0341,Chapman Building Services Co.,chapmanbuildingservices.example.com,Facilities Management,501,Central,OH,Mid-Market,active,Scale,387,304100,2025-11-03,2027-11-03,,tm_05,tm_10,2025-08-25
+acc_0342,Frontier Clinical Engineering LLC,frontierclinicalengineering.example.com,Medical Equipment Service,46,Northeast,NY,SMB,active,Starter,11,5000,2025-12-02,2026-12-02,,tm_01,tm_09,2025-08-27
+acc_0343,Bluewater Facility Services,bluewaterfacilityservices.example.com,Facilities Management,58,Southeast,NC,SMB,active,Starter,21,9900,2025-11-02,2027-11-02,,tm_01,tm_09,2025-08-30
+acc_0344,Palmer & Haynes Security,palmerhaynessecurity.example.com,Security Systems,93,Northeast,NY,SMB,prospect,,,,,,,tm_03,,2025-08-31
+acc_0345,Jones Network Services Co.,jonesnetworkservices.example.com,Telecom Field Services,83,Central,MI,SMB,active,Starter,25,11300,2025-10-15,2027-10-15,,tm_01,tm_09,2025-09-01
+acc_0346,West Telecom Contractors,westtelecomcontractors.example.com,Telecom Field Services,164,Central,IL,SMB,active,Starter,15,6100,2025-10-21,2027-10-21,,tm_01,tm_09,2025-09-02
+acc_0347,Butler Heating & Air,butlerheatingair.example.com,HVAC & Plumbing,2000,Northeast,NY,Enterprise,prospect,,,,,,,tm_07,,2025-09-03
+acc_0348,Miller & Gonzalez Alarm & Monitoring,millergonzalezalarmmonitoring.example.com,Security Systems,103,Northeast,MA,SMB,prospect,,,,,,,tm_03,,2025-09-05
+acc_0349,Pioneer Medical Systems Service,pioneermedicalsystemsservice.example.com,Medical Equipment Service,1047,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2025-09-09
+acc_0350,Sanchez Climate Services,sanchezclimateservices.example.com,HVAC & Plumbing,31,Central,TX,SMB,prospect,,,,,,,tm_01,,2025-09-13
+acc_0351,Willis & Hansen Climate Services,willishansenclimateservices.example.com,HVAC & Plumbing,99,Southeast,GA,SMB,prospect,,,,,,,tm_02,,2025-09-14
+acc_0352,Pollard & Contreras Network Services Group,pollardcontrerasnetworkservicesgroup.example.com,Telecom Field Services,297,Central,OH,Mid-Market,active,Growth,46,27800,2025-11-09,2027-11-09,,tm_06,tm_10,2025-09-16
+acc_0353,Frontier Property Maintenance LLC,frontierpropertymaintenance.example.com,Facilities Management,45,West,CA,SMB,prospect,,,,,,,tm_03,,2025-09-17
+acc_0354,Miller Plumbing & HVAC,millerplumbinghvac.example.com,HVAC & Plumbing,108,Central,TX,SMB,active,Starter,22,10000,2025-12-29,2026-12-29,,tm_03,tm_09,2025-09-17
+acc_0355,Contreras Fire & Safety Co.,contrerasfiresafety.example.com,Security Systems,2000,West,Colorado,Enterprise,prospect,,,,,,,tm_07,,2025-09-19
+acc_0356,Harborview Lift Services,harborviewliftservices.example.com,Elevator & Escalator,32,Southeast,NC,SMB,active,Starter,26,11500,2025-12-22,2026-12-22,,tm_02,tm_09,2025-09-19
+acc_0357,Silverline Property Maintenance,silverlinepropertymaintenance.example.com,Facilities Management,150,Northeast,MA,SMB,active,Starter,18,8100,2025-12-27,2026-12-27,,tm_02,tm_09,2025-09-21
+acc_0358,Pinecrest Climate Services,pinecrestclimateservices.example.com,HVAC & Plumbing,484,West,Colorado,Mid-Market,prospect,,,,,,,tm_04,,2025-09-22
+acc_0359,Perry & White Facility Services,perrywhitefacilityservices.example.com,Facilities Management,1299,Central,TX,Mid-Market,active,Growth,43,26000,2025-12-30,2026-12-30,,tm_05,tm_10,2025-09-23
+acc_0360,Romero Lift Services,romeroliftservices.example.com,,555,Northeast,MA,Mid-Market,active,Growth,77,50000,2026-01-27,2027-01-27,,tm_04,tm_10,2025-09-23
+acc_0361,Hester & Campbell Climate Services,hestercampbellclimateservices.example.com,HVAC & Plumbing,312,Central,OH,Mid-Market,active,Growth,111,64700,2025-11-25,2027-11-25,,tm_05,tm_10,2025-09-25
+acc_0362,Smith Medical Systems Service,smithmedicalsystemsservice.example.com,Medical Equipment Service,1483,Northeast,NY,Mid-Market,prospect,,,,,,,tm_06,,2025-09-29
+acc_0363,Le & Garcia Facility Services LLC,legarciafacilityservices.example.com,Facilities Management,65,Southeast,Georgia,SMB,active,Growth,75,43300,2025-12-31,2026-12-31,,tm_02,tm_09,2025-10-06
+acc_0364,Morris Comfort Systems,morriscomfortsystems.example.com,HVAC & Plumbing,396,Central,TX,Mid-Market,active,Growth,89,53200,2025-12-04,2026-12-04,,tm_06,tm_10,2025-10-06
+acc_0365,Cedar Facility Services,cedarfacilityservices.example.com,Facilities Management,71,Southeast,NC,SMB,active,Growth,83,54400,2025-12-30,2026-12-30,,tm_03,tm_09,2025-10-08
+acc_0366,Cross & Clark Heating & Air,crossclarkheatingair.example.com,HVAC & Plumbing,51,Northeast,MA,SMB,prospect,,,,,,,tm_02,,2025-10-08
+acc_0367,Morrison Climate Services,morrisonclimateservices.example.com,HVAC & Plumbing,1505,Southeast,GA,Mid-Market,prospect,,,,,,,tm_06,,2025-10-10
+acc_0368,Tri-County Network Services Group,tricountynetworkservicesgroup.example.com,Telecom Field Services,74,Central,IL,SMB,prospect,,,,,,,tm_03,,2025-10-10
+acc_0369,Chandler Facilities Group,chandlerfacilitiesgroup.example.com,Facilities Management,295,West,OR,Mid-Market,prospect,,,,,,,tm_06,,2025-10-13
+acc_0370,Harborview Facilities Group,harborviewfacilitiesgroup.example.com,Facilities Management,1490,Southeast,NC,Mid-Market,active,Growth,76,46300,2025-12-28,2026-12-28,,tm_04,tm_10,2025-10-13
+acc_0371,Park & Kaufman Fire & Safety,parkkaufmanfiresafety.example.com,Security Systems,2234,Southeast,GA,Enterprise,active,Scale,367,291900,2026-04-13,2027-04-13,,tm_08,tm_11,2025-10-13
+acc_0372,Heath Plumbing & HVAC,heathplumbinghvac.example.com,HVAC & Plumbing,384,West,AZ,Mid-Market,prospect,,,,,,,tm_05,,2025-10-16
+acc_0373,Prairie Telecom Contractors,prairietelecomcontractors.example.com,Telecom Field Services,1237,Southeast,GA,Mid-Market,prospect,,,,,,,tm_06,,2025-10-18
+acc_0374,Coastal Climate Services,coastalclimateservices.example.com,HVAC & Plumbing,91,West,CA,SMB,prospect,,,,,,,tm_01,,2025-10-19
+acc_0375,Zimmerman & Williams Property Maintenance,zimmermanwilliamspropertymaintenance.example.com,Facilities Management,46,Central,Texas,SMB,prospect,,,,,,,tm_01,,2025-10-23
+acc_0376,Dunn & Spencer Comfort Systems,dunnspencercomfortsystems.example.com,HVAC & Plumbing,60,Central,TX,SMB,active,Growth,43,24000,2025-12-13,2026-12-13,,tm_02,tm_09,2025-10-24
+acc_0377,Copperfield Line Contractors Co.,copperfieldlinecontractors.example.com,Utilities Contracting,2284,West,WA,Enterprise,prospect,,,,,,,tm_08,,2025-10-29
+acc_0378,United Clinical Engineering,unitedclinicalengineering.example.com,Medical Equipment Service,9569,West,CA,Enterprise,prospect,,,,,,,tm_08,,2025-10-29
+acc_0379,United Heating & Air,unitedheatingair.example.com,HVAC & Plumbing,244,Northeast,PA,Mid-Market,prospect,,,,,,,tm_05,,2025-10-29
+acc_0380,Silverline Building Services,silverlinebuildingservices.example.com,Facilities Management,650,Central,Texas,Mid-Market,prospect,,,,,,,tm_05,,2025-10-30
+acc_0381,King Utility Services,kingutilityservices.example.com,Utilities Contracting,1336,Central,WI,Mid-Market,prospect,,,,,,,tm_04,,2025-11-02
+acc_0382,Keystone Heating & Air,keystoneheatingair.example.com,HVAC & Plumbing,710,Central,TX,Mid-Market,active,Growth,81,52800,2026-01-28,2027-01-28,,tm_04,tm_10,2025-11-06
+acc_0383,Oakridge Plumbing & HVAC Co.,oakridgeplumbinghvac.example.com,HVAC & Plumbing,68,Southeast,VA,SMB,active,Starter,25,10100,2026-02-01,2027-02-01,,tm_01,tm_09,2025-11-06
+acc_0384,Coastal Energy Services,coastalenergyservices.example.com,Utilities Contracting,3715,Central,TX,Enterprise,prospect,,,,,,,tm_07,,2025-11-07
+acc_0385,Wang Property Maintenance Inc.,wangpropertymaintenance.example.com,Facilities Management,65,Northeast,new jersey,SMB,prospect,,,,,,,tm_01,,2025-11-07
+acc_0386,Keystone Building Services,keystonebuildingservices.example.com,Facilities Management,79,Central,OH,SMB,prospect,,,,,,,tm_03,,2025-11-09
+acc_0387,Johnson & Fletcher Security,johnsonfletchersecurity.example.com,Security Systems,7097,Northeast,NJ,Enterprise,prospect,,,,,,,tm_08,,2025-11-11
+acc_0388,Woods Alarm & Monitoring,woodsalarmmonitoring.example.com,Security Systems,3395,Southeast,South Carolina,Enterprise,active,Growth,91,60000,2026-03-25,2027-03-25,,tm_07,tm_11,2025-11-12
+acc_0389,Thomas & Tucker Line Contractors,thomastuckerlinecontractors.example.com,Utilities Contracting,51,West,CA,SMB,prospect,,,,,,,tm_02,,2025-11-13
+acc_0390,Ashley Fire & Safety,ashleyfiresafety.example.com,,797,Northeast,NJ,Mid-Market,prospect,,,,,,,tm_06,,2025-11-15
+acc_0391,Frontier Communications,frontiercommunications.example.com,Telecom Field Services,34,Central,IL,SMB,active,Starter,23,10100,2026-02-02,2027-02-02,,tm_03,tm_09,2025-11-16
+acc_0392,Brown & Carrillo Facilities Group,browncarrillofacilitiesgroup.example.com,Facilities Management,678,West,CA,Mid-Market,active,Starter,21,9900,2026-04-05,2027-04-05,,tm_04,tm_10,2025-11-17
+acc_0393,Hayden Power Services,haydenpowerservices.example.com,Utilities Contracting,100,West,CA,SMB,prospect,,,,,,,tm_02,,2025-11-20
+acc_0394,Brightpath Medical Systems Service,brightpathmedicalsystemsservice.example.com,Medical Equipment Service,74,West,CA,SMB,active,Starter,14,5600,2025-12-22,2026-12-22,,tm_01,tm_09,2025-11-26
+acc_0395,Chen & Baker Climate Services,chenbakerclimateservices.example.com,HVAC & Plumbing,199,Central,MN,SMB,active,Starter,23,9500,2026-02-27,2027-02-27,,,tm_09,2025-11-29
+acc_0396,Butler Fire & Safety Inc.,butlerfiresafety.example.com,Security Systems,56,Central,MN,SMB,active,Starter,28,13300,2025-12-28,2026-12-28,,tm_03,tm_09,2025-11-30
+acc_0397,Keystone Imaging Service Co.,keystoneimagingservice.example.com,Medical Equipment Service,30,Central,WI,SMB,active,Growth,89,50100,2026-02-03,2027-02-03,,tm_02,tm_09,2025-11-30
+acc_0398,Bluewater Elevator,bluewaterelevator.example.com,Elevator & Escalator,2167,Central,TX,Enterprise,active,Scale,224,173800,2026-05-25,2027-05-25,,tm_07,tm_11,2025-12-04
+acc_0399,Franklin Building Services,franklinbuildingservices.example.com,Facilities Management,473,Central,MN,Mid-Market,active,Growth,97,54100,2026-04-22,2027-04-22,,tm_05,tm_10,2025-12-04
+acc_0400,Summers & Gonzalez Facility Services,summersgonzalezfacilityservices.example.com,Facilities Management,5209,West,CA,Enterprise,active,Scale,485,373600,2026-07-23,2027-07-23,,tm_07,tm_11,2025-12-05
+acc_0401,Granite Fire & Safety,granitefiresafety.example.com,Security Systems,54,West,AZ,SMB,prospect,,,,,,,tm_02,,2025-12-08
+acc_0402,Miller Climate Services LLC,millerclimateservices.example.com,HVAC & Plumbing,67,Northeast,NJ,SMB,prospect,,,,,,,tm_02,,2025-12-09
+acc_0403,Bluewater Medical Systems Service Inc.,bluewatermedicalsystemsservice.example.com,Medical Equipment Service,85,Northeast,new york,SMB,active,Starter,14,5700,2026-04-15,2027-04-15,,tm_03,tm_09,2025-12-23
+acc_0404,Stone Building Services Inc.,stonebuildingservices.example.com,Facilities Management,45,Northeast,MA,SMB,active,Growth,54,30000,2026-03-26,2027-03-26,,tm_03,tm_09,2025-12-25
+acc_0405,Summit Power Services,summitpowerservices.example.com,Utilities Contracting,110,Central,TX,SMB,prospect,,,,,,,tm_03,,2025-12-27
+acc_0406,Redline Line Contractors,redlinelinecontractors.example.com,Utilities Contracting,12502,Northeast,Pennsylvania,Enterprise,prospect,,,,,,,tm_08,,2026-01-03
+acc_0407,Snyder & Gutierrez Comfort Systems,snydergutierrezcomfortsystems.example.com,HVAC & Plumbing,610,Southeast,FL,Mid-Market,prospect,,,,,,,tm_05,,2026-01-05
+acc_0408,Wright Security,wrightsecurity.example.com,Security Systems,438,Northeast,PA,Mid-Market,prospect,,,,,,,tm_05,,2026-01-06
+acc_0409,Craig Facility Services,craigfacilityservices.example.com,Facilities Management,2000,Southeast,GA,Enterprise,prospect,,,,,,,tm_08,,2026-01-12
+acc_0410,Landry Clinical Engineering,landryclinicalengineering.example.com,Medical Equipment Service,604,West,CA,Mid-Market,active,Starter,16,7400,2026-04-11,2027-04-11,,tm_05,tm_10,2026-01-12
+acc_0411,Butler & Thompson Power Services LLC,butlerthompsonpowerservices.example.com,Utilities Contracting,660,West,WA,Mid-Market,prospect,,,,,,,tm_06,,2026-01-17
+acc_0412,Harborview Comfort Systems,harborviewcomfortsystems.example.com,HVAC & Plumbing,1704,West,California,Mid-Market,prospect,,,,,,,tm_05,,2026-01-20
+acc_0413,Andrews & Stevenson Heating & Air,andrewsstevensonheatingair.example.com,HVAC & Plumbing,151,Central,OH,SMB,prospect,,,,,,,tm_02,,2026-01-21
+acc_0414,Tri-County Climate Services Inc.,tricountyclimateservices.example.com,HVAC & Plumbing,579,Northeast,PA,Mid-Market,prospect,,,,,,,tm_05,,2026-01-21
+acc_0415,Stuart Biomedical,stuartbiomedical.example.com,Medical Equipment Service,892,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2026-01-25
+acc_0416,Redline Facilities Group,redlinefacilitiesgroup.example.com,Facilities Management,487,Southeast,GA,Mid-Market,active,Scale,187,146700,2026-05-07,2027-05-07,,tm_05,tm_10,2026-01-26
+acc_0417,Cedar Power Services Group,cedarpowerservicesgroup.example.com,Utilities Contracting,824,Northeast,PA,Mid-Market,prospect,,,,,,,tm_04,,2026-01-29
+acc_0418,Martinez Imaging Service Group,martinezimagingservicegroup.example.com,Medical Equipment Service,2906,Southeast,FL,Enterprise,prospect,,,,,,,tm_07,,2026-01-29
+acc_0419,Northgate Elevator,northgateelevator.example.com,Elevator & Escalator,837,Northeast,NY,Mid-Market,active,Growth,56,34300,2026-04-07,2027-04-07,,tm_06,tm_10,2026-01-31
+acc_0420,Dyer Fire & Safety Inc.,dyerfiresafety.example.com,Security Systems,456,West,CA,Mid-Market,active,Growth,79,47900,2026-05-20,2027-05-20,,tm_04,tm_10,2026-02-02
+acc_0421,Allied Elevator,alliedelevator.example.com,Elevator & Escalator,11782,Central,MO,Enterprise,prospect,,,,,,,tm_08,,2026-02-06
+acc_0422,Cedar Mechanical,cedarmechanical.example.com,HVAC & Plumbing,415,West,California,Mid-Market,prospect,,,,,,,tm_05,,2026-02-10
+acc_0423,Cruz & Bailey Alarm & Monitoring,cruzbaileyalarmmonitoring.example.com,Security Systems,78,Northeast,MA,SMB,prospect,,,,,,,tm_02,,2026-02-11
+acc_0424,Northgate Imaging Service,northgateimagingservice.example.com,Medical Equipment Service,27,Southeast,GA,SMB,prospect,,,,,,,tm_02,,2026-02-14
+acc_0425,Vang Telecom Contractors,vangtelecomcontractors.example.com,Telecom Field Services,32,West,CA,SMB,prospect,,,,,,,tm_01,,2026-02-16
+acc_0426,Sanchez Energy Services Group,sanchezenergyservicesgroup.example.com,Utilities Contracting,32,West,WA,SMB,active,Starter,20,8000,2026-06-08,2027-06-08,,tm_03,tm_09,2026-02-20
+acc_0427,Roberts & Ferguson Medical Systems Service,robertsfergusonmedicalsystemsservice.example.com,Medical Equipment Service,6594,Central,TX,Enterprise,prospect,,,,,,,tm_07,,2026-02-22
+acc_0428,Allied Climate Services Group,alliedclimateservicesgroup.example.com,HVAC & Plumbing,131,Northeast,NY,SMB,prospect,,,,,,,tm_03,,2026-02-23
+acc_0429,Pioneer Telecom Contractors,pioneertelecomcontractors.example.com,Telecom Field Services,6032,Central,Ohio,Enterprise,prospect,,,,,,,tm_08,,2026-02-23
+acc_0430,Castro Alarm & Monitoring Group,castroalarmmonitoringgroup.example.com,Security Systems,284,West,CA,Mid-Market,prospect,,,,,,,tm_06,,2026-03-02
+acc_0431,Cummings Plumbing & HVAC,cummingsplumbinghvac.example.com,HVAC & Plumbing,49,Southeast,FL,SMB,prospect,,,,,,,tm_02,,2026-03-05
+acc_0432,Silverline Alarm & Monitoring,silverlinealarmmonitoring.example.com,Security Systems,117,Northeast,ny,SMB,active,Starter,31,12300,2026-06-01,2027-06-01,,tm_01,tm_09,2026-03-05
+acc_0433,Pioneer Lift Services,pioneerliftservices.example.com,Elevator & Escalator,6186,Central,Illinois,Enterprise,prospect,,,,,,,tm_08,,2026-03-08
+acc_0434,Smith Communications,smithcommunications.example.com,Telecom Field Services,718,Central,IL,Mid-Market,active,Scale,286,234900,2026-06-29,2027-06-29,,tm_06,tm_10,2026-03-08
+acc_0435,Richardson & Velasquez Building Services Inc.,richardsonvelasquezbuildingservices.example.com,Facilities Management,232,Southeast,FL,Mid-Market,prospect,,,,,,,tm_05,,2026-03-09
+acc_0436,Prairie Facility Services LLC,prairiefacilityservices.example.com,Facilities Management,1999,Central,MO,Mid-Market,prospect,,,,,,,tm_04,,2026-03-13
+acc_0437,Potter & Anderson Building Services,potterandersonbuildingservices.example.com,Facilities Management,22,West,CA,SMB,active,Starter,25,10500,2026-06-14,2027-06-14,,tm_01,tm_09,2026-03-14
+acc_0438,Bray Telecom Contractors,braytelecomcontractors.example.com,Telecom Field Services,50,Central,MI,SMB,prospect,,,,,,,tm_02,,2026-03-18
+acc_0439,Stonebridge Property Maintenance,stonebridgepropertymaintenance.example.com,Facilities Management,476,Northeast,NY,Mid-Market,active,Scale,456,378700,2026-06-21,2027-06-21,,tm_05,tm_10,2026-03-18
+acc_0440,Alexander & Cervantes Climate Services,alexandercervantesclimateservices.example.com,HVAC & Plumbing,941,Southeast,FL,Mid-Market,prospect,,,,,,,tm_06,,2026-03-22
+acc_0441,Roberts Comfort Systems,robertscomfortsystems.example.com,HVAC & Plumbing,7031,West,CA,Enterprise,prospect,,,,,,,tm_07,,2026-03-22
+acc_0442,Diaz & Powell Biomedical LLC,diazpowellbiomedical.example.com,Medical Equipment Service,779,West,CA,Mid-Market,active,Growth,54,35400,2026-09-06,2027-09-06,,tm_04,tm_10,2026-03-24
+acc_0443,Hayes Lift Services,hayesliftservices.example.com,Elevator & Escalator,28,West,CA,SMB,active,Starter,20,9400,2026-07-02,2027-07-02,,tm_01,tm_09,2026-03-27
+acc_0444,Moore Vertical Transport,mooreverticaltransport.example.com,Elevator & Escalator,5107,Northeast,NJ,Enterprise,prospect,,,,,,,tm_08,,2026-03-28
+acc_0445,Powell Fiber Services,powellfiberservices.example.com,Telecom Field Services,59,West,CA,SMB,prospect,,,,,,,tm_01,,2026-03-31
+acc_0446,Suarez & Sellers Fiber Services Inc.,suarezsellersfiberservices.example.com,Telecom Field Services,728,Central,IL,Mid-Market,active,Growth,85,54500,2026-06-19,2027-06-19,,tm_05,tm_10,2026-04-06
+acc_0447,Copperfield Plumbing & HVAC,copperfieldplumbinghvac.example.com,HVAC & Plumbing,4299,West,Washington,Enterprise,prospect,,,,,,,tm_07,,2026-04-10
+acc_0448,Mckenzie Medical Systems Service,mckenziemedicalsystemsservice.example.com,Medical Equipment Service,98,Southeast,GA,SMB,prospect,,,,,,,tm_02,,2026-04-10
+acc_0449,Porter Medical Systems Service,portermedicalsystemsservice.example.com,Medical Equipment Service,577,Southeast,FL,Mid-Market,active,Growth,64,42000,2026-09-10,2027-09-10,,tm_05,tm_10,2026-04-13
+acc_0450,Klein Utility Services,kleinutilityservices.example.com,Utilities Contracting,333,West,CA,Mid-Market,prospect,,,,,,,tm_06,,2026-04-14
+acc_0451,Richardson & Padilla Vertical Transport Inc.,richardsonpadillaverticaltransport.example.com,Elevator & Escalator,5516,Central,TX,Enterprise,prospect,,,,,,,tm_08,,2026-04-14
+acc_0452,Northgate Alarm & Monitoring,northgatealarmmonitoring.example.com,Security Systems,35,Central,TX,SMB,active,Growth,49,32100,2026-06-20,2027-06-20,,tm_03,tm_09,2026-04-15
+acc_0453,Martinez Plumbing & HVAC,martinezplumbinghvac.example.com,HVAC & Plumbing,80,Central,IL,SMB,prospect,,,,,,,tm_02,,2026-04-16
+acc_0454,Gonzalez & Brown Imaging Service,gonzalezbrownimagingservice.example.com,Medical Equipment Service,1106,Northeast,PA,Mid-Market,active,Growth,111,65000,2026-06-30,2027-06-30,,tm_06,tm_10,2026-04-21
+acc_0455,Metro Lift Services,metroliftservices.example.com,Elevator & Escalator,886,Central,IL,Mid-Market,prospect,,,,,,,tm_06,,2026-04-21
+acc_0456,Lakeshore Line Contractors,lakeshorelinecontractors.example.com,Utilities Contracting,10362,Southeast,NC,Enterprise,prospect,,,,,,,tm_08,,2026-04-25
+acc_0457,Coastal Building Services,coastalbuildingservices.example.com,Facilities Management,628,West,CA,Mid-Market,active,Starter,24,10800,2026-09-18,2027-09-18,,tm_04,tm_10,2026-04-29
+acc_0458,Robinson Heating & Air,robinsonheatingair.example.com,HVAC & Plumbing,760,West,WA,Mid-Market,prospect,,,,,,,tm_04,,2026-05-01
+acc_0459,Dominguez Climate Services,dominguezclimateservices.example.com,HVAC & Plumbing,352,Southeast,GA,Mid-Market,active,Growth,117,73300,2026-07-12,2027-07-12,,tm_04,tm_10,2026-05-03
+acc_0460,Henry & Sims Biomedical,henrysimsbiomedical.example.com,Medical Equipment Service,559,Central,TX,Mid-Market,active,Growth,71,43200,2026-07-15,2027-07-15,,tm_05,tm_10,2026-05-05
+acc_0461,Brewer & Williams Climate Services Co.,brewerwilliamsclimateservices.example.com,HVAC & Plumbing,165,Central,OH,SMB,prospect,,,,,,,tm_01,,2026-05-06
+acc_0462,Kemp & Cunningham Mechanical,kempcunninghammechanical.example.com,HVAC & Plumbing,2507,West,CA,Enterprise,active,Scale,439,303800,2026-10-17,2027-10-17,,tm_08,tm_11,2026-05-06
+acc_0463,Brightpath Facility Services,brightpathfacilityservices.example.com,Facilities Management,84,West,CA,SMB,prospect,,,,,,,tm_02,,2026-05-07
+acc_0464,Oakridge Medical Systems Service,oakridgemedicalsystemsservice.example.com,Medical Equipment Service,581,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2026-05-08
+acc_0465,Frontier Facility Services Group,frontierfacilityservicesgroup.example.com,Facilities Management,76,Northeast,New Jersey,SMB,prospect,,,,,,,tm_02,,2026-05-14
+acc_0466,James Building Services,jamesbuildingservices.example.com,Facilities Management,39,Central,Illinois,SMB,prospect,,,,,,,tm_01,,2026-05-21
+acc_0467,Curry Building Services,currybuildingservices.example.com,Facilities Management,3508,Central,Texas,Enterprise,prospect,,,,,,,tm_08,,2026-05-24
+acc_0468,Hess Elevator,hesselevator.example.com,Elevator & Escalator,44,Central,TX,SMB,active,Growth,110,67800,2026-06-20,2027-06-20,,tm_01,tm_09,2026-05-24
+acc_0469,Barnes Biomedical LLC,barnesbiomedical.example.com,Medical Equipment Service,291,West,UT,Mid-Market,prospect,,,,,,,tm_05,,2026-05-25
+acc_0470,Prairie Utility Services Co.,prairieutilityservices.example.com,Utilities Contracting,933,Central,OH,Mid-Market,active,Growth,70,43100,2026-08-01,2027-08-01,,tm_04,tm_10,2026-05-27
+acc_0471,Elliott Property Maintenance,elliottpropertymaintenance.example.com,Facilities Management,80,Northeast,NJ,SMB,prospect,,,,,,,tm_01,,2026-05-29
+acc_0472,Harborview Network Services,harborviewnetworkservices.example.com,Telecom Field Services,3663,Central,MN,Enterprise,prospect,,,,,,,tm_07,,2026-05-30
+acc_0473,Lakeshore Power Services,lakeshorepowerservices.example.com,Utilities Contracting,64,Central,OH,SMB,prospect,,,,,,,tm_03,,2026-05-31
+acc_0474,Coastal Communications,coastalcommunications.example.com,Telecom Field Services,684,Central,IL,Mid-Market,active,Growth,98,53900,2026-10-11,2027-10-11,,tm_05,tm_10,2026-06-01
+acc_0475,Reynolds & Gibson Fiber Services,reynoldsgibsonfiberservices.example.com,Telecom Field Services,67,Northeast,PA,SMB,active,Starter,15,6300,2026-07-07,2027-07-07,,tm_03,tm_09,2026-06-04
+acc_0476,Chambers & Marsh Power Services Inc.,chambersmarshpowerservices.example.com,Utilities Contracting,36,Northeast,MA,SMB,active,Growth,81,51500,2026-08-17,2027-08-17,,tm_03,tm_09,2026-06-05
+acc_0477,Sanders & Marquez Plumbing & HVAC,sandersmarquezplumbinghvac.example.com,HVAC & Plumbing,4410,Southeast,FL,Enterprise,prospect,,,,,,,tm_08,,2026-06-08
+acc_0478,Macdonald & Hart Energy Services,macdonaldhartenergyservices.example.com,Utilities Contracting,88,Central,TX,SMB,active,Starter,21,10000,2026-07-19,2027-07-19,,tm_01,tm_09,2026-06-14
+acc_0479,Brown & Taylor Line Contractors,browntaylorlinecontractors.example.com,,5080,Northeast,NJ,Enterprise,prospect,,,,,,,tm_08,,2026-06-15
+acc_0480,Cedar Property Maintenance,cedarpropertymaintenance.example.com,Facilities Management,123,Southeast,North Carolina,SMB,prospect,,,,,,,tm_02,,2026-06-16
+acc_0481,Evergreen Biomedical,evergreenbiomedical.example.com,Medical Equipment Service,7179,West,CA,Enterprise,prospect,,,,,,,tm_08,,2026-06-17
+acc_0482,Gordon Facility Services,gordonfacilityservices.example.com,Facilities Management,5241,Northeast,PA,Enterprise,prospect,,,,,,,tm_08,,2026-06-17
+acc_0483,Perez & Adams Energy Services Co.,perezadamsenergyservices.example.com,Utilities Contracting,6278,Central,TX,Enterprise,prospect,,,,,,,tm_08,,2026-06-23
+acc_0484,Barnes & Cruz Biomedical,barnescruzbiomedical.example.com,Medical Equipment Service,76,West,WA,SMB,active,Starter,25,11300,2026-08-27,2027-08-27,,tm_03,tm_09,2026-06-25
+acc_0485,Summit Facilities Group Co.,summitfacilitiesgroup.example.com,Facilities Management,50,Northeast,NY,SMB,prospect,,,,,,,tm_02,,2026-06-26
+acc_0486,Lakeshore Fiber Services Co.,lakeshorefiberservices.example.com,Telecom Field Services,89,West,CA,SMB,active,Starter,21,9400,2026-08-29,2027-08-29,,tm_01,tm_09,2026-06-29
+acc_0487,Waller Clinical Engineering,wallerclinicalengineering.example.com,Medical Equipment Service,5972,Northeast,NY,Enterprise,prospect,,,,,,,tm_07,,2026-07-04
+acc_0488,Summit Alarm & Monitoring Co.,summitalarmmonitoring.example.com,Security Systems,702,Central,TX,Mid-Market,prospect,,,,,,,tm_06,,2026-07-06
+acc_0489,Boyle & Atkinson Communications,boyleatkinsoncommunications.example.com,Telecom Field Services,49,West,CA,SMB,prospect,,,,,,,tm_01,,2026-07-09
+acc_0490,Moreno Facility Services Group,morenofacilityservicesgroup.example.com,Facilities Management,564,Northeast,NY,Mid-Market,prospect,,,,,,,tm_05,,2026-07-09
+acc_0491,Cook Facilities Group,cookfacilitiesgroup.example.com,Facilities Management,1511,Central,IL,Mid-Market,active,Growth,107,58800,2026-11-16,2027-11-16,,tm_06,tm_10,2026-07-10
+acc_0492,Watson Heating & Air Inc.,watsonheatingair.example.com,HVAC & Plumbing,927,Northeast,NY,Mid-Market,prospect,,,,,,,tm_05,,2026-07-11
+acc_0493,Kelley Integrated Security,kelleyintegratedsecurity.example.com,Security Systems,636,West,California,Mid-Market,active,Starter,33,15200,2026-09-27,2027-09-27,,tm_04,tm_10,2026-07-12
+acc_0494,Lakeshore Telecom Contractors,lakeshoretelecomcontractors.example.com,Telecom Field Services,64,Central,TX.,SMB,active,Starter,27,11700,2026-08-09,2027-08-09,,tm_01,tm_09,2026-07-12
+acc_0495,Patterson & Ross Communications,pattersonrosscommunications.example.com,Telecom Field Services,86,Southeast,Tennessee,SMB,prospect,,,,,,,tm_01,,2026-07-14
+acc_0496,Perry Vertical Transport,perryverticaltransport.example.com,Elevator & Escalator,8809,West,CA,Enterprise,prospect,,,,,,,tm_07,,2026-07-15
+acc_0497,Howard Property Maintenance,howardpropertymaintenance.example.com,Facilities Management,357,Northeast,NY,Mid-Market,active,Growth,52,34000,2026-11-15,2027-11-15,,tm_05,tm_10,2026-07-18
+acc_0498,Cedar Climate Services Inc.,cedarclimateservices.example.com,HVAC & Plumbing,53,Southeast,VA,SMB,active,Starter,33,13800,2026-10-13,2027-10-13,,tm_01,tm_09,2026-07-23
+acc_0499,Kelly Network Services,kellynetworkservices.example.com,Telecom Field Services,442,West,CA,Mid-Market,prospect,,,,,,,tm_05,,2026-07-23
+acc_0500,Pacheco Facility Services,pachecofacilityservices.example.com,Facilities Management,1297,Southeast,NC,Mid-Market,prospect,,,,,,,tm_05,,2026-07-24
+acc_0501,Sexton Plumbing & HVAC,sextonplumbinghvac.example.com,HVAC & Plumbing,15342,Southeast,NC,Enterprise,prospect,,,,,,,tm_08,,2026-07-26
+acc_0502,Burns Fiber Services,burnsfiberservices.example.com,Telecom Field Services,201,Southeast,VA,Mid-Market,prospect,,,,,,,tm_06,,2026-07-29
+acc_0503,Pioneer Alarm & Monitoring Co.,pioneeralarmmonitoring.example.com,Security Systems,709,West,WA,Mid-Market,active,Growth,78,43800,2026-09-14,2027-09-14,,tm_06,tm_10,2026-08-01
+acc_0504,Silverline Telecom Contractors,silverlinetelecomcontractors.example.com,Telecom Field Services,82,Southeast,GA,SMB,prospect,,,,,,,tm_01,,2026-08-01
+acc_0505,Smith Fire & Safety,smithfiresafety.example.com,Security Systems,518,West,CA,Mid-Market,prospect,,,,,,,tm_06,,2026-08-01
+acc_0506,Hernandez Medical Systems Service Inc.,hernandezmedicalsystemsservice.example.com,Medical Equipment Service,47,Northeast,PA,SMB,prospect,,,,,,,tm_02,,2026-08-02
+acc_0507,Stewart & Woods Telecom Contractors Group,stewartwoodstelecomcontractorsgroup.example.com,Telecom Field Services,787,Southeast,FL,Mid-Market,active,Starter,14,5900,2026-10-24,2027-10-24,,tm_06,tm_10,2026-08-02
+acc_0508,Howard Medical Systems Service,howardmedicalsystemsservice.example.com,Medical Equipment Service,893,Northeast,nj,Mid-Market,prospect,,,,,,,tm_04,,2026-08-09
+acc_0509,Evergreen Security,evergreensecurity.example.com,Security Systems,96,Northeast,NY,SMB,prospect,,,,,,,tm_02,,2026-08-11
+acc_0510,Cobb Fire & Safety,cobbfiresafety.example.com,Security Systems,31,Southeast,florida,SMB,active,Starter,15,6100,2026-09-17,2027-09-17,,tm_02,tm_09,2026-08-14
+acc_0511,Wallace & Liu Mechanical,wallaceliumechanical.example.com,HVAC & Plumbing,96,Central,OH,SMB,prospect,,,,,,,tm_01,,2026-08-14
+acc_0512,Miller Building Services,millerbuildingservices.example.com,Facilities Management,1446,Northeast,NJ,Mid-Market,prospect,,,,,,,tm_04,,2026-08-17
+acc_0513,Brightpath Utility Services Co.,brightpathutilityservices.example.com,Utilities Contracting,2000,Central,MN,Enterprise,prospect,,,,,,,tm_08,,2026-08-18
+acc_0514,Wallace Comfort Systems,wallacecomfortsystems.example.com,HVAC & Plumbing,582,West,ca,Mid-Market,active,Scale,579,471000,2026-10-22,2027-10-22,,tm_04,tm_10,2026-08-19
+acc_0515,Ward & Martin Mechanical LLC,wardmartinmechanical.example.com,HVAC & Plumbing,3405,West,CA,Enterprise,prospect,,,,,,,tm_07,,2026-08-23
+acc_0516,Cruz & Smith Integrated Security,cruzsmithintegratedsecurity.example.com,Security Systems,8127,Southeast,Virginia,Enterprise,prospect,,,,,,,tm_07,,2026-08-24
+acc_0517,Davis Fiber Services,davisfiberservices.example.com,Telecom Field Services,112,West,CA,SMB,prospect,,,,,,,tm_02,,2026-08-27
+acc_0518,Lee & Johnson Building Services,leejohnsonbuildingservices.example.com,Facilities Management,4636,West,CA,Enterprise,prospect,,,,,,,tm_08,,2026-08-27
+acc_0519,Spencer Integrated Security,spencerintegratedsecurity.example.com,Security Systems,359,Central,MI,Mid-Market,prospect,,,,,,,tm_04,,2026-08-30
+acc_0520,Garcia Facilities Group Group,garciafacilitiesgroupgroup.example.com,Facilities Management,93,Central,TX,SMB,prospect,,,,,,,tm_03,,2026-09-04
+acc_0521,United Network Services,unitednetworkservices.example.com,Telecom Field Services,47,West,Oregon,SMB,prospect,,,,,,,tm_03,,2026-09-04
+acc_0522,Collins Security Inc.,collinssecurity.example.com,Security Systems,55,Southeast,VA,SMB,prospect,,,,,,,tm_02,,2026-09-05
+acc_0523,Martinez & Thomas Utility Services,martinezthomasutilityservices.example.com,Utilities Contracting,6803,Central,MI,Enterprise,prospect,,,,,,,tm_08,,2026-09-10
+acc_0524,Harborview Fiber Services,harborviewfiberservices.example.com,Telecom Field Services,384,Southeast,FL,Mid-Market,prospect,,,,,,,tm_05,,2026-09-11
+acc_0525,Pena Mechanical,penamechanical.example.com,HVAC & Plumbing,2695,Southeast,TN,Enterprise,prospect,,,,,,,tm_08,,2026-09-12
+acc_0526,Powers Facility Services,powersfacilityservices.example.com,Facilities Management,164,Southeast,FL,SMB,prospect,,,,,,,tm_01,,2026-09-12
+acc_0527,Miller Facilities Group LLC,millerfacilitiesgroup.example.com,Facilities Management,43,Southeast,VA,SMB,prospect,,,,,,,tm_02,,2026-09-14
+acc_0528,Watson & Reed Telecom Contractors Co.,watsonreedtelecomcontractors.example.com,Telecom Field Services,3151,Southeast,FL,Enterprise,prospect,,,,,,,tm_07,,2026-09-18
+acc_0529,Williams & Johnson Network Services,williamsjohnsonnetworkservices.example.com,Telecom Field Services,76,West,OR,SMB,prospect,,,,,,,tm_01,,2026-09-20
+acc_0530,Webb & Krueger Climate Services,webbkruegerclimateservices.example.com,HVAC & Plumbing,1023,Central,TX,Mid-Market,prospect,,,,,,,tm_06,,2026-09-22
+acc_0531,Hoffman Fiber Services,hoffmanfiberservices.example.com,Telecom Field Services,217,Northeast,PA,Mid-Market,prospect,,,,,,,tm_04,,2026-09-23
+acc_0532,Pinecrest Heating & Air,pinecrestheatingair.example.com,HVAC & Plumbing,99,Southeast,TN,SMB,active,Starter,26,11100,2026-11-29,2027-11-29,,tm_03,tm_09,2026-09-23
+acc_0533,Carrillo Comfort Systems,carrillocomfortsystems.example.com,HVAC & Plumbing,593,Southeast,NC,Mid-Market,prospect,,,,,,,tm_04,,2026-09-27
+acc_0534,Schmidt & Cooper Comfort Systems Group,schmidtcoopercomfortsystemsgroup.example.com,HVAC & Plumbing,61,Northeast,NY,SMB,active,Growth,104,63200,2026-11-24,2027-11-24,,tm_01,tm_09,2026-09-28
+acc_0535,Northgate Power Services Group,northgatepowerservicesgroup.example.com,Utilities Contracting,55,Southeast,FL,SMB,prospect,,,,,,,tm_02,,2026-09-29
+acc_0536,Douglas Biomedical Co.,douglasbiomedical.example.com,Medical Equipment Service,595,Central,OH,Mid-Market,prospect,,,,,,,tm_04,,2026-10-03
+acc_0537,Tri-County Facilities Group,tricountyfacilitiesgroup.example.com,Facilities Management,270,West,OR,Mid-Market,prospect,,,,,,,tm_04,,2026-10-04
+acc_0538,Westbrook Integrated Security,westbrookintegratedsecurity.example.com,Security Systems,42,Central,IL,SMB,prospect,,,,,,,tm_03,,2026-10-04
+acc_0539,Rodriguez Vertical Transport LLC,rodriguezverticaltransport.example.com,Elevator & Escalator,318,Northeast,New York,Mid-Market,prospect,,,,,,,tm_04,,2026-10-06
+acc_0540,Munoz Utility Services,munozutilityservices.example.com,Utilities Contracting,51,West,CO,SMB,prospect,,,,,,,tm_03,,2026-10-07
+acc_0541,Northgate Plumbing & HVAC,northgateplumbinghvac.example.com,HVAC & Plumbing,104,Northeast,Pennsylvania,SMB,prospect,,,,,,,tm_02,,2026-10-07
+acc_0542,Cedar Facilities Group,cedarfacilitiesgroup.example.com,Facilities Management,9035,West,CA,Enterprise,prospect,,,,,,,tm_08,,2026-10-12
+acc_0543,Prince Facility Services,princefacilityservices.example.com,Facilities Management,32,Central,TX,SMB,prospect,,,,,,,tm_02,,2026-10-12
+acc_0544,Patterson Utility Services LLC,pattersonutilityservices.example.com,Utilities Contracting,60,Northeast,MA,SMB,prospect,,,,,,,tm_02,,2026-10-13
+acc_0545,Golden Comfort Systems Group,goldencomfortsystemsgroup.example.com,HVAC & Plumbing,3971,Southeast,VA,Enterprise,prospect,,,,,,,tm_08,,2026-10-14
+acc_0546,Tri-County Power Services,tricountypowerservices.example.com,Utilities Contracting,3648,Northeast,PA,Enterprise,prospect,,,,,,,tm_08,,2026-10-14
+acc_0547,Silverline Fiber Services Co.,silverlinefiberservices.example.com,Telecom Field Services,366,Northeast,NY,Mid-Market,prospect,,,,,,,tm_04,,2026-10-15
+acc_0548,Hayes Security Co.,hayessecurity.example.com,Security Systems,564,Southeast,GA,Mid-Market,prospect,,,,,,,tm_06,,2026-10-16
+acc_0549,Edwards Elevator,edwardselevator.example.com,Elevator & Escalator,664,Northeast,NY,Mid-Market,prospect,,,,,,,tm_04,,2026-10-17
+acc_0550,Davis & Hernandez Property Maintenance,davishernandezpropertymaintenance.example.com,Facilities Management,41,Northeast,NY,SMB,prospect,,,,,,,tm_02,,2026-10-24
+acc_0551,Wood & Terry Line Contractors,woodterrylinecontractors.example.com,,43,Southeast,GA,SMB,prospect,,,,,,,tm_01,,2026-10-26
+acc_0552,Evergreen Medical Systems Service,evergreenmedicalsystemsservice.example.com,Medical Equipment Service,143,Northeast,NJ,SMB,prospect,,,,,,,tm_02,,2026-10-28
+acc_0553,Gonzalez Energy Services Co.,gonzalezenergyservices.example.com,Utilities Contracting,73,Southeast,GA,SMB,prospect,,,,,,,tm_02,,2026-10-28
+acc_0554,Scott & Mccormick Utility Services,scottmccormickutilityservices.example.com,Utilities Contracting,70,West,WA,SMB,prospect,,,,,,,tm_03,,2026-11-01
+acc_0555,Frontier Biomedical,frontierbiomedical.example.com,Medical Equipment Service,60,Central,Illinois,SMB,prospect,,,,,,,tm_03,,2026-11-02
+acc_0556,Hamilton & Knight Vertical Transport,hamiltonknightverticaltransport.example.com,Elevator & Escalator,48,Central,MN,SMB,prospect,,,,,,,tm_03,,2026-11-03
+acc_0557,Williams Power Services Group,williamspowerservicesgroup.example.com,Utilities Contracting,89,Central,IL,SMB,prospect,,,,,,,tm_02,,2026-11-03
+acc_0558,Garrison Security LLC,garrisonsecurity.example.com,Security Systems,4401,Central,tx,Enterprise,prospect,,,,,,,tm_08,,2026-11-04
+acc_0559,Tri-County Integrated Security,tricountyintegratedsecurity.example.com,Security Systems,694,Central,MI,Mid-Market,prospect,,,,,,,tm_04,,2026-11-05
+acc_0560,Granite Security,granitesecurity.example.com,Security Systems,7103,West,CA,Enterprise,prospect,,,,,,,tm_07,,2026-11-11
+acc_0561,Coastal Comfort Systems,coastalcomfortsystems.example.com,HVAC & Plumbing,112,Northeast,PA,SMB,prospect,,,,,,,tm_03,,2026-11-13

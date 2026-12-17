@@ -1,12 +1,12 @@
 id,full_name,email,role,segment,hire_date
-tm_01,Maya Okafor,maya.okafor@routelark.example,AE,SMB,2022-03-14
-tm_02,Derek Holloway,derek.holloway@routelark.example,AE,SMB,2023-08-07
-tm_03,Luis Fernandez,luis.fernandez@routelark.example,AE,SMB,2021-11-01
-tm_04,Priya Raman,priya.raman@routelark.example,AE,Mid-Market,2021-05-17
-tm_05,Owen Gallagher,owen.gallagher@routelark.example,AE,Mid-Market,2022-09-12
-tm_06,Hannah Brooks,hannah.brooks@routelark.example,AE,Mid-Market,2023-02-06
-tm_07,Marcus Bell,marcus.bell@routelark.example,AE,Enterprise,2020-10-05
-tm_08,Sofia Lindqvist,sofia.lindqvist@routelark.example,AE,Enterprise,2022-01-10
-tm_09,Jasmine Patel,jasmine.patel@routelark.example,CSM,SMB,2022-06-20
-tm_10,Ethan Cho,ethan.cho@routelark.example,CSM,Mid-Market,2021-08-02
-tm_11,Rachel Moreno,rachel.moreno@routelark.example,CSM,Enterprise,2020-04-13
+tm_01,Maya Okafor,maya.okafor@routelark.example.com,AE,SMB,2022-03-14
+tm_02,Derek Holloway,derek.holloway@routelark.example.com,AE,SMB,2023-08-07
+tm_03,Luis Fernandez,luis.fernandez@routelark.example.com,AE,SMB,2021-11-01
+tm_04,Priya Raman,priya.raman@routelark.example.com,AE,Mid-Market,2021-05-17
+tm_05,Owen Gallagher,owen.gallagher@routelark.example.com,AE,Mid-Market,2022-09-12
+tm_06,Hannah Brooks,hannah.brooks@routelark.example.com,AE,Mid-Market,2023-02-06
+tm_07,Marcus Bell,marcus.bell@routelark.example.com,AE,Enterprise,2020-10-05
+tm_08,Sofia Lindqvist,sofia.lindqvist@routelark.example.com,AE,Enterprise,2022-01-10
+tm_09,Jasmine Patel,jasmine.patel@routelark.example.com,CSM,SMB,2022-06-20
+tm_10,Ethan Cho,ethan.cho@routelark.example.com,CSM,Mid-Market,2021-08-02
+tm_11,Rachel Moreno,rachel.moreno@routelark.example.com,CSM,Enterprise,2020-04-13

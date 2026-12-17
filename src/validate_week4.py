@@ -3,11 +3,13 @@
   1. Pipeline: the v_deal_facts view reproduces every planted pattern (partner, segment, reps, Q4 seasonality)
   2. Health score: the 10 sliding accounts are red, few false alarms, every active account scored
   3. Backtest: churned accounts were red before they left, and how early
+  4. Dashboard: the headline numbers on the published page, recomputed with plain SQL on the raw tables
 
 Exit code 1 if any check fails.
 """
 from __future__ import annotations
 
+import json
 import re
 import sys
 from collections import defaultdict
@@ -71,10 +73,10 @@ def pipeline(deals):
     gaps = {}
     for rep, ds in by_rep.items():
         w, c = win_rate(ds)
-        sw, sc = win_rate([d for d in deals if d["segment"] == ds[0]["segment"]])
+        sw, sc = win_rate([d for d in deals if d["segment"] == ds[0]["segment"] and d["owner_id"] != rep])
         gaps[rep] = w / c - sw / sc
     check(max(gaps, key=gaps.get) == star and min(gaps, key=gaps.get) == weak,
-          "the planted strong and weak reps are the extremes vs their own segment",
+          "the planted strong and weak reps are the extremes vs the rest of their segment",
           f"{star} {gaps[star]:+.0%}, {weak} {gaps[weak]:+.0%}")
 
     q = defaultdict(float)
@@ -130,6 +132,46 @@ def backtest(conn):
           f"months of warning: {dict(sorted((k, lead.count(k)) for k in set(lead)))}")
 
 
+DASH_SQL = {
+    "active_arr": "select sum(arr) from accounts where status = 'active'",
+    "red_arr": """select coalesce(sum(a.arr), 0) from accounts a
+        join account_health h on h.account_id = a.id and h.month = (select max(month) from account_health)
+        where a.status = 'active' and h.band = 'red'
+          and a.renewal_date > %(as_of)s and a.renewal_date <= %(as_of)s::date + 120""",
+    "open": "select sum(amount) from opportunities where not is_closed and amount is not null",
+    "cleanup": """select sum(amount) from opportunities where not is_closed and amount is not null
+        and (last_activity_date < %(as_of)s::date - 30 or close_date < %(as_of)s)""",
+    # 12-month GRR: cohort under contract on 2025-12-01; ARR then = ARR now x seats then / seats now
+    "grr": """with seats as (
+          select a.id, a.arr, a.churn_date,
+            coalesce((select seats_purchased from product_usage_monthly u where u.account_id = a.id and u.month <= %(start)s
+                      order by month desc limit 1),
+                     (select seats_purchased from product_usage_monthly u where u.account_id = a.id order by month limit 1)) as s0,
+            (select seats_purchased from product_usage_monthly u where u.account_id = a.id order by month desc limit 1) as s1
+          from accounts a
+          where a.status in ('active', 'churned') and a.contract_start < %(start)s
+            and (a.churn_date is null or a.churn_date >= %(start)s))
+        select 1 - sum(arr * s0 / s1) filter (where churn_date <= %(as_of)s) / sum(arr * s0 / s1) from seats""",
+}
+
+
+def dashboard(conn):
+    section("4. Published dashboard vs independent SQL")
+    html = (ROOT / "docs" / "dashboard" / "index.html").read_text()
+    data = json.loads(re.search(r"const D = (\{.*?\});\n", html, re.S).group(1))
+    m = data["metrics"]["All"]
+    params = {"as_of": data["asOf"], "start": m["retention"]["start"]}
+    sql = {k: float(conn.execute(q, params).fetchone()[0]) for k, q in DASH_SQL.items()}
+    page = {"active_arr": m["active_arr"], "red_arr": m["red_arr"], "open": m["open"], "cleanup": m["cleanup"],
+            "grr": m["retention"]["grr"]}
+    for k in DASH_SQL:
+        tol = 1e-6 if k == "grr" else 0.5
+        fmt = (lambda v: f"{v:.2%}") if k == "grr" else (lambda v: f"${v:,.0f}")
+        check(abs(page[k] - sql[k]) <= tol, f"{k}: page {fmt(page[k])}", f"SQL {fmt(sql[k])}")
+    segs = sum(data["metrics"][s]["red_arr"] for s in ("SMB", "Mid-Market", "Enterprise"))
+    check(abs(segs - m["red_arr"]) < 0.5, "segment filters add up to the All view (red ARR)", f"${segs:,.0f}")
+
+
 def main():
     with psycopg.connect(require_env("SUPABASE_DB_URL"), row_factory=dict_row) as conn:
         deals = conn.execute("select * from v_deal_facts").fetchall()
@@ -140,6 +182,7 @@ def main():
         health(conn)
         conn.row_factory = psycopg.rows.tuple_row
         backtest(conn)
+        dashboard(conn)
     print(f"\n{sum(RESULTS)}/{len(RESULTS)} checks passed")
     sys.exit(0 if all(RESULTS) else 1)
 

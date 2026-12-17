@@ -138,3 +138,13 @@ def first_names_match(a: str | None, b: str | None) -> bool:
         return True
     short, long_ = sorted((ca, cb), key=len)
     return (len(long_) > 4 and len(short) == 3 and long_.startswith(short)) or long_ == short + "y"
+
+
+def clean_domain(value: str | None) -> str | None:
+    """'http://www.Acme.example.com/about' -> 'acme.example.com'."""
+    s = _clean(value)
+    if not s:
+        return None
+    s = re.sub(r"^https?://", "", s.lower())
+    s = re.sub(r"^www\.", "", s)
+    return s.split("/", 1)[0] or None

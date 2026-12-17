@@ -275,13 +275,16 @@ Green is 70+, yellow 50–69 and red below 50. Usage carries 80% of the weight b
 
 **How it's built:** `supabase/migrations/0004_analytics.sql` adds two views, `v_deal_facts` (one row per deal with rep, cycle days and close quarter) and `v_account_health` (latest score per active account with ARR, renewal, AE and CSM), and the `account_health` table. `src/gtm_metrics.py` holds the retention, renewal and pipeline definitions, with unit tests. `src/build_dashboard.py` writes one self-contained HTML page with plain SVG, no chart library and no external requests. Every account in the data is fictional.
 
+**Runs every week:** [.github/workflows/weekly_refresh.yml](.github/workflows/weekly_refresh.yml) runs every Monday at 08:30 UTC, after the hygiene bot. It rescores every account, rebuilds the page and runs the validator. If any check fails it stops, so a bad number is never published. When the data changed it commits the new page and GitHub Pages republishes it; when nothing changed it skips the commit. Then `src/renewal_alert.py` posts the red renewals to Slack for the CSMs, most urgent first, with ARR, days left, the reason, the CSM and a link back to the dashboard. The dataset is a frozen snapshot, so the numbers stay the same week to week; on live data the same job would track real changes.
+
 **Honest caveat:** this dataset plants a 3-month usage decline before every churn, and the score measures exactly that decline. So the backtest shows the score recovers the planted signal, not how it would do on real customers: 83 of 83 red account-months with 3 months of follow-up churned within 3 months, which real data would never give. The thresholds were also chosen after comparing the 10 sliding accounts with the rest of the base. In production the weights would be tuned on real churn history, held out by time, and the score refreshed every week after the usage sync.
 
 ### Run it
 ```bash
 python src/health_score.py      # score every account-month into account_health
 python src/validate_week4.py    # check the views and the score against ANSWER_KEY.md
-python src/build_dashboard.py   # write docs/dashboard/index.html
+python src/build_dashboard.py   # write docs/dashboard/index.html (skipped when nothing but the date would change)
+python src/renewal_alert.py --dry-run   # print the Slack renewal alert without posting it
 ```
 
 ## Repo layout
@@ -294,9 +297,9 @@ src/             generate_data.py, load_supabase.py, load_hubspot.py, validate.p
                  build_workflow.py, setup_n8n.py, simulate_leads.py, validate_routing.py (Week 2)
                  hygiene_bot.py, hygiene/ (rules, checks, queue, digest), validate_hygiene.py (Week 3)
                  health/ (score), health_score.py, gtm_metrics.py (retention, renewals, pipeline),
-                 build_dashboard.py, dashboard_template.html, validate_week4.py (Week 4)
+                 build_dashboard.py, dashboard_template.html, renewal_alert.py, validate_week4.py (Week 4)
 tests/           pytest unit tests for the hygiene, health score and GTM metric logic
-.github/         workflows/hygiene.yml (weekly hygiene run)
+.github/         workflows/hygiene.yml (weekly hygiene run), weekly_refresh.yml (weekly health score, dashboard and renewal alert)
 docs/            screenshots, and dashboard/index.html (the Week 4 dashboard, served by GitHub Pages)
 n8n/             lead_routing.json (workflow), code/ (JavaScript nodes), sql/ (queries), start.sh
 run_all.py       one command for the whole pipeline

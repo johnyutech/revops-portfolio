@@ -10,6 +10,7 @@ Usage: python src/build_dashboard.py
 from __future__ import annotations
 
 import json
+import re
 from datetime import date, timedelta
 
 import psycopg
@@ -103,12 +104,17 @@ def main() -> None:
     data = {"asOf": AS_OF.isoformat(), "built": date.today().isoformat(), "months": months,
             "deals": deals, "accounts": health, "metrics": metrics, "precision": precision}
     payload = json.dumps(data, separators=(",", ":"), default=str).replace("</", "<\\/")
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(TEMPLATE.read_text().replace("/*__DATA__*/null", payload))
+    page = TEMPLATE.read_text().replace("/*__DATA__*/null", payload)
     m = metrics["All"]
-    print(f"Wrote {OUT.relative_to(ROOT)}: {len(deals)} deals, {len(health)} active accounts")
     print(f"  red ARR renewing in 120 days ${m['red_arr']:,.0f} ({m['red_n']}) · active ARR ${m['active_arr']:,.0f} · "
           f"T12M GRR {m['retention']['grr']:.1%} · healthy pipeline ${m['open'] - m['cleanup']:,.0f} of ${m['open']:,.0f}")
+    # Leave the page alone when only the build date would change, so the weekly run commits real changes only.
+    if OUT.exists() and re.sub(r'"built":"[\d-]+"', "", OUT.read_text()) == re.sub(r'"built":"[\d-]+"', "", page):
+        print(f"{OUT.relative_to(ROOT)} unchanged: data and template are the same as the last build")
+        return
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(page)
+    print(f"Wrote {OUT.relative_to(ROOT)}: {len(deals)} deals, {len(health)} active accounts")
 
 
 if __name__ == "__main__":

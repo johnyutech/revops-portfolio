@@ -1,0 +1,49 @@
+Sofia Lindqvist (Routelark): Thanks for making time, Vickie, Kathleen. I know you've got a big portfolio to run, so I'd like to mostly listen today. Could you start by telling me how dispatch works at Cedar right now?
+
+Vickie Hudson (Cedar Facilities Group): Sure. We've got about 300 field techs across four regions. Mostly commercial: office towers, a couple of university campuses, some retail. Each region has its own dispatch desk and, frankly, its own way of doing things. Two regions use an old scheduling module that came with a work-order system we bought years ago. The other two are on spreadsheets.
+
+Sofia Lindqvist (Routelark): So four different processes for one company.
+
+Vickie Hudson (Cedar Facilities Group): Four processes, four sets of reports, and I can't compare any of them. That's really why we're talking.
+
+Sofia Lindqvist (Routelark): Got it. And what does a bad day look like?
+
+Vickie Hudson (Cedar Facilities Group): A tower loses a chiller in July and the closest qualified tech is in another region's spreadsheet, so nobody knows he's twenty minutes away. That happened twice this summer.
+
+Sofia Lindqvist (Routelark): Okay. Kathleen, from the systems side, what's your world look like?
+
+Kathleen Weaver (Cedar Facilities Group): We're on NetSuite for finance. All invoicing, customer master, the contract billing for the PM agreements. That's my main concern with anything new. We have a lot of custom fields and custom records in NetSuite. Contract line items, building IDs, cost centers by region. When vendors say "we integrate with NetSuite," it usually means the standard objects and nothing else.
+
+Sofia Lindqvist (Routelark): That's fair. Our connector handles customers, items and invoices natively, and on Scale you'd also have the API for anything custom.
+
+Kathleen Weaver (Cedar Facilities Group): Right, and "you have the API" usually translates to "your team builds it." My team is five people. I need to understand how much of that mapping lands on us before I can tell Vickie this is realistic. I'm not saying no. I'm saying I don't know yet, and I've been burned before.
+
+Sofia Lindqvist (Routelark): Understood. I'd rather give you the documentation than a sales answer.
+
+Kathleen Weaver (Cedar Facilities Group): I'd prefer that.
+
+Sofia Lindqvist (Routelark): Vickie, on timing, when would you want this decided or live?
+
+Vickie Hudson (Cedar Facilities Group): We'd want a decision by the end of January, and to be live in at least two regions by April, before the spring PM cycle. The other two can follow over the summer.
+
+Sofia Lindqvist (Routelark): And who signs on something like this?
+
+Vickie Hudson (Cedar Facilities Group): That's me. It's an operations decision, I own the budget for field systems, and I'm the one who'll sign. Kathleen has a veto on the technical side, effectively, and I'll respect that.
+
+Kathleen Weaver (Cedar Facilities Group): Effectively, yes.
+
+Sofia Lindqvist (Routelark): Good to know. Anything else on your wish list I should be aware of?
+
+Vickie Hudson (Cedar Facilities Group): One small thing my regional managers keep raising. Time off. They'd like a PTO calendar inside the dispatch view, so when someone's on leave they're just greyed out. Right now that's an Outlook calendar that nobody checks.
+
+Sofia Lindqvist (Routelark): Today you'd block that time manually on the tech's row, there isn't a dedicated time-off calendar. I'll log that as a request for our product team.
+
+Vickie Hudson (Cedar Facilities Group): Fine. It's not make-or-break.
+
+Sofia Lindqvist (Routelark): So for next steps, I'll send Kathleen our full NetSuite integration guide, including the custom field and custom record mapping and the API reference, by November first. Kathleen, would that let you size the work?
+
+Kathleen Weaver (Cedar Facilities Group): It would let me start. Whether it's enough, I can't tell you until I've read it. But yes, send it.
+
+Sofia Lindqvist (Routelark): Will do. Thank you both.
+
+Vickie Hudson (Cedar Facilities Group): Thank you, Sofia. We'll see what Kathleen thinks of the guide.

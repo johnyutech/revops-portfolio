@@ -1,0 +1,75 @@
+Priya Raman (Routelark): Okay, I think everyone's in. Stephanie, Carl, how are you both?
+
+Carl Cisneros (Brown & Carrillo Facilities Group): Good, good. We just got back from a walkthrough at the hospital annex, so if I'm a little out of breath, that's why. Four flights of stairs, elevator's out.
+
+Stephanie Clements (Brown & Carrillo Facilities Group): Which is ironic, given we're the facilities company.
+
+Carl Cisneros (Brown & Carrillo Facilities Group): Not our elevator contract! For the record.
+
+Priya Raman (Routelark): Ha! Noted. Okay, so I promised you a real look at the board today, so I'm going to jump straight in. This is set up with 21 techs, which I think is your current field count.
+
+Stephanie Clements (Brown & Carrillo Facilities Group): It's 21 right now, might be 22 or 23 by spring. I need to double check with HR on two people.
+
+Priya Raman (Routelark): Perfect, we can adjust. So here's a normal Monday. You've got preventive maintenance at the office parks, a few reactive work orders, the hospital annex. Say a work order comes in for a leaking ceiling tile in building C. You see Ramon's right there finishing a filter change, drag it to him, done. He gets it on his phone with the photos the tenant uploaded.
+
+Carl Cisneros (Brown & Carrillo Facilities Group): That's nice. That's a lot faster than what we had with Truvane, honestly.
+
+Priya Raman (Routelark): Oh, you used Truvane before?
+
+Carl Cisneros (Brown & Carrillo Facilities Group): Years ago. Like, 2021, 2022? We left it. It's ancient history at this point, it just wasn't the right fit for how we ran things back then. We've been on spreadsheets and a shared calendar since. Nobody here's interested in going back.
+
+Stephanie Clements (Brown & Carrillo Facilities Group): Definitely not.
+
+Priya Raman (Routelark): Got it. Well, let me show you route optimization real quick, even though that's on Growth, just so you know what's there... actually, you know what, you're looking at Starter, so I'll skip it and keep us focused.
+
+Stephanie Clements (Brown & Carrillo Facilities Group): Appreciate that. Okay, my one big worry. Accounting. We're on QuickBooks, and our accounting team is two people. Every vendor that's come through here says "oh, it integrates" and then it's a nightmare. How much work is this actually on our side?
+
+Priya Raman (Routelark): Fair question. On Starter, it's not a live sync, it's an export and import. You export your customer list from QuickBooks once, we load it, and then completed jobs come out as a file in QuickBooks' own import format. Our onboarding team does the first round with your accountant on a screen share. Most teams spend maybe an hour on setup total, and then it's a two-minute export at the end of the week.
+
+Stephanie Clements (Brown & Carrillo Facilities Group): An hour total.
+
+Priya Raman (Routelark): Total. And if you outgrow that, Growth has the automatic sync, but plenty of Starter teams your size never need it.
+
+Stephanie Clements (Brown & Carrillo Facilities Group): Okay, that's honestly better than I expected. Denise will be relieved. That works for us.
+
+Carl Cisneros (Brown & Carrillo Facilities Group): Can I put in a wish-list thing?
+
+Priya Raman (Routelark): Please.
+
+Carl Cisneros (Brown & Carrillo Facilities Group): Time off. My guys request PTO in a group text and Stephanie writes it on a sticky note. It'd be great if the board had a PTO calendar, where you can see who's out next Tuesday right on their row.
+
+Priya Raman (Routelark): That's a great one. Today you'd block it manually on their row, but a proper time-off calendar is something I'll put in front of product. I'll log it under your name.
+
+Carl Cisneros (Brown & Carrillo Facilities Group): Ha, my claim to fame.
+
+Priya Raman (Routelark): So, on pricing, at 21 seats on Starter, you're looking at about $9,900 for the year.
+
+Stephanie Clements (Brown & Carrillo Facilities Group): We'd budgeted ten to twelve thousand, so we're in good shape there.
+
+Priya Raman (Routelark): Great. And timeline-wise?
+
+Stephanie Clements (Brown & Carrillo Facilities Group): We'd like to be running by April first. That's when the new spring PM schedule starts across the portfolio, and I'd love to not build it in a spreadsheet again.
+
+Priya Raman (Routelark): Very doable. Who else needs to see this before it gets signed?
+
+Carl Cisneros (Brown & Carrillo Facilities Group): That's... a good question, actually. It used to be the two partners, Mr. Brown and Ms. Carrillo, but we've had some reshuffling. It might go through the new finance VP now.
+
+Stephanie Clements (Brown & Carrillo Facilities Group): I'll find out. I'll figure out who it needs to go to and get them looped in.
+
+Priya Raman (Routelark): Perfect. So let's lock down next steps. Stephanie, you'll confirm the seat count with HR by March fifth?
+
+Stephanie Clements (Brown & Carrillo Facilities Group): March fifth, yes.
+
+Priya Raman (Routelark): And you'll loop in whoever the decision maker is by March ninth.
+
+Stephanie Clements (Brown & Carrillo Facilities Group): By the ninth, got it.
+
+Priya Raman (Routelark): And I'll schedule a technical deep-dive with your IT folks for this Thursday, the 26th, to cover the QuickBooks export, logins and phone setup.
+
+Carl Cisneros (Brown & Carrillo Facilities Group): That'll be Jerome. He'll be thrilled. He loves a deep-dive.
+
+Stephanie Clements (Brown & Carrillo Facilities Group): Honestly, Priya, this is the one. We're ready to go. Let's just get the paperwork lined up.
+
+Priya Raman (Routelark): Love to hear it. I'll send the order form and the meeting invite this afternoon. Carl, take the stairs slowly.
+
+Carl Cisneros (Brown & Carrillo Facilities Group): Never again. Thanks, Priya!

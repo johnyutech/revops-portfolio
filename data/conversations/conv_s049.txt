@@ -1,0 +1,59 @@
+Todd Copeland (Metro Lift Services): Hannah! Good to finally meet you. Gwen hasn't stopped talking about you.
+
+Hannah Brooks (Routelark): Ha, hopefully good things. Gwen's been wonderful to work with. How do you two know each other?
+
+Todd Copeland (Metro Lift Services): Gwen helped us redo our maintenance contract structure about four years ago. She's the only consultant I've ever hired twice. When she told me to look at Routelark for dispatch, I didn't really need convincing to take the meeting.
+
+Hannah Brooks (Routelark): That's a great endorsement. So I've got your sample setup ready. Want me to jump in?
+
+Todd Copeland (Metro Lift Services): Please.
+
+Hannah Brooks (Routelark): Okay, this is the Dispatch Board with about forty of your mechanics loaded from the roster you sent. The colored blocks are jobs. Blue is preventive maintenance, red is entrapment or shutdown calls, gray is modernization project work.
+
+Todd Copeland (Metro Lift Services): Okay. And if I get an entrapment at the convention center, how fast can I get somebody there?
+
+Hannah Brooks (Routelark): You'd drop the call on the board, and Route Optimization shows you the nearest mechanic with the right certification. Then the board reshuffles their afternoon PM visits automatically.
+
+Todd Copeland (Metro Lift Services): That's the part that kills us today. Every entrapment blows up three other appointments, and my dispatchers rebuild it by hand.
+
+Hannah Brooks (Routelark): Right. And with Scale you get custom reporting, so you can see how many PMs got bumped per entrapment, by region.
+
+Todd Copeland (Metro Lift Services): Our building owners would love that report. Okay. Let me be honest about a couple of things, because Gwen said you can take it.
+
+Hannah Brooks (Routelark): Go for it.
+
+Todd Copeland (Metro Lift Services): We're also looking at Crewmetric. We had a demo with them last week, and we're doing a second one after Thanksgiving. So we're looking at both of you right now.
+
+Hannah Brooks (Routelark): Thanks for telling me. That's helpful.
+
+Todd Copeland (Metro Lift Services): Second, price. Three hundred and three seats on Scale, that's two-forty a year. I was hoping to come in around two hundred. That's the number I've got in my head and the number I've been talking about with our CFO, Arlene. She's the one who signs off on this, and she's been in the loop from day one. She was the one who said we need to get dispatch out of spreadsheets. But she's going to look at two-forty and ask me where the other forty came from.
+
+Hannah Brooks (Routelark): Understood. I'll take a look at what we can do on the proposal.
+
+Todd Copeland (Metro Lift Services): Third thing. Our building managers want to know when the mechanic's going to show up. Property managers in office towers, they're juggling tenants, security, freight elevator schedules. Right now our dispatchers call them. I asked in the first call whether Routelark can send them an automatic text with the arrival time, and the answer was no.
+
+Hannah Brooks (Routelark): That's right. We don't have customer-facing ETA texts today. The mechanic's ETA is visible to your dispatchers on the board, but we don't text it out to the building manager.
+
+Todd Copeland (Metro Lift Services): Yeah. That's a gap. I'm not saying it kills it, but it's something I'll have to explain internally.
+
+Hannah Brooks (Routelark): Fair. I'll note it.
+
+Todd Copeland (Metro Lift Services): And one thing that'd be nice, not a must-have. A PTO calendar on the Dispatch Board. We've got three hundred mechanics. Someone's always out. If the board knew who was on vacation, we wouldn't have dispatchers calling people at the lake.
+
+Hannah Brooks (Routelark): Ha. That's a great one. I'll pass it along to our product team.
+
+Todd Copeland (Metro Lift Services): Appreciate it.
+
+Hannah Brooks (Routelark): So let me tell you what I'll do. You mentioned your finance team runs NetSuite?
+
+Todd Copeland (Metro Lift Services): NetSuite, yes. Arlene will want to see how it connects.
+
+Hannah Brooks (Routelark): I'll share our QuickBooks and NetSuite integration guide with you by November fourteenth. And I'll send you a revised proposal by the seventeenth, so you'll have it before your second Crewmetric demo.
+
+Todd Copeland (Metro Lift Services): That works. I'm not making a decision today, obviously. We'll see how both of them look when the numbers come in.
+
+Hannah Brooks (Routelark): Of course. And please say hi to Gwen for me.
+
+Todd Copeland (Metro Lift Services): Will do. She'll want a full report. Thanks, Hannah.
+
+Hannah Brooks (Routelark): Thanks, Todd. Talk soon.

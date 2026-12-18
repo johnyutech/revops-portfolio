@@ -1,0 +1,85 @@
+Owen Gallagher (Routelark): Hey Keith, hey Elizabeth. Am I coming through?
+
+Keith Meyer (Franklin Building Services): Loud and clear. Elizabeth's dialing in from the dispatch office, she's got her headset on.
+
+Elizabeth Hall (Franklin Building Services): Hi Owen! Sorry, I've got one eye on the board. Two of my guys are stuck in traffic on the bridge.
+
+Owen Gallagher (Routelark): Ha, the bridge. Every facilities company in the city has the bridge problem. Is it the paper board or the whiteboard today?
+
+Elizabeth Hall (Franklin Building Services): Whiteboard. Three colors of marker. It's a system.
+
+Owen Gallagher (Routelark): Hopefully not for much longer. So — thanks for getting on. The goal today is to walk through the final terms on the Growth proposal and make sure we've got everything we need on both sides to move forward. Ninety-seven seats, Route Optimization included, and the QuickBooks connector.
+
+Keith Meyer (Franklin Building Services): Sounds good. We reviewed the order form internally. I'll be honest, it's pretty much where we want it.
+
+Owen Gallagher (Routelark): Great. Anything you want changed or clarified?
+
+Keith Meyer (Franklin Building Services): Small stuff. First, the seat count. We have ninety-seven active field staff today, but we're hiring for the Hillcrest office park contract. Can we add seats mid-term?
+
+Owen Gallagher (Routelark): Yes. You can add seats anytime, they're prorated to your renewal date, same per-seat price. You don't have to guess today.
+
+Keith Meyer (Franklin Building Services): Perfect. Second thing, annual billing — we'd like to pay annually, net thirty.
+
+Owen Gallagher (Routelark): That's our standard. Net thirty is fine.
+
+Elizabeth Hall (Franklin Building Services): Can I ask a dispatch question?
+
+Owen Gallagher (Routelark): Of course.
+
+Elizabeth Hall (Franklin Building Services): During the trial, I loved the route optimization. I re-ran a Tuesday from last month and it cut almost forty minutes of drive time for my HVAC crew. Does that work the same way for our janitorial and day-porter crews? Their routes are fixed — same buildings, same order every night.
+
+Owen Gallagher (Routelark): Good question. You can set those up as recurring jobs with a locked sequence. The optimizer will leave them alone and only reshuffle the reactive work around them. So a porter crew keeps their fixed route, and if a plumbing call comes in, it slots in where it makes sense.
+
+Elizabeth Hall (Franklin Building Services): Oh, that's exactly what I need. My night supervisor's going to be thrilled.
+
+Owen Gallagher (Routelark): And the photo side worked okay for you during the trial? I know your property managers like to see before-and-after shots.
+
+Elizabeth Hall (Franklin Building Services): It was great. The techs take the photos in the app, and they're attached to the job when it closes. Last month a property manager at the Lindell tower asked for proof we'd cleaned the cooling tower intake, and I had the pictures to her in two minutes. Before, I would've been calling the tech and asking him to text me whatever was on his camera roll.
+
+Keith Meyer (Franklin Building Services): That one got noticed upstairs, actually. Our account managers want the photo reports for every quarterly walkthrough now.
+
+Owen Gallagher (Routelark): Love that. You can also export a job report as a PDF with the photos and signature on it, if they want something to forward.
+
+Elizabeth Hall (Franklin Building Services): Even better.
+
+Keith Meyer (Franklin Building Services): And on the IT side, I want to do a proper technical session before we roll out. Single sign-on isn't in Growth, I know, so it'd be about phone provisioning, user setup and the QuickBooks connector.
+
+Owen Gallagher (Routelark): Absolutely. That's standard. I'll set up a technical deep-dive with you and our solutions engineer. We'll go through device setup, user import and the QuickBooks mapping.
+
+Keith Meyer (Franklin Building Services): Good. I'm not expecting surprises — I read your docs, the connector looks straightforward for how we bill. I just like to see it with my own eyes.
+
+Owen Gallagher (Routelark): Totally fair. What's the timing you're working toward?
+
+Keith Meyer (Franklin Building Services): We want to sign by the end of this month and be live by June first. Our current service contracts renew in the summer, and Elizabeth wants the new system in place before the summer HVAC rush.
+
+Elizabeth Hall (Franklin Building Services): Before June. I'm not doing another July on the whiteboard.
+
+Owen Gallagher (Routelark): June first is very doable. Typical Growth onboarding for your size is about four to five weeks.
+
+Keith Meyer (Franklin Building Services): Good. And just so it's clear for your paperwork — the signer is our COO, Dana Whitfield. She's been in the loop the whole way. She signed off on the project in March and she's expecting the final order form from me this week. Elizabeth and I are recommending it, and she's said she'll sign once we give her the go-ahead.
+
+Elizabeth Hall (Franklin Building Services): Owen, can I say something? During the trial, the techs really liked the app. One of my older guys, Ray — he's been here twenty-two years, hates his phone — he said it was the first app he didn't need his grandkid to explain.
+
+Owen Gallagher (Routelark): That's the best review we can get. I'm going to steal that.
+
+Elizabeth Hall (Franklin Building Services): Steal it. He'd be proud.
+
+Keith Meyer (Franklin Building Services): Is there anything else you need from us today?
+
+Owen Gallagher (Routelark): Just your availability for the technical session.
+
+Keith Meyer (Franklin Building Services): Next week is wide open for me. Thursday's best.
+
+Owen Gallagher (Routelark): Great, I'll get the deep-dive on the calendar. After that, it's just Dana's signature.
+
+Keith Meyer (Franklin Building Services): Sounds like a plan. Honestly, Owen, we're ready. This has been a smooth process.
+
+Elizabeth Hall (Franklin Building Services): Very ready. Can I order the whiteboard eraser now?
+
+Owen Gallagher (Routelark): Order the eraser. I'll make sure the rest happens on our end.
+
+Keith Meyer (Franklin Building Services): Ha. Thanks, Owen. Talk soon.
+
+Elizabeth Hall (Franklin Building Services): Bye Owen! Okay — the bridge cleared, I've got to go move some people.
+
+Owen Gallagher (Routelark): Go get 'em. Thanks, both of you.

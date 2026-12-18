@@ -1,0 +1,73 @@
+Hannah Brooks (Routelark): ...and we're recording now, just so you both know. Ryan, Mary, thanks for hopping on. Saturday the 13th, I owe you one.
+
+Ryan Cox (King Climate Services): It's September in Phoenix, Hannah. There's no such thing as a weekend yet. I've got eleven guys out on no-cool calls right now.
+
+Mary Hurst (King Climate Services): We'll keep it tight. Ryan's going to be watching his phone the whole time.
+
+Ryan Cox (King Climate Services): I am. Sorry in advance.
+
+Hannah Brooks (Routelark): How bad has it been this week?
+
+Ryan Cox (King Climate Services): We ran a hundred and forty calls Thursday. Two of our older trucks don't have working AC themselves, which is a whole morale thing. We've got guys swapping vans at lunch so nobody's in the hot one all day.
+
+Mary Hurst (King Climate Services): We're ordering two new vans in October. Don't get him started.
+
+Hannah Brooks (Routelark): Totally fine. So where we left it two weeks ago: Starter, 21 seats, eighty-five hundred a year. Mary, you said you wanted to get through the open items before you'd put pen to paper. I've got two on my list, the customer texting question and the QuickBooks piece. Anything else?
+
+Mary Hurst (King Climate Services): No, those are the two. And let me say up front, the money's not the issue. We budgeted between eight and ten thousand for this, so you're right in the middle. I'm the one who signs, and I've been on every call, so you're talking to the right person.
+
+Hannah Brooks (Routelark): Good, I appreciate that. Let's start with texting, since I know that's the big one.
+
+Ryan Cox (King Climate Services): It's the big one. So you know how we work. Homeowner calls, AC's dead, it's a hundred and twelve outside, they've got a baby or an elderly parent in the house. We give them a window, eight to twelve. And then they sit there. They call the office every forty minutes asking where the tech is. My two dispatchers spend half their day on "he's on his way."
+
+Mary Hurst (King Climate Services): What we asked last time was whether Routelark can automatically text the homeowner. "Your technician Carlos is twenty minutes away." Something like that.
+
+Hannah Brooks (Routelark): Right. And I went back to our product team on this, so I've got a real answer for you instead of a guess. Routelark doesn't have customer-facing SMS arrival-time texts today. Your dispatchers would see the live ETA on the board for every truck, so when the homeowner calls, Ryan's team can answer in five seconds instead of radioing the tech. But the text to the homeowner itself, we don't send that.
+
+Ryan Cox (King Climate Services): So we'd still be taking the calls.
+
+Hannah Brooks (Routelark): You'd still be taking the calls. They'd be faster calls.
+
+Ryan Cox (King Climate Services): Faster calls isn't what I'm after. I want the calls gone. Hang on. ...Sorry, that was Luis, he's got a capacitor issue on a rooftop unit, it's fine.
+
+Mary Hurst (King Climate Services): Is it on a roadmap? Is there a date?
+
+Hannah Brooks (Routelark): It's been discussed, but I can't give you a date, and I'm not going to make one up to get a signature.
+
+Mary Hurst (King Climate Services): I appreciate that. I do. But that's really disappointing. That was the whole reason we started this search. Our reviews are where we get our business, and the number one complaint in our reviews is "nobody told me when the tech was coming."
+
+Ryan Cox (King Climate Services): We had a lady last month leave a one-star because Danny showed up at 11:50 in a "by noon" window and she'd given up and left. Nobody texted her.
+
+Hannah Brooks (Routelark): That's painful. I hear you.
+
+Mary Hurst (King Climate Services): Let's do the QuickBooks one, too, just so I have the full picture.
+
+Hannah Brooks (Routelark): Sure. So on Starter, the direct QuickBooks integration isn't included. That's on Growth. On Starter, you'd export completed jobs as a file and import them into QuickBooks.
+
+Mary Hurst (King Climate Services): Who does the import?
+
+Hannah Brooks (Routelark): Whoever does your books today. Typically it's a daily or weekly import, and the first couple of times you'd need to map the columns to your items list.
+
+Mary Hurst (King Climate Services): That's Tina. Tina is one person doing payroll, AP, AR, and our warranty claims. I'm already worried about putting another thing on her plate. Mapping columns, figuring out why an import failed, that's exactly the kind of thing that ends up taking her whole Friday.
+
+Ryan Cox (King Climate Services): And our item list in QuickBooks is a disaster. We have like four different "capacitor" items.
+
+Hannah Brooks (Routelark): Our onboarding team can sit with Tina for the first import and help clean up the mapping.
+
+Mary Hurst (King Climate Services): Maybe. I just don't know that she has the hours. I'd want to talk to her before I'd agree to that, and honestly, it doesn't matter as much if the texting isn't there.
+
+Hannah Brooks (Routelark): Understood.
+
+Mary Hurst (King Climate Services): Look, Hannah. I'll be honest with you because you've been honest with me. Without the arrival texts, this doesn't solve the problem we have. The board is nice, the app's nice, the techs liked it when Ryan showed them. But I can't spend money on a system and still have my dispatchers on the phone all day saying "he's on his way." That's the job I was trying to get rid of.
+
+Ryan Cox (King Climate Services): Yeah. I'm frustrated, because I really wanted this one. But she's right.
+
+Hannah Brooks (Routelark): I understand. I'd rather you make the right call than sign something that doesn't fix it.
+
+Mary Hurst (King Climate Services): Thank you. If that feature ever ships, you can reach me directly. It's 602-555-0147, or mary.hurst@king.example.com. But for now we're going to pass.
+
+Hannah Brooks (Routelark): Got it. Five-five-five, zero-one-four-seven. Mary, Ryan, thanks for being straight with me. Good luck with the heat.
+
+Ryan Cox (King Climate Services): Thanks. Ninety more days of this.
+
+Mary Hurst (King Climate Services): Take care, Hannah.

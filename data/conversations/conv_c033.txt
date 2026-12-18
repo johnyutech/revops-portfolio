@@ -1,0 +1,90 @@
+From: Denise Murphy (Silverline Property Maintenance) | 2026-11-09 08:14
+Hi,
+
+We hired a new maintenance tech, Jorge Alvarez, who starts Monday the 16th. I need to add him to Routelark so he can get jobs on his phone. I tried to do it from the admin screen but it says we're at our seat limit (18). Do I need to buy another seat, or can I swap out someone who left? Ray Pruitt left in September and I think he's still listed.
+
+Thanks,
+Denise Murphy
+Operations Manager, Silverline Property Maintenance
+
+From: Kenji Watanabe (Routelark) | 2026-11-09 10:42
+Hi Denise,
+
+Thanks for reaching out on ticket tkt_01380, and congrats on the new hire.
+
+You can absolutely reuse Ray's seat. Here's how:
+
+1. Go to Admin > Users and find Ray Pruitt.
+2. Click the three-dot menu and choose "Deactivate user." His job history stays in the system — nothing is deleted.
+3. Once he's deactivated, your seat count drops to 17 of 18, and the "Add user" button will work again.
+4. Add Jorge with his mobile number and email. He'll get an invite text to download the app and set his password.
+
+If you'd rather keep Ray active for some reason and add a 19th seat, I can loop in your CSM to update your subscription — just let me know.
+
+Best,
+Kenji Watanabe
+Support Engineer, Routelark
+
+From: Denise Murphy (Silverline Property Maintenance) | 2026-11-09 14:05
+Kenji,
+
+That worked, thanks. Jorge's added.
+
+While I have you, I'm going to say this here because I don't know where else to say it anymore. When Jorge starts, I'm going to have to tell him the same thing I've been telling every tech since the summer: don't trust the app in basements.
+
+We've reported this before. More than once. When our techs are in a boiler room or a parking garage level with no signal, they close out the job in the app, take the photos, get the property manager's signature, and it just sits there. Sometimes it shows up three or four hours later when they're back at the shop. Sometimes the photos never show up at all. Last month we had a water heater replacement at the Oakmont apartments where the before-and-after photos disappeared completely, and the property manager wanted proof of the work before approving the invoice.
+
+So here's what our guys do now. For anything underground, they fill out the old paper work order, get a wet signature, and drop it on my desk at the end of the day. Our dispatcher, Luis, has gone back to calling techs to ask if they're done instead of looking at the board, because the board says "in progress" on jobs that were finished hours ago.
+
+I'm onboarding Jorge into a system that half my team works around. I don't love that.
+
+Denise
+
+From: Kenji Watanabe (Routelark) | 2026-11-10 09:31
+Hi Denise,
+
+I'm really sorry. That's not the experience you should be having, and I can see from your account history that offline sync has come up in tickets from June and August.
+
+I've attached your notes and the Oakmont example to the existing engineering issue for offline uploads. A couple of things that sometimes help in the meantime: making sure techs open the app once they're back in coverage (it triggers the upload sooner), and keeping the app updated to the latest version. I know those are workarounds, not a fix.
+
+I'm also copying your CSM, Jasmine Patel, so she has the full picture.
+
+Best,
+Kenji
+
+From: Shane Garza (Silverline Property Maintenance) | 2026-11-10 11:58
+Kenji, Jasmine,
+
+Shane Garza here, GM at Silverline. Denise forwarded me this thread.
+
+I'll keep it short. "Open the app when you're back in coverage" is what we were told in June. And in August. Our usage has dropped for three months now, and it's not because my people are lazy. It's because they stopped trusting the tool. When we bought Routelark, the whole pitch to my team was that the office would know the minute a job was done and the property managers would get their photos the same day. For our basement and garage work, which is a big part of what we do, that just isn't happening. Denise is spending her afternoons matching paper work orders to jobs in the system.
+
+We renew at the end of December. I'm not saying we're leaving. I'm also not saying we're staying. I'd like to understand whether this is getting fixed before I sign another year, because right now I'm paying for eighteen seats and running half my jobs on paper.
+
+Shane
+
+From: Jasmine Patel (Routelark) | 2026-11-10 15:20
+Hi Shane, hi Denise,
+
+Thank you both for being direct, and I'm sorry it's taken a support ticket about a new seat to bring this to a head. That's on us.
+
+Shane, you're right that you've heard the same workaround more than once, and I don't want to give it to you a fourth time. What I'd like to do is set up an executive check-in — you, Denise, me, and our Director of Customer Success — so you can hear directly where the offline-sync work stands and what it would mean for your team before your renewal. I'll get that booked by the 14th.
+
+Denise, it would also help me to know when you and Shane expect to make the renewal decision, so we're not working against a date I don't know about. Could you confirm that for me when you get a chance?
+
+Best,
+Jasmine Patel
+Customer Success Manager, Routelark
+
+From: Denise Murphy (Silverline Property Maintenance) | 2026-11-11 08:47
+Jasmine,
+
+Fine on the check-in. Thursday or Friday afternoons work best for both of us.
+
+On the renewal, I'll check with Shane and confirm a decision date. Honestly, I don't think either of us knows what we're going to do yet. It depends on what we hear from you.
+
+For what it's worth, the new-seat part was easy, so thanks again, Kenji.
+
+Jorge starts Monday. I'll show him how to use the app. And I'll show him where we keep the paper forms.
+
+Denise

@@ -1,0 +1,63 @@
+Derek Holloway (Routelark): Kevin, good morning. Derek here. Can you see my screen?
+
+Kevin James (Granite Fire & Safety): I see a calendar with a bunch of colored blocks. I'm assuming that's the right thing.
+
+Derek Holloway (Routelark): That's the right thing. That's the Dispatch Board. Before I start, how was the holiday rush for you guys? I'd imagine December's busy with all the annual inspections.
+
+Kevin James (Granite Fire & Safety): It's always a mess. Every property manager remembers in the second week of December that their fire alarm inspection is due by year-end. We did something like four hundred inspections in three weeks. Today's January 14th and I'm still catching up on the paperwork from it.
+
+Derek Holloway (Routelark): That's exactly the stuff I want to show you. So the way you described it last time, you've got about 92 techs split between inspections, sprinkler work and alarm installs, and right now dispatch is basically a shared spreadsheet plus a lot of phone calls.
+
+Kevin James (Granite Fire & Safety): Spreadsheet, phone calls, and Brenda's memory. Brenda's been dispatching for us for nineteen years. If Brenda gets sick, we're in trouble.
+
+Derek Holloway (Routelark): So let's get Brenda's memory into the system. Here, each row is a tech. I've tagged them by certification, so if I filter for "sprinkler licensed," you only see those guys. Drag an inspection job onto someone, and it shows up in the app on their phone with the building, the panel location, the access code, last year's report.
+
+Kevin James (Granite Fire & Safety): Last year's report. That's big. Half the time our guys show up and don't know where the panel is.
+
+Derek Holloway (Routelark): Right. And once they finish, the checklist, photos and the customer signature all come back to the job. The report generates automatically.
+
+Kevin James (Granite Fire & Safety): Okay. And the routing piece?
+
+Derek Holloway (Routelark): That's the Growth tier. So at night, Route Optimization takes tomorrow's jobs and reorders them so your techs aren't crisscrossing the metro. A fire and safety customer about your size cut drive time about eighteen percent in their first quarter.
+
+Kevin James (Granite Fire & Safety): Our guys would love that. We have a tech who lives out east and somehow always ends up with jobs on the west side.
+
+Derek Holloway (Routelark): That's a classic. It also handles the recurring inspections, so you set the annual or semiannual schedule once and it lands on the board months ahead.
+
+Kevin James (Granite Fire & Safety): Yeah. This is all good, Derek. Honestly, it's better than what we've seen elsewhere. Can we talk about cost? That's what I'm going to get asked about the second I walk out of this meeting.
+
+Derek Holloway (Routelark): Sure. Growth is fifty-five dollars per tech per month on an annual contract. For 92 seats that comes to about fifty-four thousand four hundred a year.
+
+Kevin James (Granite Fire & Safety): Fifty-four thousand.
+
+Derek Holloway (Routelark): Fifty-four four.
+
+Kevin James (Granite Fire & Safety): Yeah, that's way more than I expected. That's not something I can bring in here. I'll be honest, the minute that number lands on a desk, it's done.
+
+Derek Holloway (Routelark): Can I ask, whose desk does it land on?
+
+Kevin James (Granite Fire & Safety): That's part of the problem, I don't even really know. It could be our president, could be the owners' group, could be finance. We've never bought software like this. Everything we've bought has been trucks and parts. So I'm not even sure who would say yes, but I'm pretty sure everybody would say no to fifty-four thousand.
+
+Derek Holloway (Routelark): Got it. What if we looked at it differently. Do all 92 need a seat? Some companies start with just the inspection crews.
+
+Kevin James (Granite Fire & Safety): Even if we did half, it's still twenty-something thousand, and then Brenda is running two systems. I don't think that helps.
+
+Derek Holloway (Routelark): What about Starter? It's forty a seat, no route optimization.
+
+Kevin James (Granite Fire & Safety): Still over forty thousand. And honestly the routing is half of why I liked it.
+
+Derek Holloway (Routelark): Understood.
+
+Kevin James (Granite Fire & Safety): Look, I want this. I'd love to have this in place before the spring inspection cycle starts, that's March, April. That was my plan. But I'm frustrated, because I'm not going to get this approved at that price. Not this year.
+
+Derek Holloway (Routelark): I hear you. And I'd rather know that now than chase you for two months.
+
+Kevin James (Granite Fire & Safety): Appreciate that. You've been straight with me, I'll be straight with you. It's the price. If the number were a lot smaller, I'd be fighting for it.
+
+Derek Holloway (Routelark): That's helpful to know. There isn't that kind of room in it, I'll be honest.
+
+Kevin James (Granite Fire & Safety): I figured. It's a good product. Just not for us, not at that number.
+
+Derek Holloway (Routelark): Understood. Thanks for the time, Kevin, and good luck getting through that paperwork.
+
+Kevin James (Granite Fire & Safety): Ha. Thanks. Brenda says hi.

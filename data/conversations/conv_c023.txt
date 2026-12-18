@@ -1,0 +1,55 @@
+Jasmine Patel (Routelark): Hi Melissa, hi David. Thanks for getting on.
+
+Melissa Gonzalez (Miller Plumbing & HVAC): Hi. We've got about twenty minutes, then I have a water heater install I need to check on.
+
+Jasmine Patel (Routelark): Understood, I'll keep it tight. I wanted to check in because I noticed usage has been trending down since about July. Fewer jobs closed in the app, and the dispatch board's getting less activity. I wanted to hear what's going on.
+
+David Daniels (Miller Plumbing & HVAC): I can tell you what's going on. It's the reporting. Same thing we raised back in the spring.
+
+Jasmine Patel (Routelark): The job completion and first-time-fix reporting.
+
+David Daniels (Miller Plumbing & HVAC): Right. I need to know how many jobs we're completing per tech, and how often we fix it on the first visit versus having to come back. That's how I manage the guys. That's how I figure out who needs more training on tankless units and who's doing great. Routelark doesn't give me that. The reports are too basic. I get a job list, and that's about it.
+
+Melissa Gonzalez (Miller Plumbing & HVAC): And we were told in April it was being looked at.
+
+Jasmine Patel (Routelark): You were. And I know it hasn't changed on Starter. I'm sorry about that.
+
+David Daniels (Miller Plumbing & HVAC): So what happened is, I stopped bothering. I export everything to a spreadsheet and build the numbers myself. And once I was in the spreadsheet anyway, my dispatcher said, why don't I just schedule from there too? So now half our scheduling is back on the spreadsheet.
+
+Melissa Gonzalez (Miller Plumbing & HVAC): And the techs noticed. If dispatch isn't using the board, they stop checking the app and just wait for a text. We're basically back to where we were two years ago.
+
+Jasmine Patel (Routelark): That's frustrating, and I understand how it happened. Once one part of the workflow moves out, the rest follows.
+
+David Daniels (Miller Plumbing & HVAC): That's exactly what happened.
+
+Jasmine Patel (Routelark): Can I ask what the spreadsheet does that you'd need from Routelark? Just so I'm crystal clear.
+
+David Daniels (Miller Plumbing & HVAC): Completed jobs by tech, by week. First-time-fix rate — so, jobs closed on the first visit divided by total jobs. And callbacks within thirty days. That's it. It's not complicated. I just can't get it out of your system without rebuilding it myself.
+
+Jasmine Patel (Routelark): Got it. That's helpful.
+
+Melissa Gonzalez (Miller Plumbing & HVAC): Look, Jasmine, I'll be honest. We renew at the end of December. I don't know where we're going to land on that. I'm paying ten thousand a year and David's running the business out of a spreadsheet anyway.
+
+Jasmine Patel (Routelark): I hear you. I'm not going to push you on the renewal today.
+
+Melissa Gonzalez (Miller Plumbing & HVAC): Good, because I don't have an answer.
+
+Jasmine Patel (Routelark): What I'd like to do is put together a usage report for David as your ops lead — who's using what, what's dropped off, and how many jobs are still being closed in the app. That way you're making the decision with real numbers, whichever way it goes.
+
+David Daniels (Miller Plumbing & HVAC): That's fine. Send it to me directly. david.daniels@miller.example.com.
+
+Jasmine Patel (Routelark): Got it, david.daniels@miller.example.com.
+
+David Daniels (Miller Plumbing & HVAC): And if you need to reach me during the day, call my direct line, 555-0129. I'm in the truck a lot.
+
+Jasmine Patel (Routelark): 555-0129. Perfect.
+
+Melissa Gonzalez (Miller Plumbing & HVAC): I'm not trying to be difficult. We liked Routelark when we started. The board was a big step up. But if I can't see how my guys are performing, I don't know what I'm paying for.
+
+Jasmine Patel (Routelark): That's completely fair. I'd feel the same way.
+
+Melissa Gonzalez (Miller Plumbing & HVAC): Okay. I have to go look at a water heater.
+
+Jasmine Patel (Routelark): Go. I'll get David the usage report. Thanks, both of you.
+
+David Daniels (Miller Plumbing & HVAC): Thanks.

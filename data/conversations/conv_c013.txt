@@ -1,0 +1,83 @@
+Jasmine Patel (Routelark): Hi Monica. And — Thomas, hi, I don't think we've spoken directly before. Jasmine Patel, I'm your customer success manager.
+
+Thomas Snyder (Copperfield Integrated Security): We haven't. Monica's been handling it. I asked to join today because, frankly, I'm not happy with how this is going, and I wanted to say so myself.
+
+Jasmine Patel (Routelark): I appreciate you joining. I'd much rather hear it directly. Do you want to start, or should I go through what I'm seeing first?
+
+Thomas Snyder (Copperfield Integrated Security): Go ahead. Tell me what you see.
+
+Jasmine Patel (Routelark): Okay. Over the last couple of months, the number of jobs closed in the mobile app has dropped. In March it was most of your jobs. In May, it was a bit under half. Photo uploads are down too. And it looks like fewer dispatchers are logging into the board each day.
+
+Monica Hess (Copperfield Integrated Security): That tracks.
+
+Thomas Snyder (Copperfield Integrated Security): It does. And I'll tell you why. It's the offline problem. The one Monica's reported — how many times, Monica?
+
+Monica Hess (Copperfield Integrated Security): Three tickets. First one was back in January. Then March. Then I emailed you directly, Jasmine, in April.
+
+Jasmine Patel (Routelark): Yes. The mobile app not syncing when the techs are offline.
+
+Monica Hess (Copperfield Integrated Security): Right. Our techs do a lot of installs in basements — commercial buildings, the panel's always in some utility room with no bars. And we've got a bunch of rural accounts out past the county line: farms, a couple of wineries, storage units. Zero coverage. The tech finishes the install, takes the photos of the panel and the sensor placements, gets the customer to sign off, and it's supposed to sync when they're back in range. Sometimes it does. Sometimes it shows up the next morning. Sometimes it's just gone.
+
+Thomas Snyder (Copperfield Integrated Security): Gone. That's what bothers me. Two weeks ago we did a full system install at one of the wineries — eleven cameras, the whole perimeter. The tech had the customer sign the completion form in the app. The signature never showed up. The photos never showed up. And the winery disputed part of the invoice, because they said a camera wasn't placed where we agreed. I had nothing to show them.
+
+Jasmine Patel (Routelark): I'm really sorry. That's a terrible position to be in with a customer.
+
+Thomas Snyder (Copperfield Integrated Security): It cost us. We ended up giving them a credit to keep the relationship. That's money out of my pocket because the app didn't do what it's supposed to do.
+
+Jasmine Patel (Routelark): I understand.
+
+Thomas Snyder (Copperfield Integrated Security): And the thing is, it's not new. Monica reported it in January. It's June. I don't understand how something this basic is still broken five months later.
+
+Jasmine Patel (Routelark): That's fair, and I'm not going to defend the timeline. Engineering has been working on offline sync, but I know that's not what you want to hear when it's still happening.
+
+Thomas Snyder (Copperfield Integrated Security): No, it isn't.
+
+Monica Hess (Copperfield Integrated Security): And here's what happened on the ground, because Thomas asked me about it last week. The techs stopped trusting it. If they're going somewhere with no signal, they bring the old paper completion forms. They fill those out, get a wet signature, snap a photo of the form when they're back in the truck, and text it to me.
+
+Thomas Snyder (Copperfield Integrated Security): Paper. We bought this so we could stop doing paper.
+
+Monica Hess (Copperfield Integrated Security): And then dispatch picked up the habit too. Since the app isn't reliable for closing out, the dispatchers stopped trusting the board's status. Kevin's back to a whiteboard in the dispatch room. He updates the board at the end of the day — sometimes.
+
+Jasmine Patel (Routelark): So the board's more of a record than a live tool at this point.
+
+Monica Hess (Copperfield Integrated Security): That's a nice way to say it.
+
+Thomas Snyder (Copperfield Integrated Security): Jasmine, let me be blunt. We pay about twelve thousand a year for this. Right now, I've got techs on paper, a dispatcher on a whiteboard, and a customer credit because of a missing signature. You tell me how I justify that.
+
+Jasmine Patel (Routelark): I hear you. I don't think I can make that case for you today, and I'm not going to try. What I'd like to do is focus on what I can actually change, and be honest about what I can't.
+
+Thomas Snyder (Copperfield Integrated Security): Go on.
+
+Jasmine Patel (Routelark): The offline sync is engineering's to fix, and I'll keep pushing. I can't promise a date on this call. What I can do now is two things. First, the dispatch side. Even with the sync problem, a lot of what's pushed Kevin back to the whiteboard is that the board's status isn't trusted. I'd like to run a retraining session for the dispatchers — show them how to spot jobs that haven't synced yet, so they're not guessing. That way the board is still useful for the jobs that are in coverage, which is most of your commercial work in town.
+
+Monica Hess (Copperfield Integrated Security): That might help Kevin. He's honestly kind of given up on it.
+
+Jasmine Patel (Routelark): Second, I'll put together a usage report for you, Monica, as the ops lead. Broken out by tech and by job location, so you can see which jobs are syncing late and where. I think it'll help us both see whether it's specific sites or across the board.
+
+Monica Hess (Copperfield Integrated Security): Okay. I'd like that. I've been piecing it together from texts.
+
+Thomas Snyder (Copperfield Integrated Security): That's fine. But I want something else too.
+
+Jasmine Patel (Routelark): Sure.
+
+Thomas Snyder (Copperfield Integrated Security): I want a proper conversation with someone above you. Not to complain about you — you're clearly doing what you can. But I want to understand where this sits on your company's list. We renew in August, and I'd like to know what I'm renewing into.
+
+Jasmine Patel (Routelark): That's completely reasonable. I'll book an executive check-in with our VP of Customer Success, and I'll bring in someone from product who can speak to the offline work. I'll get that on the calendar by the fourteenth.
+
+Thomas Snyder (Copperfield Integrated Security): The fourteenth. Okay.
+
+Jasmine Patel (Routelark): And just so I'm clear on the renewal — is that something you're actively questioning?
+
+Thomas Snyder (Copperfield Integrated Security): I'm not going to answer that today. I'll say I'm not going into August on autopilot. Let's see what your executive has to say.
+
+Monica Hess (Copperfield Integrated Security): We'll see after the check-in.
+
+Jasmine Patel (Routelark): That's fair. Let me recap. I'll run the dispatcher retraining session. I'll send Monica the usage report. And I'll book the executive check-in by June fourteenth.
+
+Thomas Snyder (Copperfield Integrated Security): Fine.
+
+Jasmine Patel (Routelark): Thomas, Monica — thanks for being straight with me. I know you'd rather be running your business than on this call.
+
+Thomas Snyder (Copperfield Integrated Security): I would. Thank you, Jasmine.
+
+Monica Hess (Copperfield Integrated Security): Thanks.

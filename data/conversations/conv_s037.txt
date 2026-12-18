@@ -1,0 +1,47 @@
+Maya Okafor (Routelark): Hi James, it's Maya. Thanks for picking up, I know Fridays are rough.
+
+James Little (Elliott Property Maintenance): Maya, hi. No, it's fine, I blocked the half hour. And before I forget, Gloria says hello. She called me Tuesday to ask how it was going with you.
+
+Maya Okafor (Routelark): Oh, that's so nice. Gloria's the best. She's sent us some of our favorite customers.
+
+James Little (Elliott Property Maintenance): She's the reason we're talking at all. When she did our operations assessment last year, she basically sat me down and said, James, you're running eighteen techs off a whiteboard and your nephew's group chat. Fix it. And when she said Routelark, I didn't even look anywhere else. I trust her completely.
+
+Maya Okafor (Routelark): That means a lot. So, June 26th, and I know you wanted to get this sorted before your fall turnover season. Where are you landing?
+
+James Little (Elliott Property Maintenance): So, here's the honest version. I want this. The guys who tried the app loved it. Marcus used it for a week on the apartment turnovers and he showed me the photos and the sign-offs, and I thought, this is exactly what Gloria was talking about. And I'm the one who signs, it's my call, so it's not a matter of convincing someone else.
+
+Maya Okafor (Routelark): Okay.
+
+James Little (Elliott Property Maintenance): Price, I mean, it's a few dollars more than I'd hoped, but that's fine, that's not it. The problem is QuickBooks.
+
+Maya Okafor (Routelark): Tell me more.
+
+James Little (Elliott Property Maintenance): Everything we bill runs through QuickBooks. Every work order becomes an invoice to the property management company, and they each want it coded a certain way, by building and by unit. Right now our bookkeeper, Rhonda, does that by hand off the paper tickets. When I walked her through what it would take to connect Routelark to QuickBooks, she went white.
+
+Maya Okafor (Routelark): What part worried her most?
+
+James Little (Elliott Property Maintenance): All of it, honestly. Mapping our customers, the building codes, the unit numbers, the classes. She said she'd need weeks, and she's part-time, three days a week. And our IT is a guy named Phil who comes in when the printer breaks. There's nobody here who can own that project.
+
+Maya Okafor (Routelark): I hear you. On Starter, the setup would be an export from Routelark that Rhonda imports, and she'd need to set up the mapping once. Our onboarding team can walk her through it on a call.
+
+James Little (Elliott Property Maintenance): I know, and she'd appreciate that. But it's not the first call, it's every week after. If the import breaks on a Thursday, who fixes it? Rhonda can't. Phil can't. And if invoices don't go out, I don't get paid, and I've got eighteen guys to pay.
+
+Maya Okafor (Routelark): That's fair. Growth has the direct QuickBooks connection, which is less manual, but I'll be honest, it still needs someone on your side to set up the mapping and own it.
+
+James Little (Elliott Property Maintenance): Right. That's what Gloria warned me about, actually. She said the software is great, but make sure you have someone to run the back office side. And I don't. Not right now.
+
+Maya Okafor (Routelark): Is there a time when you would?
+
+James Little (Elliott Property Maintenance): We were hoping to go live by August 1st, before the fall move-outs. I don't see us there. Not without a real bookkeeper, and I'm not hiring one this year.
+
+Maya Okafor (Routelark): Understood.
+
+James Little (Elliott Property Maintenance): It's frustrating, because I liked what I saw. One thing I'll tell you, since you'll pass it on. If the board had a time-off calendar for the techs, a PTO calendar right on there, that would've been a big win. Half my scheduling headaches are guys who forgot to tell me they're out.
+
+Maya Okafor (Routelark): That's good feedback, thank you.
+
+James Little (Elliott Property Maintenance): I'm sorry, Maya. Tell Gloria it's not on you. It's us. We're just not set up for the accounting side.
+
+Maya Okafor (Routelark): I appreciate you being so straight with me, James.
+
+James Little (Elliott Property Maintenance): Of course. Take care.

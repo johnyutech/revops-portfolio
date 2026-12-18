@@ -1,0 +1,45 @@
+Owen Gallagher (Routelark): Cheryl, thanks for jumping on, especially today. I figured half your office would be gone for Christmas Eve.
+
+Cheryl Navarro (United Heating & Air): Half of it is. The other half is me and the guys on call. We've got eleven trucks out right now, it's nineteen degrees. So, let's keep it tight if we can.
+
+Owen Gallagher (Routelark): Absolutely. So, you've got the updated proposal. Growth, 106 seats, about $59,700 a year. I know we've been going back and forth on the NetSuite piece, and I wanted to see where you landed with your team.
+
+Cheryl Navarro (United Heating & Air): Yeah. So. I'll just give it to you straight. I sat down with Greg and Anita on Monday. Greg's our controller, Anita's our whole IT department, basically. And the NetSuite integration is where this falls apart.
+
+Owen Gallagher (Routelark): Okay. Walk me through what they said.
+
+Cheryl Navarro (United Heating & Air): So your guide, which was helpful, it lays out the steps. Map the customer records, map the item codes, set up the invoice sync, test it, run in parallel for a billing cycle. Greg read it and said that's six to eight weeks of his time, minimum. Our NetSuite is a mess. We've got duplicate customers from when we bought Hartwell Air two years ago. Nobody's ever cleaned that up. And Anita said she can't touch it until after Q1 because she's doing the phone system migration.
+
+Owen Gallagher (Routelark): Right. And our implementation team does a lot of that mapping for you. You'd have a dedicated...
+
+Cheryl Navarro (United Heating & Air): I know, and I told them that. But Greg's point was, your people can map fields, but they can't decide which of our three "Johnson Residential" records is the real one. Someone here has to own that. And that someone is Greg, and Greg is two people short in accounting right now.
+
+Owen Gallagher (Routelark): What if we phased it? Go live on dispatch and the mobile app first, do the NetSuite sync in, say, month three or four?
+
+Cheryl Navarro (United Heating & Air): We talked about that. Then for three months my techs are closing jobs in your app and Greg's people are re-keying invoices into NetSuite by hand. A hundred-plus techs, that's hundreds of invoices a week. They'd riot. Honestly, the whole reason I'm looking at this is to stop the double entry.
+
+Owen Gallagher (Routelark): Yeah. That's fair.
+
+Cheryl Navarro (United Heating & Air): And look, the price is higher than what we'd penciled. We had about fifty thousand set aside. But I'm not even going to pretend that's the issue. If the integration were a two-week thing, I'd go fight for the extra ten. It's not the money. It's that I don't have the people to do the NetSuite work.
+
+Owen Gallagher (Routelark): I appreciate you being that direct. Who's the final sign-off on this, so I understand who I'd be talking to?
+
+Cheryl Navarro (United Heating & Air): That's Frank Delgado, our president. He's been in on this since the first demo, he knows exactly where it stands. And Frank's position is, if Greg says the finance side can't take it on, he's not going to force it. He backs his controller.
+
+Owen Gallagher (Routelark): Makes sense. And on timing, you'd originally said you wanted to be live before the summer rush?
+
+Cheryl Navarro (United Heating & Air): By April first, ideally. Cooling season starts ramping in May and nobody's changing systems in June. Which is why this is a no. There's no version where Greg cleans up NetSuite and Anita finishes the phones and we're live on April first. It doesn't exist.
+
+Owen Gallagher (Routelark): Could we revisit after the summer? Say, September, once Anita's freed up and Greg's had time to...
+
+Cheryl Navarro (United Heating & Air): Maybe. I'm not going to promise you anything. Honestly, Owen, I'm frustrated, because I think your product's the right one. The board is great, the mobile app is better than what the techs have now. But I can't buy software my back office can't connect. I just can't.
+
+Owen Gallagher (Routelark): I get it. That's a really clear reason, and I'd rather hear that than have you go quiet. Is there anything I could do on our side that would change Greg's math?
+
+Cheryl Navarro (United Heating & Air): Unless you've got an accountant you can lend us for two months who knows where all our duplicates are buried, no. Sorry. That's the honest answer.
+
+Owen Gallagher (Routelark): Ha. I wish. Okay, I'll close this out on my end for now. Thanks for being straight with me, Cheryl.
+
+Cheryl Navarro (United Heating & Air): Thanks for being patient with us. Merry Christmas, Owen.
+
+Owen Gallagher (Routelark): Merry Christmas. Stay warm out there.

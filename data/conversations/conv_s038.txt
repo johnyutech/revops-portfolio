@@ -1,0 +1,83 @@
+Owen Gallagher (Routelark): Frederick, Jessica, thanks for making time. Week of the long weekend, I appreciate it.
+
+Jessica Flores (Cedar Power Services Group): Yeah, it's been a scramble. We've got crews staged for the holiday and a heat advisory all week. Let's go.
+
+Frederick Frank (Cedar Power Services Group): I'm here. Camera off, sorry, I'm on the hotspot.
+
+Owen Gallagher (Routelark): No problem at all. So the plan today is to walk you through the demo we talked about — Dispatch Board, Mobile App, Route Optimization — with your use case in mind. Seventy-five seats, mostly line and meter crews plus a few vegetation-management teams.
+
+Jessica Flores (Cedar Power Services Group): That's right.
+
+Owen Gallagher (Routelark): Great. So this is the Dispatch Board. I set it up with a sample day for a utility contractor. Your crews are down the left, the day runs across. Here's a batch of meter exchanges in the unassigned tray. I can drag them one at a time, or I can hit Optimize, and Route Optimization sequences them by location and crew availability.
+
+Jessica Flores (Cedar Power Services Group): Can it handle crews instead of individuals? Our line crews go out in threes.
+
+Owen Gallagher (Routelark): Yes, you can group techs into a crew, and the crew gets the job. Everyone on the crew sees it on their phone.
+
+Frederick Frank (Cedar Power Services Group): And the app works with no signal? Some of our rights-of-way are way out.
+
+Owen Gallagher (Routelark): It does. The Mobile App caches the day's jobs, and photos and signatures sync when they're back in coverage.
+
+Jessica Flores (Cedar Power Services Group): Okay. That's good. Now — before you go further, I want to ask about the thing I raised on the discovery call.
+
+Owen Gallagher (Routelark): The arrival texts for property owners.
+
+Jessica Flores (Cedar Power Services Group): Right. When we do meter exchanges and service drops, we're on residential property. Our utility client requires that the homeowner gets a text before we show up — "a Cedar Power crew will arrive between 10 and 11" — and a text when we're twenty minutes out. It's in our master services agreement with them. Right now we pay a temp to send those texts manually. It's a mess.
+
+Owen Gallagher (Routelark): I understand. So, to be direct with you, Routelark doesn't send customer-facing SMS arrival-time texts to end customers today. Your dispatchers see the live ETA on the board, and crews see it in the app, but we don't text the homeowner.
+
+Jessica Flores (Cedar Power Services Group): Is that coming?
+
+Owen Gallagher (Routelark): It's on our roadmap. I don't have a committed date, and I'm not going to give you one I can't back up.
+
+Frederick Frank (Cedar Power Services Group): Could we do it through an API? Pull the ETA and send texts ourselves?
+
+Owen Gallagher (Routelark): API access is part of Scale, not Growth. So it would mean moving up a tier, and then your team building and maintaining the texting piece.
+
+Frederick Frank (Cedar Power Services Group): Yeah, that's a no from me. I've got two people, and they're already maintaining the meter-data uploads. I'm not taking on a homegrown texting service.
+
+Jessica Flores (Cedar Power Services Group): And moving to Scale blows the budget anyway.
+
+Owen Gallagher (Routelark): What's the budget you're working with?
+
+Jessica Flores (Cedar Power Services Group): We've got about forty to forty-five thousand a year approved for this. Your Growth quote at around forty-one-five fits. Scale for seventy-five seats doesn't.
+
+Owen Gallagher (Routelark): Understood.
+
+Jessica Flores (Cedar Power Services Group): I'll be upfront with you, Owen. We're also looking at Crewmetric. We had their demo last week. They do the homeowner texts out of the box — the scheduled window text, the on-the-way text. That's honestly the thing that keeps coming up in our internal discussions.
+
+Owen Gallagher (Routelark): How did the rest of their demo land?
+
+Frederick Frank (Cedar Power Services Group): Their board's fine. Not as slick as yours. Route optimization was comparable. But the texting is built in, and that's what our client contract requires.
+
+Owen Gallagher (Routelark): That makes sense. Who makes the final decision on this?
+
+Jessica Flores (Cedar Power Services Group): I do. It's my budget and I sign. Frederick has to sign off on the technical side, and he's in this call. So you're hearing it from the right people.
+
+Owen Gallagher (Routelark): And your timeline?
+
+Jessica Flores (Cedar Power Services Group): We need a decision by July 15th. Our client's new contract year starts September first, and we want the system running by then. That gives us six weeks of onboarding.
+
+Owen Gallagher (Routelark): That's tight but doable for Growth. The issue really is the texting.
+
+Jessica Flores (Cedar Power Services Group): It is the texting. Look, I'm frustrated, because I like your product better in almost every other way. But I can't sign something that leaves me paying a temp to text homeowners, and I can't risk missing a notification requirement in our client contract. Unless something changes, we're going with Crewmetric.
+
+Frederick Frank (Cedar Power Services Group): Same from me. Honestly, if you had the texts, this would be a different conversation.
+
+Owen Gallagher (Routelark): I appreciate the candor. It's not what I wanted to hear, but I'd rather know.
+
+Jessica Flores (Cedar Power Services Group): We spent a lot of time on this. I genuinely wanted it to be you.
+
+Owen Gallagher (Routelark): Let me ask one thing — is there anything else that's swinging it, or is it really just the arrival texts?
+
+Jessica Flores (Cedar Power Services Group): It's really the texts. Price is fine. The board's great. The app's fine. It's the texts.
+
+Owen Gallagher (Routelark): Okay. That's clear. I won't try to talk you out of it.
+
+Frederick Frank (Cedar Power Services Group): Thanks for not doing the hard sell. It's refreshing.
+
+Owen Gallagher (Routelark): Hey, if your client contract is built around it, then it's the right call for you. I hope the heat advisory takes it easy on your crews this week.
+
+Jessica Flores (Cedar Power Services Group): Ha, me too. Thanks, Owen.
+
+Frederick Frank (Cedar Power Services Group): Take care.

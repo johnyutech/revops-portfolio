@@ -1,0 +1,251 @@
+account_id,account_name,segment,tier,arr,renewal_date,ae,csm,score,band,reason,utilization,usage_trend,adoption,tickets_90d,high_tickets_90d,last_csat,last_csat_date
+acc_0001,Redline Mechanical,SMB,Starter,11300.00,2027-06-02,Maya Okafor,Jasmine Patel,86,green,Healthy usage and support,0.833,1.017,0.509,1,1,5,2026-09-04
+acc_0003,Evergreen Plumbing & HVAC,SMB,Starter,9900.00,2027-06-10,Derek Holloway,Jasmine Patel,87,green,Healthy usage and support,0.708,1.041,0.545,0,0,,
+acc_0004,Bluewater Biomedical,SMB,Starter,12200.00,2027-07-20,Derek Holloway,Jasmine Patel,82,green,Healthy usage and support,0.667,0.964,0.536,0,0,4,2026-08-10
+acc_0005,Copperfield Heating & Air,Enterprise,Scale,366500.00,2027-07-11,Sofia Lindqvist,Rachel Moreno,81,green,Healthy usage and support,0.631,0.955,0.666,1,1,4,2026-11-15
+acc_0006,Bluewater Comfort Systems,Enterprise,Scale,286600.00,2027-07-10,Marcus Bell,Rachel Moreno,97,green,Healthy usage and support,0.773,1.117,0.674,0,0,4,2026-04-06
+acc_0007,Rios Communications,Enterprise,Growth,90900.00,2027-06-29,Marcus Bell,Rachel Moreno,87,green,Healthy usage and support,0.696,1.063,0.765,2,1,4,2026-11-21
+acc_0008,Allied Communications,Enterprise,Scale,249100.00,2027-08-17,Marcus Bell,Rachel Moreno,100,green,Healthy usage and support,1.000,1.316,0.737,1,0,3,2025-03-17
+acc_0010,Pioneer Network Services Co.,Enterprise,Scale,161000.00,2027-07-25,Marcus Bell,Rachel Moreno,77,green,Healthy usage and support,0.595,0.931,0.651,2,1,5,2026-11-19
+acc_0011,Frontier Mechanical,Enterprise,Scale,290700.00,2027-10-22,Sofia Lindqvist,Rachel Moreno,96,green,Healthy usage and support,0.854,1.004,0.724,2,1,4,2026-09-22
+acc_0012,Henderson Facility Services,Enterprise,Growth,90700.00,2027-06-20,Marcus Bell,Rachel Moreno,100,green,Healthy usage and support,0.833,1.020,0.764,2,0,4,2026-09-15
+acc_0013,Oakridge Clinical Engineering,Mid-Market,Growth,45800.00,2027-11-02,Priya Raman,Ethan Cho,89,green,Healthy usage and support,0.703,1.091,0.605,0,0,4,2026-08-06
+acc_0014,Granite Communications,Mid-Market,Growth,56000.00,2027-08-09,Hannah Brooks,Ethan Cho,100,green,Healthy usage and support,0.879,0.996,0.805,1,0,5,2026-09-09
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,Scale,328800.00,2027-06-28,Sofia Lindqvist,Rachel Moreno,97,green,Healthy usage and support,0.774,1.090,0.668,0,0,5,2025-07-02
+acc_0017,Banks Property Maintenance LLC,SMB,Starter,7900.00,2027-11-23,Maya Okafor,Jasmine Patel,80,green,Healthy usage and support,0.650,0.951,0.537,0,0,5,2026-03-04
+acc_0018,Quinn Property Maintenance,SMB,Starter,14900.00,2027-08-29,Luis Fernandez,Jasmine Patel,79,green,Healthy usage and support,0.639,1.150,0.481,0,0,3,2025-04-02
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,Starter,10900.00,2026-12-06,Priya Raman,Ethan Cho,91,green,Healthy usage and support,0.826,1.018,0.598,2,1,5,2026-10-08
+acc_0021,Flores Imaging Service Inc.,Mid-Market,Growth,66200.00,2027-07-29,Priya Raman,Ethan Cho,94,green,Healthy usage and support,0.748,0.959,0.689,1,0,4,2026-11-08
+acc_0022,Allied Property Maintenance,Enterprise,Scale,382100.00,2027-08-05,,Rachel Moreno,85,green,Healthy usage and support,0.656,0.981,0.674,2,1,5,2026-11-27
+acc_0023,Thompson & Davis Security Co.,SMB,Starter,9700.00,2027-08-18,Luis Fernandez,Jasmine Patel,91,green,Healthy usage and support,0.714,1.023,0.621,0,0,2,2025-12-26
+acc_0024,Bluewater Alarm & Monitoring,SMB,Starter,8800.00,2026-12-07,Derek Holloway,Jasmine Patel,91,green,Healthy usage and support,0.952,1.071,0.524,0,0,4,2025-06-17
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,Scale,444200.00,2026-12-29,Marcus Bell,Rachel Moreno,89,green,Healthy usage and support,0.705,1.027,0.772,1,0,3,2026-09-14
+acc_0027,Brown Energy Services,Mid-Market,Growth,50700.00,2026-12-19,Priya Raman,Ethan Cho,100,green,Healthy usage and support,0.924,1.014,0.711,1,0,5,2026-11-22
+acc_0028,Westbrook Facility Services LLC,Mid-Market,Scale,272200.00,2027-01-10,Owen Gallagher,Ethan Cho,96,green,Healthy usage and support,0.897,1.042,0.806,1,1,5,2026-04-19
+acc_0030,Robinson Climate Services,Mid-Market,Growth,71400.00,2027-01-17,Owen Gallagher,Ethan Cho,100,green,Healthy usage and support,0.917,1.060,0.749,0,0,3,2026-08-09
+acc_0031,Anderson Security,Mid-Market,Growth,49700.00,2027-02-13,Hannah Brooks,Ethan Cho,93,green,Healthy usage and support,0.718,0.971,0.735,1,0,4,2026-11-28
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,Scale,357100.00,2027-01-02,Marcus Bell,Rachel Moreno,94,green,Healthy usage and support,0.839,1.036,0.735,3,1,5,2026-11-18
+acc_0033,Jordan Telecom Contractors,SMB,Starter,11400.00,2027-03-29,Luis Fernandez,Jasmine Patel,83,green,Healthy usage and support,0.708,1.062,0.553,1,1,5,2026-11-02
+acc_0034,Walker & Strong Line Contractors,SMB,Starter,11500.00,2027-02-12,Maya Okafor,Jasmine Patel,93,green,Healthy usage and support,0.778,0.984,0.602,0,0,,
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,Growth,57600.00,2027-01-27,Priya Raman,Ethan Cho,99,green,Healthy usage and support,0.830,1.042,0.684,0,0,5,2026-06-28
+acc_0036,Rodriguez Biomedical,SMB,Starter,14300.00,2027-01-11,Luis Fernandez,Jasmine Patel,86,green,Healthy usage and support,0.719,0.958,0.572,0,0,,
+acc_0037,Harborview Climate Services,SMB,Starter,10000.00,2027-01-16,Derek Holloway,Jasmine Patel,84,green,Healthy usage and support,0.714,0.938,0.563,0,0,5,2026-05-04
+acc_0038,Gonzalez Network Services Co.,SMB,Growth,62800.00,2027-02-05,Maya Okafor,Jasmine Patel,14,red,Active users down 55% vs a quarter earlier,0.389,0.450,0.349,1,1,2,2026-11-14
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,Starter,7400.00,2027-02-05,Hannah Brooks,Ethan Cho,90,green,Healthy usage and support,0.875,0.977,0.520,0,0,4,2026-07-19
+acc_0042,Roberts Facility Services LLC,SMB,Starter,10200.00,2027-01-22,Luis Fernandez,Jasmine Patel,91,green,Healthy usage and support,0.870,1.034,0.525,0,0,4,2024-12-05
+acc_0043,Patriot Security,Enterprise,Growth,54100.00,2027-05-08,Marcus Bell,Rachel Moreno,92,green,Healthy usage and support,0.667,1.000,0.728,2,0,5,2026-11-15
+acc_0044,Pioneer Comfort Systems Co.,SMB,Growth,56900.00,2027-05-24,Luis Fernandez,Jasmine Patel,100,green,Healthy usage and support,0.841,1.028,0.743,0,0,4,2026-05-21
+acc_0045,Riverbend Climate Services,Enterprise,Scale,484100.00,2027-03-29,Sofia Lindqvist,Rachel Moreno,95,green,Healthy usage and support,0.796,1.031,0.781,1,0,3,2026-09-15
+acc_0046,Gonzalez Property Maintenance Co.,SMB,Starter,10300.00,2027-05-03,Maya Okafor,Jasmine Patel,93,green,Healthy usage and support,0.826,0.950,0.620,0,0,5,2026-02-03
+acc_0048,Aguilar Line Contractors,Mid-Market,Growth,45400.00,2027-06-20,Owen Gallagher,Ethan Cho,94,green,Healthy usage and support,0.840,0.979,0.740,2,0,3,2026-11-18
+acc_0049,Evergreen Fire & Safety,Enterprise,Scale,220100.00,2027-08-30,Sofia Lindqvist,Rachel Moreno,93,green,Healthy usage and support,0.878,1.129,0.642,2,1,4,2026-11-08
+acc_0050,Silverline Lift Services Group,Mid-Market,Growth,60700.00,2027-05-03,,Ethan Cho,93,green,Healthy usage and support,0.723,0.958,0.751,0,0,5,2026-07-22
+acc_0051,Frontier Medical Systems Service,Mid-Market,Growth,64300.00,2027-04-21,Owen Gallagher,Ethan Cho,93,green,Healthy usage and support,0.919,1.019,0.673,3,1,4,2026-10-27
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,Scale,452300.00,2027-04-18,Sofia Lindqvist,Rachel Moreno,92,green,Healthy usage and support,0.677,1.003,0.689,0,0,4,2026-07-14
+acc_0056,Espinoza Facilities Group Group,Enterprise,Scale,297100.00,2027-10-03,Sofia Lindqvist,Rachel Moreno,94,green,Healthy usage and support,0.893,1.097,0.786,3,1,3,2026-07-15
+acc_0059,Mack Clinical Engineering,Enterprise,Scale,417600.00,2027-08-04,Marcus Bell,Rachel Moreno,97,green,Healthy usage and support,0.933,1.022,0.648,0,0,4,2026-08-29
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,Growth,55300.00,2027-10-27,Sofia Lindqvist,Rachel Moreno,97,green,Healthy usage and support,0.758,1.045,0.766,1,0,4,2026-09-18
+acc_0062,Perez & Brooks Lift Services,Enterprise,Scale,363600.00,2027-07-14,Sofia Lindqvist,Rachel Moreno,98,green,Healthy usage and support,0.828,1.008,0.787,3,0,5,2026-11-10
+acc_0063,Stonebridge Heating & Air,Mid-Market,Scale,312500.00,2027-09-27,Priya Raman,Ethan Cho,95,green,Healthy usage and support,0.945,1.128,0.792,1,0,3,2026-10-17
+acc_0064,Chen & Smith Comfort Systems,SMB,Starter,8400.00,2027-07-27,Maya Okafor,Jasmine Patel,87,green,Healthy usage and support,0.722,0.975,0.572,0,0,5,2026-08-21
+acc_0066,Stonebridge Integrated Security,Enterprise,Scale,312800.00,2027-11-03,Marcus Bell,Rachel Moreno,95,green,Healthy usage and support,0.883,1.009,0.707,1,0,3,2026-11-25
+acc_0068,Allied Building Services Group,Enterprise,Growth,54300.00,2027-09-17,Marcus Bell,Rachel Moreno,86,green,Healthy usage and support,0.621,0.942,0.743,2,0,4,2026-10-24
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,Growth,72100.00,2027-11-26,Maya Okafor,Jasmine Patel,96,green,Healthy usage and support,0.750,0.981,0.697,1,0,5,2026-08-10
+acc_0070,Evergreen Comfort Systems,SMB,Starter,9300.00,2027-08-14,Maya Okafor,Jasmine Patel,92,green,Healthy usage and support,0.750,1.000,0.595,0,0,,
+acc_0071,Evergreen Property Maintenance Inc.,SMB,Growth,46500.00,2026-12-10,Luis Fernandez,Jasmine Patel,87,green,Healthy usage and support,0.611,1.000,0.671,0,0,,
+acc_0072,Allied Building Services,Mid-Market,Growth,44000.00,2027-08-23,Priya Raman,Ethan Cho,95,green,Healthy usage and support,0.778,1.159,0.704,2,1,4,2026-10-30
+acc_0073,Morris Biomedical,Mid-Market,Growth,51900.00,2027-10-17,Hannah Brooks,Ethan Cho,100,green,Healthy usage and support,0.856,1.127,0.732,2,0,4,2026-08-06
+acc_0074,Stonebridge Fiber Services,SMB,Starter,8800.00,2027-10-15,Luis Fernandez,Jasmine Patel,93,green,Healthy usage and support,0.810,1.000,0.561,0,0,,
+acc_0075,Westbrook Facilities Group,Mid-Market,Starter,8200.00,2027-01-01,Hannah Brooks,Ethan Cho,91,green,Healthy usage and support,0.833,1.023,0.523,0,0,5,2026-06-18
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,Scale,388300.00,2026-12-06,,Ethan Cho,81,green,Healthy usage and support,0.631,0.915,0.617,0,0,5,2026-08-07
+acc_0077,Guzman Vertical Transport,Mid-Market,Growth,56400.00,2027-02-27,Priya Raman,Ethan Cho,97,green,Healthy usage and support,0.826,0.946,0.772,1,0,4,2026-06-16
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,Scale,222700.00,2026-12-12,Hannah Brooks,Ethan Cho,100,green,Healthy usage and support,0.823,1.066,0.707,1,0,4,2026-05-28
+acc_0080,Stevens & Morris Property Maintenance,SMB,Starter,8200.00,2027-01-31,Luis Fernandez,Jasmine Patel,86,green,Healthy usage and support,0.700,1.050,0.532,0,0,5,2025-12-14
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,Scale,425500.00,2026-12-19,Owen Gallagher,Ethan Cho,91,green,Healthy usage and support,0.700,0.955,0.723,0,0,4,2026-06-25
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,Starter,8000.00,2027-01-14,Priya Raman,Ethan Cho,94,green,Healthy usage and support,0.882,0.957,0.625,2,0,5,2026-10-11
+acc_0083,Ayala Comfort Systems Co.,Enterprise,Growth,55400.00,2027-02-12,Sofia Lindqvist,Rachel Moreno,99,green,Healthy usage and support,0.820,1.008,0.681,1,0,5,2026-08-06
+acc_0084,Harborview Facility Services,Enterprise,Scale,198000.00,2027-01-02,Marcus Bell,Rachel Moreno,89,green,Healthy usage and support,0.851,0.923,0.735,3,1,4,2026-11-21
+acc_0085,Peck Imaging Service,SMB,Starter,10300.00,2027-11-03,Luis Fernandez,Jasmine Patel,92,green,Healthy usage and support,0.875,1.086,0.541,0,0,2,2026-02-05
+acc_0087,Stonebridge Mechanical,Enterprise,Scale,170200.00,2027-02-12,Marcus Bell,Rachel Moreno,90,green,Healthy usage and support,0.634,1.007,0.747,1,0,5,2026-11-08
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,Growth,52900.00,2027-03-18,Hannah Brooks,Ethan Cho,97,green,Healthy usage and support,0.745,1.066,0.796,0,0,4,2024-12-11
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,Scale,217400.00,2026-12-14,Hannah Brooks,Ethan Cho,93,green,Healthy usage and support,0.758,1.011,0.772,1,1,4,2026-11-13
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,Growth,56900.00,2027-01-03,Owen Gallagher,Ethan Cho,98,green,Healthy usage and support,0.910,0.996,0.665,0,0,4,2026-01-10
+acc_0091,Metro Clinical Engineering Co.,SMB,Growth,26200.00,2026-12-28,Derek Holloway,Jasmine Patel,94,green,Healthy usage and support,0.700,1.037,0.695,0,0,,
+acc_0092,Hicks Alarm & Monitoring,Enterprise,Scale,268200.00,2027-02-04,Sofia Lindqvist,Rachel Moreno,93,green,Healthy usage and support,0.796,0.957,0.720,2,1,4,2026-10-19
+acc_0093,Barnett Power Services,Enterprise,Scale,493400.00,2027-05-14,Sofia Lindqvist,Rachel Moreno,91,green,Healthy usage and support,0.650,1.009,0.781,0,0,4,2026-04-18
+acc_0094,Brightpath Imaging Service,Mid-Market,Growth,32000.00,2027-02-23,Hannah Brooks,Ethan Cho,92,green,Healthy usage and support,0.692,0.982,0.837,0,0,5,2026-03-25
+acc_0095,Mahoney Fiber Services,SMB,Starter,14700.00,2027-06-26,Derek Holloway,Jasmine Patel,93,green,Healthy usage and support,0.906,1.036,0.564,0,0,2,2026-02-04
+acc_0097,Washington Utility Services,Enterprise,Scale,422800.00,2027-08-04,Sofia Lindqvist,Rachel Moreno,97,green,Healthy usage and support,0.877,0.957,0.698,1,0,4,2026-06-10
+acc_0098,Copperfield Vertical Transport,SMB,Starter,6900.00,2027-05-29,Maya Okafor,Jasmine Patel,83,green,Healthy usage and support,0.647,0.971,0.585,0,0,4,2026-08-11
+acc_0099,Redline Integrated Security,Mid-Market,Scale,601400.00,2027-08-06,Priya Raman,Ethan Cho,96,green,Healthy usage and support,0.834,1.016,0.761,1,1,5,2026-10-17
+acc_0100,Shields Line Contractors,SMB,Growth,55800.00,2027-09-20,Maya Okafor,Jasmine Patel,100,green,Healthy usage and support,0.821,1.017,0.762,0,0,5,2026-01-13
+acc_0101,Huerta & Lane Mechanical Group,SMB,Starter,8400.00,2027-05-30,Derek Holloway,Jasmine Patel,95,green,Healthy usage and support,0.895,1.062,0.597,1,0,4,2026-09-28
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,Growth,43100.00,2027-09-30,Marcus Bell,Rachel Moreno,87,green,Healthy usage and support,0.740,0.895,0.634,1,0,4,2026-11-11
+acc_0103,Moore Security Inc.,Enterprise,Growth,43800.00,2027-08-31,,Rachel Moreno,100,green,Healthy usage and support,0.817,1.087,0.747,1,0,5,2026-09-14
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,Growth,63600.00,2027-08-03,Owen Gallagher,Ethan Cho,83,green,Healthy usage and support,0.691,1.026,0.758,3,2,4,2026-09-23
+acc_0108,Lakeshore Vertical Transport Co.,SMB,Starter,22900.00,2027-07-13,Maya Okafor,Jasmine Patel,92,green,Healthy usage and support,0.875,1.212,0.549,0,0,4,2026-03-02
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,Growth,51600.00,2027-10-26,Hannah Brooks,Ethan Cho,92,green,Healthy usage and support,0.710,0.952,0.783,0,0,4,2026-01-12
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,Starter,17900.00,2027-07-18,Hannah Brooks,Ethan Cho,91,green,Healthy usage and support,0.725,1.101,0.603,2,0,5,2026-09-29
+acc_0112,Lawson Imaging Service,Mid-Market,Growth,76800.00,2027-10-04,Priya Raman,Ethan Cho,91,green,Healthy usage and support,0.884,1.026,0.638,3,1,5,2026-09-21
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,Growth,87700.00,2027-07-12,Hannah Brooks,Ethan Cho,96,green,Healthy usage and support,0.805,1.126,0.761,1,1,4,2026-11-20
+acc_0115,Summit Mechanical,SMB,Starter,7500.00,2027-10-22,Maya Okafor,Jasmine Patel,84,green,Healthy usage and support,0.647,0.971,0.597,0,0,4,2024-12-20
+acc_0116,Bluewater Vertical Transport,SMB,Starter,9400.00,2027-08-15,Derek Holloway,Jasmine Patel,93,green,Healthy usage and support,0.864,1.018,0.555,0,0,4,2025-09-09
+acc_0117,Evans & Richardson Comfort Systems,SMB,Starter,10200.00,2027-09-25,Derek Holloway,Jasmine Patel,87,green,Healthy usage and support,0.739,0.944,0.579,0,0,3,2026-05-08
+acc_0120,Johnson Lift Services,SMB,Starter,17600.00,2027-10-15,Derek Holloway,Jasmine Patel,83,green,Healthy usage and support,0.675,1.227,0.520,0,0,4,2026-07-25
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,Growth,60500.00,2027-08-12,Hannah Brooks,Ethan Cho,89,green,Healthy usage and support,0.624,1.067,0.718,1,0,5,2026-06-18
+acc_0123,Keystone Clinical Engineering,SMB,Growth,56600.00,2026-12-08,,Jasmine Patel,93,green,Healthy usage and support,0.692,0.995,0.742,2,0,5,2026-10-04
+acc_0124,Coastal Alarm & Monitoring,Enterprise,Growth,45000.00,2027-11-26,Marcus Bell,Rachel Moreno,95,green,Healthy usage and support,0.783,1.073,0.626,1,0,4,2026-08-21
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,Scale,261000.00,2027-02-14,Sofia Lindqvist,Rachel Moreno,94,green,Healthy usage and support,0.823,0.935,0.690,3,0,5,2026-11-06
+acc_0128,Moran Facilities Group,Mid-Market,Growth,35500.00,2026-12-10,Hannah Brooks,Ethan Cho,97,green,Healthy usage and support,0.746,1.022,0.747,1,0,,
+acc_0129,Keystone Security LLC,Mid-Market,Growth,63200.00,2027-10-30,Hannah Brooks,Ethan Cho,100,green,Healthy usage and support,0.895,1.210,0.693,1,0,5,2026-10-12
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,Growth,66000.00,2027-01-12,Owen Gallagher,Ethan Cho,20,red,Active users down 54% vs a quarter earlier,0.410,0.463,0.456,1,1,2,2026-10-28
+acc_0132,Coastal Facilities Group,Mid-Market,Growth,65000.00,2027-02-06,Priya Raman,Ethan Cho,7,red,Only 28% of seats active,0.283,0.438,0.445,5,3,3,2026-11-11
+acc_0133,Lewis Clinical Engineering,Mid-Market,Growth,33200.00,2027-01-13,Owen Gallagher,Ethan Cho,86,green,Healthy usage and support,0.667,1.008,0.809,3,1,5,2026-10-27
+acc_0134,Morgan Elevator,SMB,Starter,7100.00,2027-10-05,Derek Holloway,Jasmine Patel,86,green,Healthy usage and support,0.812,0.975,0.536,1,1,,
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,Starter,7900.00,2027-01-13,Maya Okafor,Jasmine Patel,88,green,Healthy usage and support,0.737,1.077,0.534,0,0,4,2025-12-14
+acc_0136,Lester Property Maintenance,SMB,Starter,8600.00,2027-10-31,Derek Holloway,Jasmine Patel,91,green,Healthy usage and support,0.800,1.000,0.512,1,0,5,2026-10-19
+acc_0137,Collins Facilities Group Group,Enterprise,Scale,294700.00,2027-03-28,Sofia Lindqvist,Rachel Moreno,92,green,Healthy usage and support,0.881,0.941,0.735,1,1,5,2026-11-12
+acc_0138,Jimenez Mechanical,Enterprise,Scale,337900.00,2027-03-17,Sofia Lindqvist,Rachel Moreno,20,red,Active users down 53% vs a quarter earlier,0.379,0.469,0.364,2,0,3,2026-11-15
+acc_0139,Westbrook Mechanical,SMB,Starter,12500.00,2027-11-05,Derek Holloway,Jasmine Patel,96,green,Healthy usage and support,0.815,1.048,0.621,0,0,4,2025-05-30
+acc_0140,Summit Property Maintenance,Mid-Market,Scale,326900.00,2026-12-09,Owen Gallagher,Ethan Cho,95,green,Healthy usage and support,0.716,1.010,0.785,0,0,5,2025-07-27
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,Growth,38700.00,2027-01-28,Owen Gallagher,Ethan Cho,82,green,Healthy usage and support,0.614,0.977,0.597,0,0,4,2026-04-17
+acc_0143,Patriot Imaging Service,Mid-Market,Scale,370900.00,2027-01-18,Priya Raman,Ethan Cho,99,green,Healthy usage and support,0.804,0.984,0.724,0,0,4,2026-08-26
+acc_0145,Keystone Mechanical,SMB,Starter,8100.00,2027-01-16,Luis Fernandez,Jasmine Patel,6,red,Only 29% of seats active,0.294,0.469,0.298,1,1,2,2026-10-17
+acc_0146,Hicks Security Group,Enterprise,Scale,248100.00,2027-04-21,Marcus Bell,Rachel Moreno,93,green,Healthy usage and support,0.748,0.940,0.716,0,0,5,2025-12-07
+acc_0147,Keystone Facilities Group,Enterprise,Scale,262500.00,2027-06-16,Marcus Bell,Rachel Moreno,89,green,Healthy usage and support,0.756,1.090,0.684,2,2,5,2026-05-02
+acc_0148,Keller Fire & Safety,Mid-Market,Starter,7500.00,2027-04-26,Owen Gallagher,Ethan Cho,80,green,Healthy usage and support,0.647,0.943,0.544,0,0,4,2026-07-07
+acc_0149,Collins Integrated Security,SMB,Growth,42400.00,2027-04-18,Derek Holloway,Jasmine Patel,96,green,Healthy usage and support,0.731,1.028,0.759,1,0,4,2026-04-15
+acc_0154,Oakridge Integrated Security,SMB,Starter,11100.00,2027-07-03,Maya Okafor,Jasmine Patel,91,green,Healthy usage and support,0.750,1.200,0.590,0,0,4,2025-03-14
+acc_0155,Brightpath Comfort Systems,Enterprise,Growth,62000.00,2027-08-22,Marcus Bell,Rachel Moreno,100,green,Healthy usage and support,0.904,1.030,0.777,1,0,4,2026-09-18
+acc_0156,Redline Property Maintenance,Mid-Market,Scale,279900.00,2027-05-29,Owen Gallagher,Ethan Cho,90,green,Healthy usage and support,0.638,1.014,0.720,0,0,4,2026-08-17
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,Scale,202000.00,2027-07-20,Sofia Lindqvist,Rachel Moreno,90,green,Healthy usage and support,0.914,1.014,0.663,2,2,5,2026-05-19
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,Growth,37900.00,2027-03-30,Marcus Bell,Rachel Moreno,90,green,Healthy usage and support,0.787,0.947,0.669,2,1,3,2026-05-12
+acc_0160,Summit Comfort Systems,Enterprise,Scale,276400.00,2027-07-11,Marcus Bell,Rachel Moreno,79,green,Healthy usage and support,0.626,1.027,0.681,5,1,4,2026-11-27
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,Scale,263600.00,2027-08-02,Owen Gallagher,Ethan Cho,100,green,Healthy usage and support,0.836,1.012,0.703,0,0,5,2026-01-11
+acc_0163,United Vertical Transport,Mid-Market,Growth,47400.00,2027-08-09,Owen Gallagher,Ethan Cho,92,green,Healthy usage and support,0.757,1.037,0.695,1,0,3,2026-09-03
+acc_0164,Berry & Cooley Energy Services,Enterprise,Growth,58700.00,2027-07-29,Sofia Lindqvist,Rachel Moreno,96,green,Healthy usage and support,0.758,0.982,0.710,2,0,4,2026-10-05
+acc_0165,Williams Line Contractors,Mid-Market,Growth,32600.00,2027-06-10,Owen Gallagher,Ethan Cho,89,green,Healthy usage and support,0.696,1.073,0.679,2,1,4,2026-09-30
+acc_0167,Redline Lift Services Group,SMB,Growth,55800.00,2027-08-09,Derek Holloway,Jasmine Patel,100,green,Healthy usage and support,0.860,1.233,0.758,0,0,4,2026-06-01
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,Scale,341700.00,2027-11-14,Marcus Bell,Rachel Moreno,89,green,Healthy usage and support,0.684,1.027,0.715,1,1,3,2026-06-20
+acc_0169,Garcia Security,SMB,Starter,12700.00,2027-06-29,Luis Fernandez,Jasmine Patel,87,green,Healthy usage and support,0.778,0.926,0.560,0,0,,
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,Growth,44600.00,2027-11-26,Owen Gallagher,Ethan Cho,100,green,Healthy usage and support,0.821,0.995,0.811,1,0,,
+acc_0171,Simpson & Riddle Security,Enterprise,Scale,300800.00,2027-10-09,Marcus Bell,Rachel Moreno,95,green,Healthy usage and support,0.799,0.992,0.798,2,1,5,2026-10-29
+acc_0172,Porter Facilities Group Co.,Mid-Market,Growth,36600.00,2027-08-19,Hannah Brooks,Ethan Cho,81,green,Healthy usage and support,0.583,0.913,0.683,1,0,4,2026-10-17
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,Scale,215400.00,2027-10-30,Sofia Lindqvist,Rachel Moreno,95,green,Healthy usage and support,0.884,0.988,0.739,2,1,5,2026-11-28
+acc_0175,Brightpath Elevator,SMB,Starter,15000.00,2027-09-30,Luis Fernandez,Jasmine Patel,91,green,Healthy usage and support,0.848,1.273,0.529,0,0,4,2025-03-04
+acc_0176,Smith Mechanical,SMB,Growth,61000.00,2027-10-18,Luis Fernandez,Jasmine Patel,97,green,Healthy usage and support,0.766,0.976,0.751,0,0,3,2025-01-09
+acc_0178,Northgate Network Services Inc.,SMB,Starter,13000.00,2026-12-24,Luis Fernandez,Jasmine Patel,87,green,Healthy usage and support,0.852,0.932,0.514,0,0,4,2025-08-17
+acc_0179,Brown Plumbing & HVAC,Mid-Market,Growth,63300.00,2027-02-02,Priya Raman,Ethan Cho,86,green,Healthy usage and support,0.679,0.892,0.778,2,0,4,2026-10-23
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,Growth,66100.00,2027-11-16,Owen Gallagher,Ethan Cho,92,green,Healthy usage and support,0.856,0.935,0.795,1,1,4,2026-11-27
+acc_0184,Beck & Moss Energy Services,Mid-Market,Growth,73100.00,2027-03-10,Hannah Brooks,Ethan Cho,26,red,Only 27% of seats active,0.274,0.430,0.418,1,0,5,2026-01-11
+acc_0185,Benitez Comfort Systems,Mid-Market,Growth,58900.00,2027-02-28,Priya Raman,Ethan Cho,99,green,Healthy usage and support,0.819,1.031,0.688,0,0,4,2026-07-22
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,Growth,82300.00,2027-02-09,Priya Raman,Ethan Cho,99,green,Healthy usage and support,0.890,1.068,0.682,1,0,4,2026-09-25
+acc_0190,Copperfield Clinical Engineering,SMB,Starter,10500.00,2027-02-27,Luis Fernandez,Jasmine Patel,89,green,Healthy usage and support,0.864,0.966,0.525,1,0,4,2026-10-27
+acc_0191,Brock Network Services,SMB,Starter,11800.00,2027-03-05,Luis Fernandez,Jasmine Patel,93,green,Healthy usage and support,0.963,1.013,0.556,1,0,5,2026-07-09
+acc_0194,Davis Network Services,Mid-Market,Growth,30900.00,2027-03-08,Priya Raman,Ethan Cho,100,green,Healthy usage and support,0.812,1.093,0.789,1,0,4,2026-11-27
+acc_0195,Patriot Facility Services,Enterprise,Scale,186400.00,2027-07-24,Marcus Bell,Rachel Moreno,81,green,Healthy usage and support,0.559,0.921,0.714,0,0,4,2026-07-27
+acc_0214,Riverbend Heating & Air,Mid-Market,Growth,71400.00,2027-05-22,Priya Raman,Ethan Cho,97,green,Healthy usage and support,0.880,0.954,0.782,2,0,4,2026-09-19
+acc_0215,Patriot Mechanical,Mid-Market,Growth,45600.00,2027-04-19,Owen Gallagher,Ethan Cho,79,green,Healthy usage and support,0.590,0.880,0.679,0,0,5,2026-06-17
+acc_0229,Wilkerson & Bates Security,Mid-Market,Growth,75700.00,2027-04-09,Priya Raman,Ethan Cho,93,green,Healthy usage and support,0.718,1.008,0.662,2,0,4,2026-06-11
+acc_0236,Stonebridge Fire & Safety,Mid-Market,Growth,47800.00,2027-06-12,Priya Raman,Ethan Cho,99,green,Healthy usage and support,0.859,0.980,0.695,0,0,3,2025-09-13
+acc_0241,Manning Property Maintenance,SMB,Starter,7500.00,2027-05-13,Derek Holloway,Jasmine Patel,94,green,Healthy usage and support,0.812,1.000,0.577,1,0,4,2026-09-17
+acc_0246,Jackson Facility Services Co.,Enterprise,Scale,324800.00,2027-05-18,Marcus Bell,Rachel Moreno,97,green,Healthy usage and support,0.751,1.029,0.767,0,0,5,2026-07-01
+acc_0248,Granite Property Maintenance,Mid-Market,Growth,47400.00,2027-05-17,Priya Raman,Ethan Cho,93,green,Healthy usage and support,0.861,0.949,0.735,2,1,5,2026-11-07
+acc_0252,Granite Building Services,Mid-Market,Growth,66700.00,2027-06-28,Owen Gallagher,Ethan Cho,81,green,Healthy usage and support,0.696,0.955,0.736,3,2,4,2026-11-25
+acc_0253,Pinecrest Comfort Systems,Enterprise,Scale,294800.00,2027-08-08,Sofia Lindqvist,Rachel Moreno,90,green,Healthy usage and support,0.641,1.257,0.712,1,0,4,2026-11-01
+acc_0254,Shepherd Building Services LLC,SMB,Growth,49500.00,2027-05-12,Maya Okafor,Jasmine Patel,96,green,Healthy usage and support,0.873,1.045,0.712,1,1,5,2026-09-19
+acc_0258,Frontier Energy Services,SMB,Starter,7500.00,2027-05-27,Maya Okafor,Jasmine Patel,85,green,Healthy usage and support,0.706,0.973,0.550,0,0,4,2025-12-22
+acc_0259,York & Peterson Communications,SMB,Growth,38300.00,2027-05-06,Luis Fernandez,Jasmine Patel,91,green,Healthy usage and support,0.676,0.979,0.708,0,0,4,2026-08-07
+acc_0262,Soto Integrated Security,SMB,Starter,11200.00,2027-05-02,Maya Okafor,Jasmine Patel,91,green,Healthy usage and support,0.769,1.053,0.547,1,0,4,2025-05-25
+acc_0264,Baker Plumbing & HVAC,Enterprise,Scale,421800.00,2027-06-25,Sofia Lindqvist,Rachel Moreno,93,green,Healthy usage and support,0.760,1.026,0.603,1,0,5,2026-10-26
+acc_0267,Ironwood Mechanical,Enterprise,Scale,239200.00,2027-11-05,Sofia Lindqvist,Rachel Moreno,91,green,Healthy usage and support,0.907,1.062,0.774,2,1,3,2026-09-25
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,Starter,17700.00,2027-08-31,Priya Raman,Ethan Cho,91,green,Healthy usage and support,0.850,1.200,0.512,1,0,4,2026-11-12
+acc_0275,Oakridge Communications,SMB,Starter,7000.00,2027-07-05,Luis Fernandez,Jasmine Patel,89,green,Healthy usage and support,0.812,1.258,0.478,0,0,5,2026-07-31
+acc_0276,United Security,Mid-Market,Starter,9400.00,2027-06-25,Priya Raman,Ethan Cho,88,green,Healthy usage and support,0.857,0.982,0.492,1,0,5,2026-09-29
+acc_0282,Riley Comfort Systems,Enterprise,Scale,405000.00,2027-09-03,Sofia Lindqvist,Rachel Moreno,97,green,Healthy usage and support,0.784,1.060,0.663,1,0,4,2026-10-27
+acc_0289,Patriot Property Maintenance,Enterprise,Scale,225300.00,2027-09-15,Marcus Bell,Rachel Moreno,89,green,Healthy usage and support,0.736,1.267,0.642,1,1,5,2026-09-10
+acc_0292,Duncan Integrated Security,SMB,Starter,9900.00,2027-06-05,Luis Fernandez,Jasmine Patel,89,green,Healthy usage and support,0.750,1.019,0.530,0,0,5,2026-07-03
+acc_0294,Copperfield Biomedical,SMB,Starter,7200.00,2027-07-02,Luis Fernandez,Jasmine Patel,93,green,Healthy usage and support,0.824,1.050,0.561,0,0,4,2025-09-18
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,Growth,57900.00,2027-06-28,Luis Fernandez,Jasmine Patel,92,green,Healthy usage and support,0.753,1.010,0.750,1,0,3,2026-09-23
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,Scale,328500.00,2027-02-16,Marcus Bell,Rachel Moreno,85,green,Healthy usage and support,0.661,0.886,0.753,1,0,4,2026-08-23
+acc_0301,Rivers Property Maintenance,SMB,Starter,6900.00,2027-06-20,Maya Okafor,Jasmine Patel,94,green,Healthy usage and support,0.800,1.029,0.573,1,0,5,2026-07-29
+acc_0304,Reed & Davis Line Contractors,SMB,Starter,9500.00,2027-09-11,Maya Okafor,Jasmine Patel,85,green,Healthy usage and support,0.714,0.938,0.570,0,0,5,2026-09-01
+acc_0311,Lewis Climate Services,Enterprise,Scale,261300.00,2027-11-18,Sofia Lindqvist,Rachel Moreno,99,green,Healthy usage and support,0.835,0.991,0.713,0,0,5,2026-08-16
+acc_0314,Salas Elevator,Mid-Market,Growth,69900.00,2027-11-05,Priya Raman,Ethan Cho,96,green,Healthy usage and support,0.792,1.050,0.820,2,1,4,2026-09-13
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,Growth,62800.00,2027-09-24,Priya Raman,Ethan Cho,98,green,Healthy usage and support,0.832,0.962,0.756,1,0,4,2026-11-23
+acc_0320,Westbrook Heating & Air Group,Mid-Market,Growth,73300.00,2026-12-27,Priya Raman,Ethan Cho,94,green,Healthy usage and support,0.829,0.921,0.684,1,0,5,2026-10-18
+acc_0324,Sweeney Vertical Transport,SMB,Starter,8400.00,2027-10-07,Luis Fernandez,Jasmine Patel,81,green,Healthy usage and support,0.650,1.083,0.508,0,0,4,2025-12-22
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,Growth,52500.00,2027-10-19,Owen Gallagher,Ethan Cho,81,green,Healthy usage and support,0.600,0.879,0.737,0,0,4,2026-07-31
+acc_0328,Beard Elevator Co.,Mid-Market,Growth,67400.00,2027-09-22,Priya Raman,Ethan Cho,91,green,Healthy usage and support,0.680,1.040,0.663,0,0,4,2025-10-02
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,Scale,258300.00,2026-12-21,Sofia Lindqvist,Rachel Moreno,95,green,Healthy usage and support,0.886,0.999,0.788,1,0,3,2026-09-25
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,Starter,13400.00,2027-11-18,Priya Raman,Ethan Cho,80,green,Healthy usage and support,0.630,1.020,0.593,2,1,2,2026-01-27
+acc_0341,Chapman Building Services Co.,Mid-Market,Scale,304100.00,2027-11-03,Owen Gallagher,Ethan Cho,91,green,Healthy usage and support,0.656,1.079,0.712,0,0,5,2026-08-14
+acc_0342,Frontier Clinical Engineering LLC,SMB,Starter,5000.00,2026-12-02,Maya Okafor,Jasmine Patel,91,green,Healthy usage and support,0.818,0.964,0.572,0,0,,
+acc_0343,Bluewater Facility Services,SMB,Starter,9900.00,2027-11-02,Maya Okafor,Jasmine Patel,90,green,Healthy usage and support,0.905,0.966,0.542,0,0,4,2026-03-27
+acc_0345,Jones Network Services Co.,SMB,Starter,11300.00,2027-10-15,Maya Okafor,Jasmine Patel,84,green,Healthy usage and support,0.720,1.174,0.560,1,1,4,2026-10-08
+acc_0346,West Telecom Contractors,SMB,Starter,6100.00,2027-10-21,Maya Okafor,Jasmine Patel,85,green,Healthy usage and support,0.667,1.071,0.567,0,0,5,2026-03-01
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,Growth,27800.00,2027-11-09,Hannah Brooks,Ethan Cho,94,green,Healthy usage and support,0.783,0.939,0.678,0,0,5,2026-08-11
+acc_0354,Miller Plumbing & HVAC,SMB,Starter,10000.00,2026-12-29,Luis Fernandez,Jasmine Patel,14,red,Active users down 50% vs a quarter earlier,0.318,0.500,0.334,2,1,3,2026-10-22
+acc_0356,Harborview Lift Services,SMB,Starter,11500.00,2026-12-22,Derek Holloway,Jasmine Patel,79,green,Healthy usage and support,0.654,0.962,0.495,0,0,,
+acc_0357,Silverline Property Maintenance,SMB,Starter,8100.00,2026-12-27,Derek Holloway,Jasmine Patel,19,red,Active users down 56% vs a quarter earlier,0.333,0.439,0.344,1,0,3,2026-11-11
+acc_0359,Perry & White Facility Services,Mid-Market,Growth,26000.00,2026-12-30,Owen Gallagher,Ethan Cho,97,green,Healthy usage and support,0.791,1.020,0.643,1,0,,
+acc_0360,Romero Lift Services,Mid-Market,Growth,50000.00,2027-01-27,Priya Raman,Ethan Cho,100,green,Healthy usage and support,0.870,1.026,0.806,0,0,,
+acc_0361,Hester & Campbell Climate Services,Mid-Market,Growth,64700.00,2027-11-25,Owen Gallagher,Ethan Cho,88,green,Healthy usage and support,0.691,0.980,0.776,1,1,3,2026-08-22
+acc_0363,Le & Garcia Facility Services LLC,SMB,Growth,43300.00,2026-12-31,Derek Holloway,Jasmine Patel,19,red,Only 29% of seats active,0.293,0.468,0.385,2,0,3,2026-11-19
+acc_0364,Morris Comfort Systems,Mid-Market,Growth,53200.00,2026-12-04,Hannah Brooks,Ethan Cho,92,green,Healthy usage and support,0.764,1.062,0.816,5,0,5,2026-11-20
+acc_0365,Cedar Facility Services,SMB,Growth,54400.00,2026-12-30,Luis Fernandez,Jasmine Patel,99,green,Healthy usage and support,0.783,1.016,0.695,0,0,4,2026-05-14
+acc_0370,Harborview Facilities Group,Mid-Market,Growth,46300.00,2026-12-28,Priya Raman,Ethan Cho,99,green,Healthy usage and support,0.789,1.059,0.693,1,0,4,2026-03-09
+acc_0371,Park & Kaufman Fire & Safety,Enterprise,Scale,291900.00,2027-04-13,Sofia Lindqvist,Rachel Moreno,98,green,Healthy usage and support,0.866,1.005,0.667,0,0,4,2026-06-29
+acc_0376,Dunn & Spencer Comfort Systems,SMB,Growth,24000.00,2026-12-13,Derek Holloway,Jasmine Patel,100,green,Healthy usage and support,0.907,1.035,0.749,0,0,4,2026-04-18
+acc_0382,Keystone Heating & Air,Mid-Market,Growth,52800.00,2027-01-28,Priya Raman,Ethan Cho,91,green,Healthy usage and support,0.691,0.966,0.754,0,0,5,2026-08-22
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,Starter,10100.00,2027-02-01,Maya Okafor,Jasmine Patel,82,green,Healthy usage and support,0.640,1.021,0.528,0,0,,
+acc_0388,Woods Alarm & Monitoring,Enterprise,Growth,60000.00,2027-03-25,Marcus Bell,Rachel Moreno,100,green,Healthy usage and support,0.934,1.016,0.731,2,0,5,2026-10-30
+acc_0391,Frontier Communications,SMB,Starter,10100.00,2027-02-02,Luis Fernandez,Jasmine Patel,17,red,Active users down 57% vs a quarter earlier,0.304,0.429,0.311,1,1,4,2026-10-06
+acc_0392,Brown & Carrillo Facilities Group,Mid-Market,Starter,9900.00,2027-04-05,Priya Raman,Ethan Cho,78,green,Healthy usage and support,0.810,1.041,0.495,4,2,5,2026-09-29
+acc_0394,Brightpath Medical Systems Service,SMB,Starter,5600.00,2026-12-22,Maya Okafor,Jasmine Patel,91,green,Healthy usage and support,0.786,1.000,0.538,1,0,,
+acc_0395,Chen & Baker Climate Services,SMB,Starter,9500.00,2027-02-27,,Jasmine Patel,85,green,Healthy usage and support,0.783,0.915,0.515,0,0,3,2026-03-07
+acc_0396,Butler Fire & Safety Inc.,SMB,Starter,13300.00,2026-12-28,Luis Fernandez,Jasmine Patel,91,green,Healthy usage and support,0.893,0.962,0.569,0,0,4,2026-01-06
+acc_0397,Keystone Imaging Service Co.,SMB,Growth,50100.00,2027-02-03,Derek Holloway,Jasmine Patel,100,green,Healthy usage and support,0.854,1.027,0.720,0,0,3,2026-03-29
+acc_0398,Bluewater Elevator,Enterprise,Scale,173800.00,2027-05-25,Marcus Bell,Rachel Moreno,91,green,Healthy usage and support,0.652,1.115,0.693,0,0,4,2026-08-25
+acc_0399,Franklin Building Services,Mid-Market,Growth,54100.00,2027-04-22,Owen Gallagher,Ethan Cho,92,green,Healthy usage and support,0.660,1.067,0.783,0,0,,
+acc_0400,Summers & Gonzalez Facility Services,Enterprise,Scale,373600.00,2027-07-23,Marcus Bell,Rachel Moreno,100,green,Healthy usage and support,0.845,,0.732,1,0,4,2026-09-11
+acc_0403,Bluewater Medical Systems Service Inc.,SMB,Starter,5700.00,2027-04-15,Luis Fernandez,Jasmine Patel,92,green,Healthy usage and support,0.786,1.065,0.554,1,0,4,2026-10-10
+acc_0404,Stone Building Services Inc.,SMB,Growth,30000.00,2027-03-26,Luis Fernandez,Jasmine Patel,97,green,Healthy usage and support,0.889,0.973,0.675,0,0,4,2026-05-27
+acc_0410,Landry Clinical Engineering,Mid-Market,Starter,7400.00,2027-04-11,Owen Gallagher,Ethan Cho,84,green,Healthy usage and support,0.750,1.091,0.562,3,1,5,2026-10-16
+acc_0416,Redline Facilities Group,Mid-Market,Scale,146700.00,2027-05-07,Owen Gallagher,Ethan Cho,85,green,Healthy usage and support,0.604,1.090,0.643,1,0,4,2026-11-24
+acc_0419,Northgate Elevator,Mid-Market,Growth,34300.00,2027-04-07,Hannah Brooks,Ethan Cho,100,green,Healthy usage and support,0.875,1.050,0.747,0,0,4,2026-08-04
+acc_0420,Dyer Fire & Safety Inc.,Mid-Market,Growth,47900.00,2027-05-20,Priya Raman,Ethan Cho,100,green,Healthy usage and support,0.886,1.265,0.739,1,0,5,2026-11-24
+acc_0426,Sanchez Energy Services Group,SMB,Starter,8000.00,2027-06-08,Luis Fernandez,Jasmine Patel,90,green,Healthy usage and support,0.800,1.548,0.509,0,0,,
+acc_0432,Silverline Alarm & Monitoring,SMB,Starter,12300.00,2027-06-01,Maya Okafor,Jasmine Patel,93,green,Healthy usage and support,0.871,1.350,0.568,0,0,,
+acc_0434,Smith Communications,Mid-Market,Scale,234900.00,2027-06-29,Hannah Brooks,Ethan Cho,93,green,Healthy usage and support,0.727,1.489,0.648,0,0,5,2026-08-08
+acc_0437,Potter & Anderson Building Services,SMB,Starter,10500.00,2027-06-14,Maya Okafor,Jasmine Patel,81,green,Healthy usage and support,0.640,1.371,0.517,0,0,,
+acc_0439,Stonebridge Property Maintenance,Mid-Market,Scale,378700.00,2027-06-21,Owen Gallagher,Ethan Cho,99,green,Healthy usage and support,0.842,1.365,0.683,0,0,,
+acc_0442,Diaz & Powell Biomedical LLC,Mid-Market,Growth,35400.00,2027-09-06,Priya Raman,Ethan Cho,97,green,Healthy usage and support,0.759,,0.689,0,0,,
+acc_0443,Hayes Lift Services,SMB,Starter,9400.00,2027-07-02,Maya Okafor,Jasmine Patel,81,green,Healthy usage and support,0.650,,0.499,2,0,4,2026-10-28
+acc_0446,Suarez & Sellers Fiber Services Inc.,Mid-Market,Growth,54500.00,2027-06-19,Owen Gallagher,Ethan Cho,92,green,Healthy usage and support,0.671,1.402,0.751,0,0,,
+acc_0449,Porter Medical Systems Service,Mid-Market,Growth,42000.00,2027-09-10,Owen Gallagher,Ethan Cho,89,green,Healthy usage and support,0.656,,0.662,0,0,,
+acc_0452,Northgate Alarm & Monitoring,SMB,Growth,32100.00,2027-06-20,Luis Fernandez,Jasmine Patel,91,green,Healthy usage and support,0.673,1.435,0.670,1,0,4,2026-11-01
+acc_0454,Gonzalez & Brown Imaging Service,Mid-Market,Growth,65000.00,2027-06-30,Hannah Brooks,Ethan Cho,100,green,Healthy usage and support,0.847,1.454,0.715,0,0,,
+acc_0457,Coastal Building Services,Mid-Market,Starter,10800.00,2027-09-18,Priya Raman,Ethan Cho,89,green,Healthy usage and support,0.833,,0.566,2,1,3,2026-09-29
+acc_0459,Dominguez Climate Services,Mid-Market,Growth,73300.00,2027-07-12,Priya Raman,Ethan Cho,100,green,Healthy usage and support,0.821,,0.748,0,0,,
+acc_0460,Henry & Sims Biomedical,Mid-Market,Growth,43200.00,2027-07-15,Owen Gallagher,Ethan Cho,88,green,Healthy usage and support,0.606,,0.697,0,0,,
+acc_0462,Kemp & Cunningham Mechanical,Enterprise,Scale,303800.00,2027-10-17,Sofia Lindqvist,Rachel Moreno,83,green,Healthy usage and support,0.585,,0.753,1,1,,
+acc_0468,Hess Elevator,SMB,Growth,67800.00,2027-06-20,Maya Okafor,Jasmine Patel,99,green,Healthy usage and support,0.927,1.522,0.671,0,0,,
+acc_0470,Prairie Utility Services Co.,Mid-Market,Growth,43100.00,2027-08-01,Priya Raman,Ethan Cho,99,green,Healthy usage and support,0.786,,0.700,0,0,,
+acc_0474,Coastal Communications,Mid-Market,Growth,53900.00,2027-10-11,Owen Gallagher,Ethan Cho,85,green,Healthy usage and support,0.551,,0.793,1,0,,
+acc_0475,Reynolds & Gibson Fiber Services,SMB,Starter,6300.00,2027-07-07,Luis Fernandez,Jasmine Patel,91,green,Healthy usage and support,0.933,,0.519,0,0,,
+acc_0476,Chambers & Marsh Power Services Inc.,SMB,Growth,51500.00,2027-08-17,Luis Fernandez,Jasmine Patel,100,green,Healthy usage and support,0.926,,0.774,0,0,,
+acc_0478,Macdonald & Hart Energy Services,SMB,Starter,10000.00,2027-07-19,Maya Okafor,Jasmine Patel,85,green,Healthy usage and support,0.667,,0.556,1,0,,
+acc_0484,Barnes & Cruz Biomedical,SMB,Starter,11300.00,2027-08-27,Luis Fernandez,Jasmine Patel,94,green,Healthy usage and support,0.920,,0.571,0,0,,
+acc_0486,Lakeshore Fiber Services Co.,SMB,Starter,9400.00,2027-08-29,Maya Okafor,Jasmine Patel,84,green,Healthy usage and support,0.714,,0.556,1,1,4,2026-11-07
+acc_0491,Cook Facilities Group,Mid-Market,Growth,58800.00,2027-11-16,Hannah Brooks,Ethan Cho,74,green,Healthy usage and support,0.374,,0.716,1,0,5,2026-11-23
+acc_0493,Kelley Integrated Security,Mid-Market,Starter,15200.00,2027-09-27,Priya Raman,Ethan Cho,85,green,Healthy usage and support,0.636,,0.598,0,0,,
+acc_0494,Lakeshore Telecom Contractors,SMB,Starter,11700.00,2027-08-09,Maya Okafor,Jasmine Patel,91,green,Healthy usage and support,0.778,,0.552,1,0,5,2026-11-09
+acc_0497,Howard Property Maintenance,Mid-Market,Growth,34000.00,2027-11-15,Owen Gallagher,Ethan Cho,69,yellow,Only 31% of seats active,0.308,,0.680,0,0,,
+acc_0498,Cedar Climate Services Inc.,SMB,Starter,13800.00,2027-10-13,Maya Okafor,Jasmine Patel,76,green,Healthy usage and support,0.636,,0.546,2,1,4,2026-10-31
+acc_0503,Pioneer Alarm & Monitoring Co.,Mid-Market,Growth,43800.00,2027-09-14,Hannah Brooks,Ethan Cho,88,green,Healthy usage and support,0.628,,0.667,2,0,5,2026-11-15
+acc_0507,Stewart & Woods Telecom Contractors Group,Mid-Market,Starter,5900.00,2027-10-24,Hannah Brooks,Ethan Cho,72,green,Healthy usage and support,0.500,,0.498,0,0,,
+acc_0510,Cobb Fire & Safety,SMB,Starter,6100.00,2027-09-17,Derek Holloway,Jasmine Patel,84,green,Healthy usage and support,0.733,,0.565,1,0,3,2026-09-19
+acc_0514,Wallace Comfort Systems,Mid-Market,Scale,471000.00,2027-10-22,Priya Raman,Ethan Cho,90,green,Healthy usage and support,0.632,,0.754,1,0,,
+acc_0532,Pinecrest Heating & Air,SMB,Starter,11100.00,2027-11-29,Luis Fernandez,Jasmine Patel,65,yellow,Only 27% of seats active,0.269,,0.600,0,0,,
+acc_0534,Schmidt & Cooper Comfort Systems Group,SMB,Growth,63200.00,2027-11-24,Maya Okafor,Jasmine Patel,73,green,Healthy usage and support,0.394,,0.650,0,0,,

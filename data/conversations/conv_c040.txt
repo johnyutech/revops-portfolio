@@ -1,0 +1,79 @@
+Jasmine Patel (Routelark): Hi Amanda! Hi Jennifer! Can you hear me okay?
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Loud and clear. Sorry, we're in the new conference room and I haven't figured out the speaker yet.
+
+Jennifer Castillo (Walker & Strong Line Contractors): We have a conference room now. Fancy.
+
+Jasmine Patel (Routelark): Look at you! Moving up in the world.
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Well, that's actually part of what we want to talk about today. But go ahead, you've probably got your agenda.
+
+Jasmine Patel (Routelark): I do, but I'm happy to flex. Let me give you the quick numbers first, and then I want to hear about the conference room. So, you've got 27 seats, all 27 active every week. Your crews are closing about 95 percent of jobs in the mobile app, which is one of the highest rates I see. And dispatch is running Route Optimization on basically every day's schedule.
+
+Jennifer Castillo (Walker & Strong Line Contractors): That sounds right. The guys have really taken to it. Even Hector, and Hector hates everything.
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Hector told me last week he likes the signature thing because the co-op inspectors stopped calling him about missing paperwork. That's the nicest thing Hector has ever said about software.
+
+Jasmine Patel (Routelark): Ha! I'm putting that on a poster. So, the conference room?
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Right. So, we're growing. We won the contract with the Three Rivers electric co-op, the one we bid on in the summer. That's a five-year deal for distribution maintenance and new service work across their whole territory. To cover it, we're opening a second yard over in Millbrook, and we're hiring.
+
+Jasmine Patel (Routelark): Amanda, that's huge! Congratulations.
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Thank you. We're pretty excited. Scared, but excited.
+
+Jennifer Castillo (Walker & Strong Line Contractors): Mostly scared.
+
+Jasmine Patel (Routelark): How many people are you adding?
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Two new line crews to start, so about ten linemen, plus a foreman for the Millbrook yard and a second dispatcher. And probably another crew by spring if the work ramps the way the co-op says it will. So I need to know how adding seats works. Can we add them mid-contract, or do we wait for the renewal in February?
+
+Jasmine Patel (Routelark): You can add them any time. We'd prorate the new seats through to your February renewal date, so everything lines up on the same contract, and then at renewal we just true it up to whatever your count is. You don't have to wait.
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Oh, good. That's easier than I thought.
+
+Jasmine Patel (Routelark): And you can set up Millbrook as its own team on the board, so the new dispatcher sees just their crews, and Jennifer can still see everything across both yards.
+
+Jennifer Castillo (Walker & Strong Line Contractors): That's exactly what I wanted to ask. Okay, good.
+
+Jasmine Patel (Routelark): How's everything else going? Anything that's bugging you day to day?
+
+Jennifer Castillo (Walker & Strong Line Contractors): Just one thing, and it's not a big deal, but you asked. Route Optimization. It's great for getting the drive time down, but it doesn't really know who can do what. Like, it'll put an underground job on a crew that's all overhead guys. Or it sends an apprentice-heavy crew to a hot-stick job they're not cleared for. So my dispatchers look at the suggested routes and then override a bunch of them by hand, because the optimizer is ignoring the skills.
+
+Jasmine Patel (Routelark): That's really useful feedback. Roughly how often are they overriding?
+
+Jennifer Castillo (Walker & Strong Line Contractors): I'd say maybe a quarter of the suggestions, on a busy day. It's still faster than doing it from scratch. I just think if it knew the skills, they'd override almost nothing. And with Millbrook coming, and a new dispatcher who doesn't know every lineman by heart, it'd really help.
+
+Jasmine Patel (Routelark): Got it. I'll write that up for the product team, with your examples, underground versus overhead and the hot-stick clearance. That's exactly the kind of detail they need.
+
+Jennifer Castillo (Walker & Strong Line Contractors): Thanks.
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Oh, and one more question, while I'm thinking of it. I read in your release notes that there's an update coming for how the app syncs in offline mode. Millbrook's out in the hills, so a lot of the new crews will be working without signal. We'd like to time the new-hire training after that update ships, so they learn the new version from day one instead of relearning it. Do you know when it's landing?
+
+Jasmine Patel (Routelark): I don't have the exact date in front of me, but I'll get you the timeline from the mobile team. I can have that to you by the 29th, this Sunday, so you have it before you plan training.
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Perfect.
+
+Jasmine Patel (Routelark): And with Millbrook coming online, I'd love to send Jennifer a usage report you can use as a baseline. Seats, jobs closed in the app, route optimization usage, by crew. Then in three months we can compare Millbrook against the main yard.
+
+Jennifer Castillo (Walker & Strong Line Contractors): Yes, please. I'm the ops lead for both yards, so send it to me. Actually, let me give you my direct email, because the main inbox is chaos. It's jennifer.castillo@walker.example.com.
+
+Jasmine Patel (Routelark): Got it, jennifer dot castillo at walker dot example dot com. And my direct line, if you ever need it, is 555-0167.
+
+Jennifer Castillo (Walker & Strong Line Contractors): 555-0167. Saved.
+
+Jasmine Patel (Routelark): The last thing I'd like to suggest, given everything you just told me, is an executive check-in. Amanda, you, and my director on our side. Partly to talk through the expansion, partly to plan how we support Millbrook, and to make sure the renewal in February is set up around where you'll actually be, not where you are today. Could we get that booked by December 4th?
+
+Amanda Gonzalez (Walker & Strong Line Contractors): That works. The first week of December's pretty open for me before the holidays.
+
+Jasmine Patel (Routelark): Great. So, to recap. I'll send the offline sync update timeline by the 29th. I'll send Jennifer a usage report as a baseline. And I'll book the executive check-in by December 4th.
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Sounds great.
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Thanks, Jasmine. Honestly, we couldn't have bid on Three Rivers without this system. When the co-op asked how we'd manage dispatch across a territory that size, I pulled up the board and showed them. That was a big part of why we won.
+
+Jasmine Patel (Routelark): That's amazing to hear. Congratulations again, both of you. Enjoy the new conference room.
+
+Jennifer Castillo (Walker & Strong Line Contractors): Once we figure out the speaker!
+
+Amanda Gonzalez (Walker & Strong Line Contractors): Bye, Jasmine!

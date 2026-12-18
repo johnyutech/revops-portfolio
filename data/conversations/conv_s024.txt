@@ -1,0 +1,73 @@
+Brett Michael (Pierce & Nguyen Plumbing & HVAC): Is it recording? Okay. Hi Hannah.
+
+Hannah Brooks (Routelark): Hi Brett, hi Jennifer. Thanks for squeezing this in the Saturday before Christmas week. I know that's not ideal.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): It's fine. We're open Saturdays in winter anyway. No-heat calls don't take weekends off. I've got the phones forwarded to my cell, so if I drop off for a second, that's why.
+
+Hannah Brooks (Routelark): Totally understood. So last time, you were going to talk internally about the arrival texts piece and come back to me. Where did that land?
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): Yeah. Not great, honestly. I'll just say it. We kept going around on it, and we can't get past it.
+
+Hannah Brooks (Routelark): Okay.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): Here's the thing. Our customers are homeowners. When it's ten degrees out and the furnace is dead, they're sitting in their kitchen in a coat, and the first thing they want to know is when the tech is going to show up. Right now we text them by hand from the office phone. It's a mess, but it's something. Your system doesn't send them anything.
+
+Hannah Brooks (Routelark): That's right. There's no automated text to the end customer today. Your dispatchers would see live tech locations on the Dispatch Board, and the techs have their route in the app, but the homeowner doesn't get an ETA message from Routelark.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): And that's the part I can't sell to my team. I went to the dispatchers Tuesday, I said, "Okay, imagine we switch, the board is great, routing's great, but you still have to text every customer yourself." And Deb, who's been here eighteen years, just looked at me. She said, "So what's different?"
+
+Brett Michael (Pierce & Nguyen Plumbing & HVAC): And from my side, I looked at whether we could bolt something on. Like, use your API to push the ETA out through some texting service.
+
+Hannah Brooks (Routelark): The API is on Scale, so on Starter that wouldn't be available.
+
+Brett Michael (Pierce & Nguyen Plumbing & HVAC): Right, that's what I found. And even if we went up to Scale, I'm not going to write and babysit a custom texting integration for a nineteen-person shop. I'm the whole IT department. I also do the phones and the copier.
+
+Hannah Brooks (Routelark): That's completely fair.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): I'll be honest with you, Hannah, I'm frustrated, because I really wanted this. I liked you, I liked the demo. Seeing all nineteen guys on the board at once, I almost cried. But every review we get on the internet, good or bad, is about whether the tech showed up when we said. The bad ones are always "nobody told me when they were coming." So I can't buy something that doesn't help with that.
+
+Hannah Brooks (Routelark): I hear you. And I'd rather you tell me that than sign and be unhappy in March.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): Right.
+
+Hannah Brooks (Routelark): Can I ask, if the texts were there, what would timing have looked like?
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): We wanted to be live by the end of January. Before the February cold snap, because there's always one. That was the plan. If we can't have the texts, we're not going to rip everything up in the middle of winter for half a solution.
+
+Hannah Brooks (Routelark): Makes sense. And just so I understand for the future, if it ever came back, who would be making the call on your side?
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): Honestly? That's a good question. It's complicated here. The owners are Mr. Pierce and Mr. Nguyen and they don't always agree on anything. I'd bring it to them, Brett would weigh in. I don't really know who'd have the final word. Last time we bought a new phone system it took them four months to decide.
+
+Brett Michael (Pierce & Nguyen Plumbing & HVAC): Five months.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): Five. Thank you, Brett.
+
+Hannah Brooks (Routelark): Ha. Well, that's helpful, thank you.
+
+Brett Michael (Pierce & Nguyen Plumbing & HVAC): For what it's worth, technically I didn't have any problems with the rest of it. Logins were easy, the app ran fine on the old phones we gave the apprentices. I was surprised.
+
+Hannah Brooks (Routelark): I'm glad that part went smoothly.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): Hang on, sorry. That's a no-heat call coming in. Brett, can you... no, never mind, it went to voicemail, I'll call them back in two minutes.
+
+Hannah Brooks (Routelark): Do you need to go?
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): In a sec. Look, I just want to be clear so nobody on your side is confused. It's not the price, it's not the board, it's not Brett being difficult.
+
+Brett Michael (Pierce & Nguyen Plumbing & HVAC): For once.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): For once. It's the customer texts. If you don't send the homeowner an ETA, it doesn't work for us. Period.
+
+Hannah Brooks (Routelark): Understood. That's very clear. I'm going to pass that to our product team, with your words, because you're not the first residential HVAC shop to tell me that.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): I'm sure I'm not. Somebody over there should listen.
+
+Hannah Brooks (Routelark): I'll make sure they hear it. I'm not going to chase you on this or put anything on your calendar. Go take care of your no-heat call.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): Thanks. I'm sorry it didn't work out, Hannah. I really am.
+
+Brett Michael (Pierce & Nguyen Plumbing & HVAC): Yeah, thanks for your patience with us.
+
+Hannah Brooks (Routelark): Of course. Stay warm, both of you. Merry Christmas if I don't talk to you before.
+
+Jennifer Phelps (Pierce & Nguyen Plumbing & HVAC): You too. Bye.

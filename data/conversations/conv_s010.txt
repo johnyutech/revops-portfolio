@@ -1,0 +1,65 @@
+Margaret Montes (Rivers Property Maintenance): ...sorry, sorry, I'm here. The gate guy at the Linden Court complex wanted to chat. Okay, Katherine's on too?
+
+Katherine Andersen (Rivers Property Maintenance): I'm here. Hi, Maya.
+
+Maya Okafor (Routelark): Hi both! No worries at all, Margaret. So today I wanted to actually show you the board with your kind of work on it. I loaded in some fake jobs that look like yours, gutter cleanouts, a couple of unit turnovers, an HVAC filter route. Can you see my screen?
+
+Katherine Andersen (Rivers Property Maintenance): Yep. Oh, that's way more colorful than what I pictured.
+
+Maya Okafor (Routelark): So this is the Dispatch Board. Each row is one of your techs. Say Danny calls in and the turnover at Linden Court runs long, you just grab the next job and drag it over to someone else. Like that.
+
+Katherine Andersen (Rivers Property Maintenance): Oh, that's... okay, that would save me so much. Right now I'm literally erasing the whiteboard and texting three people.
+
+Margaret Montes (Rivers Property Maintenance): She does. I've seen it. It's a mess.
+
+Maya Okafor (Routelark): And on the tech side, Danny gets a push on his phone, the job details, gate codes, the photos from last time. When he's done he takes after photos and gets the property manager's signature right there.
+
+Katherine Andersen (Rivers Property Maintenance): Can I ask something kind of off to the side? Is there a way to see who's off? Like, PTO. Half my headaches are someone saying "oh, I told you I'm out Friday" and I never wrote it down.
+
+Maya Okafor (Routelark): Right now you'd block that time out on their row manually. There isn't a dedicated time-off calendar inside the board.
+
+Katherine Andersen (Rivers Property Maintenance): That would be really nice to have. A little PTO calendar right in the board that greys out their row.
+
+Maya Okafor (Routelark): I'm writing that down for our product team.
+
+Margaret Montes (Rivers Property Maintenance): Okay, so my bigger question. We do everything in QuickBooks. Invoices, customers, all of it. My bookkeeper, Deb, comes in two days a week. If this means she has to rebuild everything or I need to hire some IT person, that's a problem.
+
+Maya Okafor (Routelark): Totally fair, and that's the most common worry I hear. So on Starter, the way it works is a CSV import of your customer list from QuickBooks, which is about a ten-minute export, and then completed jobs export back out as a file Deb can bring in. No rebuilding. If you want it to sync automatically, that's the Growth connector, but most shops your size start with the export and it's fine.
+
+Margaret Montes (Rivers Property Maintenance): So Deb just exports a list and that's it?
+
+Maya Okafor (Routelark): That's it. And we do the first import with you on a call, so she's not on her own.
+
+Margaret Montes (Rivers Property Maintenance): Okay. Okay, that's much less scary than I was thinking. She'll be fine with that.
+
+Katherine Andersen (Rivers Property Maintenance): One more thing that came up. The tenants, the property managers really. They always want to know when we're showing up. Does it text them like "your tech is twenty minutes out"?
+
+Maya Okafor (Routelark): Good question, and I want to be honest, no, we don't have automatic arrival-time texts to end customers today. What most of our property maintenance customers do is the tech hits "on my way" in the app, which shows the PM's number, and they tap to call or text from there. It's one tap. And the ETA texts are on our roadmap.
+
+Katherine Andersen (Rivers Property Maintenance): Honestly that's what Danny already does, he just has to dig through his contacts. If the number's right there, that's fine. That covers it for us.
+
+Margaret Montes (Rivers Property Maintenance): Yeah, I'm not worried about that one.
+
+Maya Okafor (Routelark): Great. So on pricing, you're at 14 seats on Starter, forty a seat, which lands around six thousand a year.
+
+Margaret Montes (Rivers Property Maintenance): We'd set aside somewhere between five and seven thousand for this, so that works. That's right in the range.
+
+Maya Okafor (Routelark): Wonderful. So what's the process on your side to get this done?
+
+Margaret Montes (Rivers Property Maintenance): Hmm. I mean, it's my company, but my husband handles the contracts side, and our accountant sometimes weighs in. I'll have to see how we do it this time. We'll figure it out.
+
+Maya Okafor (Routelark): No problem. What I'd suggest next is a technical deep-dive with whoever handles your IT. I think you mentioned your nephew sets up the phones?
+
+Margaret Montes (Rivers Property Maintenance): Ha, Tyler, yes. He's our IT department.
+
+Maya Okafor (Routelark): Perfect. I'll set that up, I'll aim for by the 23rd, so Monday. We'll go through phone setup, the import, logins.
+
+Katherine Andersen (Rivers Property Maintenance): Can you send the invite to me and I'll forward to Tyler? I'm katherine.andersen@rivers.example.com.
+
+Maya Okafor (Routelark): Got it. And my direct line, in case anything comes up before then, is 555-0142.
+
+Margaret Montes (Rivers Property Maintenance): Wonderful. Honestly, Maya, I think we're ready. Send me whatever I need to sign and let's get going.
+
+Katherine Andersen (Rivers Property Maintenance): I'm so excited to throw that whiteboard out.
+
+Maya Okafor (Routelark): Ha! I'll send the order form over today. Thank you both, this was fun.

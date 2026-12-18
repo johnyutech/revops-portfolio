@@ -1,0 +1,81 @@
+Maya Okafor (Routelark): Hi Mark, hi Nancy. Can you hear me okay? My headset's been acting up.
+
+Mark Martin (Northgate Building Services): Loud and clear. Nancy's in the room with me, we're on the conference phone.
+
+Nancy Krause (Northgate Building Services): Hi Maya.
+
+Maya Okafor (Routelark): Hi! Thanks for doing this on a Sunday, June 22nd, I know that's not normal for you.
+
+Mark Martin (Northgate Building Services): It's normal for us, honestly. Weekends are when the building managers call about everything that broke on Friday. We just figured we'd get the demo in while the phones are quiet.
+
+Maya Okafor (Routelark): Makes sense. So last time Nancy walked me through how you run things. Twenty-three techs, mostly HVAC filter changes, lighting, plumbing callbacks across, what was it, about sixty commercial buildings?
+
+Nancy Krause (Northgate Building Services): Sixty-two now. We picked up two medical office buildings in May.
+
+Maya Okafor (Routelark): Congratulations. So let me show you what a Tuesday would look like. Sharing now. This is the Dispatch Board. Each of your techs is a row. I've loaded some fake jobs, so, here's "Riverside Plaza, 4th floor, leaking urinal." Nancy, today you'd text that to someone, right?
+
+Nancy Krause (Northgate Building Services): I'd text it to Luis, then call him to make sure he saw the text, then he'd call me back when he's done. And then I'd write it in the binder.
+
+Maya Okafor (Routelark): The binder. So here you'd drag it onto Luis's row. It pops up on his phone with the building address, the floor, the access notes, "get key from front desk," whatever. When he's done, he takes a photo, the property manager signs on his screen, and it shows green on your board.
+
+Nancy Krause (Northgate Building Services): Oh, that's nice. The signature thing especially. We get disputes all the time, "nobody came," and then I'm digging through texts.
+
+Mark Martin (Northgate Building Services): Can I see what Luis sees?
+
+Maya Okafor (Routelark): Yep, flipping to the mobile app. This is the tech's view. Today's jobs in order, tap one, there's the notes, the photos from last visit, the checklist. If he's in a basement mechanical room with no signal, it still works offline and catches up when he's back upstairs.
+
+Mark Martin (Northgate Building Services): Huh. Okay. Half our work is in basements.
+
+Nancy Krause (Northgate Building Services): What about recurring stuff? Filter changes are every ninety days per building.
+
+Maya Okafor (Routelark): You set it up once as a recurring job and it generates itself. You'd see them land on the board a week ahead.
+
+Nancy Krause (Northgate Building Services): That alone would kill half the binder.
+
+Maya Okafor (Routelark): That's what I like to hear. Any other workflows you want to see before we talk about pricing?
+
+Mark Martin (Northgate Building Services): No, I think I've seen enough of the product. It looks good. Let's talk numbers, because that's where I'm going to have to have a conversation upstairs.
+
+Maya Okafor (Routelark): Sure. So you're on Starter, which is forty dollars per technician seat per month, billed annually. For twenty-three seats that's about ten thousand nine hundred a year.
+
+Mark Martin (Northgate Building Services): Ten nine.
+
+Maya Okafor (Routelark): Ten nine, yeah.
+
+Mark Martin (Northgate Building Services): Yeah, that's... that's a lot more than I expected, Maya. I'll be honest with you. In my head this was going to be a lot cheaper. We pay basically nothing for the binder and the group text.
+
+Maya Okafor (Routelark): I get that, the jump from free is always the hardest. Can I walk through how other facilities teams think about it? If Nancy's spending, say, two hours a day on calls and follow-ups...
+
+Mark Martin (Northgate Building Services): I hear the math, I do. It's not me you need to convince. It's Gwen. Gwen Northrup, she owns the company, and she signs off on anything with a recurring cost. She's already seen your first quote, she's been in the loop on this whole thing, and her words were "for software?"
+
+Nancy Krause (Northgate Building Services): She did say that.
+
+Maya Okafor (Routelark): Is there a number that would work for Gwen?
+
+Mark Martin (Northgate Building Services): I don't think it's about a specific number. Our margins on these building contracts are thin. Ten, eleven thousand a year, every year, that's a technician's truck payment. She's not going to approve it.
+
+Maya Okafor (Routelark): What if we started smaller? Say, ten seats for your busiest techs and grew from there?
+
+Nancy Krause (Northgate Building Services): Then half the guys are on the app and half are on the binder, and I'm running two systems. That's worse.
+
+Mark Martin (Northgate Building Services): Yeah, I don't want that either.
+
+Maya Okafor (Routelark): That's fair. And on timing, when were you hoping to have something in place?
+
+Mark Martin (Northgate Building Services): We wanted something before September. That's when the heating season prep starts, boiler checks, all of it. We wanted to go into fall with a system. But I just don't see us getting there with this cost.
+
+Maya Okafor (Routelark): I understand. I'm a little bummed, because I think Nancy would get a lot out of it.
+
+Nancy Krause (Northgate Building Services): I would. I really would. I'm a little frustrated, honestly, because the product is exactly what I wanted.
+
+Mark Martin (Northgate Building Services): It's not the product. It's the price. Gwen's going to ask what I thought, and I already know her answer, and I don't want to waste your time pretending otherwise.
+
+Maya Okafor (Routelark): I appreciate you being straight with me. Really.
+
+Mark Martin (Northgate Building Services): Of course. You've been great, Maya. It's just not in the cards for us right now.
+
+Nancy Krause (Northgate Building Services): Back to the binder.
+
+Maya Okafor (Routelark): Long live the binder. Thanks, both of you.
+
+Mark Martin (Northgate Building Services): Take care.

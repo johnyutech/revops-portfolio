@@ -1,6 +1,8 @@
 name: Weekly health refresh
 
 # Rescore every account, rebuild the dashboard, check it, publish it if it changed, then alert the CSMs.
+# The checks run with --live: they compare the page with the data, not with the demo's planted answers, so a real new
+# loss is published instead of stopping the job. If any step fails, Slack is told and nothing later runs.
 on:
   schedule:
     - cron: "30 8 * * 1"   # Mondays 08:30 UTC, after the hygiene bot
@@ -39,7 +41,10 @@ jobs:
         run: python src/build_dashboard.py
 
       - name: Check the score and the page against independent SQL
-        run: python src/validate_week4.py
+        run: python src/validate_week4.py --live
+
+      - name: Reconcile retention and the renewal list
+        run: python src/validate_retention.py --live
 
       - name: Publish the dashboard if it changed
         run: |
@@ -53,7 +58,7 @@ jobs:
             git push
           fi
 
-      - name: Post renewals at risk to Slack
+      - name: Post the renewal list to Slack
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: |
@@ -62,3 +67,24 @@ jobs:
           else
             python src/renewal_alert.py
           fi
+
+      # Reads the Week 5 views only: no model call, no API key, no cost.
+      - name: Post the Voice of the Customer digest to Slack
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.post_slack }}" != "true" ]; then
+            python src/voc_digest.py --dry-run
+          else
+            python src/voc_digest.py
+          fi
+
+      - name: Tell Slack if the refresh failed
+        if: failure()
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          curl -sS --fail -X POST -H 'Content-Type: application/json' \
+            -d "{\"text\": \":x: Weekly refresh failed, so this week's dashboard or alerts may be missing. Owner: RevOps. $RUN_URL\"}" \
+            "$SLACK_WEBHOOK_URL"

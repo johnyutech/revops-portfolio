@@ -1,0 +1,75 @@
+Kathy Murray (Northgate Elevator): Michael, you're on mute. You're... there you go.
+
+Michael Jackson (Northgate Elevator): Sorry. Sorry. I was on with the union rep. Hi Hannah.
+
+Hannah Brooks (Routelark): Hi Michael, hi Kathy! No worries at all. End of the quarter, March 31st, I figured everybody would be a little scattered.
+
+Michael Jackson (Northgate Elevator): That's one word for it. We had three entrapments this morning. Nobody hurt, but one of them was a hospital, so, you know.
+
+Hannah Brooks (Routelark): Oh, I bet. Everyone okay?
+
+Michael Jackson (Northgate Elevator): Everyone's fine. Took Rafael forty minutes to get there through traffic, which is part of why we're talking to you.
+
+Kathy Murray (Northgate Elevator): Exactly. If I could see who's closest, I'd have sent Tomasz, he was six blocks away.
+
+Hannah Brooks (Routelark): That's exactly what the live map on the Dispatch Board is for. Okay, so I sent over the Growth proposal last week, 56 seats. I wanted to use today to work through what's left so we can get to paper. What do you have?
+
+Michael Jackson (Northgate Elevator): Two things. Price is the first one, and I'll just say it. We'd been planning on somewhere around thirty thousand a year for this. Thirty, maybe thirty-one if I squeeze. And the proposal came in at thirty-four three.
+
+Hannah Brooks (Routelark): Right, fifty-five a seat, 56 seats.
+
+Michael Jackson (Northgate Elevator): Yeah. It's not crazy, I just can't walk into a budget meeting four thousand over.
+
+Hannah Brooks (Routelark): Totally understand. Can I ask about those 56 seats? When we talked in February, Kathy mentioned some of those are apprentices who ride with a mechanic.
+
+Kathy Murray (Northgate Elevator): Right, we've got eight apprentices. They're always paired with a mechanic. They don't get their own jobs.
+
+Hannah Brooks (Routelark): So they probably don't need their own seat. The mechanic's job record can list the apprentice as a crew member. If we take it to 48 seats, at fifty-five a seat, that's about thirty-one seven. And if you sign a two-year agreement I can lock the rate, so you're not looking at an increase next year.
+
+Michael Jackson (Northgate Elevator): Forty-eight seats. Kathy, does that work operationally?
+
+Kathy Murray (Northgate Elevator): Honestly, yes. The apprentices never needed their own login. They'd just be asking the mechanic "where are we going" anyway.
+
+Michael Jackson (Northgate Elevator): Then that works. Thirty-one seven I can defend. Two years is fine. Okay, good. That's one.
+
+Hannah Brooks (Routelark): Great. What's the second?
+
+Kathy Murray (Northgate Elevator): That's mine. Building managers. When we send someone for a scheduled maintenance, the building manager wants to know when they're arriving so they can have the machine room unlocked. We've had mechanics stand in a lobby for half an hour waiting for the key. Do you send them a text with the arrival time?
+
+Hannah Brooks (Routelark): So, honest answer, we don't have automatic customer-facing SMS arrival texts today. Let me tell you what we do have, though, because for your situation I think it covers it. On every job, the board shows the live ETA from the mechanic's phone. And for your scheduled maintenance, you can put the building contact on the job, and the moment the mechanic taps "en route" in the app, the dispatcher gets a prompt with the building contact's number and the ETA right there. Most of our elevator customers set it up so the dispatcher calls ahead only for buildings that need a key.
+
+Kathy Murray (Northgate Elevator): Okay, so it's my team calling, but we'd know exactly when and who to call.
+
+Hannah Brooks (Routelark): Right. And there's a field for "access needed" so only those jobs trigger the prompt. I'd guess that's what, a third of your jobs?
+
+Kathy Murray (Northgate Elevator): Less. Maybe a quarter. The big buildings all have a security desk that's open. It's the small medical offices and the churches that never have anyone there.
+
+Hannah Brooks (Routelark): So that's a handful of calls a day, with the exact ETA in front of your dispatcher.
+
+Kathy Murray (Northgate Elevator): Honestly, that's fine. That's way better than today, where I'm calling the mechanic, then calling the building, then calling the mechanic back. I'm good with that.
+
+Michael Jackson (Northgate Elevator): Good. Kathy was the one who was going to fight me on it.
+
+Kathy Murray (Northgate Elevator): I was. I'm not anymore.
+
+Hannah Brooks (Routelark): I love it. Any other questions while I have you? Route Optimization, the mobile app, any of it?
+
+Michael Jackson (Northgate Elevator): No, Tomasz and Rafael tested the app last week, they liked it. Rafael said the offline part worked in the hoistway at that parking garage downtown, which is basically a concrete bunker, so I'm sold.
+
+Kathy Murray (Northgate Elevator): The photos too. We need photos of every controller we touch for the state inspector, and right now they're on guys' personal phones.
+
+Hannah Brooks (Routelark): Love that. So who else needs to see the final paper before it's signed?
+
+Michael Jackson (Northgate Elevator): Uh, that's the part I'm a little fuzzy on. We just had a change in ownership structure, so I'm not totally sure if it's me, or the new CFO, or both. It's still getting sorted out.
+
+Hannah Brooks (Routelark): Sounds good. Let me make sure I have the changes right. 48 seats instead of 56, Growth, two-year term with the rate locked at fifty-five, which lands right around thirty-one seven a year. I'll send a revised proposal with all of that by April 10th.
+
+Michael Jackson (Northgate Elevator): Perfect. Send it over and we'll sign it. I'm happy with this.
+
+Kathy Murray (Northgate Elevator): Me too. Finally.
+
+Hannah Brooks (Routelark): That's great to hear. And I hope tomorrow's quieter than today.
+
+Michael Jackson (Northgate Elevator): From your lips. Thanks, Hannah.
+
+Kathy Murray (Northgate Elevator): Bye Hannah!

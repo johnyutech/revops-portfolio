@@ -1,0 +1,94 @@
+From: Larry Harper (Bluewater Medical Systems Service Inc.) | 2026-10-06 08:47
+
+Hi Routelark team,
+
+Small thing, but wanted to flag it. A couple of times this week the Dispatch Board has shown a tech as "On Site" when he'd already left and was driving to the next job. Yesterday it showed Marcus Delgado as "On Site" at St. Anne's outpatient clinic for about two hours after he'd finished up there. Our dispatcher almost sent someone else to his next call because she thought he was still tied up.
+
+Not a crisis, just confusing. Is this something on our end?
+
+Thanks,
+Larry Harper
+Operations Manager, Bluewater Medical Systems Service Inc.
+
+From: Nadia Okonkwo (Routelark) | 2026-10-06 13:20
+
+Hi Larry,
+
+Thanks for the clear example, that made it easy to look up. Here's what happened: St. Anne's outpatient imaging is in the basement, and Marcus's phone had no signal while he was there. He tapped "Complete" on the job, but the app held that status update locally until he was back in coverage. When he drove off, it should have pushed right away, but in this case it didn't go through until he opened the app at his next stop.
+
+So the board was showing the last status it had actually received. Nothing wrong on your end.
+
+Our engineering team is currently working on an improvement to how the app syncs after being offline, which should make these updates go through much faster. In the meantime, if your dispatchers see a status that looks stale, they can hover over the tech's name to see "last updated" time. That's usually the giveaway.
+
+Best,
+Nadia Okonkwo
+Support Engineer, Routelark
+
+From: Larry Harper (Bluewater Medical Systems Service Inc.) | 2026-10-06 15:02
+
+Nadia, thanks, that makes sense. A lot of our hospital work is in basements, so that tracks. I didn't know about the "last updated" hover. I'll show the dispatchers.
+
+Copying Jasmine since we've got a few other things to talk about anyway.
+
+Larry
+
+From: Jasmine Patel (Routelark) | 2026-10-07 09:30
+
+Hi Larry,
+
+Thanks for looping me in, and thanks Nadia for jumping on this so fast.
+
+Larry, what's on your list? Happy to help with anything.
+
+Jasmine
+
+From: Jeffrey Colon (Bluewater Medical Systems Service Inc.) | 2026-10-07 11:48
+
+Hi Jasmine,
+
+Jeffrey here. Larry and I were talking this morning, so I figured I'd jump in.
+
+First, the good news. We just signed a service agreement with a hospital network up in the north county, three hospitals and a handful of clinics. We're opening a second location up there in January to cover it, and we're hiring. Probably six more techs to start, maybe more by spring. What's the process for adding seats? Can we add them as people start, or do we have to do it all at once?
+
+Second, and this is more of a wish list thing: is there any way Routelark could send text messages to our customers with an arrival time? Like "your technician will arrive at 2:30." The hospitals' biomed coordinators ask us all the time when our tech is going to get there, and Larry ends up texting them himself. If Routelark could do that automatically, I'd love it. Not urgent, just something I'd use if it existed.
+
+Honestly, Routelark has been great for us. We were on a whiteboard and a group chat a year ago.
+
+Jeffrey Colon
+Owner, Bluewater Medical Systems Service Inc.
+
+From: Jasmine Patel (Routelark) | 2026-10-08 10:05
+
+Hi Jeffrey,
+
+Congratulations on the hospital network! That's fantastic news.
+
+On seats: you can add them as people start, no need to do it all at once. They're prorated to your April renewal date. Just send me names and start dates as you hire, and I'll get them set up. If you'd like, we can also talk about whether a second location makes sense as its own team view on the Dispatch Board so your north county dispatcher only sees their techs.
+
+On arrival-time texts: thanks for that. We don't have customer-facing SMS arrival texts today, but I'll pass your request along to our product team. It's really helpful to hear the specific use case with hospital biomed coordinators.
+
+A few other things I'd like to offer:
+
+1. Since you're going to have new dispatchers soon, I can run a short retraining session for your dispatch team. We can cover the "last updated" indicator Nadia mentioned, plus team views for the new location.
+2. I'll send you the timeline for the offline-sync improvement Nadia mentioned, by October 15.
+3. I'll put together a usage report for Larry by October 20, so you have a baseline before the new location opens.
+
+Does that sound good?
+
+Jasmine
+
+From: Larry Harper (Bluewater Medical Systems Service Inc.) | 2026-10-08 13:40
+
+Sounds great. The retraining would be really helpful, especially before the new dispatcher starts. Let's find a time once we know her start date.
+
+The usage report would be nice to have too. I want to show Jeffrey how many jobs we're doing per tech compared to last year.
+
+Thanks Jasmine!
+
+Larry
+
+From: Jeffrey Colon (Bluewater Medical Systems Service Inc.) | 2026-10-10 08:12
+
+Perfect. Thanks, Jasmine, and thanks Nadia. I'll send over the new hires as they come on.
+
+Jeffrey

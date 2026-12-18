@@ -1,0 +1,75 @@
+Ashley Wright (Johnson Vertical Transport): Priya, hi, sorry we're a couple minutes late. Linda was finishing a call with a building in midtown.
+
+Linda Grant (Johnson Vertical Transport): Stuck car, nobody inside, thankfully. Just a long conversation.
+
+Priya Raman (Routelark): Oh good, nobody inside is the best version of that call. No worries at all. How are you both?
+
+Ashley Wright (Johnson Vertical Transport): Tired. June's always heavy for us, the modernization projects start and maintenance doesn't slow down. Look, I want to be upfront with you, because Tom spoke really highly of you and I don't want to waste your time.
+
+Priya Raman (Routelark): I appreciate that. How is Tom? I haven't talked to him since the kickoff.
+
+Ashley Wright (Johnson Vertical Transport): He's good. He's still working with us on the dispatch process redesign, that's how all of this started. He said "you need a real board, look at Routelark," and honestly, we trust Tom. Most of the things he's told us to do over the last year have worked out. So you were the first call we made.
+
+Priya Raman (Routelark): That means a lot. But I'm sensing there's a "but."
+
+Ashley Wright (Johnson Vertical Transport): There's a but. We've also been looking at Crewmetric over the last few weeks. In parallel. They came in through one of our board members, so we had to give them a fair look.
+
+Priya Raman (Routelark): Sure, that's reasonable. Where did you land?
+
+Ashley Wright (Johnson Vertical Transport): We're leaning toward Crewmetric. And it really comes down to one thing. Linda, you want to explain it, since it's your team?
+
+Linda Grant (Johnson Vertical Transport): Yeah. So, our customers are mostly property managers and hospital facilities teams. When we send a tech for a maintenance visit or a callback, they need to know when the tech is going to show, because somebody has to meet them at the machine room with a key. Right now my dispatchers call ahead for every single job. Seventy-eight people in the field, you can imagine.
+
+Priya Raman (Routelark): That's a lot of phone calls.
+
+Linda Grant (Johnson Vertical Transport): It's hundreds a week. And Crewmetric sends an automatic text to the customer contact with the arrival window, and then another one when the tech is fifteen minutes out. Routelark doesn't do that. We asked on the demo and your answer was no.
+
+Priya Raman (Routelark): That's right, we don't send customer-facing ETA texts today. Your dispatchers would see live status on the board, and the techs update it from the Mobile App, but the text to the property manager would still be on your side.
+
+Linda Grant (Johnson Vertical Transport): And that's the thing. Everything else, honestly, I liked yours better. The board's cleaner. My dispatchers liked dragging jobs around. The offline mode on the app, that was great, because our guys are in basements and hoistways all day.
+
+Ashley Wright (Johnson Vertical Transport): I'll second that. If it were just the board, I'd pick you.
+
+Priya Raman (Routelark): Is there any workaround that would close the gap for you? Some of our customers trigger a text off a status change through their own phone system.
+
+Linda Grant (Johnson Vertical Transport): We talked about that internally. We don't have anyone to build or maintain that. We're elevator people, not IT people. I need it to just work out of the box.
+
+Priya Raman (Routelark): Understood. Can I ask about the decision process? Who signs off on this?
+
+Ashley Wright (Johnson Vertical Transport): I do. It's my budget, field operations. Our president, Carl, wants to be informed, but it's my call and I've been involved in every meeting. I'm the one telling you this today.
+
+Priya Raman (Routelark): Got it. And on budget, is price a factor between the two?
+
+Ashley Wright (Johnson Vertical Transport): Not really, which is kind of what makes this hard. We budgeted fifty thousand a year for the whole platform. Your proposal at forty-eight seven fits. Crewmetric fits too. It's not about money. If anything yours was slightly cheaper.
+
+Priya Raman (Routelark): So it really is the texting.
+
+Ashley Wright (Johnson Vertical Transport): It really is the texting. Linda's team would be making those same calls every day with Routelark, and with Crewmetric they don't. When I lay that out for Carl, there's no argument for picking the tool that doesn't fix the biggest pain.
+
+Linda Grant (Johnson Vertical Transport): And I'm a little disappointed, to be honest. I wanted this to work. Tom was so sure about it and I liked working with you.
+
+Priya Raman (Routelark): I appreciate that, Linda. I'm disappointed too. I'm not going to pretend we have it if we don't.
+
+Linda Grant (Johnson Vertical Transport): No, I appreciate that you didn't. Their rep promised us about six things in the first meeting. You were honest.
+
+Ashley Wright (Johnson Vertical Transport): So that's where we are. We're going to move forward with Crewmetric. I wanted to tell you directly rather than going quiet on you.
+
+Priya Raman (Routelark): Thank you, really. A lot of people just stop answering emails.
+
+Ashley Wright (Johnson Vertical Transport): Tom would kill me.
+
+Priya Raman (Routelark): Ha. Well, tell him thank you from me for the introduction anyway.
+
+Ashley Wright (Johnson Vertical Transport): I will. He's going to be a little bummed too, I think. He was really pushing for you.
+
+Priya Raman (Routelark): That's nice to know. Is there anything else on the product that I should take back to our team? Anything beyond the texts?
+
+Linda Grant (Johnson Vertical Transport): No, I think that's it. It's really that one thing. If you had that, we'd be signing with you.
+
+Priya Raman (Routelark): That's really useful to hear, thank you. I'll make sure it gets to the right people.
+
+Ashley Wright (Johnson Vertical Transport): Alright. Thanks, Priya. Sorry it didn't go your way.
+
+Priya Raman (Routelark): It's okay. Good luck with the rollout, and with the midtown building.
+
+Linda Grant (Johnson Vertical Transport): Ha, thanks. Take care.

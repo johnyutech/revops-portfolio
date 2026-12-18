@@ -1,0 +1,57 @@
+Derek Holloway (Routelark): Mitchell, hey, Derek Holloway with Routelark. Thanks for grabbing time on a Monday.
+
+Mitchell Stewart (Evergreen Medical Systems Service): Sure. Monday before Thanksgiving, it's actually quiet. Half the hospitals we service are freezing their PM schedules for the holiday.
+
+Derek Holloway (Routelark): Oh, interesting. I didn't know that was a thing.
+
+Mitchell Stewart (Evergreen Medical Systems Service): Oh, it's very much a thing. They don't want a tech pulling a ventilator for PM when the floor's slammed. So we front-load everything to the week before and then it's dead until the Monday after.
+
+Derek Holloway (Routelark): Makes sense. So this is a discovery call, I'd love to understand how you run dispatch today and what made you take the meeting.
+
+Mitchell Stewart (Evergreen Medical Systems Service): Sure. We're about ninety-two field service engineers. Imaging, patient monitoring, some sterilization equipment. Our dispatch is me and two coordinators. We work out of an old work order system that our parent company set up years ago, and honestly, the scheduling side is basically a shared calendar.
+
+Derek Holloway (Routelark): What's the biggest pain right now?
+
+Mitchell Stewart (Evergreen Medical Systems Service): Matching skills. An engineer who can work on a CT scanner is not the same engineer who can service an infusion pump. Our coordinators keep that in their heads. When one of them is out, we send the wrong person and lose a day.
+
+Derek Holloway (Routelark): Got it. So in Routelark, each tech gets certification tags on their profile. When you go to assign a job, the Dispatch Board filters to only the people certified for that equipment. You literally can't drag a CT job onto someone who isn't tagged for it, unless you override.
+
+Mitchell Stewart (Evergreen Medical Systems Service): That would help. A lot.
+
+Derek Holloway (Routelark): And the mobile app keeps the service history per asset, serial number, last PM, parts used. Engineers can attach the calibration report right from the phone.
+
+Mitchell Stewart (Evergreen Medical Systems Service): Our auditors would like that. Joint Commission walks in and asks for PM records, and right now we're digging through email.
+
+Derek Holloway (Routelark): Exactly. And Growth adds Route Optimization, which matters with your guys covering, what, a big territory?
+
+Mitchell Stewart (Evergreen Medical Systems Service): Three hundred miles end to end. Lots of windshield time.
+
+Derek Holloway (Routelark): That's where routing pays off. Can I ask, have you seen pricing yet?
+
+Mitchell Stewart (Evergreen Medical Systems Service): I saw it on your website before the call. Fifty-five a seat on Growth? For ninety-two seats, I did the math, that's sixty thousand a year. That's more than I expected, frankly. We're paying a lot less for our current system, even if it's bad.
+
+Derek Holloway (Routelark): That's fair. I'd want to understand what you pay now in hidden costs, like the wrong-tech trips. If a wasted trip costs, say, four hundred bucks in labor and drive time...
+
+Mitchell Stewart (Evergreen Medical Systems Service): Sure, sure, I get that argument. I'm just telling you, the per-seat number made me wince. It'll make my boss wince more.
+
+Derek Holloway (Routelark): Who's your boss on this, by the way? Who signs off on something like this?
+
+Mitchell Stewart (Evergreen Medical Systems Service): Our director of service operations, Andrea Kowalski. She's the one who'd sign. She asked me to take this call and report back, and she wants to be on the next one. So she's involved.
+
+Derek Holloway (Routelark): Great. What would Andrea need to see?
+
+Mitchell Stewart (Evergreen Medical Systems Service): Honestly, she'll ask IT questions first. Our parent company is strict. Data security, how it connects to our current work order system, where the data lives. If IT isn't happy, it doesn't matter what the price is.
+
+Derek Holloway (Routelark): Then let's get ahead of that. Why don't I set up a technical deep-dive with your IT team? I'll bring one of our solutions engineers. We'll cover security, data, the integration options, all of it.
+
+Mitchell Stewart (Evergreen Medical Systems Service): That would be good. Our IT contact is Brian Tate. You can reach him at brian.tate@evergreen.example.com. Or his desk line is 555-0162.
+
+Derek Holloway (Routelark): Brian Tate, b-r-i-a-n dot tate at evergreen dot example dot com. 555-0162. Got it. I'll set that up.
+
+Mitchell Stewart (Evergreen Medical Systems Service): Okay. And look, I'm interested. I wouldn't be on the call otherwise. But the price is going to be a conversation.
+
+Derek Holloway (Routelark): Understood. I'd rather hear that now. We'll see where it goes.
+
+Mitchell Stewart (Evergreen Medical Systems Service): Sounds good. Happy Thanksgiving, Derek.
+
+Derek Holloway (Routelark): You too, Mitchell.

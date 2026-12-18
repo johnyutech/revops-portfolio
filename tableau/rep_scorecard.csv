@@ -1,0 +1,9 @@
+rep,segment,closed,won,win_rate,range90_low,range90_high,rest_win_rate,gap_pts,within_chance
+Derek Holloway,SMB,66,8,0.1212,0.0697,0.2026,0.374,-25.3,False
+Hannah Brooks,Mid-Market,45,9,0.2,0.1202,0.3138,0.3894,-18.9,False
+Luis Fernandez,SMB,65,24,0.3692,0.2778,0.4711,0.2419,12.7,False
+Marcus Bell,Enterprise,35,7,0.2,0.1122,0.3308,0.2105,-1.1,True
+Maya Okafor,SMB,58,22,0.3793,0.2821,0.4873,0.2443,13.5,False
+Owen Gallagher,Mid-Market,60,16,0.2667,0.1843,0.3692,0.3776,-11.1,False
+Priya Raman,Mid-Market,53,28,0.5283,0.4169,0.637,0.2381,29.0,False
+Sofia Lindqvist,Enterprise,38,8,0.2105,0.1229,0.3366,0.2,1.1,True

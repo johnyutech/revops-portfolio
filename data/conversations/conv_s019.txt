@@ -1,0 +1,47 @@
+Luis Fernandez (Routelark): Hey Michael, hey James. Thanks for jumping on. I know you said this would be quick.
+
+Michael Goodman (Frontier Property Maintenance LLC): Yeah, we've got a walkthrough at one of the apartment complexes at two, so let's be efficient. I'll just be upfront, Luis. James and I talked it over Friday and we're leaning no.
+
+Luis Fernandez (Routelark): Okay. I appreciate you telling me straight. Can you walk me through what tipped it?
+
+James Obrien (Frontier Property Maintenance LLC): It's the texts. It's always been the texts. I said it on the demo and I'll say it again. Our business is tenants. Property managers hire us, but the person waiting at home is a tenant who took the afternoon off work so our guy can fix their garbage disposal. If that tenant doesn't get a text saying the tech is twenty minutes out, they call the property manager, and the property manager calls me, mad.
+
+Luis Fernandez (Routelark): Right. The customer-facing arrival texts.
+
+James Obrien (Frontier Property Maintenance LLC): Right. And you don't have them. I kept hoping there'd be a workaround and there isn't one.
+
+Luis Fernandez (Routelark): Not built in today. Your dispatchers can see everyone on the board, but we don't text end customers automatically.
+
+James Obrien (Frontier Property Maintenance LLC): So my dispatcher has to call every tenant. That's my whole morning. I've got twenty-two techs doing maybe a hundred and twenty jobs a day across sixty properties. I can't have two people on the phone saying "he's on his way." That's literally the thing I'm trying to stop paying people to do.
+
+Luis Fernandez (Routelark): That's fair. I'm not going to tell you that's on the roadmap for next month, because I don't know that it is.
+
+James Obrien (Frontier Property Maintenance LLC): I appreciate that.
+
+Michael Goodman (Frontier Property Maintenance LLC): And there's the other thing, the accounting side. I'm still not comfortable with it.
+
+Luis Fernandez (Routelark): The QuickBooks piece.
+
+Michael Goodman (Frontier Property Maintenance LLC): Yeah. On Starter there's no sync, so it's exports. I do the books. Right now I've got my own system in QuickBooks, every property is a customer, every unit is a sub-customer, and I bill the property management companies monthly. Your export guide made it look like I'd be cleaning up CSVs every week to get them to line up. And if I go up a tier to get the sync, the guide still says somebody has to map all of it, and I don't have anybody. I'm the somebody.
+
+Luis Fernandez (Routelark): How much time do you spend on billing today?
+
+Michael Goodman (Frontier Property Maintenance LLC): Probably a full day a month. And I'm worried this makes it two. I'm not saying it can't be done. I'm saying I'd be the one doing it, and I don't know how much work it really is, and nobody's been able to tell me it'll be painless.
+
+Luis Fernandez (Routelark): Okay. I hear that. Can I ask about the budget? Because I know we talked about ten thousand or so.
+
+Michael Goodman (Frontier Property Maintenance LLC): We had about ten to eleven thousand for this. Your number was right in it. The money was never the issue. If it did texts, I'd probably sign today and figure out QuickBooks later.
+
+Luis Fernandez (Routelark): And just so I'm clear, if you went ahead, it would be your call?
+
+Michael Goodman (Frontier Property Maintenance LLC): It's me. I'm the one who signs, I'm co-owner with my brother but he stays out of the office stuff. And I'm in this, I'm on every call. But James runs the techs and if James says it won't work for the tenants, I'm not signing it.
+
+James Obrien (Frontier Property Maintenance LLC): And it won't. Not without the texts. I'm sorry, Luis. I like the board, I like the route stuff. The techs liked the app. But the tenant texts are the deal-breaker for us. Our property management clients literally ask about it in their contracts now. One of them sent us a scorecard last quarter and "arrival notification" was a line item.
+
+Luis Fernandez (Routelark): That's really helpful context. I don't want to push you on anything right now.
+
+Michael Goodman (Frontier Property Maintenance LLC): Yeah. I think for now we're going to pass. It's disappointing, because we spent a lot of time on this. But we can't buy something that doesn't do the one thing James needs.
+
+Luis Fernandez (Routelark): Understood. Thank you both for the time you put into it. Good luck at the walkthrough.
+
+Michael Goodman (Frontier Property Maintenance LLC): Thanks, Luis. Take care.

@@ -1,0 +1,79 @@
+From: John Saunders (Riverbend Property Maintenance) | 2026-08-04 08:12
+
+Subject: NetSuite customer mapping error
+
+Getting an error on completed jobs for the Oak Hollow apartments. Message says "Customer mapping not found (NS id 20417)." Four jobs from last week stuck. Can someone look.
+
+John Saunders
+Dispatch Manager, Riverbend Property Maintenance
+
+From: Elena Ruiz (Routelark) | 2026-08-04 11:37
+
+Hi John,
+
+Thanks for the details, that error ID helps a lot. NetSuite customer 20417 no longer exists on your NetSuite side. It looks like Oak Hollow was merged into a new record (20533) on July 29th, probably when the property changed management companies. Routelark is still pointing at the old one.
+
+I can update the mapping to 20533 and re-push the four stuck jobs. Can you confirm that's the right record before I do?
+
+Elena Ruiz
+Support Engineer, Routelark
+
+From: John Saunders (Riverbend Property Maintenance) | 2026-08-04 13:50
+
+Yes 20533 is right. Our bookkeeper merged them. Go ahead.
+
+From: Elena Ruiz (Routelark) | 2026-08-04 15:22
+
+Done. The mapping is updated and all four Oak Hollow jobs have synced to NetSuite as invoices. If anyone merges or renames customers in NetSuite in the future, just let us know and we'll update the mapping, or you can do it under Settings > Integrations > Customer Mapping.
+
+I'll mark this resolved unless there's anything else.
+
+Elena
+
+From: Sha Cunningham (Riverbend Property Maintenance) | 2026-08-05 09:04
+
+Elena, thanks for fixing the NetSuite thing so fast. That part's fine.
+
+Since I've got you, I'm going to reopen this because I'm not sure who else to tell. The bigger problem we have is the mobile app losing stuff when our techs are offline. This is not new. We reported it in the spring and again in June. Nothing has changed.
+
+A lot of our work is boiler rooms and laundry rooms in the basements of apartment buildings. No signal down there. The tech takes before-and-after photos, gets the super to sign, closes the job. Then sometimes the photos and the signature just don't come through. Sometimes they show up that evening. Sometimes never. Last Thursday, two jobs at Pine Terrace came through with no photos at all, and the property manager disputed the invoice because we had no proof the work was done.
+
+So here's what my guys do now. They take photos on their own phones, and they carry paper sign-off sheets again, like before we had Routelark. John's started printing the morning job list instead of trusting the board, because he doesn't know if yesterday's jobs actually closed.
+
+Sha Cunningham
+Service Manager, Riverbend Property Maintenance
+
+From: John Saunders (Riverbend Property Maintenance) | 2026-08-05 09:40
+
+Yeah. I print the list every morning. Honestly faster than checking which jobs came through.
+
+From: Elena Ruiz (Routelark) | 2026-08-05 14:18
+
+Hi Sha and John,
+
+I'm sorry. I found both earlier reports on your account, and I understand why you're frustrated that this one is still open. Offline sync for photos and signatures is a known issue that engineering is working on. I don't have a release date I can give you yet, and I'd rather not make one up.
+
+One thing that sometimes helps in the meantime: making sure the app is on the latest version and that "Sync over cellular" is enabled on each phone. I know that doesn't fix the basement problem itself.
+
+I'm looping in Jasmine, your Customer Success Manager, so she's aware.
+
+Elena
+
+From: Jasmine Patel (Routelark) | 2026-08-07 10:30
+
+Hi Sha and John,
+
+Thanks for laying this out so clearly, and I'm sorry you've had to report the offline sync issue three times now. I also saw the Pine Terrace dispute. That's real money, and it's on us.
+
+I pulled your account usage this morning and it backs up what you're describing. Jobs closed in the mobile app are down a lot since May, and board activity has dropped too, which lines up with the techs going back to paper and John printing the job list.
+
+I'd like to get the full picture to whoever leads operations at Riverbend. I'll put together a usage report showing what's changed since the spring, alongside the open offline sync issue, and send it to your ops lead by Monday, August 10th. Sha, should that go to you, or to someone above you?
+
+Jasmine Patel
+Customer Success Manager, Routelark
+
+From: Sha Cunningham (Riverbend Property Maintenance) | 2026-08-07 12:15
+
+Send it to me, I'm the closest thing we have to an ops lead. I'll look at it, but honestly, right now the guys are getting by fine on paper, and that says something.
+
+Sha

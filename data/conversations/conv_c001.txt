@@ -1,0 +1,69 @@
+Jasmine Patel (Routelark): Hi James, hi Lindsey. Thanks for getting on. I know it's been a few weeks since our last check-in.
+
+James Tate (Smith Facilities Group Group): Yeah. Hi.
+
+Lindsey King (Smith Facilities Group Group): Hi Jasmine.
+
+Jasmine Patel (Routelark): So I wanted to start with what I'm seeing on our side, and then hear from you. Usage on the Dispatch Board has dropped a fair amount since December. Last fall you had around forty-five technicians logging jobs every day. This month it's closer to twenty. Can you help me understand what's happening?
+
+James Tate (Smith Facilities Group Group): Honestly? I'm not surprised you're seeing that.
+
+Lindsey King (Smith Facilities Group Group): A lot of our guys have kind of stopped using it.
+
+Jasmine Patel (Routelark): Okay. What are they doing instead?
+
+Lindsey King (Smith Facilities Group Group): Paper work orders, mostly. Some of them text me photos of the finished job and the signed ticket. I've got a folder on my phone with about four hundred pictures of signed tickets.
+
+Jasmine Patel (Routelark): Oh, wow. Is there something on the app side that's making them avoid it?
+
+James Tate (Smith Facilities Group Group): It's not really the app. It's what happens after. The QuickBooks sync. You know about this. We've raised it, what, three times now?
+
+Lindsey King (Smith Facilities Group Group): Four. October, twice in November, and January.
+
+James Tate (Smith Facilities Group Group): Four times. Jobs get completed in Routelark and the invoices either don't show up in QuickBooks, or they show up under the wrong customer. Last month we had a building management client get billed for another client's HVAC filter change. Our controller had to call and apologize.
+
+Jasmine Patel (Routelark): I'm really sorry. I know that ticket was escalated in January.
+
+James Tate (Smith Facilities Group Group): Escalated, sure. Still broken. We got an email saying it was "under investigation." That was five weeks ago.
+
+Lindsey King (Smith Facilities Group Group): So what happens is, I spend half of every Friday checking every invoice in QuickBooks against the jobs in Routelark. Some customers aren't syncing at all. New ones especially. We added a property group in January and none of their jobs have ever made it over.
+
+Jasmine Patel (Routelark): That's not okay. Can you tell me the name of that property group so I can look at it specifically?
+
+Lindsey King (Smith Facilities Group Group): Halvorsen Property Partners. Eleven buildings.
+
+Jasmine Patel (Routelark): Got it, thank you.
+
+James Tate (Smith Facilities Group Group): And so the guys figured out that if the invoice is going to be wrong anyway, why bother closing it out in the app? Lindsey's fixing it by hand regardless. So they went back to paper.
+
+Jasmine Patel (Routelark): That makes sense, honestly. If the end of the process isn't working, the front end stops feeling worth it.
+
+James Tate (Smith Facilities Group Group): That's exactly it.
+
+Jasmine Patel (Routelark): Are the dispatchers still using the board for scheduling at least?
+
+Lindsey King (Smith Facilities Group Group): Kind of. Morning assignments are on the board. But mid-day changes, emergency calls, those are on the phone and the whiteboard again. Nobody's updating the board after ten.
+
+Jasmine Patel (Routelark): Okay. I appreciate you being honest with me about all of this.
+
+James Tate (Smith Facilities Group Group): Look, Jasmine, it's not you. You've been responsive. But we're paying for a system that half our people don't use, and the part we bought it for, getting jobs to invoices without Lindsey retyping everything, doesn't work.
+
+Jasmine Patel (Routelark): I hear that. Can I ask about the renewal? It's coming up in May. Do you have a sense of when you'll be making that call?
+
+James Tate (Smith Facilities Group Group): I need to check with our owner on when he wants to make that decision. He's been asking about it.
+
+Jasmine Patel (Routelark): Okay. Could you confirm that date for me? I just want to make sure I'm not caught off guard.
+
+James Tate (Smith Facilities Group Group): Yeah. I'll get back to you by Tuesday the twenty-fifth with a date.
+
+Jasmine Patel (Routelark): Thank you. And if you ever want to reach me directly, my cell is 555-0128.
+
+Lindsey King (Smith Facilities Group Group): Okay. And if anyone from support needs examples, they can email me at lindsey.king@smith.example.com. I have plenty.
+
+Jasmine Patel (Routelark): Lindsey dot king at smith dot example dot com. Got it.
+
+James Tate (Smith Facilities Group Group): Alright. Thanks, Jasmine.
+
+Lindsey King (Smith Facilities Group Group): Thanks.
+
+Jasmine Patel (Routelark): Thank you both. Talk soon.

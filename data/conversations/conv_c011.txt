@@ -1,0 +1,77 @@
+From: Kristin Jensen (Ritter Facilities Group) | 2026-03-02 08:14
+
+Hi,
+
+We are seeing duplicate work orders again. This morning there are two copies of nearly every job our techs closed out Friday afternoon, 31 duplicates total. Each copy has its own invoice number, and several have already pushed over to QuickBooks, so now we have doubled invoices sitting in there.
+
+This is the same issue we reported in December (ticket tkt_00611). We were told it was fixed. It is not fixed.
+
+Also, invoices for our two newest customers still are not syncing to QuickBooks at all. That was part of the December ticket too.
+
+Kristin Jensen
+Office Manager, Ritter Facilities Group
+
+From: Oren Valdez (Routelark) | 2026-03-02 11:40
+
+Hi Kristin,
+
+Thanks for the detail, and I'm sorry you're seeing this again. I've linked this ticket to tkt_00611. From the logs, the duplicates were created when several of your technicians' devices re-synced after being offline Friday afternoon. The app sent the completed job twice and the second copy wasn't de-duplicated before the QuickBooks sync ran.
+
+Our engineering team is working on a fix to the offline-sync process that addresses this directly. In the meantime, I've voided the 31 duplicate work orders on our side. The duplicate invoices already in QuickBooks will need to be voided there; I've attached a list.
+
+On the two new customers not syncing: I see a mapping error on both customer records. Engineering is looking at both.
+
+Oren Valdez
+Support Engineer, Routelark
+
+From: Austin Mason (Ritter Facilities Group) | 2026-03-03 07:52
+
+Oren, Jasmine,
+
+Kristin spent most of yesterday voiding invoices by hand. That's the third time since December.
+
+Honestly, at this point a lot of our team has stopped trusting the system. Half my dispatchers have gone back to the old spreadsheet to track what's been invoiced, and most of the techs are writing paper tickets again as a backup because they don't know if the app will double-post the job. We bought Routelark to get away from exactly that.
+
+I'd like to understand what's actually going to change.
+
+Austin Mason
+Operations Manager, Ritter Facilities Group
+
+From: Jasmine Patel (Routelark) | 2026-03-03 10:15
+
+Austin, Kristin,
+
+I hear you, and I'm sorry. You reported this in December, you were told it was resolved, and it wasn't. That's on us.
+
+Here's what I'd like to do:
+
+1. I'll get you the timeline for the offline-sync fix from engineering, in writing, by Wednesday, March 11.
+2. I'd like to run a short retraining session with your dispatchers on Monday, March 9. Part of it is a workaround for the duplicates in the meantime, and part is just walking back through the board, since it sounds like some of them have moved off it.
+3. I'll pull together a usage report for you, Austin, so we can both see where the team has dropped off, and get it to you by March 20.
+
+Does Monday work for the dispatchers?
+
+Jasmine Patel
+Customer Success Manager, Routelark
+
+From: Austin Mason (Ritter Facilities Group) | 2026-03-04 16:30
+
+Monday at 2 works. I'll make sure the dispatchers are there.
+
+I'll be straight with you, Jasmine. We renew in June, and I'm going to have a hard time explaining to our owner why we'd keep paying for something my team is working around. I'll look at the usage report when it comes, but the fix timeline is what matters.
+
+Austin
+
+From: Kristin Jensen (Ritter Facilities Group) | 2026-03-06 09:05
+
+Jasmine,
+
+Adding a note so it's on the ticket: two more duplicates this morning, both from the same tech who was working in a basement boiler room Thursday. And the two new customers still aren't syncing to QuickBooks. I'm entering their invoices manually.
+
+Kristin
+
+From: Jasmine Patel (Routelark) | 2026-03-06 11:22
+
+Thanks, Kristin. I've added both to the engineering ticket. See everyone Monday at 2 for the retraining session. Timeline coming by the 11th, usage report by the 20th.
+
+Jasmine

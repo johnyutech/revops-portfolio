@@ -1,0 +1,2660 @@
+account_id,account_name,segment,month,score,band,group
+acc_0001,Redline Mechanical,SMB,2025-12-01,90,green,Others
+acc_0001,Redline Mechanical,SMB,2026-01-01,90,green,Others
+acc_0001,Redline Mechanical,SMB,2026-02-01,90,green,Others
+acc_0001,Redline Mechanical,SMB,2026-03-01,87,green,Others
+acc_0001,Redline Mechanical,SMB,2026-04-01,90,green,Others
+acc_0001,Redline Mechanical,SMB,2026-05-01,89,green,Others
+acc_0001,Redline Mechanical,SMB,2026-06-01,91,green,Others
+acc_0001,Redline Mechanical,SMB,2026-07-01,85,green,Others
+acc_0001,Redline Mechanical,SMB,2026-08-01,85,green,Others
+acc_0001,Redline Mechanical,SMB,2026-09-01,85,green,Others
+acc_0001,Redline Mechanical,SMB,2026-10-01,83,green,Others
+acc_0001,Redline Mechanical,SMB,2026-11-01,86,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2025-12-01,87,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-01-01,84,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-02-01,82,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-03-01,83,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-04-01,84,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-05-01,83,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-06-01,86,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-07-01,86,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-08-01,75,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-09-01,87,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-10-01,83,green,Others
+acc_0003,Evergreen Plumbing & HVAC,SMB,2026-11-01,87,green,Others
+acc_0004,Bluewater Biomedical,SMB,2025-12-01,82,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-01-01,87,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-02-01,88,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-03-01,84,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-04-01,84,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-05-01,84,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-06-01,88,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-07-01,88,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-08-01,88,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-09-01,82,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-10-01,86,green,Others
+acc_0004,Bluewater Biomedical,SMB,2026-11-01,82,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2025-12-01,87,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-01-01,84,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-02-01,92,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-03-01,85,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-04-01,88,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-05-01,84,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-06-01,83,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-07-01,89,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-08-01,91,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-09-01,90,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-10-01,90,green,Others
+acc_0005,Copperfield Heating & Air,Enterprise,2026-11-01,81,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2025-12-01,99,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-01-01,89,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-02-01,98,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-03-01,96,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-04-01,96,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-05-01,95,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-06-01,95,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-07-01,95,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-08-01,98,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-09-01,95,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-10-01,99,green,Others
+acc_0006,Bluewater Comfort Systems,Enterprise,2026-11-01,97,green,Others
+acc_0007,Rios Communications,Enterprise,2025-12-01,92,green,Others
+acc_0007,Rios Communications,Enterprise,2026-01-01,93,green,Others
+acc_0007,Rios Communications,Enterprise,2026-02-01,93,green,Others
+acc_0007,Rios Communications,Enterprise,2026-03-01,92,green,Others
+acc_0007,Rios Communications,Enterprise,2026-04-01,92,green,Others
+acc_0007,Rios Communications,Enterprise,2026-05-01,84,green,Others
+acc_0007,Rios Communications,Enterprise,2026-06-01,92,green,Others
+acc_0007,Rios Communications,Enterprise,2026-07-01,89,green,Others
+acc_0007,Rios Communications,Enterprise,2026-08-01,91,green,Others
+acc_0007,Rios Communications,Enterprise,2026-09-01,91,green,Others
+acc_0007,Rios Communications,Enterprise,2026-10-01,86,green,Others
+acc_0007,Rios Communications,Enterprise,2026-11-01,87,green,Others
+acc_0008,Allied Communications,Enterprise,2025-12-01,100,green,Others
+acc_0008,Allied Communications,Enterprise,2026-01-01,100,green,Others
+acc_0008,Allied Communications,Enterprise,2026-02-01,98,green,Others
+acc_0008,Allied Communications,Enterprise,2026-03-01,100,green,Others
+acc_0008,Allied Communications,Enterprise,2026-04-01,96,green,Others
+acc_0008,Allied Communications,Enterprise,2026-05-01,94,green,Others
+acc_0008,Allied Communications,Enterprise,2026-06-01,92,green,Others
+acc_0008,Allied Communications,Enterprise,2026-07-01,100,green,Others
+acc_0008,Allied Communications,Enterprise,2026-08-01,99,green,Others
+acc_0008,Allied Communications,Enterprise,2026-09-01,100,green,Others
+acc_0008,Allied Communications,Enterprise,2026-10-01,100,green,Others
+acc_0008,Allied Communications,Enterprise,2026-11-01,100,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2025-12-01,91,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-01-01,91,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-02-01,86,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-03-01,90,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-04-01,80,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-05-01,72,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-06-01,72,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-07-01,81,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-08-01,78,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-09-01,86,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-10-01,87,green,Others
+acc_0010,Pioneer Network Services Co.,Enterprise,2026-11-01,77,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2025-12-01,100,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-01-01,98,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-02-01,98,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-03-01,100,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-04-01,99,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-05-01,100,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-06-01,98,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-07-01,94,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-08-01,94,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-09-01,86,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-10-01,95,green,Others
+acc_0011,Frontier Mechanical,Enterprise,2026-11-01,96,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2025-12-01,96,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-01-01,96,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-02-01,96,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-03-01,95,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-04-01,99,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-05-01,99,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-06-01,100,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-07-01,100,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-08-01,100,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-09-01,100,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-10-01,100,green,Others
+acc_0012,Henderson Facility Services,Enterprise,2026-11-01,100,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2025-12-01,84,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-01-01,86,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-02-01,75,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-03-01,81,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-04-01,77,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-05-01,73,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-06-01,81,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-07-01,82,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-08-01,86,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-09-01,88,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-10-01,88,green,Others
+acc_0013,Oakridge Clinical Engineering,Mid-Market,2026-11-01,89,green,Others
+acc_0014,Granite Communications,Mid-Market,2025-12-01,100,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-01-01,99,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-02-01,98,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-03-01,97,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-04-01,100,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-05-01,100,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-06-01,96,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-07-01,100,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-08-01,100,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-09-01,100,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-10-01,100,green,Others
+acc_0014,Granite Communications,Mid-Market,2026-11-01,100,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2025-12-01,92,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-01-01,92,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-02-01,94,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-03-01,87,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-04-01,93,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-05-01,88,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-06-01,93,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-07-01,90,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-08-01,93,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-09-01,90,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-10-01,94,green,Others
+acc_0016,Hickman & Mitchell Facility Services,Enterprise,2026-11-01,97,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2025-12-01,80,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-01-01,81,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-02-01,87,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-03-01,84,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-04-01,83,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-05-01,81,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-06-01,87,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-07-01,79,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-08-01,86,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-09-01,82,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-10-01,86,green,Others
+acc_0017,Banks Property Maintenance LLC,SMB,2026-11-01,80,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2025-12-01,81,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-01-01,79,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-02-01,75,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-03-01,74,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-04-01,73,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-05-01,80,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-06-01,79,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-07-01,80,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-08-01,80,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-09-01,80,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-10-01,79,green,Others
+acc_0018,Quinn Property Maintenance,SMB,2026-11-01,79,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2025-12-01,83,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-01-01,94,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-02-01,94,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-03-01,91,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-04-01,90,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-05-01,82,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-06-01,87,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-07-01,92,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-08-01,94,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-09-01,94,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-10-01,94,green,Others
+acc_0020,Lakeshore Heating & Air LLC,Mid-Market,2026-11-01,91,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2025-12-01,99,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-01-01,97,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-02-01,100,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-03-01,100,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-04-01,100,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-05-01,96,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-06-01,97,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-07-01,89,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-08-01,100,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-09-01,98,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-10-01,99,green,Others
+acc_0021,Flores Imaging Service Inc.,Mid-Market,2026-11-01,94,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2025-12-01,89,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-01-01,86,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-02-01,92,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-03-01,91,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-04-01,87,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-05-01,76,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-06-01,85,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-07-01,91,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-08-01,90,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-09-01,92,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-10-01,90,green,Others
+acc_0022,Allied Property Maintenance,Enterprise,2026-11-01,85,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2025-12-01,81,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-01-01,81,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-02-01,74,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-03-01,82,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-04-01,83,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-05-01,94,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-06-01,91,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-07-01,90,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-08-01,86,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-09-01,90,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-10-01,89,green,Others
+acc_0023,Thompson & Davis Security Co.,SMB,2026-11-01,91,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2025-12-01,89,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-01-01,91,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-02-01,93,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-03-01,91,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-04-01,92,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-05-01,88,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-06-01,86,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-07-01,89,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-08-01,90,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-09-01,91,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-10-01,91,green,Others
+acc_0024,Bluewater Alarm & Monitoring,SMB,2026-11-01,91,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2025-12-01,91,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-01-01,85,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-02-01,89,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-03-01,91,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-04-01,91,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-05-01,89,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-06-01,92,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-07-01,93,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-08-01,93,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-09-01,87,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-10-01,86,green,Others
+acc_0026,Garrett & Wolfe Mechanical,Enterprise,2026-11-01,89,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2025-12-01,99,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-01-01,97,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-02-01,100,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-03-01,100,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-04-01,99,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-05-01,99,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-06-01,96,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-07-01,99,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-08-01,100,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-09-01,100,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-10-01,96,green,Others
+acc_0027,Brown Energy Services,Mid-Market,2026-11-01,100,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2025-12-01,96,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-01-01,96,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-02-01,95,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-03-01,95,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-04-01,96,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-05-01,99,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-06-01,100,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-07-01,98,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-08-01,98,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-09-01,96,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-10-01,93,green,Others
+acc_0028,Westbrook Facility Services LLC,Mid-Market,2026-11-01,96,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2025-12-01,99,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-01-01,98,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-02-01,99,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-03-01,97,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-04-01,94,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-05-01,100,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-06-01,99,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-07-01,99,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-08-01,96,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-09-01,91,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-10-01,88,green,Others
+acc_0030,Robinson Climate Services,Mid-Market,2026-11-01,100,green,Others
+acc_0031,Anderson Security,Mid-Market,2025-12-01,91,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-01-01,97,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-02-01,97,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-03-01,89,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-04-01,90,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-05-01,93,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-06-01,95,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-07-01,96,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-08-01,97,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-09-01,92,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-10-01,97,green,Others
+acc_0031,Anderson Security,Mid-Market,2026-11-01,93,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2025-12-01,96,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-01-01,96,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-02-01,100,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-03-01,97,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-04-01,100,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-05-01,100,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-06-01,100,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-07-01,98,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-08-01,99,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-09-01,100,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-10-01,99,green,Others
+acc_0032,Martin & Lucas Fire & Safety,Enterprise,2026-11-01,94,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2025-12-01,87,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-01-01,86,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-02-01,85,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-03-01,85,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-04-01,81,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-05-01,78,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-06-01,80,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-07-01,79,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-08-01,84,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-09-01,85,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-10-01,79,green,Others
+acc_0033,Jordan Telecom Contractors,SMB,2026-11-01,83,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2025-12-01,94,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-01-01,93,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-02-01,94,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-03-01,88,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-04-01,89,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-05-01,92,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-06-01,95,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-07-01,93,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-08-01,94,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-09-01,92,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-10-01,82,green,Others
+acc_0034,Walker & Strong Line Contractors,SMB,2026-11-01,93,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2025-12-01,98,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-01-01,94,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-02-01,94,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-03-01,93,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-04-01,98,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-05-01,99,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-06-01,94,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-07-01,89,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-08-01,93,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-09-01,95,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-10-01,95,green,Others
+acc_0035,Dominguez & Adams Property Maintenance,Mid-Market,2026-11-01,99,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2025-12-01,84,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-01-01,84,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-02-01,89,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-03-01,88,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-04-01,90,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-05-01,88,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-06-01,88,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-07-01,92,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-08-01,92,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-09-01,84,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-10-01,87,green,Others
+acc_0036,Rodriguez Biomedical,SMB,2026-11-01,86,green,Others
+acc_0037,Harborview Climate Services,SMB,2025-12-01,94,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-01-01,91,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-02-01,91,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-03-01,92,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-04-01,84,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-05-01,90,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-06-01,92,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-07-01,94,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-08-01,86,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-09-01,92,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-10-01,84,green,Others
+acc_0037,Harborview Climate Services,SMB,2026-11-01,84,green,Others
+acc_0038,Gonzalez Network Services Co.,SMB,2025-12-01,91,green,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-01-01,92,green,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-02-01,89,green,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-03-01,90,green,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-04-01,91,green,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-05-01,91,green,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-06-01,95,green,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-07-01,96,green,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-08-01,96,green,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-09-01,76,green,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-10-01,51,yellow,Red today
+acc_0038,Gonzalez Network Services Co.,SMB,2026-11-01,14,red,Red today
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2025-12-01,90,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-01-01,91,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-02-01,91,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-03-01,86,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-04-01,88,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-05-01,85,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-06-01,90,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-07-01,81,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-08-01,82,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-09-01,78,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-10-01,90,green,Others
+acc_0040,Johnson Fiber Services Inc.,Mid-Market,2026-11-01,90,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2025-12-01,90,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-01-01,90,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-02-01,92,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-03-01,91,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-04-01,92,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-05-01,91,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-06-01,91,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-07-01,91,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-08-01,89,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-09-01,92,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-10-01,91,green,Others
+acc_0042,Roberts Facility Services LLC,SMB,2026-11-01,91,green,Others
+acc_0043,Patriot Security,Enterprise,2025-12-01,93,green,Others
+acc_0043,Patriot Security,Enterprise,2026-01-01,85,green,Others
+acc_0043,Patriot Security,Enterprise,2026-02-01,82,green,Others
+acc_0043,Patriot Security,Enterprise,2026-03-01,86,green,Others
+acc_0043,Patriot Security,Enterprise,2026-04-01,82,green,Others
+acc_0043,Patriot Security,Enterprise,2026-05-01,95,green,Others
+acc_0043,Patriot Security,Enterprise,2026-06-01,93,green,Others
+acc_0043,Patriot Security,Enterprise,2026-07-01,93,green,Others
+acc_0043,Patriot Security,Enterprise,2026-08-01,87,green,Others
+acc_0043,Patriot Security,Enterprise,2026-09-01,93,green,Others
+acc_0043,Patriot Security,Enterprise,2026-10-01,90,green,Others
+acc_0043,Patriot Security,Enterprise,2026-11-01,92,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2025-12-01,100,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-01-01,96,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-02-01,96,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-03-01,96,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-04-01,100,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-05-01,100,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-06-01,98,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-07-01,98,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-08-01,100,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-09-01,98,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-10-01,99,green,Others
+acc_0044,Pioneer Comfort Systems Co.,SMB,2026-11-01,100,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2025-12-01,100,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-01-01,100,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-02-01,99,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-03-01,97,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-04-01,100,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-05-01,92,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-06-01,82,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-07-01,92,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-08-01,91,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-09-01,96,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-10-01,100,green,Others
+acc_0045,Riverbend Climate Services,Enterprise,2026-11-01,95,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2025-12-01,96,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-01-01,96,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-02-01,95,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-03-01,93,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-04-01,92,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-05-01,94,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-06-01,96,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-07-01,96,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-08-01,96,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-09-01,96,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-10-01,96,green,Others
+acc_0046,Gonzalez Property Maintenance Co.,SMB,2026-11-01,93,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2025-12-01,98,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-01-01,97,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-02-01,95,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-03-01,96,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-04-01,87,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-05-01,91,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-06-01,91,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-07-01,100,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-08-01,99,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-09-01,97,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-10-01,93,green,Others
+acc_0048,Aguilar Line Contractors,Mid-Market,2026-11-01,94,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2025-12-01,90,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-01-01,94,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-02-01,91,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-03-01,90,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-04-01,91,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-05-01,95,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-06-01,94,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-07-01,91,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-08-01,91,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-09-01,95,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-10-01,99,green,Others
+acc_0049,Evergreen Fire & Safety,Enterprise,2026-11-01,93,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2025-12-01,95,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-01-01,95,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-02-01,96,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-03-01,96,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-04-01,94,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-05-01,90,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-06-01,98,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-07-01,93,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-08-01,93,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-09-01,89,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-10-01,96,green,Others
+acc_0050,Silverline Lift Services Group,Mid-Market,2026-11-01,93,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2025-12-01,97,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-01-01,96,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-02-01,98,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-03-01,92,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-04-01,98,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-05-01,98,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-06-01,98,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-07-01,90,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-08-01,89,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-09-01,88,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-10-01,88,green,Others
+acc_0051,Frontier Medical Systems Service,Mid-Market,2026-11-01,93,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2025-12-01,85,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-01-01,87,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-02-01,89,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-03-01,86,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-04-01,89,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-05-01,92,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-06-01,94,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-07-01,89,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-08-01,90,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-09-01,95,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-10-01,82,green,Others
+acc_0054,Floyd & Warren Property Maintenance,Enterprise,2026-11-01,92,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2025-12-01,96,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-01-01,100,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-02-01,95,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-03-01,98,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-04-01,98,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-05-01,100,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-06-01,99,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-07-01,97,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-08-01,88,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-09-01,98,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-10-01,96,green,Others
+acc_0056,Espinoza Facilities Group Group,Enterprise,2026-11-01,94,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2025-12-01,93,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-01-01,87,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-02-01,92,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-03-01,95,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-04-01,94,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-05-01,97,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-06-01,96,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-07-01,97,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-08-01,97,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-09-01,96,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-10-01,93,green,Others
+acc_0059,Mack Clinical Engineering,Enterprise,2026-11-01,97,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2025-12-01,90,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-01-01,90,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-02-01,92,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-03-01,95,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-04-01,94,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-05-01,97,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-06-01,96,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-07-01,96,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-08-01,94,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-09-01,92,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-10-01,96,green,Others
+acc_0061,Chapman & Morgan Network Services Co.,Enterprise,2026-11-01,97,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2025-12-01,94,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-01-01,100,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-02-01,100,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-03-01,94,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-04-01,100,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-05-01,98,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-06-01,100,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-07-01,96,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-08-01,94,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-09-01,98,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-10-01,98,green,Others
+acc_0062,Perez & Brooks Lift Services,Enterprise,2026-11-01,98,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2025-12-01,100,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-01-01,100,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-02-01,96,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-03-01,96,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-04-01,95,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-05-01,97,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-06-01,100,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-07-01,100,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-08-01,100,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-09-01,100,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-10-01,95,green,Others
+acc_0063,Stonebridge Heating & Air,Mid-Market,2026-11-01,95,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2025-12-01,90,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-01-01,89,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-02-01,89,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-03-01,89,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-04-01,89,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-05-01,90,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-06-01,82,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-07-01,94,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-08-01,89,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-09-01,79,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-10-01,85,green,Others
+acc_0064,Chen & Smith Comfort Systems,SMB,2026-11-01,87,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2025-12-01,99,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-01-01,98,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-02-01,93,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-03-01,93,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-04-01,90,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-05-01,96,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-06-01,89,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-07-01,95,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-08-01,95,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-09-01,100,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-10-01,99,green,Others
+acc_0066,Stonebridge Integrated Security,Enterprise,2026-11-01,95,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2025-12-01,87,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-01-01,88,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-02-01,84,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-03-01,80,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-04-01,86,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-05-01,96,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-06-01,95,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-07-01,89,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-08-01,83,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-09-01,95,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-10-01,94,green,Others
+acc_0068,Allied Building Services Group,Enterprise,2026-11-01,86,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2025-12-01,96,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-01-01,100,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-02-01,99,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-03-01,100,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-04-01,99,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-05-01,95,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-06-01,89,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-07-01,96,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-08-01,89,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-09-01,89,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-10-01,97,green,Others
+acc_0069,Morales & Nichols Plumbing & HVAC,SMB,2026-11-01,96,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2025-12-01,93,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-01-01,82,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-02-01,91,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-03-01,90,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-04-01,90,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-05-01,84,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-06-01,84,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-07-01,94,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-08-01,91,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-09-01,91,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-10-01,91,green,Others
+acc_0070,Evergreen Comfort Systems,SMB,2026-11-01,92,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2025-12-01,79,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-01-01,86,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-02-01,90,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-03-01,88,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-04-01,87,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-05-01,85,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-06-01,83,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-07-01,88,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-08-01,84,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-09-01,87,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-10-01,85,green,Others
+acc_0071,Evergreen Property Maintenance Inc.,SMB,2026-11-01,87,green,Others
+acc_0072,Allied Building Services,Mid-Market,2025-12-01,99,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-01-01,96,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-02-01,96,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-03-01,99,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-04-01,97,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-05-01,92,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-06-01,97,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-07-01,95,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-08-01,97,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-09-01,92,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-10-01,95,green,Others
+acc_0072,Allied Building Services,Mid-Market,2026-11-01,95,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2025-12-01,100,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-01-01,100,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-02-01,100,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-03-01,96,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-04-01,96,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-05-01,95,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-06-01,97,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-07-01,100,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-08-01,99,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-09-01,100,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-10-01,98,green,Others
+acc_0073,Morris Biomedical,Mid-Market,2026-11-01,100,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2025-12-01,91,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-01-01,91,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-02-01,91,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-03-01,93,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-04-01,93,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-05-01,94,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-06-01,89,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-07-01,94,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-08-01,93,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-09-01,92,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-10-01,93,green,Others
+acc_0074,Stonebridge Fiber Services,SMB,2026-11-01,93,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2025-12-01,90,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-01-01,92,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-02-01,91,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-03-01,91,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-04-01,93,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-05-01,91,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-06-01,91,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-07-01,92,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-08-01,87,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-09-01,86,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-10-01,92,green,Others
+acc_0075,Westbrook Facilities Group,Mid-Market,2026-11-01,91,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2025-12-01,89,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-01-01,83,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-02-01,81,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-03-01,83,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-04-01,86,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-05-01,85,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-06-01,90,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-07-01,89,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-08-01,89,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-09-01,90,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-10-01,91,green,Others
+acc_0076,Neal & Wallace Heating & Air,Mid-Market,2026-11-01,81,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2025-12-01,98,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-01-01,94,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-02-01,94,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-03-01,95,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-04-01,95,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-05-01,94,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-06-01,92,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-07-01,100,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-08-01,99,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-09-01,99,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-10-01,100,green,Others
+acc_0077,Guzman Vertical Transport,Mid-Market,2026-11-01,97,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2025-12-01,100,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-01-01,100,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-02-01,100,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-03-01,95,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-04-01,96,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-05-01,94,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-06-01,94,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-07-01,92,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-08-01,92,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-09-01,90,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-10-01,100,green,Others
+acc_0079,Brown & Carter Property Maintenance,Mid-Market,2026-11-01,100,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2025-12-01,85,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-01-01,85,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-02-01,79,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-03-01,86,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-04-01,84,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-05-01,89,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-06-01,80,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-07-01,80,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-08-01,84,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-09-01,79,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-10-01,86,green,Others
+acc_0080,Stevens & Morris Property Maintenance,SMB,2026-11-01,86,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2025-12-01,97,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-01-01,88,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-02-01,94,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-03-01,93,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-04-01,96,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-05-01,96,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-06-01,96,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-07-01,96,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-08-01,97,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-09-01,93,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-10-01,92,green,Others
+acc_0081,Cunningham & Bush Heating & Air LLC,Mid-Market,2026-11-01,91,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2025-12-01,82,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-01-01,90,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-02-01,91,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-03-01,96,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-04-01,91,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-05-01,91,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-06-01,91,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-07-01,97,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-08-01,94,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-09-01,94,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-10-01,96,green,Others
+acc_0082,Mcfarland Alarm & Monitoring Inc.,Mid-Market,2026-11-01,94,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2025-12-01,92,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-01-01,89,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-02-01,99,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-03-01,94,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-04-01,95,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-05-01,95,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-06-01,92,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-07-01,99,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-08-01,98,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-09-01,99,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-10-01,97,green,Others
+acc_0083,Ayala Comfort Systems Co.,Enterprise,2026-11-01,99,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2025-12-01,93,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-01-01,94,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-02-01,97,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-03-01,95,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-04-01,98,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-05-01,100,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-06-01,97,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-07-01,100,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-08-01,100,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-09-01,98,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-10-01,94,green,Others
+acc_0084,Harborview Facility Services,Enterprise,2026-11-01,89,green,Others
+acc_0085,Peck Imaging Service,SMB,2025-12-01,89,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-01-01,88,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-02-01,84,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-03-01,83,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-04-01,83,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-05-01,88,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-06-01,92,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-07-01,83,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-08-01,92,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-09-01,93,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-10-01,93,green,Others
+acc_0085,Peck Imaging Service,SMB,2026-11-01,92,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2025-12-01,88,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-01-01,76,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-02-01,69,yellow,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-03-01,82,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-04-01,91,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-05-01,90,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-06-01,85,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-07-01,84,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-08-01,80,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-09-01,92,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-10-01,92,green,Others
+acc_0087,Stonebridge Mechanical,Enterprise,2026-11-01,90,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2025-12-01,93,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-01-01,93,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-02-01,81,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-03-01,90,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-04-01,82,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-05-01,94,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-06-01,94,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-07-01,94,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-08-01,93,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-09-01,93,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-10-01,91,green,Others
+acc_0088,Lopez & Williams Comfort Systems,Mid-Market,2026-11-01,97,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2025-12-01,92,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-01-01,91,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-02-01,94,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-03-01,98,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-04-01,96,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-05-01,99,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-06-01,97,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-07-01,95,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-08-01,97,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-09-01,91,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-10-01,95,green,Others
+acc_0089,Skinner & Hernandez Property Maintenance Co.,Mid-Market,2026-11-01,93,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2025-12-01,97,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-01-01,92,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-02-01,98,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-03-01,99,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-04-01,97,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-05-01,98,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-06-01,97,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-07-01,94,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-08-01,97,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-09-01,94,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-10-01,97,green,Others
+acc_0090,Tri-County Utility Services Inc.,Mid-Market,2026-11-01,98,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2025-12-01,94,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-01-01,92,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-02-01,96,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-03-01,93,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-04-01,95,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-05-01,85,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-06-01,90,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-07-01,89,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-08-01,91,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-09-01,90,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-10-01,94,green,Others
+acc_0091,Metro Clinical Engineering Co.,SMB,2026-11-01,94,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2025-12-01,95,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-01-01,94,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-02-01,95,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-03-01,98,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-04-01,98,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-05-01,98,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-06-01,100,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-07-01,98,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-08-01,95,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-09-01,92,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-10-01,87,green,Others
+acc_0092,Hicks Alarm & Monitoring,Enterprise,2026-11-01,93,green,Others
+acc_0093,Barnett Power Services,Enterprise,2025-12-01,93,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-01-01,92,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-02-01,90,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-03-01,93,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-04-01,94,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-05-01,93,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-06-01,91,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-07-01,90,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-08-01,91,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-09-01,90,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-10-01,92,green,Others
+acc_0093,Barnett Power Services,Enterprise,2026-11-01,91,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2025-12-01,94,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-01-01,96,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-02-01,91,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-03-01,92,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-04-01,95,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-05-01,95,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-06-01,96,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-07-01,94,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-08-01,93,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-09-01,91,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-10-01,89,green,Others
+acc_0094,Brightpath Imaging Service,Mid-Market,2026-11-01,92,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2025-12-01,87,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-01-01,93,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-02-01,83,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-03-01,83,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-04-01,83,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-05-01,92,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-06-01,92,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-07-01,94,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-08-01,93,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-09-01,94,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-10-01,94,green,Others
+acc_0095,Mahoney Fiber Services,SMB,2026-11-01,93,green,Others
+acc_0097,Washington Utility Services,Enterprise,2025-12-01,87,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-01-01,94,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-02-01,96,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-03-01,99,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-04-01,94,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-05-01,100,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-06-01,97,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-07-01,97,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-08-01,93,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-09-01,94,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-10-01,100,green,Others
+acc_0097,Washington Utility Services,Enterprise,2026-11-01,97,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2025-12-01,88,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-01-01,84,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-02-01,81,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-03-01,79,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-04-01,72,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-05-01,82,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-06-01,83,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-07-01,82,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-08-01,88,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-09-01,85,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-10-01,86,green,Others
+acc_0098,Copperfield Vertical Transport,SMB,2026-11-01,83,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2025-12-01,100,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-01-01,100,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-02-01,98,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-03-01,100,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-04-01,84,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-05-01,95,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-06-01,95,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-07-01,98,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-08-01,100,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-09-01,98,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-10-01,96,green,Others
+acc_0099,Redline Integrated Security,Mid-Market,2026-11-01,96,green,Others
+acc_0100,Shields Line Contractors,SMB,2025-12-01,100,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-01-01,96,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-02-01,94,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-03-01,96,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-04-01,100,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-05-01,100,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-06-01,95,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-07-01,100,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-08-01,96,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-09-01,100,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-10-01,95,green,Others
+acc_0100,Shields Line Contractors,SMB,2026-11-01,100,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2025-12-01,94,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-01-01,85,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-02-01,85,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-03-01,85,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-04-01,89,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-05-01,94,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-06-01,93,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-07-01,95,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-08-01,93,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-09-01,89,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-10-01,93,green,Others
+acc_0101,Huerta & Lane Mechanical Group,SMB,2026-11-01,95,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2025-12-01,98,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-01-01,82,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-02-01,86,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-03-01,87,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-04-01,93,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-05-01,93,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-06-01,93,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-07-01,94,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-08-01,96,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-09-01,96,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-10-01,97,green,Others
+acc_0102,Coleman & Williams Comfort Systems,Enterprise,2026-11-01,87,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2025-12-01,94,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-01-01,93,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-02-01,100,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-03-01,90,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-04-01,95,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-05-01,89,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-06-01,94,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-07-01,93,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-08-01,88,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-09-01,88,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-10-01,88,green,Others
+acc_0103,Moore Security Inc.,Enterprise,2026-11-01,100,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2025-12-01,89,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-01-01,87,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-02-01,93,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-03-01,89,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-04-01,92,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-05-01,91,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-06-01,92,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-07-01,93,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-08-01,93,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-09-01,94,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-10-01,87,green,Others
+acc_0106,Wagner & Hill Vertical Transport,Mid-Market,2026-11-01,83,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2025-12-01,92,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-01-01,88,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-02-01,94,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-03-01,90,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-04-01,91,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-05-01,90,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-06-01,95,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-07-01,90,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-08-01,93,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-09-01,93,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-10-01,94,green,Others
+acc_0108,Lakeshore Vertical Transport Co.,SMB,2026-11-01,92,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2025-12-01,93,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-01-01,98,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-02-01,90,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-03-01,98,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-04-01,97,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-05-01,94,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-06-01,96,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-07-01,92,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-08-01,99,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-09-01,97,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-10-01,98,green,Others
+acc_0109,Rodriguez & Williams Plumbing & HVAC Group,Mid-Market,2026-11-01,92,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2025-12-01,82,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-01-01,84,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-02-01,78,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-03-01,86,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-04-01,86,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-05-01,85,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-06-01,85,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-07-01,88,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-08-01,80,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-09-01,89,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-10-01,84,green,Others
+acc_0110,Oakridge Vertical Transport LLC,Mid-Market,2026-11-01,91,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2025-12-01,97,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-01-01,96,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-02-01,98,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-03-01,97,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-04-01,87,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-05-01,93,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-06-01,98,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-07-01,98,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-08-01,98,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-09-01,92,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-10-01,91,green,Others
+acc_0112,Lawson Imaging Service,Mid-Market,2026-11-01,91,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2025-12-01,100,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-01-01,96,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-02-01,92,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-03-01,86,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-04-01,96,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-05-01,99,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-06-01,99,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-07-01,99,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-08-01,100,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-09-01,100,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-10-01,100,green,Others
+acc_0113,Granite Clinical Engineering Co.,Mid-Market,2026-11-01,96,green,Others
+acc_0115,Summit Mechanical,SMB,2025-12-01,89,green,Others
+acc_0115,Summit Mechanical,SMB,2026-01-01,88,green,Others
+acc_0115,Summit Mechanical,SMB,2026-02-01,91,green,Others
+acc_0115,Summit Mechanical,SMB,2026-03-01,91,green,Others
+acc_0115,Summit Mechanical,SMB,2026-04-01,86,green,Others
+acc_0115,Summit Mechanical,SMB,2026-05-01,92,green,Others
+acc_0115,Summit Mechanical,SMB,2026-06-01,84,green,Others
+acc_0115,Summit Mechanical,SMB,2026-07-01,91,green,Others
+acc_0115,Summit Mechanical,SMB,2026-08-01,84,green,Others
+acc_0115,Summit Mechanical,SMB,2026-09-01,91,green,Others
+acc_0115,Summit Mechanical,SMB,2026-10-01,84,green,Others
+acc_0115,Summit Mechanical,SMB,2026-11-01,84,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2025-12-01,93,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-01-01,91,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-02-01,93,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-03-01,93,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-04-01,93,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-05-01,89,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-06-01,89,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-07-01,92,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-08-01,92,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-09-01,93,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-10-01,91,green,Others
+acc_0116,Bluewater Vertical Transport,SMB,2026-11-01,93,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2025-12-01,90,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-01-01,93,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-02-01,93,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-03-01,93,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-04-01,94,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-05-01,88,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-06-01,81,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-07-01,89,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-08-01,93,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-09-01,94,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-10-01,92,green,Others
+acc_0117,Evans & Richardson Comfort Systems,SMB,2026-11-01,87,green,Others
+acc_0120,Johnson Lift Services,SMB,2025-12-01,86,green,Others
+acc_0120,Johnson Lift Services,SMB,2026-01-01,65,yellow,Others
+acc_0120,Johnson Lift Services,SMB,2026-02-01,74,green,Others
+acc_0120,Johnson Lift Services,SMB,2026-03-01,75,green,Others
+acc_0120,Johnson Lift Services,SMB,2026-04-01,87,green,Others
+acc_0120,Johnson Lift Services,SMB,2026-05-01,84,green,Others
+acc_0120,Johnson Lift Services,SMB,2026-06-01,84,green,Others
+acc_0120,Johnson Lift Services,SMB,2026-07-01,80,green,Others
+acc_0120,Johnson Lift Services,SMB,2026-08-01,80,green,Others
+acc_0120,Johnson Lift Services,SMB,2026-09-01,80,green,Others
+acc_0120,Johnson Lift Services,SMB,2026-10-01,87,green,Others
+acc_0120,Johnson Lift Services,SMB,2026-11-01,83,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2025-12-01,90,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-01-01,90,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-02-01,87,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-03-01,88,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-04-01,93,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-05-01,88,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-06-01,80,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-07-01,82,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-08-01,90,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-09-01,93,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-10-01,93,green,Others
+acc_0122,Turner Alarm & Monitoring Group,Mid-Market,2026-11-01,89,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2025-12-01,92,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-01-01,84,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-02-01,90,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-03-01,88,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-04-01,90,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-05-01,89,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-06-01,94,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-07-01,94,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-08-01,94,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-09-01,96,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-10-01,87,green,Others
+acc_0123,Keystone Clinical Engineering,SMB,2026-11-01,93,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2025-12-01,78,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-01-01,87,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-02-01,90,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-03-01,89,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-04-01,93,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-05-01,94,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-06-01,91,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-07-01,87,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-08-01,85,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-09-01,90,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-10-01,89,green,Others
+acc_0124,Coastal Alarm & Monitoring,Enterprise,2026-11-01,95,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2025-12-01,100,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-01-01,99,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-02-01,99,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-03-01,96,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-04-01,90,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-05-01,94,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-06-01,99,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-07-01,98,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-08-01,99,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-09-01,95,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-10-01,96,green,Others
+acc_0127,Tyler Medical Systems Service LLC,Enterprise,2026-11-01,94,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2025-12-01,95,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-01-01,98,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-02-01,96,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-03-01,96,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-04-01,99,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-05-01,99,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-06-01,95,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-07-01,90,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-08-01,98,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-09-01,91,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-10-01,98,green,Others
+acc_0128,Moran Facilities Group,Mid-Market,2026-11-01,97,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2025-12-01,100,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-01-01,100,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-02-01,100,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-03-01,100,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-04-01,99,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-05-01,99,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-06-01,97,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-07-01,99,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-08-01,100,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-09-01,100,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-10-01,94,green,Others
+acc_0129,Keystone Security LLC,Mid-Market,2026-11-01,100,green,Others
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2025-12-01,98,green,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-01-01,100,green,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-02-01,100,green,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-03-01,100,green,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-04-01,100,green,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-05-01,100,green,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-06-01,100,green,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-07-01,98,green,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-08-01,97,green,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-09-01,83,green,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-10-01,41,red,Red today
+acc_0130,Ironwood Alarm & Monitoring,Mid-Market,2026-11-01,20,red,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2025-12-01,88,green,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-01-01,77,green,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-02-01,91,green,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-03-01,82,green,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-04-01,86,green,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-05-01,87,green,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-06-01,89,green,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-07-01,92,green,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-08-01,91,green,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-09-01,63,yellow,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-10-01,38,red,Red today
+acc_0132,Coastal Facilities Group,Mid-Market,2026-11-01,7,red,Red today
+acc_0133,Lewis Clinical Engineering,Mid-Market,2025-12-01,91,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-01-01,90,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-02-01,91,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-03-01,83,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-04-01,90,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-05-01,83,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-06-01,91,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-07-01,81,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-08-01,84,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-09-01,85,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-10-01,91,green,Others
+acc_0133,Lewis Clinical Engineering,Mid-Market,2026-11-01,86,green,Others
+acc_0134,Morgan Elevator,SMB,2025-12-01,90,green,Others
+acc_0134,Morgan Elevator,SMB,2026-01-01,91,green,Others
+acc_0134,Morgan Elevator,SMB,2026-02-01,93,green,Others
+acc_0134,Morgan Elevator,SMB,2026-03-01,92,green,Others
+acc_0134,Morgan Elevator,SMB,2026-04-01,93,green,Others
+acc_0134,Morgan Elevator,SMB,2026-05-01,92,green,Others
+acc_0134,Morgan Elevator,SMB,2026-06-01,92,green,Others
+acc_0134,Morgan Elevator,SMB,2026-07-01,93,green,Others
+acc_0134,Morgan Elevator,SMB,2026-08-01,93,green,Others
+acc_0134,Morgan Elevator,SMB,2026-09-01,94,green,Others
+acc_0134,Morgan Elevator,SMB,2026-10-01,83,green,Others
+acc_0134,Morgan Elevator,SMB,2026-11-01,86,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2025-12-01,81,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-01-01,80,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-02-01,81,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-03-01,85,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-04-01,88,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-05-01,84,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-06-01,87,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-07-01,82,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-08-01,74,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-09-01,82,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-10-01,82,green,Others
+acc_0135,Lakeshore Comfort Systems Inc.,SMB,2026-11-01,88,green,Others
+acc_0136,Lester Property Maintenance,SMB,2025-12-01,92,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-01-01,91,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-02-01,90,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-03-01,90,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-04-01,74,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-05-01,79,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-06-01,82,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-07-01,82,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-08-01,90,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-09-01,92,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-10-01,91,green,Others
+acc_0136,Lester Property Maintenance,SMB,2026-11-01,91,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2025-12-01,90,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-01-01,94,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-02-01,90,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-03-01,96,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-04-01,96,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-05-01,99,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-06-01,98,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-07-01,100,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-08-01,98,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-09-01,100,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-10-01,99,green,Others
+acc_0137,Collins Facilities Group Group,Enterprise,2026-11-01,92,green,Others
+acc_0138,Jimenez Mechanical,Enterprise,2025-12-01,97,green,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-01-01,97,green,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-02-01,94,green,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-03-01,88,green,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-04-01,94,green,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-05-01,93,green,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-06-01,97,green,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-07-01,97,green,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-08-01,98,green,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-09-01,61,yellow,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-10-01,37,red,Red today
+acc_0138,Jimenez Mechanical,Enterprise,2026-11-01,20,red,Red today
+acc_0139,Westbrook Mechanical,SMB,2025-12-01,94,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-01-01,92,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-02-01,93,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-03-01,88,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-04-01,94,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-05-01,95,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-06-01,94,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-07-01,93,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-08-01,94,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-09-01,89,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-10-01,95,green,Others
+acc_0139,Westbrook Mechanical,SMB,2026-11-01,96,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2025-12-01,92,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-01-01,92,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-02-01,86,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-03-01,95,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-04-01,94,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-05-01,92,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-06-01,95,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-07-01,94,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-08-01,95,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-09-01,95,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-10-01,92,green,Others
+acc_0140,Summit Property Maintenance,Mid-Market,2026-11-01,95,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2025-12-01,81,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-01-01,84,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-02-01,78,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-03-01,83,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-04-01,78,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-05-01,83,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-06-01,82,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-07-01,86,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-08-01,79,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-09-01,85,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-10-01,82,green,Others
+acc_0141,Bates Alarm & Monitoring Inc.,Mid-Market,2026-11-01,82,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2025-12-01,100,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-01-01,96,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-02-01,96,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-03-01,92,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-04-01,100,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-05-01,100,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-06-01,99,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-07-01,100,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-08-01,92,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-09-01,94,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-10-01,95,green,Others
+acc_0143,Patriot Imaging Service,Mid-Market,2026-11-01,99,green,Others
+acc_0145,Keystone Mechanical,SMB,2025-12-01,83,green,Red today
+acc_0145,Keystone Mechanical,SMB,2026-01-01,82,green,Red today
+acc_0145,Keystone Mechanical,SMB,2026-02-01,78,green,Red today
+acc_0145,Keystone Mechanical,SMB,2026-03-01,83,green,Red today
+acc_0145,Keystone Mechanical,SMB,2026-04-01,82,green,Red today
+acc_0145,Keystone Mechanical,SMB,2026-05-01,83,green,Red today
+acc_0145,Keystone Mechanical,SMB,2026-06-01,83,green,Red today
+acc_0145,Keystone Mechanical,SMB,2026-07-01,83,green,Red today
+acc_0145,Keystone Mechanical,SMB,2026-08-01,73,green,Red today
+acc_0145,Keystone Mechanical,SMB,2026-09-01,52,yellow,Red today
+acc_0145,Keystone Mechanical,SMB,2026-10-01,25,red,Red today
+acc_0145,Keystone Mechanical,SMB,2026-11-01,6,red,Red today
+acc_0146,Hicks Security Group,Enterprise,2025-12-01,82,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-01-01,95,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-02-01,90,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-03-01,93,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-04-01,99,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-05-01,100,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-06-01,98,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-07-01,100,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-08-01,99,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-09-01,98,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-10-01,87,green,Others
+acc_0146,Hicks Security Group,Enterprise,2026-11-01,93,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2025-12-01,78,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-01-01,84,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-02-01,86,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-03-01,94,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-04-01,93,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-05-01,96,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-06-01,92,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-07-01,87,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-08-01,94,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-09-01,87,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-10-01,88,green,Others
+acc_0147,Keystone Facilities Group,Enterprise,2026-11-01,89,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2025-12-01,83,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-01-01,83,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-02-01,84,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-03-01,84,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-04-01,83,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-05-01,83,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-06-01,83,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-07-01,83,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-08-01,83,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-09-01,87,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-10-01,80,green,Others
+acc_0148,Keller Fire & Safety,Mid-Market,2026-11-01,80,green,Others
+acc_0149,Collins Integrated Security,SMB,2025-12-01,96,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-01-01,95,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-02-01,91,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-03-01,98,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-04-01,90,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-05-01,95,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-06-01,96,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-07-01,91,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-08-01,95,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-09-01,91,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-10-01,98,green,Others
+acc_0149,Collins Integrated Security,SMB,2026-11-01,96,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2025-12-01,89,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-01-01,89,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-02-01,85,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-03-01,88,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-04-01,86,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-05-01,84,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-06-01,72,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-07-01,85,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-08-01,78,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-09-01,87,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-10-01,86,green,Others
+acc_0154,Oakridge Integrated Security,SMB,2026-11-01,91,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2025-12-01,88,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-01-01,85,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-02-01,85,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-03-01,96,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-04-01,94,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-05-01,94,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-06-01,96,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-07-01,88,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-08-01,88,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-09-01,86,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-10-01,100,green,Others
+acc_0155,Brightpath Comfort Systems,Enterprise,2026-11-01,100,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2025-12-01,87,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-01-01,85,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-02-01,80,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-03-01,91,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-04-01,89,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-05-01,91,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-06-01,92,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-07-01,90,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-08-01,83,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-09-01,90,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-10-01,85,green,Others
+acc_0156,Redline Property Maintenance,Mid-Market,2026-11-01,90,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2025-12-01,89,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-01-01,90,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-02-01,98,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-03-01,98,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-04-01,99,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-05-01,98,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-06-01,99,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-07-01,95,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-08-01,97,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-09-01,95,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-10-01,95,green,Others
+acc_0158,Tri-County Plumbing & HVAC,Enterprise,2026-11-01,90,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2025-12-01,95,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-01-01,96,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-02-01,98,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-03-01,98,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-04-01,98,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-05-01,88,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-06-01,88,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-07-01,88,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-08-01,93,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-09-01,92,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-10-01,92,green,Others
+acc_0159,Scott & Goodwin Comfort Systems,Enterprise,2026-11-01,90,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2025-12-01,90,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-01-01,90,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-02-01,82,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-03-01,87,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-04-01,92,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-05-01,85,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-06-01,86,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-07-01,76,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-08-01,82,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-09-01,85,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-10-01,81,green,Others
+acc_0160,Summit Comfort Systems,Enterprise,2026-11-01,79,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2025-12-01,95,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-01-01,94,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-02-01,99,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-03-01,100,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-04-01,100,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-05-01,99,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-06-01,99,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-07-01,100,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-08-01,100,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-09-01,99,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-10-01,93,green,Others
+acc_0161,Carroll & Gonzalez Power Services,Mid-Market,2026-11-01,100,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2025-12-01,88,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-01-01,93,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-02-01,92,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-03-01,95,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-04-01,98,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-05-01,91,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-06-01,93,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-07-01,85,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-08-01,91,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-09-01,92,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-10-01,92,green,Others
+acc_0163,United Vertical Transport,Mid-Market,2026-11-01,92,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2025-12-01,100,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-01-01,91,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-02-01,91,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-03-01,85,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-04-01,85,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-05-01,93,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-06-01,99,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-07-01,93,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-08-01,87,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-09-01,79,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-10-01,93,green,Others
+acc_0164,Berry & Cooley Energy Services,Enterprise,2026-11-01,96,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2025-12-01,80,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-01-01,81,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-02-01,88,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-03-01,88,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-04-01,87,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-05-01,90,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-06-01,90,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-07-01,88,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-08-01,91,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-09-01,88,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-10-01,87,green,Others
+acc_0165,Williams Line Contractors,Mid-Market,2026-11-01,89,green,Others
+acc_0167,Redline Lift Services Group,SMB,2025-12-01,98,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-01-01,100,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-02-01,100,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-03-01,100,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-04-01,96,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-05-01,93,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-06-01,94,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-07-01,96,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-08-01,99,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-09-01,96,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-10-01,99,green,Others
+acc_0167,Redline Lift Services Group,SMB,2026-11-01,100,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2025-12-01,90,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-01-01,92,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-02-01,85,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-03-01,84,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-04-01,87,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-05-01,89,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-06-01,85,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-07-01,88,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-08-01,87,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-09-01,92,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-10-01,88,green,Others
+acc_0168,Johnson Telecom Contractors Inc.,Enterprise,2026-11-01,89,green,Others
+acc_0169,Garcia Security,SMB,2025-12-01,92,green,Others
+acc_0169,Garcia Security,SMB,2026-01-01,94,green,Others
+acc_0169,Garcia Security,SMB,2026-02-01,92,green,Others
+acc_0169,Garcia Security,SMB,2026-03-01,93,green,Others
+acc_0169,Garcia Security,SMB,2026-04-01,94,green,Others
+acc_0169,Garcia Security,SMB,2026-05-01,94,green,Others
+acc_0169,Garcia Security,SMB,2026-06-01,94,green,Others
+acc_0169,Garcia Security,SMB,2026-07-01,92,green,Others
+acc_0169,Garcia Security,SMB,2026-08-01,94,green,Others
+acc_0169,Garcia Security,SMB,2026-09-01,92,green,Others
+acc_0169,Garcia Security,SMB,2026-10-01,93,green,Others
+acc_0169,Garcia Security,SMB,2026-11-01,87,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2025-12-01,98,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-01-01,97,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-02-01,100,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-03-01,100,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-04-01,100,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-05-01,100,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-06-01,99,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-07-01,97,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-08-01,100,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-09-01,100,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-10-01,100,green,Others
+acc_0170,Johnson & Pierce Fiber Services,Mid-Market,2026-11-01,100,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2025-12-01,99,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-01-01,96,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-02-01,96,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-03-01,88,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-04-01,86,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-05-01,80,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-06-01,83,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-07-01,81,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-08-01,96,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-09-01,96,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-10-01,96,green,Others
+acc_0171,Simpson & Riddle Security,Enterprise,2026-11-01,95,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2025-12-01,89,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-01-01,89,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-02-01,90,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-03-01,91,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-04-01,83,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-05-01,79,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-06-01,80,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-07-01,86,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-08-01,81,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-09-01,80,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-10-01,92,green,Others
+acc_0172,Porter Facilities Group Co.,Mid-Market,2026-11-01,81,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2025-12-01,100,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-01-01,100,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-02-01,100,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-03-01,100,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-04-01,100,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-05-01,100,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-06-01,96,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-07-01,93,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-08-01,96,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-09-01,98,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-10-01,96,green,Others
+acc_0174,Turner & Hooper Fire & Safety,Enterprise,2026-11-01,95,green,Others
+acc_0175,Brightpath Elevator,SMB,2025-12-01,93,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-01-01,92,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-02-01,92,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-03-01,93,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-04-01,93,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-05-01,91,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-06-01,92,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-07-01,91,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-08-01,92,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-09-01,90,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-10-01,92,green,Others
+acc_0175,Brightpath Elevator,SMB,2026-11-01,91,green,Others
+acc_0176,Smith Mechanical,SMB,2025-12-01,97,green,Others
+acc_0176,Smith Mechanical,SMB,2026-01-01,100,green,Others
+acc_0176,Smith Mechanical,SMB,2026-02-01,99,green,Others
+acc_0176,Smith Mechanical,SMB,2026-03-01,98,green,Others
+acc_0176,Smith Mechanical,SMB,2026-04-01,86,green,Others
+acc_0176,Smith Mechanical,SMB,2026-05-01,98,green,Others
+acc_0176,Smith Mechanical,SMB,2026-06-01,100,green,Others
+acc_0176,Smith Mechanical,SMB,2026-07-01,97,green,Others
+acc_0176,Smith Mechanical,SMB,2026-08-01,100,green,Others
+acc_0176,Smith Mechanical,SMB,2026-09-01,100,green,Others
+acc_0176,Smith Mechanical,SMB,2026-10-01,98,green,Others
+acc_0176,Smith Mechanical,SMB,2026-11-01,97,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2025-12-01,87,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-01-01,91,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-02-01,91,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-03-01,90,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-04-01,87,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-05-01,88,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-06-01,86,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-07-01,90,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-08-01,91,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-09-01,91,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-10-01,89,green,Others
+acc_0178,Northgate Network Services Inc.,SMB,2026-11-01,87,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2025-12-01,97,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-01-01,95,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-02-01,98,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-03-01,94,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-04-01,96,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-05-01,95,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-06-01,98,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-07-01,94,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-08-01,94,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-09-01,95,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-10-01,100,green,Others
+acc_0179,Brown Plumbing & HVAC,Mid-Market,2026-11-01,86,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2025-12-01,95,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-01-01,97,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-02-01,95,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-03-01,97,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-04-01,96,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-05-01,96,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-06-01,96,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-07-01,100,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-08-01,98,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-09-01,100,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-10-01,99,green,Others
+acc_0180,Walsh & Smith Comfort Systems,Mid-Market,2026-11-01,92,green,Others
+acc_0184,Beck & Moss Energy Services,Mid-Market,2025-12-01,86,green,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-01-01,86,green,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-02-01,83,green,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-03-01,85,green,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-04-01,89,green,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-05-01,89,green,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-06-01,90,green,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-07-01,88,green,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-08-01,91,green,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-09-01,69,yellow,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-10-01,45,red,Red today
+acc_0184,Beck & Moss Energy Services,Mid-Market,2026-11-01,26,red,Red today
+acc_0185,Benitez Comfort Systems,Mid-Market,2025-12-01,95,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-01-01,96,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-02-01,96,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-03-01,99,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-04-01,98,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-05-01,99,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-06-01,95,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-07-01,99,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-08-01,100,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-09-01,95,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-10-01,99,green,Others
+acc_0185,Benitez Comfort Systems,Mid-Market,2026-11-01,99,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2025-12-01,99,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-01-01,99,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-02-01,97,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-03-01,95,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-04-01,98,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-05-01,94,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-06-01,99,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-07-01,96,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-08-01,95,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-09-01,94,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-10-01,99,green,Others
+acc_0189,Hodges Plumbing & HVAC,Mid-Market,2026-11-01,99,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2025-12-01,92,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-01-01,91,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-02-01,91,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-03-01,92,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-04-01,92,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-05-01,91,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-06-01,91,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-07-01,93,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-08-01,92,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-09-01,90,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-10-01,88,green,Others
+acc_0190,Copperfield Clinical Engineering,SMB,2026-11-01,89,green,Others
+acc_0191,Brock Network Services,SMB,2025-12-01,91,green,Others
+acc_0191,Brock Network Services,SMB,2026-01-01,93,green,Others
+acc_0191,Brock Network Services,SMB,2026-02-01,92,green,Others
+acc_0191,Brock Network Services,SMB,2026-03-01,92,green,Others
+acc_0191,Brock Network Services,SMB,2026-04-01,87,green,Others
+acc_0191,Brock Network Services,SMB,2026-05-01,92,green,Others
+acc_0191,Brock Network Services,SMB,2026-06-01,91,green,Others
+acc_0191,Brock Network Services,SMB,2026-07-01,91,green,Others
+acc_0191,Brock Network Services,SMB,2026-08-01,93,green,Others
+acc_0191,Brock Network Services,SMB,2026-09-01,93,green,Others
+acc_0191,Brock Network Services,SMB,2026-10-01,89,green,Others
+acc_0191,Brock Network Services,SMB,2026-11-01,93,green,Others
+acc_0194,Davis Network Services,Mid-Market,2025-12-01,100,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-01-01,98,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-02-01,90,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-03-01,89,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-04-01,94,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-05-01,93,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-06-01,97,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-07-01,95,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-08-01,97,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-09-01,97,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-10-01,100,green,Others
+acc_0194,Davis Network Services,Mid-Market,2026-11-01,100,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2025-12-01,84,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-01-01,85,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-02-01,85,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-03-01,90,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-04-01,86,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-05-01,87,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-06-01,77,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-07-01,87,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-08-01,83,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-09-01,90,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-10-01,91,green,Others
+acc_0195,Patriot Facility Services,Enterprise,2026-11-01,81,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2025-12-01,98,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-01-01,100,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-02-01,100,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-03-01,100,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-04-01,98,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-05-01,95,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-06-01,97,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-07-01,100,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-08-01,100,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-09-01,100,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-10-01,99,green,Others
+acc_0214,Riverbend Heating & Air,Mid-Market,2026-11-01,97,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2025-12-01,92,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-01-01,81,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-02-01,90,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-03-01,83,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-04-01,89,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-05-01,82,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-06-01,88,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-07-01,87,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-08-01,90,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-09-01,87,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-10-01,90,green,Others
+acc_0215,Patriot Mechanical,Mid-Market,2026-11-01,79,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2025-12-01,97,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-01-01,98,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-02-01,88,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-03-01,94,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-04-01,86,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-05-01,86,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-06-01,90,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-07-01,96,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-08-01,95,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-09-01,97,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-10-01,97,green,Others
+acc_0229,Wilkerson & Bates Security,Mid-Market,2026-11-01,93,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2025-12-01,99,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-01-01,99,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-02-01,100,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-03-01,100,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-04-01,95,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-05-01,98,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-06-01,100,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-07-01,99,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-08-01,100,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-09-01,97,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-10-01,99,green,Others
+acc_0236,Stonebridge Fire & Safety,Mid-Market,2026-11-01,99,green,Others
+acc_0241,Manning Property Maintenance,SMB,2025-12-01,90,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-01-01,88,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-02-01,90,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-03-01,84,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-04-01,85,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-05-01,93,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-06-01,94,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-07-01,93,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-08-01,93,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-09-01,94,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-10-01,93,green,Others
+acc_0241,Manning Property Maintenance,SMB,2026-11-01,94,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2025-12-01,86,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-01-01,96,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-02-01,98,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-03-01,98,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-04-01,94,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-05-01,85,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-06-01,98,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-07-01,94,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-08-01,95,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-09-01,94,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-10-01,97,green,Others
+acc_0246,Jackson Facility Services Co.,Enterprise,2026-11-01,97,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2025-12-01,99,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-01-01,100,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-02-01,100,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-03-01,100,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-04-01,98,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-05-01,97,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-06-01,100,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-07-01,100,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-08-01,100,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-09-01,100,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-10-01,100,green,Others
+acc_0248,Granite Property Maintenance,Mid-Market,2026-11-01,93,green,Others
+acc_0252,Granite Building Services,Mid-Market,2025-12-01,93,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-01-01,96,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-02-01,90,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-03-01,93,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-04-01,86,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-05-01,91,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-06-01,91,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-07-01,96,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-08-01,96,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-09-01,96,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-10-01,88,green,Others
+acc_0252,Granite Building Services,Mid-Market,2026-11-01,81,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2025-12-01,84,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-01-01,90,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-02-01,88,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-03-01,87,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-04-01,89,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-05-01,86,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-06-01,86,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-07-01,86,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-08-01,91,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-09-01,90,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-10-01,92,green,Others
+acc_0253,Pinecrest Comfort Systems,Enterprise,2026-11-01,90,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2025-12-01,100,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-01-01,96,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-02-01,100,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-03-01,100,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-04-01,100,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-05-01,97,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-06-01,100,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-07-01,99,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-08-01,100,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-09-01,96,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-10-01,96,green,Others
+acc_0254,Shepherd Building Services LLC,SMB,2026-11-01,96,green,Others
+acc_0258,Frontier Energy Services,SMB,2025-12-01,87,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-01-01,91,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-02-01,90,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-03-01,91,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-04-01,77,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-05-01,90,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-06-01,82,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-07-01,85,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-08-01,90,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-09-01,90,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-10-01,91,green,Others
+acc_0258,Frontier Energy Services,SMB,2026-11-01,85,green,Others
+acc_0259,York & Peterson Communications,SMB,2025-12-01,93,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-01-01,85,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-02-01,94,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-03-01,93,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-04-01,92,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-05-01,94,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-06-01,93,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-07-01,94,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-08-01,93,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-09-01,93,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-10-01,94,green,Others
+acc_0259,York & Peterson Communications,SMB,2026-11-01,91,green,Others
+acc_0262,Soto Integrated Security,SMB,2025-12-01,92,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-01-01,92,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-02-01,93,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-03-01,85,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-04-01,93,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-05-01,91,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-06-01,86,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-07-01,90,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-08-01,81,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-09-01,88,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-10-01,83,green,Others
+acc_0262,Soto Integrated Security,SMB,2026-11-01,91,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2025-12-01,97,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-01-01,92,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-02-01,92,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-03-01,92,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-04-01,95,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-05-01,86,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-06-01,77,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-07-01,87,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-08-01,96,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-09-01,96,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-10-01,97,green,Others
+acc_0264,Baker Plumbing & HVAC,Enterprise,2026-11-01,93,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2025-12-01,89,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-01-01,98,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-02-01,100,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-03-01,100,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-04-01,96,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-05-01,92,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-06-01,92,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-07-01,96,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-08-01,100,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-09-01,91,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-10-01,88,green,Others
+acc_0267,Ironwood Mechanical,Enterprise,2026-11-01,91,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2025-12-01,90,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-01-01,90,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-02-01,91,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-03-01,90,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-04-01,90,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-05-01,90,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-06-01,91,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-07-01,90,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-08-01,88,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-09-01,90,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-10-01,91,green,Others
+acc_0269,Jones & Foster Power Services Co.,Mid-Market,2026-11-01,91,green,Others
+acc_0275,Oakridge Communications,SMB,2025-12-01,87,green,Others
+acc_0275,Oakridge Communications,SMB,2026-01-01,78,green,Others
+acc_0275,Oakridge Communications,SMB,2026-02-01,83,green,Others
+acc_0275,Oakridge Communications,SMB,2026-03-01,84,green,Others
+acc_0275,Oakridge Communications,SMB,2026-04-01,87,green,Others
+acc_0275,Oakridge Communications,SMB,2026-05-01,79,green,Others
+acc_0275,Oakridge Communications,SMB,2026-06-01,69,yellow,Others
+acc_0275,Oakridge Communications,SMB,2026-07-01,84,green,Others
+acc_0275,Oakridge Communications,SMB,2026-08-01,82,green,Others
+acc_0275,Oakridge Communications,SMB,2026-09-01,85,green,Others
+acc_0275,Oakridge Communications,SMB,2026-10-01,86,green,Others
+acc_0275,Oakridge Communications,SMB,2026-11-01,89,green,Others
+acc_0276,United Security,Mid-Market,2025-12-01,90,green,Others
+acc_0276,United Security,Mid-Market,2026-01-01,90,green,Others
+acc_0276,United Security,Mid-Market,2026-02-01,89,green,Others
+acc_0276,United Security,Mid-Market,2026-03-01,87,green,Others
+acc_0276,United Security,Mid-Market,2026-04-01,88,green,Others
+acc_0276,United Security,Mid-Market,2026-05-01,85,green,Others
+acc_0276,United Security,Mid-Market,2026-06-01,85,green,Others
+acc_0276,United Security,Mid-Market,2026-07-01,81,green,Others
+acc_0276,United Security,Mid-Market,2026-08-01,88,green,Others
+acc_0276,United Security,Mid-Market,2026-09-01,85,green,Others
+acc_0276,United Security,Mid-Market,2026-10-01,89,green,Others
+acc_0276,United Security,Mid-Market,2026-11-01,88,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2025-12-01,94,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-01-01,99,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-02-01,98,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-03-01,99,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-04-01,93,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-05-01,95,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-06-01,96,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-07-01,91,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-08-01,90,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-09-01,96,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-10-01,100,green,Others
+acc_0282,Riley Comfort Systems,Enterprise,2026-11-01,97,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2025-12-01,96,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-01-01,95,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-02-01,91,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-03-01,78,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-04-01,77,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-05-01,75,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-06-01,93,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-07-01,92,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-08-01,88,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-09-01,82,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-10-01,86,green,Others
+acc_0289,Patriot Property Maintenance,Enterprise,2026-11-01,89,green,Others
+acc_0292,Duncan Integrated Security,SMB,2025-12-01,84,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-01-01,88,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-02-01,91,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-03-01,85,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-04-01,84,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-05-01,79,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-06-01,84,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-07-01,92,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-08-01,87,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-09-01,89,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-10-01,86,green,Others
+acc_0292,Duncan Integrated Security,SMB,2026-11-01,89,green,Others
+acc_0294,Copperfield Biomedical,SMB,2025-12-01,95,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-01-01,93,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-02-01,95,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-03-01,94,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-04-01,91,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-05-01,85,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-06-01,85,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-07-01,82,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-08-01,93,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-09-01,93,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-10-01,94,green,Others
+acc_0294,Copperfield Biomedical,SMB,2026-11-01,93,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2025-12-01,100,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-01-01,96,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-02-01,95,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-03-01,100,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-04-01,100,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-05-01,100,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-06-01,93,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-07-01,97,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-08-01,92,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-09-01,94,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-10-01,95,green,Others
+acc_0296,Westbrook Alarm & Monitoring Inc.,SMB,2026-11-01,92,green,Others
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,2026-02-01,70,green,Others
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,2026-03-01,83,green,Others
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,2026-04-01,92,green,Others
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,2026-05-01,96,green,Others
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,2026-06-01,98,green,Others
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,2026-07-01,96,green,Others
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,2026-08-01,90,green,Others
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,2026-09-01,86,green,Others
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,2026-10-01,92,green,Others
+acc_0298,Lopez & Hodge Plumbing & HVAC,Enterprise,2026-11-01,85,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2025-12-01,93,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-01-01,94,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-02-01,93,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-03-01,94,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-04-01,92,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-05-01,91,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-06-01,90,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-07-01,93,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-08-01,94,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-09-01,95,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-10-01,94,green,Others
+acc_0301,Rivers Property Maintenance,SMB,2026-11-01,94,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2025-12-01,94,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-01-01,88,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-02-01,88,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-03-01,93,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-04-01,94,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-05-01,91,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-06-01,86,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-07-01,93,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-08-01,89,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-09-01,87,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-10-01,87,green,Others
+acc_0304,Reed & Davis Line Contractors,SMB,2026-11-01,85,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2025-12-01,89,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-01-01,94,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-02-01,95,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-03-01,96,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-04-01,100,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-05-01,100,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-06-01,100,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-07-01,89,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-08-01,84,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-09-01,86,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-10-01,96,green,Others
+acc_0311,Lewis Climate Services,Enterprise,2026-11-01,99,green,Others
+acc_0314,Salas Elevator,Mid-Market,2025-12-01,85,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-01-01,91,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-02-01,92,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-03-01,93,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-04-01,96,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-05-01,93,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-06-01,91,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-07-01,95,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-08-01,97,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-09-01,85,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-10-01,90,green,Others
+acc_0314,Salas Elevator,Mid-Market,2026-11-01,96,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2025-12-01,96,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-01-01,92,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-02-01,92,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-03-01,96,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-04-01,100,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-05-01,100,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-06-01,100,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-07-01,100,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-08-01,98,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-09-01,97,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-10-01,95,green,Others
+acc_0318,Metro Fire & Safety Inc.,Mid-Market,2026-11-01,98,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2025-12-01,76,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-01-01,95,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-02-01,100,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-03-01,100,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-04-01,100,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-05-01,100,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-06-01,100,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-07-01,99,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-08-01,99,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-09-01,99,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-10-01,100,green,Others
+acc_0320,Westbrook Heating & Air Group,Mid-Market,2026-11-01,94,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2025-12-01,80,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-01-01,86,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-02-01,87,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-03-01,84,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-04-01,82,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-05-01,73,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-06-01,79,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-07-01,81,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-08-01,84,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-09-01,83,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-10-01,83,green,Others
+acc_0324,Sweeney Vertical Transport,SMB,2026-11-01,81,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2025-12-01,85,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-01-01,92,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-02-01,89,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-03-01,89,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-04-01,90,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-05-01,90,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-06-01,92,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-07-01,89,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-08-01,90,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-09-01,89,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-10-01,86,green,Others
+acc_0326,Pacheco Alarm & Monitoring Co.,Mid-Market,2026-11-01,81,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2025-12-01,91,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-01-01,93,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-02-01,91,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-03-01,91,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-04-01,92,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-05-01,93,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-06-01,81,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-07-01,85,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-08-01,93,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-09-01,91,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-10-01,89,green,Others
+acc_0328,Beard Elevator Co.,Mid-Market,2026-11-01,91,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2025-12-01,72,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-01-01,88,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-02-01,95,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-03-01,100,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-04-01,100,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-05-01,100,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-06-01,100,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-07-01,100,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-08-01,94,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-09-01,95,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-10-01,95,green,Others
+acc_0330,Hill & Anderson Fiber Services Inc.,Enterprise,2026-11-01,95,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2025-12-01,69,yellow,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-01-01,70,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-02-01,75,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-03-01,75,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-04-01,87,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-05-01,87,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-06-01,74,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-07-01,87,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-08-01,83,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-09-01,75,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-10-01,80,green,Others
+acc_0340,Eaton & Diaz Climate Services,Mid-Market,2026-11-01,80,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2025-12-01,79,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-01-01,88,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-02-01,88,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-03-01,91,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-04-01,85,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-05-01,92,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-06-01,78,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-07-01,86,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-08-01,86,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-09-01,89,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-10-01,91,green,Others
+acc_0341,Chapman Building Services Co.,Mid-Market,2026-11-01,91,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2025-12-01,68,yellow,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-01-01,77,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-02-01,94,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-03-01,93,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-04-01,93,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-05-01,93,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-06-01,93,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-07-01,94,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-08-01,94,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-09-01,93,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-10-01,93,green,Others
+acc_0342,Frontier Clinical Engineering LLC,SMB,2026-11-01,91,green,Others
+acc_0343,Bluewater Facility Services,SMB,2025-12-01,83,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-01-01,89,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-02-01,93,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-03-01,93,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-04-01,92,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-05-01,93,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-06-01,93,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-07-01,93,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-08-01,93,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-09-01,90,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-10-01,93,green,Others
+acc_0343,Bluewater Facility Services,SMB,2026-11-01,90,green,Others
+acc_0345,Jones Network Services Co.,SMB,2025-12-01,77,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-01-01,84,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-02-01,83,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-03-01,82,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-04-01,81,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-05-01,84,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-06-01,81,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-07-01,78,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-08-01,78,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-09-01,82,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-10-01,79,green,Others
+acc_0345,Jones Network Services Co.,SMB,2026-11-01,84,green,Others
+acc_0346,West Telecom Contractors,SMB,2025-12-01,77,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-01-01,85,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-02-01,82,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-03-01,81,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-04-01,85,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-05-01,79,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-06-01,75,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-07-01,81,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-08-01,74,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-09-01,78,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-10-01,79,green,Others
+acc_0346,West Telecom Contractors,SMB,2026-11-01,85,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2025-12-01,85,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-01-01,95,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-02-01,100,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-03-01,95,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-04-01,96,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-05-01,92,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-06-01,99,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-07-01,100,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-08-01,99,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-09-01,100,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-10-01,99,green,Others
+acc_0352,Pollard & Contreras Network Services Group,Mid-Market,2026-11-01,94,green,Others
+acc_0354,Miller Plumbing & HVAC,SMB,2025-12-01,66,yellow,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-01-01,74,green,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-02-01,82,green,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-03-01,85,green,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-04-01,91,green,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-05-01,81,green,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-06-01,82,green,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-07-01,80,green,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-08-01,77,green,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-09-01,65,yellow,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-10-01,32,red,Red today
+acc_0354,Miller Plumbing & HVAC,SMB,2026-11-01,14,red,Red today
+acc_0356,Harborview Lift Services,SMB,2025-12-01,60,yellow,Others
+acc_0356,Harborview Lift Services,SMB,2026-01-01,70,green,Others
+acc_0356,Harborview Lift Services,SMB,2026-02-01,77,green,Others
+acc_0356,Harborview Lift Services,SMB,2026-03-01,83,green,Others
+acc_0356,Harborview Lift Services,SMB,2026-04-01,83,green,Others
+acc_0356,Harborview Lift Services,SMB,2026-05-01,81,green,Others
+acc_0356,Harborview Lift Services,SMB,2026-06-01,86,green,Others
+acc_0356,Harborview Lift Services,SMB,2026-07-01,81,green,Others
+acc_0356,Harborview Lift Services,SMB,2026-08-01,78,green,Others
+acc_0356,Harborview Lift Services,SMB,2026-09-01,79,green,Others
+acc_0356,Harborview Lift Services,SMB,2026-10-01,84,green,Others
+acc_0356,Harborview Lift Services,SMB,2026-11-01,79,green,Others
+acc_0357,Silverline Property Maintenance,SMB,2025-12-01,67,yellow,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-01-01,80,green,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-02-01,87,green,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-03-01,90,green,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-04-01,90,green,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-05-01,90,green,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-06-01,91,green,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-07-01,93,green,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-08-01,90,green,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-09-01,67,yellow,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-10-01,37,red,Red today
+acc_0357,Silverline Property Maintenance,SMB,2026-11-01,19,red,Red today
+acc_0359,Perry & White Facility Services,Mid-Market,2025-12-01,71,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-01-01,82,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-02-01,90,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-03-01,94,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-04-01,95,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-05-01,96,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-06-01,95,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-07-01,98,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-08-01,96,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-09-01,96,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-10-01,97,green,Others
+acc_0359,Perry & White Facility Services,Mid-Market,2026-11-01,97,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-01-01,75,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-02-01,87,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-03-01,95,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-04-01,100,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-05-01,100,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-06-01,100,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-07-01,100,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-08-01,100,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-09-01,100,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-10-01,100,green,Others
+acc_0360,Romero Lift Services,Mid-Market,2026-11-01,100,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2025-12-01,84,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-01-01,89,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-02-01,93,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-03-01,92,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-04-01,96,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-05-01,88,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-06-01,88,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-07-01,88,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-08-01,87,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-09-01,87,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-10-01,74,green,Others
+acc_0361,Hester & Campbell Climate Services,Mid-Market,2026-11-01,88,green,Others
+acc_0363,Le & Garcia Facility Services LLC,SMB,2025-12-01,69,yellow,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-01-01,78,green,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-02-01,88,green,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-03-01,88,green,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-04-01,92,green,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-05-01,88,green,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-06-01,88,green,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-07-01,88,green,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-08-01,90,green,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-09-01,69,yellow,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-10-01,38,red,Red today
+acc_0363,Le & Garcia Facility Services LLC,SMB,2026-11-01,19,red,Red today
+acc_0364,Morris Comfort Systems,Mid-Market,2025-12-01,71,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-01-01,85,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-02-01,93,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-03-01,96,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-04-01,92,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-05-01,90,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-06-01,94,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-07-01,93,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-08-01,97,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-09-01,93,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-10-01,95,green,Others
+acc_0364,Morris Comfort Systems,Mid-Market,2026-11-01,92,green,Others
+acc_0365,Cedar Facility Services,SMB,2025-12-01,73,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-01-01,84,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-02-01,95,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-03-01,95,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-04-01,97,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-05-01,98,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-06-01,99,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-07-01,95,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-08-01,98,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-09-01,95,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-10-01,94,green,Others
+acc_0365,Cedar Facility Services,SMB,2026-11-01,99,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2025-12-01,70,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-01-01,81,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-02-01,91,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-03-01,97,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-04-01,95,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-05-01,96,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-06-01,94,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-07-01,97,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-08-01,93,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-09-01,92,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-10-01,90,green,Others
+acc_0370,Harborview Facilities Group,Mid-Market,2026-11-01,99,green,Others
+acc_0371,Park & Kaufman Fire & Safety,Enterprise,2026-04-01,75,green,Others
+acc_0371,Park & Kaufman Fire & Safety,Enterprise,2026-05-01,90,green,Others
+acc_0371,Park & Kaufman Fire & Safety,Enterprise,2026-06-01,92,green,Others
+acc_0371,Park & Kaufman Fire & Safety,Enterprise,2026-07-01,95,green,Others
+acc_0371,Park & Kaufman Fire & Safety,Enterprise,2026-08-01,95,green,Others
+acc_0371,Park & Kaufman Fire & Safety,Enterprise,2026-09-01,99,green,Others
+acc_0371,Park & Kaufman Fire & Safety,Enterprise,2026-10-01,100,green,Others
+acc_0371,Park & Kaufman Fire & Safety,Enterprise,2026-11-01,98,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2025-12-01,76,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-01-01,91,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-02-01,98,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-03-01,100,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-04-01,100,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-05-01,100,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-06-01,100,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-07-01,100,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-08-01,99,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-09-01,100,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-10-01,100,green,Others
+acc_0376,Dunn & Spencer Comfort Systems,SMB,2026-11-01,100,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-01-01,71,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-02-01,85,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-03-01,90,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-04-01,95,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-05-01,98,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-06-01,91,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-07-01,96,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-08-01,93,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-09-01,84,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-10-01,92,green,Others
+acc_0382,Keystone Heating & Air,Mid-Market,2026-11-01,91,green,Others
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,2026-02-01,62,yellow,Others
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,2026-03-01,73,green,Others
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,2026-04-01,78,green,Others
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,2026-05-01,83,green,Others
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,2026-06-01,82,green,Others
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,2026-07-01,80,green,Others
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,2026-08-01,81,green,Others
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,2026-09-01,82,green,Others
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,2026-10-01,83,green,Others
+acc_0383,Oakridge Plumbing & HVAC Co.,SMB,2026-11-01,82,green,Others
+acc_0388,Woods Alarm & Monitoring,Enterprise,2026-03-01,76,green,Others
+acc_0388,Woods Alarm & Monitoring,Enterprise,2026-04-01,90,green,Others
+acc_0388,Woods Alarm & Monitoring,Enterprise,2026-05-01,98,green,Others
+acc_0388,Woods Alarm & Monitoring,Enterprise,2026-06-01,98,green,Others
+acc_0388,Woods Alarm & Monitoring,Enterprise,2026-07-01,89,green,Others
+acc_0388,Woods Alarm & Monitoring,Enterprise,2026-08-01,89,green,Others
+acc_0388,Woods Alarm & Monitoring,Enterprise,2026-09-01,91,green,Others
+acc_0388,Woods Alarm & Monitoring,Enterprise,2026-10-01,100,green,Others
+acc_0388,Woods Alarm & Monitoring,Enterprise,2026-11-01,100,green,Others
+acc_0391,Frontier Communications,SMB,2026-02-01,63,yellow,Red today
+acc_0391,Frontier Communications,SMB,2026-03-01,77,green,Red today
+acc_0391,Frontier Communications,SMB,2026-04-01,85,green,Red today
+acc_0391,Frontier Communications,SMB,2026-05-01,89,green,Red today
+acc_0391,Frontier Communications,SMB,2026-06-01,89,green,Red today
+acc_0391,Frontier Communications,SMB,2026-07-01,86,green,Red today
+acc_0391,Frontier Communications,SMB,2026-08-01,86,green,Red today
+acc_0391,Frontier Communications,SMB,2026-09-01,68,yellow,Red today
+acc_0391,Frontier Communications,SMB,2026-10-01,42,red,Red today
+acc_0391,Frontier Communications,SMB,2026-11-01,17,red,Red today
+acc_0392,Brown & Carrillo Facilities Group,Mid-Market,2026-04-01,58,yellow,Others
+acc_0392,Brown & Carrillo Facilities Group,Mid-Market,2026-05-01,72,green,Others
+acc_0392,Brown & Carrillo Facilities Group,Mid-Market,2026-06-01,81,green,Others
+acc_0392,Brown & Carrillo Facilities Group,Mid-Market,2026-07-01,90,green,Others
+acc_0392,Brown & Carrillo Facilities Group,Mid-Market,2026-08-01,90,green,Others
+acc_0392,Brown & Carrillo Facilities Group,Mid-Market,2026-09-01,79,green,Others
+acc_0392,Brown & Carrillo Facilities Group,Mid-Market,2026-10-01,81,green,Others
+acc_0392,Brown & Carrillo Facilities Group,Mid-Market,2026-11-01,78,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2025-12-01,65,yellow,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-01-01,78,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-02-01,87,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-03-01,91,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-04-01,91,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-05-01,89,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-06-01,90,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-07-01,90,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-08-01,90,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-09-01,89,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-10-01,90,green,Others
+acc_0394,Brightpath Medical Systems Service,SMB,2026-11-01,91,green,Others
+acc_0395,Chen & Baker Climate Services,SMB,2026-02-01,65,yellow,Others
+acc_0395,Chen & Baker Climate Services,SMB,2026-03-01,72,green,Others
+acc_0395,Chen & Baker Climate Services,SMB,2026-04-01,80,green,Others
+acc_0395,Chen & Baker Climate Services,SMB,2026-05-01,83,green,Others
+acc_0395,Chen & Baker Climate Services,SMB,2026-06-01,91,green,Others
+acc_0395,Chen & Baker Climate Services,SMB,2026-07-01,91,green,Others
+acc_0395,Chen & Baker Climate Services,SMB,2026-08-01,91,green,Others
+acc_0395,Chen & Baker Climate Services,SMB,2026-09-01,90,green,Others
+acc_0395,Chen & Baker Climate Services,SMB,2026-10-01,91,green,Others
+acc_0395,Chen & Baker Climate Services,SMB,2026-11-01,85,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2025-12-01,69,yellow,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-01-01,85,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-02-01,93,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-03-01,94,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-04-01,94,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-05-01,94,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-06-01,95,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-07-01,94,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-08-01,91,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-09-01,89,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-10-01,93,green,Others
+acc_0396,Butler Fire & Safety Inc.,SMB,2026-11-01,91,green,Others
+acc_0397,Keystone Imaging Service Co.,SMB,2026-02-01,71,green,Others
+acc_0397,Keystone Imaging Service Co.,SMB,2026-03-01,80,green,Others
+acc_0397,Keystone Imaging Service Co.,SMB,2026-04-01,91,green,Others
+acc_0397,Keystone Imaging Service Co.,SMB,2026-05-01,93,green,Others
+acc_0397,Keystone Imaging Service Co.,SMB,2026-06-01,100,green,Others
+acc_0397,Keystone Imaging Service Co.,SMB,2026-07-01,100,green,Others
+acc_0397,Keystone Imaging Service Co.,SMB,2026-08-01,100,green,Others
+acc_0397,Keystone Imaging Service Co.,SMB,2026-09-01,100,green,Others
+acc_0397,Keystone Imaging Service Co.,SMB,2026-10-01,99,green,Others
+acc_0397,Keystone Imaging Service Co.,SMB,2026-11-01,100,green,Others
+acc_0398,Bluewater Elevator,Enterprise,2026-05-01,69,yellow,Others
+acc_0398,Bluewater Elevator,Enterprise,2026-06-01,80,green,Others
+acc_0398,Bluewater Elevator,Enterprise,2026-07-01,84,green,Others
+acc_0398,Bluewater Elevator,Enterprise,2026-08-01,86,green,Others
+acc_0398,Bluewater Elevator,Enterprise,2026-09-01,85,green,Others
+acc_0398,Bluewater Elevator,Enterprise,2026-10-01,90,green,Others
+acc_0398,Bluewater Elevator,Enterprise,2026-11-01,91,green,Others
+acc_0399,Franklin Building Services,Mid-Market,2026-04-01,71,green,Others
+acc_0399,Franklin Building Services,Mid-Market,2026-05-01,80,green,Others
+acc_0399,Franklin Building Services,Mid-Market,2026-06-01,87,green,Others
+acc_0399,Franklin Building Services,Mid-Market,2026-07-01,90,green,Others
+acc_0399,Franklin Building Services,Mid-Market,2026-08-01,90,green,Others
+acc_0399,Franklin Building Services,Mid-Market,2026-09-01,92,green,Others
+acc_0399,Franklin Building Services,Mid-Market,2026-10-01,90,green,Others
+acc_0399,Franklin Building Services,Mid-Market,2026-11-01,92,green,Others
+acc_0400,Summers & Gonzalez Facility Services,Enterprise,2026-07-01,69,yellow,Others
+acc_0400,Summers & Gonzalez Facility Services,Enterprise,2026-08-01,82,green,Others
+acc_0400,Summers & Gonzalez Facility Services,Enterprise,2026-09-01,94,green,Others
+acc_0400,Summers & Gonzalez Facility Services,Enterprise,2026-10-01,99,green,Others
+acc_0400,Summers & Gonzalez Facility Services,Enterprise,2026-11-01,100,green,Others
+acc_0403,Bluewater Medical Systems Service Inc.,SMB,2026-04-01,65,yellow,Others
+acc_0403,Bluewater Medical Systems Service Inc.,SMB,2026-05-01,78,green,Others
+acc_0403,Bluewater Medical Systems Service Inc.,SMB,2026-06-01,87,green,Others
+acc_0403,Bluewater Medical Systems Service Inc.,SMB,2026-07-01,87,green,Others
+acc_0403,Bluewater Medical Systems Service Inc.,SMB,2026-08-01,91,green,Others
+acc_0403,Bluewater Medical Systems Service Inc.,SMB,2026-09-01,91,green,Others
+acc_0403,Bluewater Medical Systems Service Inc.,SMB,2026-10-01,91,green,Others
+acc_0403,Bluewater Medical Systems Service Inc.,SMB,2026-11-01,92,green,Others
+acc_0404,Stone Building Services Inc.,SMB,2026-03-01,78,green,Others
+acc_0404,Stone Building Services Inc.,SMB,2026-04-01,92,green,Others
+acc_0404,Stone Building Services Inc.,SMB,2026-05-01,99,green,Others
+acc_0404,Stone Building Services Inc.,SMB,2026-06-01,100,green,Others
+acc_0404,Stone Building Services Inc.,SMB,2026-07-01,96,green,Others
+acc_0404,Stone Building Services Inc.,SMB,2026-08-01,96,green,Others
+acc_0404,Stone Building Services Inc.,SMB,2026-09-01,96,green,Others
+acc_0404,Stone Building Services Inc.,SMB,2026-10-01,100,green,Others
+acc_0404,Stone Building Services Inc.,SMB,2026-11-01,97,green,Others
+acc_0410,Landry Clinical Engineering,Mid-Market,2026-04-01,68,yellow,Others
+acc_0410,Landry Clinical Engineering,Mid-Market,2026-05-01,75,green,Others
+acc_0410,Landry Clinical Engineering,Mid-Market,2026-06-01,84,green,Others
+acc_0410,Landry Clinical Engineering,Mid-Market,2026-07-01,90,green,Others
+acc_0410,Landry Clinical Engineering,Mid-Market,2026-08-01,88,green,Others
+acc_0410,Landry Clinical Engineering,Mid-Market,2026-09-01,90,green,Others
+acc_0410,Landry Clinical Engineering,Mid-Market,2026-10-01,80,green,Others
+acc_0410,Landry Clinical Engineering,Mid-Market,2026-11-01,84,green,Others
+acc_0416,Redline Facilities Group,Mid-Market,2026-05-01,67,yellow,Others
+acc_0416,Redline Facilities Group,Mid-Market,2026-06-01,77,green,Others
+acc_0416,Redline Facilities Group,Mid-Market,2026-07-01,85,green,Others
+acc_0416,Redline Facilities Group,Mid-Market,2026-08-01,84,green,Others
+acc_0416,Redline Facilities Group,Mid-Market,2026-09-01,87,green,Others
+acc_0416,Redline Facilities Group,Mid-Market,2026-10-01,89,green,Others
+acc_0416,Redline Facilities Group,Mid-Market,2026-11-01,85,green,Others
+acc_0419,Northgate Elevator,Mid-Market,2026-04-01,74,green,Others
+acc_0419,Northgate Elevator,Mid-Market,2026-05-01,86,green,Others
+acc_0419,Northgate Elevator,Mid-Market,2026-06-01,97,green,Others
+acc_0419,Northgate Elevator,Mid-Market,2026-07-01,100,green,Others
+acc_0419,Northgate Elevator,Mid-Market,2026-08-01,100,green,Others
+acc_0419,Northgate Elevator,Mid-Market,2026-09-01,100,green,Others
+acc_0419,Northgate Elevator,Mid-Market,2026-10-01,100,green,Others
+acc_0419,Northgate Elevator,Mid-Market,2026-11-01,100,green,Others
+acc_0420,Dyer Fire & Safety Inc.,Mid-Market,2026-05-01,73,green,Others
+acc_0420,Dyer Fire & Safety Inc.,Mid-Market,2026-06-01,86,green,Others
+acc_0420,Dyer Fire & Safety Inc.,Mid-Market,2026-07-01,95,green,Others
+acc_0420,Dyer Fire & Safety Inc.,Mid-Market,2026-08-01,100,green,Others
+acc_0420,Dyer Fire & Safety Inc.,Mid-Market,2026-09-01,100,green,Others
+acc_0420,Dyer Fire & Safety Inc.,Mid-Market,2026-10-01,99,green,Others
+acc_0420,Dyer Fire & Safety Inc.,Mid-Market,2026-11-01,100,green,Others
+acc_0426,Sanchez Energy Services Group,SMB,2026-06-01,63,yellow,Others
+acc_0426,Sanchez Energy Services Group,SMB,2026-07-01,75,green,Others
+acc_0426,Sanchez Energy Services Group,SMB,2026-08-01,81,green,Others
+acc_0426,Sanchez Energy Services Group,SMB,2026-09-01,87,green,Others
+acc_0426,Sanchez Energy Services Group,SMB,2026-10-01,92,green,Others
+acc_0426,Sanchez Energy Services Group,SMB,2026-11-01,90,green,Others
+acc_0432,Silverline Alarm & Monitoring,SMB,2026-06-01,72,green,Others
+acc_0432,Silverline Alarm & Monitoring,SMB,2026-07-01,85,green,Others
+acc_0432,Silverline Alarm & Monitoring,SMB,2026-08-01,94,green,Others
+acc_0432,Silverline Alarm & Monitoring,SMB,2026-09-01,94,green,Others
+acc_0432,Silverline Alarm & Monitoring,SMB,2026-10-01,94,green,Others
+acc_0432,Silverline Alarm & Monitoring,SMB,2026-11-01,93,green,Others
+acc_0434,Smith Communications,Mid-Market,2026-06-01,70,green,Others
+acc_0434,Smith Communications,Mid-Market,2026-07-01,78,green,Others
+acc_0434,Smith Communications,Mid-Market,2026-08-01,90,green,Others
+acc_0434,Smith Communications,Mid-Market,2026-09-01,92,green,Others
+acc_0434,Smith Communications,Mid-Market,2026-10-01,91,green,Others
+acc_0434,Smith Communications,Mid-Market,2026-11-01,93,green,Others
+acc_0437,Potter & Anderson Building Services,SMB,2026-06-01,61,yellow,Others
+acc_0437,Potter & Anderson Building Services,SMB,2026-07-01,72,green,Others
+acc_0437,Potter & Anderson Building Services,SMB,2026-08-01,81,green,Others
+acc_0437,Potter & Anderson Building Services,SMB,2026-09-01,83,green,Others
+acc_0437,Potter & Anderson Building Services,SMB,2026-10-01,81,green,Others
+acc_0437,Potter & Anderson Building Services,SMB,2026-11-01,81,green,Others
+acc_0439,Stonebridge Property Maintenance,Mid-Market,2026-06-01,77,green,Others
+acc_0439,Stonebridge Property Maintenance,Mid-Market,2026-07-01,89,green,Others
+acc_0439,Stonebridge Property Maintenance,Mid-Market,2026-08-01,94,green,Others
+acc_0439,Stonebridge Property Maintenance,Mid-Market,2026-09-01,94,green,Others
+acc_0439,Stonebridge Property Maintenance,Mid-Market,2026-10-01,95,green,Others
+acc_0439,Stonebridge Property Maintenance,Mid-Market,2026-11-01,99,green,Others
+acc_0442,Diaz & Powell Biomedical LLC,Mid-Market,2026-09-01,76,green,Others
+acc_0442,Diaz & Powell Biomedical LLC,Mid-Market,2026-10-01,87,green,Others
+acc_0442,Diaz & Powell Biomedical LLC,Mid-Market,2026-11-01,97,green,Others
+acc_0443,Hayes Lift Services,SMB,2026-07-01,60,yellow,Others
+acc_0443,Hayes Lift Services,SMB,2026-08-01,68,yellow,Others
+acc_0443,Hayes Lift Services,SMB,2026-09-01,74,green,Others
+acc_0443,Hayes Lift Services,SMB,2026-10-01,80,green,Others
+acc_0443,Hayes Lift Services,SMB,2026-11-01,81,green,Others
+acc_0446,Suarez & Sellers Fiber Services Inc.,Mid-Market,2026-06-01,70,green,Others
+acc_0446,Suarez & Sellers Fiber Services Inc.,Mid-Market,2026-07-01,79,green,Others
+acc_0446,Suarez & Sellers Fiber Services Inc.,Mid-Market,2026-08-01,85,green,Others
+acc_0446,Suarez & Sellers Fiber Services Inc.,Mid-Market,2026-09-01,91,green,Others
+acc_0446,Suarez & Sellers Fiber Services Inc.,Mid-Market,2026-10-01,96,green,Others
+acc_0446,Suarez & Sellers Fiber Services Inc.,Mid-Market,2026-11-01,92,green,Others
+acc_0449,Porter Medical Systems Service,Mid-Market,2026-09-01,70,green,Others
+acc_0449,Porter Medical Systems Service,Mid-Market,2026-10-01,83,green,Others
+acc_0449,Porter Medical Systems Service,Mid-Market,2026-11-01,89,green,Others
+acc_0452,Northgate Alarm & Monitoring,SMB,2026-06-01,68,yellow,Others
+acc_0452,Northgate Alarm & Monitoring,SMB,2026-07-01,81,green,Others
+acc_0452,Northgate Alarm & Monitoring,SMB,2026-08-01,87,green,Others
+acc_0452,Northgate Alarm & Monitoring,SMB,2026-09-01,90,green,Others
+acc_0452,Northgate Alarm & Monitoring,SMB,2026-10-01,92,green,Others
+acc_0452,Northgate Alarm & Monitoring,SMB,2026-11-01,91,green,Others
+acc_0454,Gonzalez & Brown Imaging Service,Mid-Market,2026-06-01,74,green,Others
+acc_0454,Gonzalez & Brown Imaging Service,Mid-Market,2026-07-01,89,green,Others
+acc_0454,Gonzalez & Brown Imaging Service,Mid-Market,2026-08-01,98,green,Others
+acc_0454,Gonzalez & Brown Imaging Service,Mid-Market,2026-09-01,100,green,Others
+acc_0454,Gonzalez & Brown Imaging Service,Mid-Market,2026-10-01,99,green,Others
+acc_0454,Gonzalez & Brown Imaging Service,Mid-Market,2026-11-01,100,green,Others
+acc_0457,Coastal Building Services,Mid-Market,2026-09-01,67,yellow,Others
+acc_0457,Coastal Building Services,Mid-Market,2026-10-01,78,green,Others
+acc_0457,Coastal Building Services,Mid-Market,2026-11-01,89,green,Others
+acc_0459,Dominguez Climate Services,Mid-Market,2026-07-01,74,green,Others
+acc_0459,Dominguez Climate Services,Mid-Market,2026-08-01,84,green,Others
+acc_0459,Dominguez Climate Services,Mid-Market,2026-09-01,89,green,Others
+acc_0459,Dominguez Climate Services,Mid-Market,2026-10-01,96,green,Others
+acc_0459,Dominguez Climate Services,Mid-Market,2026-11-01,100,green,Others
+acc_0460,Henry & Sims Biomedical,Mid-Market,2026-07-01,69,yellow,Others
+acc_0460,Henry & Sims Biomedical,Mid-Market,2026-08-01,78,green,Others
+acc_0460,Henry & Sims Biomedical,Mid-Market,2026-09-01,85,green,Others
+acc_0460,Henry & Sims Biomedical,Mid-Market,2026-10-01,88,green,Others
+acc_0460,Henry & Sims Biomedical,Mid-Market,2026-11-01,88,green,Others
+acc_0462,Kemp & Cunningham Mechanical,Enterprise,2026-10-01,75,green,Others
+acc_0462,Kemp & Cunningham Mechanical,Enterprise,2026-11-01,83,green,Others
+acc_0468,Hess Elevator,SMB,2026-06-01,74,green,Others
+acc_0468,Hess Elevator,SMB,2026-07-01,90,green,Others
+acc_0468,Hess Elevator,SMB,2026-08-01,96,green,Others
+acc_0468,Hess Elevator,SMB,2026-09-01,98,green,Others
+acc_0468,Hess Elevator,SMB,2026-10-01,98,green,Others
+acc_0468,Hess Elevator,SMB,2026-11-01,99,green,Others
+acc_0470,Prairie Utility Services Co.,Mid-Market,2026-08-01,70,green,Others
+acc_0470,Prairie Utility Services Co.,Mid-Market,2026-09-01,82,green,Others
+acc_0470,Prairie Utility Services Co.,Mid-Market,2026-10-01,91,green,Others
+acc_0470,Prairie Utility Services Co.,Mid-Market,2026-11-01,99,green,Others
+acc_0474,Coastal Communications,Mid-Market,2026-10-01,74,green,Others
+acc_0474,Coastal Communications,Mid-Market,2026-11-01,85,green,Others
+acc_0475,Reynolds & Gibson Fiber Services,SMB,2026-07-01,68,yellow,Others
+acc_0475,Reynolds & Gibson Fiber Services,SMB,2026-08-01,83,green,Others
+acc_0475,Reynolds & Gibson Fiber Services,SMB,2026-09-01,90,green,Others
+acc_0475,Reynolds & Gibson Fiber Services,SMB,2026-10-01,91,green,Others
+acc_0475,Reynolds & Gibson Fiber Services,SMB,2026-11-01,91,green,Others
+acc_0476,Chambers & Marsh Power Services Inc.,SMB,2026-08-01,76,green,Others
+acc_0476,Chambers & Marsh Power Services Inc.,SMB,2026-09-01,91,green,Others
+acc_0476,Chambers & Marsh Power Services Inc.,SMB,2026-10-01,99,green,Others
+acc_0476,Chambers & Marsh Power Services Inc.,SMB,2026-11-01,100,green,Others
+acc_0478,Macdonald & Hart Energy Services,SMB,2026-07-01,65,yellow,Others
+acc_0478,Macdonald & Hart Energy Services,SMB,2026-08-01,73,green,Others
+acc_0478,Macdonald & Hart Energy Services,SMB,2026-09-01,82,green,Others
+acc_0478,Macdonald & Hart Energy Services,SMB,2026-10-01,88,green,Others
+acc_0478,Macdonald & Hart Energy Services,SMB,2026-11-01,85,green,Others
+acc_0484,Barnes & Cruz Biomedical,SMB,2026-08-01,70,green,Others
+acc_0484,Barnes & Cruz Biomedical,SMB,2026-09-01,85,green,Others
+acc_0484,Barnes & Cruz Biomedical,SMB,2026-10-01,92,green,Others
+acc_0484,Barnes & Cruz Biomedical,SMB,2026-11-01,94,green,Others
+acc_0486,Lakeshore Fiber Services Co.,SMB,2026-08-01,63,yellow,Others
+acc_0486,Lakeshore Fiber Services Co.,SMB,2026-09-01,78,green,Others
+acc_0486,Lakeshore Fiber Services Co.,SMB,2026-10-01,87,green,Others
+acc_0486,Lakeshore Fiber Services Co.,SMB,2026-11-01,84,green,Others
+acc_0491,Cook Facilities Group,Mid-Market,2026-11-01,74,green,Others
+acc_0493,Kelley Integrated Security,Mid-Market,2026-09-01,64,yellow,Others
+acc_0493,Kelley Integrated Security,Mid-Market,2026-10-01,74,green,Others
+acc_0493,Kelley Integrated Security,Mid-Market,2026-11-01,85,green,Others
+acc_0494,Lakeshore Telecom Contractors,SMB,2026-08-01,64,yellow,Others
+acc_0494,Lakeshore Telecom Contractors,SMB,2026-09-01,77,green,Others
+acc_0494,Lakeshore Telecom Contractors,SMB,2026-10-01,87,green,Others
+acc_0494,Lakeshore Telecom Contractors,SMB,2026-11-01,91,green,Others
+acc_0497,Howard Property Maintenance,Mid-Market,2026-11-01,69,yellow,Others
+acc_0498,Cedar Climate Services Inc.,SMB,2026-10-01,61,yellow,Others
+acc_0498,Cedar Climate Services Inc.,SMB,2026-11-01,76,green,Others
+acc_0503,Pioneer Alarm & Monitoring Co.,Mid-Market,2026-09-01,70,green,Others
+acc_0503,Pioneer Alarm & Monitoring Co.,Mid-Market,2026-10-01,79,green,Others
+acc_0503,Pioneer Alarm & Monitoring Co.,Mid-Market,2026-11-01,88,green,Others
+acc_0507,Stewart & Woods Telecom Contractors Group,Mid-Market,2026-10-01,60,yellow,Others
+acc_0507,Stewart & Woods Telecom Contractors Group,Mid-Market,2026-11-01,72,green,Others
+acc_0510,Cobb Fire & Safety,SMB,2026-09-01,59,yellow,Others
+acc_0510,Cobb Fire & Safety,SMB,2026-10-01,77,green,Others
+acc_0510,Cobb Fire & Safety,SMB,2026-11-01,84,green,Others
+acc_0514,Wallace Comfort Systems,Mid-Market,2026-10-01,75,green,Others
+acc_0514,Wallace Comfort Systems,Mid-Market,2026-11-01,90,green,Others
+acc_0532,Pinecrest Heating & Air,SMB,2026-11-01,65,yellow,Others
+acc_0534,Schmidt & Cooper Comfort Systems Group,SMB,2026-11-01,73,green,Others

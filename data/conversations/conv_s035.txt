@@ -1,0 +1,65 @@
+John May (Suarez & Sellers Fiber Services Inc.): Owen! There he is. David, this is the guy Renee keeps talking about.
+
+David Rodriguez (Suarez & Sellers Fiber Services Inc.): Ha, hi Owen. Good to finally put a face to it.
+
+Owen Gallagher (Routelark): Hi David, hi John. Uh oh, what's Renee been saying about me?
+
+John May (Suarez & Sellers Fiber Services Inc.): All good things, don't worry. Honestly, when Renee told us to look at you guys, that carried a lot of weight. She redid our whole dispatch process two years ago, she's seen every one of these tools. If she says Routelark fits how fiber crews work, I tend to believe her.
+
+Owen Gallagher (Routelark): That means a lot. Renee's been great to work with on our side too. She was very clear with me that your splicing crews and your drop crews work completely differently, which saved me a lot of dumb questions on the first call.
+
+David Rodriguez (Suarez & Sellers Fiber Services Inc.): That sounds like Renee.
+
+Owen Gallagher (Routelark): So I know today's meant to be about getting to a final shape on the proposal. Before we get into the paperwork, anything still bugging either of you from the trial week?
+
+John May (Suarez & Sellers Fiber Services Inc.): One thing, and it's not a deal-breaker, I just want a straight answer. We do a lot of residential drops. The homeowner sits there all day waiting for the install crew. With Crewmetric, which, you know we're still looking at them too, I'm not going to hide that...
+
+Owen Gallagher (Routelark): No, of course. Renee mentioned it.
+
+John May (Suarez & Sellers Fiber Services Inc.): ...one of the things they showed us was the system texting the customer, like, "your tech is about 30 minutes away." Do you guys have that?
+
+Owen Gallagher (Routelark): Straight answer: not as an automatic text to the end customer, no. We don't send ETA texts to homeowners today. What we do have, and what a couple of our fiber customers use, is the "on my way" button in the mobile app. The tech taps it and it opens a pre-filled text to the customer's number on the job, with the arrival window already in it. So the tech sends it from their phone in one tap. Automated ETA texts are on the roadmap, but I won't promise you a date.
+
+John May (Suarez & Sellers Fiber Services Inc.): Okay, one tap, pre-filled. Honestly that's what my guys are trying to do now, they just type it out themselves and half the time they forget.
+
+David Rodriguez (Suarez & Sellers Fiber Services Inc.): And it comes from the tech's number, so if the homeowner replies "gate code is 4471," it goes straight to the guy in the truck. I kind of like that better, actually.
+
+John May (Suarez & Sellers Fiber Services Inc.): Yeah, fair point. Okay. That works for us. That one's off my list.
+
+Owen Gallagher (Routelark): Great. David, anything from the IT side?
+
+David Rodriguez (Suarez & Sellers Fiber Services Inc.): Mostly I want to see the actual integration documentation for the QuickBooks connector before anything gets signed. Not a concern, I just like to read the thing before I own it.
+
+Owen Gallagher (Routelark): Totally reasonable. I'll send you the full integration guide. It covers the customer and item mapping, the invoice sync, and what the error queue looks like.
+
+David Rodriguez (Suarez & Sellers Fiber Services Inc.): Perfect.
+
+Owen Gallagher (Routelark): So, on the proposal itself. Right now it's Growth, 85 seats. Based on what John said last week, I'm going to rework it so the warehouse and locate guys are on the right seat type, and break out the onboarding sessions by crew, splicing separately from drops, which was Renee's suggestion.
+
+John May (Suarez & Sellers Fiber Services Inc.): Yeah, that'd be great. Keep the splicers separate, they'll hijack the training otherwise. They always have questions about the OTDR photos.
+
+Owen Gallagher (Routelark): Ha, noted. So I'll get you a revised proposal with that breakdown.
+
+John May (Suarez & Sellers Fiber Services Inc.): Sounds good.
+
+Owen Gallagher (Routelark): And on your side, who else needs to see this before it gets signed?
+
+John May (Suarez & Sellers Fiber Services Inc.): That's the part I need to sort out. We just went through a reorg. It used to be that the Sellers side signed everything ops-related, but now there's a new COO coming in and I genuinely don't know if this lands on their desk or stays with the owners. I'll figure out who it is and pull them in.
+
+Owen Gallagher (Routelark): Perfect. No pressure on my end, just let me know who to include.
+
+David Rodriguez (Suarez & Sellers Fiber Services Inc.): Honestly, from where I sit, we've seen both demos, we did the trial, Renee's behind it. Crewmetric was fine, but the board on yours is what my dispatchers actually liked. They were dragging jobs around during the trial like it was a video game.
+
+John May (Suarez & Sellers Fiber Services Inc.): Yeah. I'll be honest, Owen, we're ready to go with you. Get me that proposal and I'll walk it in to whoever needs to sign it.
+
+Owen Gallagher (Routelark): That's great to hear. So to recap: I'll send the revised proposal, and the QuickBooks integration guide to David. John, you'll loop in the decision maker once you know who it is after the reorg.
+
+John May (Suarez & Sellers Fiber Services Inc.): You got it.
+
+Owen Gallagher (Routelark): And I'll tell Renee you said nice things about her.
+
+John May (Suarez & Sellers Fiber Services Inc.): Tell her she owes us lunch. She promised us lunch if we picked the right one.
+
+Owen Gallagher (Routelark): Ha! I'll pass it along. Thanks both, this was a great call.
+
+David Rodriguez (Suarez & Sellers Fiber Services Inc.): Thanks, Owen. Talk soon.

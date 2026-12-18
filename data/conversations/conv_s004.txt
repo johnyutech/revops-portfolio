@@ -1,0 +1,73 @@
+Maya Okafor (Routelark): Morning, Christine. Is that Stephanie I hear in the background?
+
+Christine Ballard (Wiggins Elevator): It is. We grabbed the conference room so we're not both hunched over my laptop. Stephanie, say hi.
+
+Stephanie Moore (Wiggins Elevator): Hi Maya. Sorry, I've got a mouthful of bagel. Monday.
+
+Maya Okafor (Routelark): Totally fine, it's March third and I've already had two coffees, so no judgment. Thanks for making time. I know last week was the inspection crunch for you.
+
+Christine Ballard (Wiggins Elevator): Oh, don't remind me. We had three modernization jobs downtown and the state inspector moved two of them up by a day. I spent Thursday on the phone with mechanics shuffling who goes where. Which, honestly, is exactly why we're talking to you.
+
+Maya Okafor (Routelark): Right. So today I wanted to go through the proposal I sent Friday, answer whatever's left, and see if we can land on something that works. Where do you want to start?
+
+Stephanie Moore (Wiggins Elevator): I'll be the bad guy. The number. Nineteen seats at forty a seat, annual, it came out to a little over nine thousand. When Christine first brought this to me I had it in my head we were looking at more like seven, seven and a half. I've got about eight thousand set aside for software this year for the field side. That's the line item. Going over that means I go back to Dennis and he's going to ask me why.
+
+Maya Okafor (Routelark): Okay, that's fair, and I appreciate you just saying it. Can I ask how you got to the nineteen?
+
+Christine Ballard (Wiggins Elevator): That's every mechanic and helper, plus me and the two people in the office who dispatch.
+
+Maya Okafor (Routelark): So that's where I think we have some room. Of those nineteen, how many are helpers who are always riding with a mechanic? Like, they're never on a job alone?
+
+Christine Ballard (Wiggins Elevator): Hmm. Four, probably. The apprentices. They ride with Gus or Terrell pretty much every day.
+
+Maya Okafor (Routelark): A lot of our elevator customers don't license the apprentices separately at first. The mechanic closes out the job on the Mobile App, takes the photos, gets the signature from the building manager, and the apprentice is just listed on the job as crew. You can add seats mid-term any time an apprentice starts running calls on their own, and it's prorated.
+
+Stephanie Moore (Wiggins Elevator): So we'd go to fifteen?
+
+Maya Okafor (Routelark): Fifteen, and I can also hold the forty-dollar rate and give you the first month free on an annual term since we're coming in right before your busy season. That puts you just under seventy-two hundred for year one.
+
+Stephanie Moore (Wiggins Elevator): Okay. Okay, that I can do. That's under the eight. Dennis won't blink at that.
+
+Christine Ballard (Wiggins Elevator): And if Marcus finishes his apprenticeship in the summer, we just add him?
+
+Maya Okafor (Routelark): Exactly. You'd ping me or do it in the admin settings, and it shows up prorated on the next invoice. No new contract.
+
+Stephanie Moore (Wiggins Elevator): That's great. Honestly that was my main hang-up. Everything else Christine's been sold on since the demo.
+
+Christine Ballard (Wiggins Elevator): I have. I keep showing people the Dispatch Board on my phone.
+
+Maya Okafor (Routelark): So who else needs to sign off? You mentioned Dennis.
+
+Stephanie Moore (Wiggins Elevator): Dennis Wiggins, he's the owner. He signs anything with a contract. But I'll be straight with you, I'm the one who walks it into his office and he basically asks me if I'm comfortable. And I'm in on this, so I'll be the one presenting it to him.
+
+Christine Ballard (Wiggins Elevator): He trusts Steph with the money stuff. If she says yes, it's yes.
+
+Maya Okafor (Routelark): Great. And timing, are we still thinking April?
+
+Christine Ballard (Wiggins Elevator): We want to be live by April first. That's when the maintenance contract renewals kick in and our call volume jumps. I don't want to be learning a new system in May when we're slammed.
+
+Stephanie Moore (Wiggins Elevator): So realistically, if Dennis signs mid-March, that works?
+
+Maya Okafor (Routelark): That works. Starter onboarding is usually two weeks for a team your size. We'd load your customer sites and your mechanics, do a dispatcher session and a field session, and you'd be running by the end of the month.
+
+Stephanie Moore (Wiggins Elevator): One more thing on my side. We do our invoicing in QuickBooks. I know the direct sync is on the higher tier, but I want to understand what we're giving up and how people normally handle it.
+
+Maya Okafor (Routelark): Sure. I'll send you our QuickBooks and NetSuite integration guide. It covers what syncs on Growth and how Starter customers usually export completed jobs in the meantime. Then you can decide whether that's ever worth upgrading for.
+
+Stephanie Moore (Wiggins Elevator): Perfect.
+
+Christine Ballard (Wiggins Elevator): And our IT person, well, it's Raj, he's a contractor, he'll want to know about logins and the phones. Half our guys have their own Androids.
+
+Maya Okafor (Routelark): Let's get Raj on a technical deep-dive. I'll schedule it, thirty minutes, and we'll walk through device setup, offline mode for the elevator pits and basements where there's no signal, and user management.
+
+Christine Ballard (Wiggins Elevator): Offline mode is huge for us. Half our jobs are in a hoistway with zero bars.
+
+Maya Okafor (Routelark): Yep, that's one of the big ones for elevator teams. So, recap. I'll send a revised proposal at fifteen seats with the first month free by March tenth. I'll share the integration guide, and I'll get a technical deep-dive on the calendar with Raj. Stephanie, you'll take it to Dennis.
+
+Stephanie Moore (Wiggins Elevator): Yep. Send it over, I'll have it on his desk the same day. I think we're good.
+
+Christine Ballard (Wiggins Elevator): We're good. I'm excited, honestly. No more whiteboard.
+
+Maya Okafor (Routelark): Love to hear it. Enjoy the bagel, Stephanie.
+
+Stephanie Moore (Wiggins Elevator): Ha. Thanks, Maya. Talk soon.

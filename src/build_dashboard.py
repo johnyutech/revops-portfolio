@@ -19,6 +19,7 @@ from psycopg.rows import dict_row
 from config import AS_OF, ROOT, require_env
 from gtm_metrics import Account, is_stale, quarter, red_precision, renewal_grr_by_quarter, trailing_retention
 from health.score import add_months
+from renewals import load_list, why
 
 OUT = ROOT / "docs" / "dashboard" / "index.html"
 TEMPLATE = ROOT / "src" / "dashboard_template.html"
@@ -71,6 +72,7 @@ def main() -> None:
         for r in conn.execute("select account_id, month, seats_purchased from product_usage_monthly"):
             if r["account_id"] in accounts:
                 accounts[r["account_id"]].seats[r["month"]] = r["seats_purchased"]
+        queue = load_list(conn)      # the same 25-account list as RENEWALS.md and the Slack alert
         last_csat = {r["account_id"]: r for r in conn.execute(
             "select distinct on (account_id) account_id, csat, created_at::date as day from support_tickets "
             "where csat is not null and created_at::date <= %s order by account_id, created_at desc", (AS_OF,))}
@@ -102,7 +104,13 @@ def main() -> None:
     } for r in latest]
 
     data = {"asOf": AS_OF.isoformat(), "built": date.today().isoformat(), "months": months,
-            "deals": deals, "accounts": health, "metrics": metrics, "precision": precision}
+            "deals": deals, "accounts": health, "queue": [{
+                "name": r["account_name"], "segment": r["segment"], "arr": num(r["arr"]), "renewal": r["renewal_date"].isoformat(),
+                "days": r["days_left"], "why": r["why_listed"], "detail": r["evidence"] or why(r), "band": r["health_band"],
+                "score": r["health_score"], "active": r["active_users"], "seats": r["seats"],
+                "talked": r["last_conversation"].isoformat() if r["last_conversation"] else None, "csm": r["csm"],
+                "next": r["next_step"], "due": r["due"] or None} for r in queue],
+             "metrics": metrics, "precision": precision}
     payload = json.dumps(data, separators=(",", ":"), default=str).replace("</", "<\\/")
     page = TEMPLATE.read_text().replace("/*__DATA__*/null", payload)
     m = metrics["All"]

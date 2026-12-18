@@ -1,0 +1,5628 @@
+[
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0007",
+  "account_id": "acc_0183",
+  "company": "Fowler Elevator Inc.",
+  "industry": "Elevator & Escalator",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Fowler Elevator Inc. - Growth (59 seats)",
+  "amount": 32700.0,
+  "source": "Outbound",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2024-12-26",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_00665",
+    "name": "Jonathan Morris",
+    "title": "chief operating officer"
+   },
+   {
+    "contact_id": "con_00644",
+    "name": "Rachel Mason",
+    "title": "Office Manager"
+   }
+  ],
+  "crm_loss_reason": "Price",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   },
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "price",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s001",
+  "target_words": 1129,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0012",
+  "account_id": "acc_0182",
+  "company": "Hansen & Chambers Biomedical",
+  "industry": "Medical Equipment Service",
+  "segment": "Mid-Market",
+  "tier": "Scale",
+  "deal_name": "Hansen & Chambers Biomedical - Scale (372 seats)",
+  "amount": 306200.0,
+  "source": "Event",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-01-07",
+  "rep": "Priya Raman",
+  "customer_people": [
+   {
+    "contact_id": "con_00620",
+    "name": "Kimberly Rodriguez",
+    "title": "dispatch manager"
+   },
+   {
+    "contact_id": "con_01273",
+    "name": "Amy Rios",
+    "title": "Operations Manager"
+   }
+  ],
+  "crm_loss_reason": "",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   },
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "missing_feature",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s002",
+  "target_words": 907,
+  "label_sample": true
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0043",
+  "account_id": "acc_0190",
+  "company": "Copperfield Clinical Engineering",
+  "industry": "Medical Equipment Service",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Copperfield Clinical Engineering - Starter (18 seats)",
+  "amount": 7400.0,
+  "source": "Inbound Web",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2025-02-12",
+  "rep": "Luis Fernandez",
+  "customer_people": [
+   {
+    "contact_id": "con_00724",
+    "name": "Mandy Brown",
+    "title": "owner"
+   },
+   {
+    "contact_id": "con_01342",
+    "name": "Jennifer Gonzales",
+    "title": "Owner"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": true
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Luis Fernandez",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s003",
+  "target_words": 701,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0045",
+  "account_id": "acc_0230",
+  "company": "Wiggins Elevator",
+  "industry": "Elevator & Escalator",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Wiggins Elevator - Starter (19 seats)",
+  "amount": 8600.0,
+  "source": "Outbound",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2025-03-03",
+  "rep": "Maya Okafor",
+  "customer_people": [
+   {
+    "contact_id": "con_00756",
+    "name": "Christine Ballard",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01687",
+    "name": "Stephanie Moore",
+    "title": "Office Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": true
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Send a revised proposal",
+    "owner": "Maya Okafor",
+    "due_date": "2025-03-10"
+   },
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Maya Okafor",
+    "due_date": null
+   },
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Maya Okafor",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s004",
+  "target_words": 928,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0064",
+  "account_id": "acc_0247",
+  "company": "Pioneer Communications Inc.",
+  "industry": "Telecom Field Services",
+  "segment": "SMB",
+  "tier": "Growth",
+  "deal_name": "Pioneer Communications Inc. - Growth (76 seats)",
+  "amount": 47700.0,
+  "source": "Event",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-03-09",
+  "rep": "Maya Okafor",
+  "customer_people": [
+   {
+    "contact_id": "con_00745",
+    "name": "Chad Brown",
+    "title": "Service Manager"
+   },
+   {
+    "contact_id": "con_00746",
+    "name": "Matthew Jones",
+    "title": "General Manager"
+   }
+  ],
+  "crm_loss_reason": "Lost to Competitor",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Truvane",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s005",
+  "target_words": 789,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0067",
+  "account_id": "acc_0243",
+  "company": "Cruz Alarm & Monitoring",
+  "industry": "Security Systems",
+  "segment": "Enterprise",
+  "tier": "Growth",
+  "deal_name": "Cruz Alarm & Monitoring - Growth (54 seats)",
+  "amount": 31600.0,
+  "source": "Partner",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-04-05",
+  "rep": "Marcus Bell",
+  "customer_people": [
+   {
+    "contact_id": "con_00752",
+    "name": "Mary Wood",
+    "title": "Service Manager"
+   }
+  ],
+  "crm_loss_reason": "Timing / Budget",
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "timing_budget",
+    "resolved": false
+   },
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "timing_budget",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s006",
+  "target_words": 929,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0079",
+  "account_id": "acc_0215",
+  "company": "Patriot Mechanical",
+  "industry": "HVAC & Plumbing",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Patriot Mechanical - Growth (83 seats)",
+  "amount": 45600.0,
+  "source": "Outbound",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2025-04-13",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_00848",
+    "name": "Felicia Garcia",
+    "title": "VP of Field Operations"
+   },
+   {
+    "contact_id": "con_01332",
+    "name": "Tyler Livingston",
+    "title": "Operations Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": true
+   },
+   {
+    "category": "integration_effort",
+    "resolved": true
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Send a revised proposal",
+    "owner": "Owen Gallagher",
+    "due_date": null
+   },
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Owen Gallagher",
+    "due_date": "2025-04-27"
+   }
+  ],
+  "id": "conv_s007",
+  "target_words": 791,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0100",
+  "account_id": "acc_0360",
+  "company": "Romero Lift Services",
+  "industry": "field services",
+  "segment": "Mid-Market",
+  "tier": "Scale",
+  "deal_name": "Romero Lift Services - Scale (258 seats)",
+  "amount": 198100.0,
+  "source": "Partner",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-05-15",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_00851",
+    "name": "Alan Lane",
+    "title": "IT Director"
+   },
+   {
+    "contact_id": "con_01091",
+    "name": "Joshua Reyes",
+    "title": "Chief Financial Officer"
+   }
+  ],
+  "crm_loss_reason": "Missing Feature",
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "missing_feature",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s008",
+  "target_words": 1030,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0128",
+  "account_id": "acc_0284",
+  "company": "Ironwood Power Services",
+  "industry": "Utilities Contracting",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Ironwood Power Services - Growth (59 seats)",
+  "amount": 32800.0,
+  "source": "Partner",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-06-13",
+  "rep": "Hannah Brooks",
+  "customer_people": [
+   {
+    "contact_id": "con_00927",
+    "name": "Leslie Jackson",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "crm_loss_reason": "Champion Left",
+  "warm_partner_intro": true,
+  "objections": [],
+  "competitors": [],
+  "loss_driver": "champion_left",
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": false,
+  "timeline_stated": false,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s009",
+  "target_words": 1124,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0130",
+  "account_id": "acc_0301",
+  "company": "Rivers Property Maintenance",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Rivers Property Maintenance - Starter (14 seats)",
+  "amount": 6000.0,
+  "source": "Event",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2025-06-18",
+  "rep": "Maya Okafor",
+  "customer_people": [
+   {
+    "contact_id": "con_00920",
+    "name": "Margaret Montes",
+    "title": "OWNER"
+   },
+   {
+    "contact_id": "con_01385",
+    "name": "Katherine Andersen",
+    "title": "Service Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": true
+   },
+   {
+    "category": "missing_feature",
+    "resolved": true
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": true,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Maya Okafor",
+    "due_date": "2025-06-23"
+   }
+  ],
+  "id": "conv_s010",
+  "target_words": 808,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0133",
+  "account_id": "acc_0287",
+  "company": "Johnson Vertical Transport",
+  "industry": "Elevator & Escalator",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Johnson Vertical Transport - Growth (78 seats)",
+  "amount": 48700.0,
+  "source": "Partner",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-06-18",
+  "rep": "Priya Raman",
+  "customer_people": [
+   {
+    "contact_id": "con_00977",
+    "name": "Ashley Wright",
+    "title": "Director of Field Operations"
+   },
+   {
+    "contact_id": "con_01307",
+    "name": "Linda Grant",
+    "title": "SERVICE MANAGER"
+   }
+  ],
+  "crm_loss_reason": "Lost to Competitor",
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s011",
+  "target_words": 921,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0110",
+  "account_id": "acc_0286",
+  "company": "Northgate Building Services",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Northgate Building Services - Starter (23 seats)",
+  "amount": 10900.0,
+  "source": "Outbound",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-06-22",
+  "rep": "Maya Okafor",
+  "customer_people": [
+   {
+    "contact_id": "con_00862",
+    "name": "Mark Martin",
+    "title": "General Manager"
+   },
+   {
+    "contact_id": "con_01269",
+    "name": "Nancy Krause",
+    "title": "Operations Manager"
+   }
+  ],
+  "crm_loss_reason": "Price",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "price",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s012",
+  "target_words": 990,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0144",
+  "account_id": "acc_0303",
+  "company": "Lakeshore Medical Systems Service",
+  "industry": "Medical Equipment Service",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Lakeshore Medical Systems Service - Starter (22 seats)",
+  "amount": 10500.0,
+  "source": "Paid",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-07-07",
+  "rep": "Maya Okafor",
+  "customer_people": [
+   {
+    "contact_id": "con_00970",
+    "name": "Darin Miller",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_00980",
+    "name": "George Herrera",
+    "title": "Owner"
+   }
+  ],
+  "crm_loss_reason": "Lost to Competitor",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Truvane",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": true,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s013",
+  "target_words": 1027,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0139",
+  "account_id": "acc_0272",
+  "company": "Murphy Telecom Contractors",
+  "industry": "Telecom Field Services",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Murphy Telecom Contractors - Growth (93 seats)",
+  "amount": 61100.0,
+  "source": "Outbound",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2025-07-14",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_00934",
+    "name": "Joshua Manning",
+    "title": "IT Director"
+   },
+   {
+    "contact_id": "con_01616",
+    "name": "Jennifer Fuller",
+    "title": "VP of Service"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": true
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Owen Gallagher",
+    "due_date": "2025-07-28"
+   },
+   {
+    "action": "Send a revised proposal",
+    "owner": "Owen Gallagher",
+    "due_date": "2025-07-21"
+   },
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Owen Gallagher",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s014",
+  "target_words": 713,
+  "label_sample": true
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0166",
+  "account_id": "acc_0327",
+  "company": "Yang Facilities Group",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Yang Facilities Group - Starter (25 seats)",
+  "amount": 10700.0,
+  "source": "Inbound Web",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-08-03",
+  "rep": "Derek Holloway",
+  "customer_people": [
+   {
+    "contact_id": "con_00993",
+    "name": "Maria Santiago",
+    "title": "Service Manager"
+   }
+  ],
+  "crm_loss_reason": "Price",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   },
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "price",
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s015",
+  "target_words": 769,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0188",
+  "account_id": "acc_0277",
+  "company": "Hall & Dennis Medical Systems Service",
+  "industry": "Medical Equipment Service",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Hall & Dennis Medical Systems Service - Starter (18 seats)",
+  "amount": 8000.0,
+  "source": "Partner",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-08-27",
+  "rep": "Derek Holloway",
+  "customer_people": [
+   {
+    "contact_id": "con_00870",
+    "name": "Erika Murray",
+    "title": "Owner"
+   }
+  ],
+  "crm_loss_reason": "No Decision / Status Quo",
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Truvane",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": true,
+  "decision_maker_identified": false,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s016",
+  "target_words": 701,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0178",
+  "account_id": "acc_0329",
+  "company": "King Climate Services",
+  "industry": "HVAC & Plumbing",
+  "segment": "Mid-Market",
+  "tier": "Starter",
+  "deal_name": "King Climate Services - Starter (21 seats)",
+  "amount": 8500.0,
+  "source": "Inbound Web",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-09-13",
+  "rep": "Hannah Brooks",
+  "customer_people": [
+   {
+    "contact_id": "con_01058",
+    "name": "Ryan Cox",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01020",
+    "name": "Mary Hurst",
+    "title": "VP of Service"
+   }
+  ],
+  "crm_loss_reason": "Missing Feature",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   },
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "missing_feature",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s017",
+  "target_words": 1109,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0152",
+  "account_id": "acc_0205",
+  "company": "Morrow Alarm & Monitoring Group",
+  "industry": "Security Systems",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "deal_name": "Morrow Alarm & Monitoring Group - Scale (283 seats)",
+  "amount": 222800.0,
+  "source": "Paid",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-09-17",
+  "rep": "Sofia Lindqvist",
+  "customer_people": [
+   {
+    "contact_id": "con_00735",
+    "name": "Sheena Wilson",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "crm_loss_reason": "Missing Feature",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   },
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "missing_feature",
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s018",
+  "target_words": 787,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0203",
+  "account_id": "acc_0353",
+  "company": "Frontier Property Maintenance LLC",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Frontier Property Maintenance LLC - Starter (26 seats)",
+  "amount": 10500.0,
+  "source": "Outbound",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-09-29",
+  "rep": "Luis Fernandez",
+  "customer_people": [
+   {
+    "contact_id": "con_01079",
+    "name": "Michael Goodman",
+    "title": "Office Manager"
+   },
+   {
+    "contact_id": "con_01203",
+    "name": "James Obrien",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "crm_loss_reason": "Missing Feature",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   },
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "missing_feature",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s019",
+  "target_words": 699,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0213",
+  "account_id": "acc_0383",
+  "company": "Oakridge Plumbing & HVAC Co.",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Oakridge Plumbing & HVAC Co. - Starter (27 seats)",
+  "amount": 12900.0,
+  "source": "Outbound",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-10-08",
+  "rep": "Luis Fernandez",
+  "customer_people": [
+   {
+    "contact_id": "con_01081",
+    "name": "John Fox",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01505",
+    "name": "John Fox",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "crm_loss_reason": "No Decision / Status Quo",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "change_management",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "no_decision",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s020",
+  "target_words": 960,
+  "label_sample": true
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0225",
+  "account_id": "acc_0340",
+  "company": "Eaton & Diaz Climate Services",
+  "industry": "HVAC & Plumbing",
+  "segment": "Mid-Market",
+  "tier": "Starter",
+  "deal_name": "Eaton & Diaz Climate Services - Starter (27 seats)",
+  "amount": 11800.0,
+  "source": "Inbound Web",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2025-11-05",
+  "rep": "Priya Raman",
+  "customer_people": [
+   {
+    "contact_id": "con_01109",
+    "name": "Michael Jones",
+    "title": "Service Manager"
+   },
+   {
+    "contact_id": "con_01773",
+    "name": "Kristen Garrett",
+    "title": "operations manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": true
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Priya Raman",
+    "due_date": null
+   },
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Priya Raman",
+    "due_date": null
+   },
+   {
+    "action": "Send a revised proposal",
+    "owner": "Priya Raman",
+    "due_date": "2025-11-15"
+   }
+  ],
+  "id": "conv_s021",
+  "target_words": 750,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0220",
+  "account_id": "acc_0364",
+  "company": "Morris Comfort Systems",
+  "industry": "HVAC & Plumbing",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Morris Comfort Systems - Growth (89 seats)",
+  "amount": 53200.0,
+  "source": "Partner",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2025-11-14",
+  "rep": "Hannah Brooks",
+  "customer_people": [
+   {
+    "contact_id": "con_01176",
+    "name": "Nathan Johnson",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01217",
+    "name": "Richard Roberts",
+    "title": "Service Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": true
+   },
+   {
+    "category": "missing_feature",
+    "resolved": true
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "evaluating",
+    "won_deal": false
+   }
+  ],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Loop in the decision maker",
+    "owner": "Nathan Johnson",
+    "due_date": "2025-11-19"
+   }
+  ],
+  "id": "conv_s022",
+  "target_words": 964,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0246",
+  "account_id": "acc_0381",
+  "company": "King Utility Services",
+  "industry": "Utilities Contracting",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "King Utility Services - Growth (122 seats)",
+  "amount": 76900.0,
+  "source": "Inbound Web",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-12-07",
+  "rep": "Priya Raman",
+  "customer_people": [
+   {
+    "contact_id": "con_01193",
+    "name": "Daniel Morgan",
+    "title": "Service Manager"
+   },
+   {
+    "contact_id": "con_01663",
+    "name": "Ashley Turner",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "crm_loss_reason": "Lost to Competitor",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   },
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Truvane",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s023",
+  "target_words": 724,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0239",
+  "account_id": "acc_0186",
+  "company": "Pierce & Nguyen Plumbing & HVAC",
+  "industry": "HVAC & Plumbing",
+  "segment": "Mid-Market",
+  "tier": "Starter",
+  "deal_name": "Pierce & Nguyen Plumbing & HVAC - Starter (19 seats)",
+  "amount": 8400.0,
+  "source": "Outbound",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-12-20",
+  "rep": "Hannah Brooks",
+  "customer_people": [
+   {
+    "contact_id": "con_00645",
+    "name": "Jennifer Phelps",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01087",
+    "name": "Brett Michael",
+    "title": "IT Director"
+   }
+  ],
+  "crm_loss_reason": "Missing Feature",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "missing_feature",
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s024",
+  "target_words": 1010,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0230",
+  "account_id": "acc_0379",
+  "company": "United Heating & Air",
+  "industry": "HVAC & Plumbing",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "United Heating & Air - Growth (106 seats)",
+  "amount": 59700.0,
+  "source": "Inbound Web",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2025-12-24",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_01124",
+    "name": "Cheryl Navarro",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "crm_loss_reason": "Price",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": false
+   },
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "integration_effort",
+  "mislabeled": true,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s025",
+  "target_words": 805,
+  "label_sample": true
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0226",
+  "account_id": "acc_0355",
+  "company": "Contreras Fire & Safety Co.",
+  "industry": "Security Systems",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "deal_name": "Contreras Fire & Safety Co. - Scale (364 seats)",
+  "amount": 255900.0,
+  "source": "Inbound Web",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-01-02",
+  "rep": "Marcus Bell",
+  "customer_people": [
+   {
+    "contact_id": "con_01130",
+    "name": "Marissa Werner",
+    "title": "VP of Field Operations"
+   }
+  ],
+  "crm_loss_reason": "No Decision / Status Quo",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Truvane",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": true,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s026",
+  "target_words": 805,
+  "label_sample": true
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0271",
+  "account_id": "acc_0401",
+  "company": "Granite Fire & Safety",
+  "industry": "Security Systems",
+  "segment": "SMB",
+  "tier": "Growth",
+  "deal_name": "Granite Fire & Safety - Growth (92 seats)",
+  "amount": 54400.0,
+  "source": "Outbound",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-01-14",
+  "rep": "Derek Holloway",
+  "customer_people": [
+   {
+    "contact_id": "con_01286",
+    "name": "Kevin James",
+    "title": "Operations Manager"
+   }
+  ],
+  "crm_loss_reason": "",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "price",
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s027",
+  "target_words": 877,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0283",
+  "account_id": "acc_0295",
+  "company": "Patriot Climate Services",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Patriot Climate Services - Starter (27 seats)",
+  "amount": 11100.0,
+  "source": "Partner",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-02-09",
+  "rep": "Maya Okafor",
+  "customer_people": [
+   {
+    "contact_id": "con_00869",
+    "name": "Karen Gonzalez",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01173",
+    "name": "Hannah Wilson",
+    "title": "Operations Manager"
+   }
+  ],
+  "crm_loss_reason": "",
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "integration_effort",
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s028",
+  "target_words": 848,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0289",
+  "account_id": "acc_0414",
+  "company": "Tri-County Climate Services Inc.",
+  "industry": "HVAC & Plumbing",
+  "segment": "Mid-Market",
+  "tier": "Starter",
+  "deal_name": "Tri-County Climate Services Inc. - Starter (13 seats)",
+  "amount": 6200.0,
+  "source": "Partner",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-02-22",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_01326",
+    "name": "Robin Taylor",
+    "title": "Service Manager"
+   },
+   {
+    "contact_id": "con_01884",
+    "name": "Lucas Hall",
+    "title": "Chief Operating Officer"
+   }
+  ],
+  "crm_loss_reason": "Lost to Competitor",
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Truvane",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s029",
+  "target_words": 1100,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0270",
+  "account_id": "acc_0392",
+  "company": "Brown & Carrillo Facilities Group",
+  "industry": "Facilities Management",
+  "segment": "Mid-Market",
+  "tier": "Starter",
+  "deal_name": "Brown & Carrillo Facilities Group - Starter (21 seats)",
+  "amount": 9900.0,
+  "source": "Paid",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2026-02-23",
+  "rep": "Priya Raman",
+  "customer_people": [
+   {
+    "contact_id": "con_01239",
+    "name": "Stephanie Clements",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01266",
+    "name": "Carl Cisneros",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": true
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Truvane",
+    "context": "former",
+    "won_deal": false
+   }
+  ],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Confirm the technician seat count",
+    "owner": "Stephanie Clements",
+    "due_date": "2026-03-05"
+   },
+   {
+    "action": "Loop in the decision maker",
+    "owner": "Stephanie Clements",
+    "due_date": "2026-03-09"
+   },
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Priya Raman",
+    "due_date": "2026-02-26"
+   }
+  ],
+  "id": "conv_s030",
+  "target_words": 899,
+  "label_sample": true
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0297",
+  "account_id": "acc_0534",
+  "company": "Schmidt & Cooper Comfort Systems Group",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Schmidt & Cooper Comfort Systems Group - Starter (14 seats)",
+  "amount": 6400.0,
+  "source": "Inbound Web",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-03-13",
+  "rep": "Derek Holloway",
+  "customer_people": [
+   {
+    "contact_id": "con_01370",
+    "name": "Kenneth Villarreal",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01602",
+    "name": "John Buchanan",
+    "title": "Service Manager"
+   }
+  ],
+  "crm_loss_reason": "Lost to Competitor",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Truvane",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s031",
+  "target_words": 971,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0306",
+  "account_id": "acc_0419",
+  "company": "Northgate Elevator",
+  "industry": "Elevator & Escalator",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Northgate Elevator - Growth (56 seats)",
+  "amount": 34300.0,
+  "source": "Inbound Web",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2026-03-31",
+  "rep": "Hannah Brooks",
+  "customer_people": [
+   {
+    "contact_id": "con_01376",
+    "name": "Michael Jackson",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01469",
+    "name": "Kathy Murray",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": true
+   },
+   {
+    "category": "missing_feature",
+    "resolved": true
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Send a revised proposal",
+    "owner": "Hannah Brooks",
+    "due_date": "2026-04-10"
+   }
+  ],
+  "id": "conv_s032",
+  "target_words": 1105,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0280",
+  "account_id": "acc_0399",
+  "company": "Franklin Building Services",
+  "industry": "Facilities Management",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Franklin Building Services - Growth (97 seats)",
+  "amount": 54100.0,
+  "source": "Inbound Web",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2026-04-14",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_01278",
+    "name": "Keith Meyer",
+    "title": "IT Director"
+   },
+   {
+    "contact_id": "con_01314",
+    "name": "Elizabeth Hall",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Owen Gallagher",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s033",
+  "target_words": 1072,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0305",
+  "account_id": "acc_0400",
+  "company": "Summers & Gonzalez Facility Services",
+  "industry": "Facilities Management",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "deal_name": "Summers & Gonzalez Facility Services - Scale (485 seats)",
+  "amount": 373600.0,
+  "source": "Inbound Web",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2026-05-23",
+  "rep": "Marcus Bell",
+  "customer_people": [
+   {
+    "contact_id": "con_00667",
+    "name": "John Singh",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_00656",
+    "name": "Cheryl James",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Loop in the decision maker",
+    "owner": "John Singh",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s034",
+  "target_words": 661,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0350",
+  "account_id": "acc_0446",
+  "company": "Suarez & Sellers Fiber Services Inc.",
+  "industry": "Telecom Field Services",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Suarez & Sellers Fiber Services Inc. - Growth (85 seats)",
+  "amount": 54500.0,
+  "source": "Partner",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2026-06-06",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_01509",
+    "name": "John May",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01479",
+    "name": "David Rodriguez",
+    "title": "IT Director"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": true
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "evaluating",
+    "won_deal": false
+   }
+  ],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": false,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Send a revised proposal",
+    "owner": "Owen Gallagher",
+    "due_date": null
+   },
+   {
+    "action": "Loop in the decision maker",
+    "owner": "John May",
+    "due_date": null
+   },
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Owen Gallagher",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s035",
+  "target_words": 941,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0333",
+  "account_id": "acc_0232",
+  "company": "Prairie Energy Services Inc.",
+  "industry": "Utilities Contracting",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Prairie Energy Services Inc. - Growth (86 seats)",
+  "amount": 54300.0,
+  "source": "Paid",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-06-09",
+  "rep": "Priya Raman",
+  "customer_people": [
+   {
+    "contact_id": "con_00740",
+    "name": "Patrick Carter",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "crm_loss_reason": "",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s036",
+  "target_words": 927,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0370",
+  "account_id": "acc_0471",
+  "company": "Elliott Property Maintenance",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Elliott Property Maintenance - Starter (18 seats)",
+  "amount": 8100.0,
+  "source": "Partner",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-06-26",
+  "rep": "Maya Okafor",
+  "customer_people": [
+   {
+    "contact_id": "con_01535",
+    "name": "James Little",
+    "title": "Chief Operating Officer"
+   },
+   {
+    "contact_id": "con_01768",
+    "name": "James Little",
+    "title": "Chief Operating Officer"
+   }
+  ],
+  "crm_loss_reason": "Price",
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "integration_effort",
+  "mislabeled": true,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s037",
+  "target_words": 688,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0355",
+  "account_id": "acc_0417",
+  "company": "Cedar Power Services Group",
+  "industry": "Utilities Contracting",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Cedar Power Services Group - Growth (75 seats)",
+  "amount": 41500.0,
+  "source": "Paid",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-06-30",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_01383",
+    "name": "Frederick Frank",
+    "title": "IT Director"
+   },
+   {
+    "contact_id": "con_01622",
+    "name": "Jessica Flores",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "crm_loss_reason": "Lost to Competitor",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s038",
+  "target_words": 1110,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0369",
+  "account_id": "acc_0461",
+  "company": "Brewer & Williams Climate Services Co.",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Brewer & Williams Climate Services Co. - Starter (17 seats)",
+  "amount": 7900.0,
+  "source": "Inbound Web",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-07-21",
+  "rep": "Maya Okafor",
+  "customer_people": [
+   {
+    "contact_id": "con_01618",
+    "name": "Christopher Harris",
+    "title": "GENERAL MANAGER"
+   },
+   {
+    "contact_id": "con_01723",
+    "name": "Gary Meza",
+    "title": "Service Manager"
+   }
+  ],
+  "crm_loss_reason": "Price",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "price",
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s039",
+  "target_words": 966,
+  "label_sample": true
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0393",
+  "account_id": "acc_0402",
+  "company": "Miller Climate Services LLC",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Miller Climate Services LLC - Starter (28 seats)",
+  "amount": 11400.0,
+  "source": "Paid",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-08-13",
+  "rep": "Luis Fernandez",
+  "customer_people": [
+   {
+    "contact_id": "con_01188",
+    "name": "Tammy Anderson",
+    "title": "Owner"
+   },
+   {
+    "contact_id": "con_01400",
+    "name": "Karen Novak",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "crm_loss_reason": "No Decision / Status Quo",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "change_management",
+    "resolved": false
+   },
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "no_decision",
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s040",
+  "target_words": 729,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0401",
+  "account_id": "acc_0490",
+  "company": "Moreno Facility Services Group",
+  "industry": "Facilities Management",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Moreno Facility Services Group - Growth (109 seats)",
+  "amount": 59800.0,
+  "source": "Paid",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-08-13",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_01713",
+    "name": "Lauren Scott",
+    "title": "it director"
+   },
+   {
+    "contact_id": "con_01736",
+    "name": "Mathew Webb",
+    "title": "Service Manager"
+   }
+  ],
+  "crm_loss_reason": "Lost to Competitor",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   },
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s041",
+  "target_words": 711,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0418",
+  "account_id": "acc_0504",
+  "company": "Silverline Telecom Contractors",
+  "industry": "Telecom Field Services",
+  "segment": "SMB",
+  "tier": "Growth",
+  "deal_name": "Silverline Telecom Contractors - Growth (55 seats)",
+  "amount": 32700.0,
+  "source": "Outbound",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-09-03",
+  "rep": "Maya Okafor",
+  "customer_people": [
+   {
+    "contact_id": "con_01718",
+    "name": "Patricia Hanna",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "crm_loss_reason": "Timing / Budget",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "timing_budget",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "timing_budget",
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s042",
+  "target_words": 1091,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0413",
+  "account_id": "acc_0503",
+  "company": "Pioneer Alarm & Monitoring Co.",
+  "industry": "Security Systems",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Pioneer Alarm & Monitoring Co. - Growth (78 seats)",
+  "amount": 43800.0,
+  "source": "Partner",
+  "stage": "Closed Won",
+  "outcome": "won",
+  "occurred_at": "2026-09-12",
+  "rep": "Hannah Brooks",
+  "customer_people": [
+   {
+    "contact_id": "con_01707",
+    "name": "Louis Guerrero",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01725",
+    "name": "William Paul",
+    "title": "Service Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": true
+   },
+   {
+    "category": "missing_feature",
+    "resolved": true
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "evaluating",
+    "won_deal": false
+   }
+  ],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Hannah Brooks",
+    "due_date": "2026-09-19"
+   },
+   {
+    "action": "Confirm the technician seat count",
+    "owner": "Louis Guerrero",
+    "due_date": "2026-09-26"
+   }
+  ],
+  "id": "conv_s043",
+  "target_words": 997,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0431",
+  "account_id": "acc_0520",
+  "company": "Garcia Facilities Group Group",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Garcia Facilities Group Group - Starter (20 seats)",
+  "amount": 8500.0,
+  "source": "Paid",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-10-12",
+  "rep": "Luis Fernandez",
+  "customer_people": [
+   {
+    "contact_id": "con_01789",
+    "name": "Courtney Haynes",
+    "title": "Owner"
+   },
+   {
+    "contact_id": "con_01878",
+    "name": "Jessica Brennan",
+    "title": "Service Manager"
+   }
+  ],
+  "crm_loss_reason": "No Decision / Status Quo",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "change_management",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": "no_decision",
+  "mislabeled": false,
+  "decision_maker_identified": false,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s044",
+  "target_words": 1059,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "discovery",
+  "opportunity_id": "opp_0455",
+  "account_id": "acc_0542",
+  "company": "Cedar Facilities Group",
+  "industry": "Facilities Management",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "deal_name": "Cedar Facilities Group - Scale (303 seats)",
+  "amount": 209500.0,
+  "source": "Outbound",
+  "stage": "Discovery",
+  "outcome": "open",
+  "occurred_at": "2026-10-22",
+  "rep": "Sofia Lindqvist",
+  "customer_people": [
+   {
+    "contact_id": "con_01890",
+    "name": "Vickie Hudson",
+    "title": "Chief Operating Officer"
+   },
+   {
+    "contact_id": "con_01916",
+    "name": "Kathleen Weaver",
+    "title": "IT Director"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Sofia Lindqvist",
+    "due_date": "2026-11-01"
+   }
+  ],
+  "id": "conv_s045",
+  "target_words": 653,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0290",
+  "account_id": "acc_0417",
+  "company": "Cedar Power Services Group",
+  "industry": "Utilities Contracting",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Cedar Power Services Group - Growth (98 seats)",
+  "amount": 62100.0,
+  "source": "Paid",
+  "stage": "Proposal",
+  "outcome": "open",
+  "occurred_at": "2026-10-25",
+  "rep": "Priya Raman",
+  "customer_people": [
+   {
+    "contact_id": "con_01383",
+    "name": "Frederick Frank",
+    "title": "IT Director"
+   },
+   {
+    "contact_id": "con_01622",
+    "name": "Jessica Flores",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Loop in the decision maker",
+    "owner": "Frederick Frank",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s046",
+  "target_words": 669,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "discovery",
+  "opportunity_id": "opp_0450",
+  "account_id": "acc_0523",
+  "company": "Martinez & Thomas Utility Services",
+  "industry": "Utilities Contracting",
+  "segment": "Enterprise",
+  "tier": "Growth",
+  "deal_name": "Martinez & Thomas Utility Services - Growth (90 seats)",
+  "amount": 54700.0,
+  "source": "Inbound Web",
+  "stage": "Discovery",
+  "outcome": "open",
+  "occurred_at": "2026-10-28",
+  "rep": "Sofia Lindqvist",
+  "customer_people": [
+   {
+    "contact_id": "con_01876",
+    "name": "Carla Horn",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01956",
+    "name": "Grace Phillips",
+    "title": "Operations Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   },
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Loop in the decision maker",
+    "owner": "Carla Horn",
+    "due_date": "2026-11-02"
+   },
+   {
+    "action": "Confirm the technician seat count",
+    "owner": "Carla Horn",
+    "due_date": "2026-11-07"
+   }
+  ],
+  "id": "conv_s047",
+  "target_words": 874,
+  "label_sample": true
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0381",
+  "account_id": "acc_0295",
+  "company": "Patriot Climate Services",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Patriot Climate Services - Starter (30 seats)",
+  "amount": 13200.0,
+  "source": "Paid",
+  "stage": "Proposal",
+  "outcome": "open",
+  "occurred_at": "2026-11-03",
+  "rep": "Luis Fernandez",
+  "customer_people": [
+   {
+    "contact_id": "con_00869",
+    "name": "Karen Gonzalez",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01173",
+    "name": "Hannah Wilson",
+    "title": "Operations Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   },
+   {
+    "category": "integration_effort",
+    "resolved": false
+   },
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Loop in the decision maker",
+    "owner": "Karen Gonzalez",
+    "due_date": "2026-11-10"
+   },
+   {
+    "action": "Confirm the technician seat count",
+    "owner": "Karen Gonzalez",
+    "due_date": "2026-11-13"
+   },
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Luis Fernandez",
+    "due_date": "2026-11-08"
+   }
+  ],
+  "id": "conv_s048",
+  "target_words": 720,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0347",
+  "account_id": "acc_0455",
+  "company": "Metro Lift Services",
+  "industry": "Elevator & Escalator",
+  "segment": "Mid-Market",
+  "tier": "Scale",
+  "deal_name": "Metro Lift Services - Scale (303 seats)",
+  "amount": 240500.0,
+  "source": "Partner",
+  "stage": "Demo",
+  "outcome": "open",
+  "occurred_at": "2026-11-07",
+  "rep": "Hannah Brooks",
+  "customer_people": [
+   {
+    "contact_id": "con_01524",
+    "name": "Todd Copeland",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": true,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   },
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "evaluating",
+    "won_deal": null
+   }
+  ],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Hannah Brooks",
+    "due_date": "2026-11-14"
+   },
+   {
+    "action": "Send a revised proposal",
+    "owner": "Hannah Brooks",
+    "due_date": "2026-11-17"
+   }
+  ],
+  "id": "conv_s049",
+  "target_words": 708,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0352",
+  "account_id": "acc_0469",
+  "company": "Barnes Biomedical LLC",
+  "industry": "Medical Equipment Service",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Barnes Biomedical LLC - Growth (58 seats)",
+  "amount": 37700.0,
+  "source": "Inbound Web",
+  "stage": "Demo",
+  "outcome": "open",
+  "occurred_at": "2026-11-11",
+  "rep": "Owen Gallagher",
+  "customer_people": [
+   {
+    "contact_id": "con_01562",
+    "name": "Nathan Gomez",
+    "title": "general manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Confirm the technician seat count",
+    "owner": "Nathan Gomez",
+    "due_date": null
+   },
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Owen Gallagher",
+    "due_date": "2026-11-25"
+   }
+  ],
+  "id": "conv_s050",
+  "target_words": 953,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "discovery",
+  "opportunity_id": "opp_0406",
+  "account_id": "acc_0208",
+  "company": "Lara Clinical Engineering Group",
+  "industry": "Medical Equipment Service",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "deal_name": "Lara Clinical Engineering Group - Scale (449 seats)",
+  "amount": 367000.0,
+  "source": "Event",
+  "stage": "Discovery",
+  "outcome": "open",
+  "occurred_at": "2026-11-17",
+  "rep": "Sofia Lindqvist",
+  "customer_people": [
+   {
+    "contact_id": "con_00671",
+    "name": "Sarah Stewart",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_00985",
+    "name": "Stacy Brown",
+    "title": "VP of Field Operations"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "incumbent",
+    "won_deal": null
+   }
+  ],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Sofia Lindqvist",
+    "due_date": "2026-11-27"
+   },
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Sofia Lindqvist",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s051",
+  "target_words": 1129,
+  "label_sample": true
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0443",
+  "account_id": "acc_0433",
+  "company": "Pioneer Lift Services",
+  "industry": "Elevator & Escalator",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "deal_name": "Pioneer Lift Services - Scale (288 seats)",
+  "amount": 212400.0,
+  "source": "Partner",
+  "stage": "Demo",
+  "outcome": "open",
+  "occurred_at": "2026-11-18",
+  "rep": "Sofia Lindqvist",
+  "customer_people": [
+   {
+    "contact_id": "con_01414",
+    "name": "Valerie Guzman",
+    "title": "VP of Field Operations"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": true,
+  "objections": [],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "evaluating",
+    "won_deal": null
+   }
+  ],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Sofia Lindqvist",
+    "due_date": "2026-11-28"
+   },
+   {
+    "action": "Send a revised proposal",
+    "owner": "Sofia Lindqvist",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s052",
+  "target_words": 1095,
+  "label_sample": true
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0478",
+  "account_id": "acc_0551",
+  "company": "Wood & Terry Line Contractors",
+  "industry": "field services",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Wood & Terry Line Contractors - Starter (20 seats)",
+  "amount": 8900.0,
+  "source": "Outbound",
+  "stage": "Closed Lost",
+  "outcome": "lost",
+  "occurred_at": "2026-11-18",
+  "rep": "Maya Okafor",
+  "customer_people": [
+   {
+    "contact_id": "con_01855",
+    "name": "Mason Leblanc",
+    "title": "Office Manager"
+   },
+   {
+    "contact_id": "con_01978",
+    "name": "Megan Rogers",
+    "title": "Operations Manager"
+   }
+  ],
+  "crm_loss_reason": "Lost to Competitor",
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [
+   {
+    "name": "Truvane",
+    "context": "evaluating",
+    "won_deal": true
+   }
+  ],
+  "loss_driver": "competitor",
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "negative",
+  "next_steps": [],
+  "id": "conv_s053",
+  "target_words": 690,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0445",
+  "account_id": "acc_0539",
+  "company": "Rodriguez Vertical Transport LLC",
+  "industry": "Elevator & Escalator",
+  "segment": "Mid-Market",
+  "tier": "Starter",
+  "deal_name": "Rodriguez Vertical Transport LLC - Starter (24 seats)",
+  "amount": 11300.0,
+  "source": "Inbound Web",
+  "stage": "Demo",
+  "outcome": "open",
+  "occurred_at": "2026-11-20",
+  "rep": "Priya Raman",
+  "customer_people": [
+   {
+    "contact_id": "con_01763",
+    "name": "Tyler Davis",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Priya Raman",
+    "due_date": "2026-11-27"
+   },
+   {
+    "action": "Send a revised proposal",
+    "owner": "Priya Raman",
+    "due_date": "2026-11-27"
+   }
+  ],
+  "id": "conv_s054",
+  "target_words": 830,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "discovery",
+  "opportunity_id": "opp_0479",
+  "account_id": "acc_0406",
+  "company": "Redline Line Contractors",
+  "industry": "Utilities Contracting",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "deal_name": "Redline Line Contractors - Scale (306 seats)",
+  "amount": 253500.0,
+  "source": "Outbound",
+  "stage": "Discovery",
+  "outcome": "open",
+  "occurred_at": "2026-11-20",
+  "rep": "Sofia Lindqvist",
+  "customer_people": [
+   {
+    "contact_id": "con_01330",
+    "name": "Dale Kelly",
+    "title": "field service supervisor"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [
+   "time_off_calendar"
+  ],
+  "include_contact_details": false,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Send a revised proposal",
+    "owner": "Sofia Lindqvist",
+    "due_date": "2026-11-27"
+   }
+  ],
+  "id": "conv_s055",
+  "target_words": 1058,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "demo",
+  "opportunity_id": "opp_0491",
+  "account_id": "acc_0553",
+  "company": "Gonzalez Energy Services Co.",
+  "industry": "Utilities Contracting",
+  "segment": "SMB",
+  "tier": "Growth",
+  "deal_name": "Gonzalez Energy Services Co. - Growth (52 seats)",
+  "amount": 33500.0,
+  "source": "Inbound Web",
+  "stage": "Demo",
+  "outcome": "open",
+  "occurred_at": "2026-11-22",
+  "rep": "Derek Holloway",
+  "customer_people": [
+   {
+    "contact_id": "con_01924",
+    "name": "David Martinez",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01992",
+    "name": "Erica Jefferson",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   },
+   {
+    "category": "integration_effort",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Confirm the technician seat count",
+    "owner": "David Martinez",
+    "due_date": "2026-11-29"
+   },
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Derek Holloway",
+    "due_date": "2026-11-25"
+   }
+  ],
+  "id": "conv_s056",
+  "target_words": 933,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "discovery",
+  "opportunity_id": "opp_0493",
+  "account_id": "acc_0552",
+  "company": "Evergreen Medical Systems Service",
+  "industry": "Medical Equipment Service",
+  "segment": "SMB",
+  "tier": "Growth",
+  "deal_name": "Evergreen Medical Systems Service - Growth (92 seats)",
+  "amount": 59900.0,
+  "source": "Inbound Web",
+  "stage": "Discovery",
+  "outcome": "open",
+  "occurred_at": "2026-11-23",
+  "rep": "Derek Holloway",
+  "customer_people": [
+   {
+    "contact_id": "con_01889",
+    "name": "Mitchell Stewart",
+    "title": "dispatch manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "price",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Derek Holloway",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s057",
+  "target_words": 738,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "negotiation",
+  "opportunity_id": "opp_0494",
+  "account_id": "acc_0561",
+  "company": "Coastal Comfort Systems",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Starter",
+  "deal_name": "Coastal Comfort Systems - Starter (21 seats)",
+  "amount": 10000.0,
+  "source": "Partner",
+  "stage": "Negotiation",
+  "outcome": "open",
+  "occurred_at": "2026-11-23",
+  "rep": "Luis Fernandez",
+  "customer_people": [
+   {
+    "contact_id": "con_01951",
+    "name": "Dean Moore",
+    "title": "Operations Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": true,
+  "objections": [],
+  "competitors": [
+   {
+    "name": "Truvane",
+    "context": "evaluating",
+    "won_deal": null
+   }
+  ],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Share the QuickBooks/NetSuite integration guide",
+    "owner": "Luis Fernandez",
+    "due_date": "2026-11-26"
+   },
+   {
+    "action": "Schedule a technical deep-dive with IT",
+    "owner": "Luis Fernandez",
+    "due_date": "2026-12-03"
+   },
+   {
+    "action": "Confirm the technician seat count",
+    "owner": "Dean Moore",
+    "due_date": "2026-11-28"
+   }
+  ],
+  "id": "conv_s058",
+  "target_words": 1025,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "discovery",
+  "opportunity_id": "opp_0412",
+  "account_id": "acc_0496",
+  "company": "Perry Vertical Transport",
+  "industry": "Elevator & Escalator",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "deal_name": "Perry Vertical Transport - Scale (403 seats)",
+  "amount": 330100.0,
+  "source": "Paid",
+  "stage": "Discovery",
+  "outcome": "open",
+  "occurred_at": "2026-11-24",
+  "rep": "Marcus Bell",
+  "customer_people": [
+   {
+    "contact_id": "con_01674",
+    "name": "Sarah Thomas",
+    "title": "Director of Field Operations"
+   },
+   {
+    "contact_id": "con_01952",
+    "name": "Alicia Collins",
+    "title": "Chief Operating Officer"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [
+   {
+    "category": "integration_effort",
+    "resolved": false
+   },
+   {
+    "category": "missing_feature",
+    "resolved": false
+   }
+  ],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": false,
+  "timeline_stated": true,
+  "feedback": [],
+  "include_contact_details": true,
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Loop in the decision maker",
+    "owner": "Sarah Thomas",
+    "due_date": null
+   }
+  ],
+  "id": "conv_s059",
+  "target_words": 741,
+  "label_sample": false
+ },
+ {
+  "kind": "sales_call",
+  "call_type": "discovery",
+  "opportunity_id": "opp_0498",
+  "account_id": "acc_0549",
+  "company": "Edwards Elevator",
+  "industry": "Elevator & Escalator",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "deal_name": "Edwards Elevator - Growth (67 seats)",
+  "amount": 44000.0,
+  "source": "Outbound",
+  "stage": "Prospecting",
+  "outcome": "open",
+  "occurred_at": "2026-11-27",
+  "rep": "Priya Raman",
+  "customer_people": [
+   {
+    "contact_id": "con_01944",
+    "name": "Joseph Pace",
+    "title": "Chief Operating Officer"
+   },
+   {
+    "contact_id": "con_01973",
+    "name": "Nicole Cooper",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "crm_loss_reason": null,
+  "warm_partner_intro": false,
+  "objections": [],
+  "competitors": [],
+  "loss_driver": null,
+  "mislabeled": false,
+  "decision_maker_identified": true,
+  "budget_stated": true,
+  "timeline_stated": false,
+  "feedback": [],
+  "include_contact_details": false,
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Loop in the decision maker",
+    "owner": "Joseph Pace",
+    "due_date": "2026-12-07"
+   }
+  ],
+  "id": "conv_s060",
+  "target_words": 1041,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0105",
+  "company": "Smith Facilities Group Group",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Growth",
+  "arr": 31700.0,
+  "seats": 50,
+  "renewal_date": "2025-05-05",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2025-02-20",
+  "customer_people": [
+   {
+    "contact_id": "con_00295",
+    "name": "James Tate",
+    "title": "Service Manager"
+   },
+   {
+    "contact_id": "con_00429",
+    "name": "Lindsey King",
+    "title": "Service Manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "integrations"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": true,
+  "churn_date": "2025-05-05",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Confirm renewal decision date",
+    "owner": "James Tate",
+    "due_date": "2025-02-25"
+   }
+  ],
+  "id": "conv_c001",
+  "target_words": 817,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0162",
+  "company": "Stanley Medical Systems Service",
+  "industry": "Medical Equipment Service",
+  "segment": "SMB",
+  "tier": "Growth",
+  "arr": 56000.0,
+  "seats": 95,
+  "renewal_date": "2025-05-02",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2025-02-26",
+  "customer_people": [
+   {
+    "contact_id": "con_00518",
+    "name": "Eric Martin",
+    "title": "Service Manager"
+   },
+   {
+    "contact_id": "con_00564",
+    "name": "Seth Elliott",
+    "title": "GM"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2025-05-02",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c002",
+  "target_words": 1049,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0002",
+  "company": "Lee & Walker Vertical Transport",
+  "industry": "Elevator & Escalator",
+  "segment": "Mid-Market",
+  "tier": "Starter",
+  "arr": 7000.0,
+  "seats": 17,
+  "renewal_date": "2025-06-26",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2025-04-26",
+  "customer_people": [
+   {
+    "contact_id": "con_00003",
+    "name": "Laura Davis",
+    "title": "Director of Field Operations"
+   },
+   {
+    "contact_id": "con_00155",
+    "name": "Yolanda Hoffman",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2025-06-26",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Confirm renewal decision date",
+    "owner": "Laura Davis",
+    "due_date": "2025-05-03"
+   },
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Ethan Cho",
+    "due_date": "2025-04-29"
+   }
+  ],
+  "id": "conv_c003",
+  "target_words": 907,
+  "label_sample": true
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0143",
+  "company": "Patriot Imaging Service",
+  "industry": "Medical Equipment Service",
+  "segment": "Mid-Market",
+  "tier": "Scale",
+  "arr": 370900.0,
+  "seats": 443,
+  "renewal_date": "2027-01-18",
+  "csm": "Ethan Cho",
+  "ticket_id": "tkt_00290",
+  "ticket_subject": "App down for all technicians",
+  "occurred_at": "2025-05-14",
+  "customer_people": [
+   {
+    "contact_id": "con_00732",
+    "name": "Brandy George",
+    "title": "IT Director"
+   },
+   {
+    "contact_id": "con_00635",
+    "name": "Richard Jones",
+    "title": "director of field operations"
+   }
+  ],
+  "scenario": "angry_not_at_risk",
+  "risk_signals": [],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Ethan Cho",
+    "due_date": null
+   },
+   {
+    "action": "Book an executive check-in",
+    "owner": "Ethan Cho",
+    "due_date": "2025-05-17"
+   },
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Ethan Cho",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c004",
+  "target_words": 1038,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0065",
+  "company": "Collins Alarm & Monitoring",
+  "industry": "Security Systems",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 10500.0,
+  "seats": 25,
+  "renewal_date": "2025-09-26",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2025-07-02",
+  "customer_people": [
+   {
+    "contact_id": "con_00379",
+    "name": "Susan Weiss",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_00182",
+    "name": "Chelsea Reyes",
+    "title": "service manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption",
+   "executive_escalation"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2025-09-26",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Book an executive check-in",
+    "owner": "Jasmine Patel",
+    "due_date": "2025-07-09"
+   },
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Jasmine Patel",
+    "due_date": "2025-07-07"
+   }
+  ],
+  "id": "conv_c005",
+  "target_words": 798,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0104",
+  "company": "Morales Climate Services",
+  "industry": "HVAC & Plumbing",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "arr": 34100.0,
+  "seats": 62,
+  "renewal_date": "2025-09-24",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2025-07-20",
+  "customer_people": [
+   {
+    "contact_id": "con_00533",
+    "name": "Tracy Hernandez",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_00575",
+    "name": "Melanie Brock",
+    "title": "Operations Manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption",
+   "executive_escalation"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2025-09-24",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Book an executive check-in",
+    "owner": "Ethan Cho",
+    "due_date": "2025-07-23"
+   },
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Ethan Cho",
+    "due_date": "2025-07-23"
+   },
+   {
+    "action": "Confirm renewal decision date",
+    "owner": "Tracy Hernandez",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c006",
+  "target_words": 749,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0173",
+  "company": "Bennett & Roth Mechanical",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Growth",
+  "arr": 49900.0,
+  "seats": 83,
+  "renewal_date": "2025-11-27",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2025-08-31",
+  "customer_people": [
+   {
+    "contact_id": "con_01416",
+    "name": "Jill Ortega",
+    "title": "general manager"
+   },
+   {
+    "contact_id": "con_01331",
+    "name": "Jill Ortega",
+    "title": "General Manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2025-11-27",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Jasmine Patel",
+    "due_date": "2025-09-03"
+   },
+   {
+    "action": "Book an executive check-in",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Confirm renewal decision date",
+    "owner": "Jill Ortega",
+    "due_date": "2025-09-07"
+   }
+  ],
+  "id": "conv_c007",
+  "target_words": 722,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0202",
+  "company": "Silva Building Services",
+  "industry": "Facilities Management",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "arr": 47900.0,
+  "seats": 76,
+  "renewal_date": "2026-02-03",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2025-11-05",
+  "customer_people": [
+   {
+    "contact_id": "con_00622",
+    "name": "Donald King",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_00663",
+    "name": "Christina Montes",
+    "title": "General Manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption",
+   "executive_escalation"
+  ],
+  "feedback": [
+   "integrations"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2026-02-03",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Ethan Cho",
+    "due_date": "2025-11-12"
+   }
+  ],
+  "id": "conv_c008",
+  "target_words": 735,
+  "label_sample": true
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0142",
+  "company": "Phillips & Nelson Utility Services",
+  "industry": "Utilities Contracting",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 7800.0,
+  "seats": 19,
+  "renewal_date": "2026-01-18",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2025-11-06",
+  "customer_people": [
+   {
+    "contact_id": "con_00551",
+    "name": "Heather Ho",
+    "title": "Office Manager"
+   },
+   {
+    "contact_id": "con_00442",
+    "name": "Ana Whitaker",
+    "title": "Office Manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption",
+   "executive_escalation"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2026-01-18",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c009",
+  "target_words": 1100,
+  "label_sample": false
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0230",
+  "company": "Wiggins Elevator",
+  "industry": "Elevator & Escalator",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 8600.0,
+  "seats": 19,
+  "renewal_date": "2026-03-15",
+  "csm": "Jasmine Patel",
+  "ticket_id": "tkt_00646",
+  "ticket_subject": "Calendar view not loading",
+  "occurred_at": "2025-12-26",
+  "customer_people": [
+   {
+    "contact_id": "con_01687",
+    "name": "Stephanie Moore",
+    "title": "Office Manager"
+   },
+   {
+    "contact_id": "con_00756",
+    "name": "Christine Ballard",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "integrations"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2026-03-15",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Book an executive check-in",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-01-09"
+   }
+  ],
+  "id": "conv_c010",
+  "target_words": 1024,
+  "label_sample": false
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0237",
+  "company": "Ritter Facilities Group",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Growth",
+  "arr": 43500.0,
+  "seats": 76,
+  "renewal_date": "2026-06-03",
+  "csm": "Jasmine Patel",
+  "ticket_id": "tkt_00802",
+  "ticket_subject": "Duplicate work orders created",
+  "occurred_at": "2026-03-06",
+  "customer_people": [
+   {
+    "contact_id": "con_00887",
+    "name": "Austin Mason",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01349",
+    "name": "Kristin Jensen",
+    "title": "OFFICE MANAGER"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "integrations"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2026-06-03",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-03-20"
+   },
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-03-09"
+   },
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-03-11"
+   }
+  ],
+  "id": "conv_c011",
+  "target_words": 657,
+  "label_sample": true
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0153",
+  "company": "Scott Mechanical",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 10300.0,
+  "seats": 22,
+  "renewal_date": "2026-06-03",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-03-25",
+  "customer_people": [
+   {
+    "contact_id": "con_01000",
+    "name": "Sean Cortez",
+    "title": "Office Manager"
+   },
+   {
+    "contact_id": "con_00527",
+    "name": "Crystal Smith",
+    "title": "Operations Manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2026-06-03",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Book an executive check-in",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c012",
+  "target_words": 954,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0107",
+  "company": "Copperfield Integrated Security",
+  "industry": "Security Systems",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 11700.0,
+  "seats": 26,
+  "renewal_date": "2026-08-10",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-06-07",
+  "customer_people": [
+   {
+    "contact_id": "con_00363",
+    "name": "Thomas Snyder",
+    "title": "General Manager"
+   },
+   {
+    "contact_id": "con_00419",
+    "name": "Monica Hess",
+    "title": "Service Manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption",
+   "executive_escalation"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2026-08-10",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Book an executive check-in",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-06-14"
+   }
+  ],
+  "id": "conv_c013",
+  "target_words": 1139,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0308",
+  "company": "Coastal Property Maintenance",
+  "industry": "Facilities Management",
+  "segment": "Mid-Market",
+  "tier": "Starter",
+  "arr": 14700.0,
+  "seats": 33,
+  "renewal_date": "2026-09-07",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-06-25",
+  "customer_people": [
+   {
+    "contact_id": "con_01364",
+    "name": "Frank Poole",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01845",
+    "name": "Frank Poole",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2026-09-07",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Ethan Cho",
+    "due_date": null
+   },
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Ethan Cho",
+    "due_date": "2026-07-05"
+   },
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Ethan Cho",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c014",
+  "target_words": 911,
+  "label_sample": false
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0338",
+  "company": "Riverbend Property Maintenance",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 8300.0,
+  "seats": 18,
+  "renewal_date": "2026-10-12",
+  "csm": "Jasmine Patel",
+  "ticket_id": "tkt_01170",
+  "ticket_subject": "NetSuite customer mapping error",
+  "occurred_at": "2026-08-07",
+  "customer_people": [
+   {
+    "contact_id": "con_01292",
+    "name": "Sha Cunningham",
+    "title": "Service Manager"
+   },
+   {
+    "contact_id": "con_01528",
+    "name": "John Saunders",
+    "title": "Dispatch Manager"
+   }
+  ],
+  "scenario": "pre_churn",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_date": "2026-10-12",
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-08-10"
+   }
+  ],
+  "id": "conv_c015",
+  "target_words": 797,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0215",
+  "company": "Patriot Mechanical",
+  "industry": "HVAC & Plumbing",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "arr": 45600.0,
+  "seats": 83,
+  "renewal_date": "2027-04-19",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-09-15",
+  "customer_people": [
+   {
+    "contact_id": "con_01128",
+    "name": "Peter Trujillo",
+    "title": "dispatch manager"
+   },
+   {
+    "contact_id": "con_01332",
+    "name": "Tyler Livingston",
+    "title": "Operations Manager"
+   }
+  ],
+  "scenario": "healthy",
+  "risk_signals": [],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Ethan Cho",
+    "due_date": "2026-09-22"
+   },
+   {
+    "action": "Confirm renewal decision date",
+    "owner": "Peter Trujillo",
+    "due_date": "2026-09-18"
+   }
+  ],
+  "id": "conv_c016",
+  "target_words": 1076,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0184",
+  "company": "Beck & Moss Energy Services",
+  "industry": "Utilities Contracting",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "arr": 73100.0,
+  "seats": 117,
+  "renewal_date": "2027-03-10",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-09-17",
+  "customer_people": [
+   {
+    "contact_id": "con_01163",
+    "name": "Crystal Golden",
+    "title": "COO"
+   },
+   {
+    "contact_id": "con_01208",
+    "name": "Jacqueline Peterson",
+    "title": "Service Manager"
+   }
+  ],
+  "scenario": "sliding",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Book an executive check-in",
+    "owner": "Ethan Cho",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c017",
+  "target_words": 897,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0343",
+  "company": "Bluewater Facility Services",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 9900.0,
+  "seats": 21,
+  "renewal_date": "2027-11-02",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-09-23",
+  "customer_people": [
+   {
+    "contact_id": "con_01175",
+    "name": "April Jenkins",
+    "title": "Owner"
+   },
+   {
+    "contact_id": "con_01085",
+    "name": "Sara George",
+    "title": "Service Manager"
+   }
+  ],
+  "scenario": "healthy",
+  "risk_signals": [],
+  "feedback": [
+   "sms_eta_notifications"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-09-30"
+   }
+  ],
+  "id": "conv_c018",
+  "target_words": 788,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0075",
+  "company": "Westbrook Facilities Group",
+  "industry": "Facilities Management",
+  "segment": "Mid-Market",
+  "tier": "Starter",
+  "arr": 8200.0,
+  "seats": 18,
+  "renewal_date": "2027-01-01",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-09-24",
+  "customer_people": [
+   {
+    "contact_id": "con_00324",
+    "name": "Kevin May",
+    "title": "Office Manager"
+   },
+   {
+    "contact_id": "con_00257",
+    "name": "Dakota Gonzalez",
+    "title": "VP of Field Operations"
+   }
+  ],
+  "scenario": "healthy",
+  "risk_signals": [],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": true,
+  "churn_risk": "low",
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Ethan Cho",
+    "due_date": null
+   },
+   {
+    "action": "Confirm renewal decision date",
+    "owner": "Kevin May",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c019",
+  "target_words": 795,
+  "label_sample": false
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0267",
+  "company": "Ironwood Mechanical",
+  "industry": "HVAC & Plumbing",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "arr": 239200.0,
+  "seats": 313,
+  "renewal_date": "2027-11-05",
+  "csm": "Rachel Moreno",
+  "ticket_id": "tkt_01275",
+  "ticket_subject": "Jobs not syncing to mobile app",
+  "occurred_at": "2026-09-25",
+  "customer_people": [
+   {
+    "contact_id": "con_01248",
+    "name": "John Davis",
+    "title": "Service Manager"
+   },
+   {
+    "contact_id": "con_01233",
+    "name": "Leah Dillon",
+    "title": "Chief Financial Officer"
+   }
+  ],
+  "scenario": "healthy",
+  "risk_signals": [],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Book an executive check-in",
+    "owner": "Rachel Moreno",
+    "due_date": null
+   },
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Rachel Moreno",
+    "due_date": "2026-10-02"
+   },
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Rachel Moreno",
+    "due_date": "2026-10-05"
+   }
+  ],
+  "id": "conv_c020",
+  "target_words": 697,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0474",
+  "company": "Coastal Communications",
+  "industry": "Telecom Field Services",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "arr": 53900.0,
+  "seats": 98,
+  "renewal_date": "2027-10-11",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-09-29",
+  "customer_people": [
+   {
+    "contact_id": "con_01795",
+    "name": "Richard Brown",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01654",
+    "name": "Stephanie Leonard",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "scenario": "healthy",
+  "risk_signals": [],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": true,
+  "churn_risk": "low",
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Ethan Cho",
+    "due_date": "2026-10-06"
+   }
+  ],
+  "id": "conv_c021",
+  "target_words": 832,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0326",
+  "company": "Pacheco Alarm & Monitoring Co.",
+  "industry": "Security Systems",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "arr": 52500.0,
+  "seats": 85,
+  "renewal_date": "2027-10-19",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-10-01",
+  "customer_people": [
+   {
+    "contact_id": "con_00818",
+    "name": "Susan Moran",
+    "title": "VP of Service"
+   },
+   {
+    "contact_id": "con_00762",
+    "name": "Cameron Carlson",
+    "title": "Office Manager"
+   }
+  ],
+  "scenario": "healthy",
+  "risk_signals": [
+   "unresolved_product_issue"
+  ],
+  "feedback": [
+   "sms_eta_notifications"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "medium",
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Ethan Cho",
+    "due_date": "2026-10-15"
+   }
+  ],
+  "id": "conv_c022",
+  "target_words": 689,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0354",
+  "company": "Miller Plumbing & HVAC",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 10000.0,
+  "seats": 22,
+  "renewal_date": "2026-12-29",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-10-02",
+  "customer_people": [
+   {
+    "contact_id": "con_01250",
+    "name": "Melissa Gonzalez",
+    "title": "Owner"
+   },
+   {
+    "contact_id": "con_01241",
+    "name": "David Daniels",
+    "title": "General Manager"
+   }
+  ],
+  "scenario": "sliding",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "reporting"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": true,
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c023",
+  "target_words": 692,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0156",
+  "company": "Redline Property Maintenance",
+  "industry": "field services",
+  "segment": "Mid-Market",
+  "tier": "Scale",
+  "arr": 279900.0,
+  "seats": 373,
+  "renewal_date": "2027-05-29",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-10-04",
+  "customer_people": [
+   {
+    "contact_id": "con_00599",
+    "name": "Deborah Estrada",
+    "title": "VP of Service"
+   },
+   {
+    "contact_id": "con_00605",
+    "name": "Sharon Lutz",
+    "title": "Service Manager"
+   }
+  ],
+  "scenario": "expansion",
+  "risk_signals": [],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": true,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Book an executive check-in",
+    "owner": "Ethan Cho",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c024",
+  "target_words": 847,
+  "label_sample": true
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0145",
+  "company": "Keystone Mechanical",
+  "industry": "HVAC & Plumbing",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 8100.0,
+  "seats": 17,
+  "renewal_date": "2027-01-16",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-10-07",
+  "customer_people": [
+   {
+    "contact_id": "con_00738",
+    "name": "Richard Gibson",
+    "title": "Service Manager"
+   },
+   {
+    "contact_id": "con_00464",
+    "name": "Steven Dyer",
+    "title": "Operations Manager"
+   }
+  ],
+  "scenario": "sliding",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-10-21"
+   }
+  ],
+  "id": "conv_c025",
+  "target_words": 951,
+  "label_sample": false
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0403",
+  "company": "Bluewater Medical Systems Service Inc.",
+  "industry": "Medical Equipment Service",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 5700.0,
+  "seats": 14,
+  "renewal_date": "2027-04-15",
+  "csm": "Jasmine Patel",
+  "ticket_id": "tkt_01301",
+  "ticket_subject": "Dispatch board shows wrong technician status",
+  "occurred_at": "2026-10-10",
+  "customer_people": [
+   {
+    "contact_id": "con_01411",
+    "name": "Larry Harper",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01577",
+    "name": "Jeffrey Colon",
+    "title": "owner"
+   }
+  ],
+  "scenario": "expansion",
+  "risk_signals": [],
+  "feedback": [
+   "sms_eta_notifications"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": true,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-10-15"
+   },
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-10-20"
+   }
+  ],
+  "id": "conv_c026",
+  "target_words": 961,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0085",
+  "company": "Peck Imaging Service",
+  "industry": "Medical Equipment Service",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 10300.0,
+  "seats": 24,
+  "renewal_date": "2027-11-03",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-10-15",
+  "customer_people": [
+   {
+    "contact_id": "con_00274",
+    "name": "Samuel Scott",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_00216",
+    "name": "Lisa Romero",
+    "title": "General Manager"
+   }
+  ],
+  "scenario": "healthy",
+  "risk_signals": [],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-10-25"
+   }
+  ],
+  "id": "conv_c027",
+  "target_words": 674,
+  "label_sample": true
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0298",
+  "company": "Lopez & Hodge Plumbing & HVAC",
+  "industry": "HVAC & Plumbing",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "arr": 328500.0,
+  "seats": 413,
+  "renewal_date": "2027-02-16",
+  "csm": "Rachel Moreno",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-10-24",
+  "customer_people": [
+   {
+    "contact_id": "con_01358",
+    "name": "Madeline Delacruz",
+    "title": "VP of Service"
+   },
+   {
+    "contact_id": "con_01733",
+    "name": "Cynthia Robbins",
+    "title": "Chief Operating Officer"
+   }
+  ],
+  "scenario": "hidden_risk",
+  "risk_signals": [
+   "budget_freeze"
+  ],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": true,
+  "churn_risk": "medium",
+  "sentiment": "neutral",
+  "health_band": "green",
+  "next_steps": [
+   {
+    "action": "Book an executive check-in",
+    "owner": "Rachel Moreno",
+    "due_date": "2026-10-29"
+   }
+  ],
+  "id": "conv_c028",
+  "target_words": 902,
+  "label_sample": true
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0248",
+  "company": "Granite Property Maintenance",
+  "industry": "Facilities Management",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "arr": 47400.0,
+  "seats": 72,
+  "renewal_date": "2027-05-17",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-10-25",
+  "customer_people": [
+   {
+    "contact_id": "con_01001",
+    "name": "Sheri Gillespie",
+    "title": "service manager"
+   },
+   {
+    "contact_id": "con_00844",
+    "name": "Alicia Hall",
+    "title": "Operations Manager"
+   }
+  ],
+  "scenario": "hidden_risk",
+  "risk_signals": [
+   "evaluating_competitor"
+  ],
+  "feedback": [],
+  "competitors": [
+   {
+    "name": "Crewmetric",
+    "context": "evaluating",
+    "won_deal": null
+   }
+  ],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "high",
+  "sentiment": "neutral",
+  "health_band": "green",
+  "next_steps": [
+   {
+    "action": "Confirm renewal decision date",
+    "owner": "Sheri Gillespie",
+    "due_date": "2026-11-01"
+   }
+  ],
+  "id": "conv_c029",
+  "target_words": 991,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0404",
+  "company": "Stone Building Services Inc.",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Growth",
+  "arr": 30000.0,
+  "seats": 54,
+  "renewal_date": "2027-03-26",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-10-31",
+  "customer_people": [
+   {
+    "contact_id": "con_01363",
+    "name": "Tammy Arnold",
+    "title": "chief financial officer"
+   },
+   {
+    "contact_id": "con_01819",
+    "name": "Kelly Miller",
+    "title": "Service Manager"
+   }
+  ],
+  "scenario": "hidden_risk",
+  "risk_signals": [
+   "budget_freeze"
+  ],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "medium",
+  "sentiment": "neutral",
+  "health_band": "green",
+  "next_steps": [
+   {
+    "action": "Book an executive check-in",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-11-07"
+   }
+  ],
+  "id": "conv_c030",
+  "target_words": 708,
+  "label_sample": true
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0127",
+  "company": "Tyler Medical Systems Service LLC",
+  "industry": "Medical Equipment Service",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "arr": 261000.0,
+  "seats": 327,
+  "renewal_date": "2027-02-14",
+  "csm": "Rachel Moreno",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-11-03",
+  "customer_people": [
+   {
+    "contact_id": "con_00504",
+    "name": "Amy Nelson",
+    "title": "VP of Field Operations"
+   },
+   {
+    "contact_id": "con_00465",
+    "name": "Sarah Wilkerson",
+    "title": "VP of Field Operations"
+   }
+  ],
+  "scenario": "hidden_risk",
+  "risk_signals": [
+   "champion_leaving"
+  ],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "high",
+  "sentiment": "neutral",
+  "health_band": "green",
+  "next_steps": [
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Rachel Moreno",
+    "due_date": null
+   },
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Rachel Moreno",
+    "due_date": "2026-11-06"
+   }
+  ],
+  "id": "conv_c031",
+  "target_words": 1106,
+  "label_sample": false
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0049",
+  "company": "Evergreen Fire & Safety",
+  "industry": "Security Systems",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "arr": 220100.0,
+  "seats": 303,
+  "renewal_date": "2027-08-30",
+  "csm": "Rachel Moreno",
+  "ticket_id": "tkt_01373",
+  "ticket_subject": "Mobile app login errors across team",
+  "occurred_at": "2026-11-08",
+  "customer_people": [
+   {
+    "contact_id": "con_00347",
+    "name": "Calvin Peck",
+    "title": "VP of Field Operations"
+   },
+   {
+    "contact_id": "con_00223",
+    "name": "Christopher Bradley",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "scenario": "angry_not_at_risk",
+  "risk_signals": [],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Rachel Moreno",
+    "due_date": "2026-11-18"
+   }
+  ],
+  "id": "conv_c032",
+  "target_words": 1149,
+  "label_sample": true
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0357",
+  "company": "Silverline Property Maintenance",
+  "industry": "Facilities Management",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 8100.0,
+  "seats": 18,
+  "renewal_date": "2026-12-27",
+  "csm": "Jasmine Patel",
+  "ticket_id": "tkt_01380",
+  "ticket_subject": "Adding a new technician seat",
+  "occurred_at": "2026-11-11",
+  "customer_people": [
+   {
+    "contact_id": "con_01737",
+    "name": "Denise Murphy",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01659",
+    "name": "Shane Garza",
+    "title": "General Manager"
+   }
+  ],
+  "scenario": "sliding",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Book an executive check-in",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-11-14"
+   },
+   {
+    "action": "Confirm renewal decision date",
+    "owner": "Denise Murphy",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c033",
+  "target_words": 1149,
+  "label_sample": true
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0382",
+  "company": "Keystone Heating & Air",
+  "industry": "HVAC & Plumbing",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "arr": 52800.0,
+  "seats": 81,
+  "renewal_date": "2027-01-28",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-11-11",
+  "customer_people": [
+   {
+    "contact_id": "con_01553",
+    "name": "Joshua Bennett",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01210",
+    "name": "Samantha Sharp",
+    "title": "Operations Manager"
+   }
+  ],
+  "scenario": "healthy",
+  "risk_signals": [],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Book an executive check-in",
+    "owner": "Ethan Cho",
+    "due_date": "2026-11-16"
+   },
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Ethan Cho",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c034",
+  "target_words": 860,
+  "label_sample": false
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0138",
+  "company": "Jimenez Mechanical",
+  "industry": "HVAC & Plumbing",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "arr": 337900.0,
+  "seats": 406,
+  "renewal_date": "2027-03-17",
+  "csm": "Rachel Moreno",
+  "ticket_id": "tkt_01392",
+  "ticket_subject": "Configuring job checklists",
+  "occurred_at": "2026-11-15",
+  "customer_people": [
+   {
+    "contact_id": "con_00484",
+    "name": "Ralph Burke",
+    "title": "VP of Field Operations"
+   },
+   {
+    "contact_id": "con_00475",
+    "name": "Cynthia Jordan",
+    "title": "Service Manager"
+   }
+  ],
+  "scenario": "sliding",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "offline_sync"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Confirm renewal decision date",
+    "owner": "Ralph Burke",
+    "due_date": "2026-11-22"
+   },
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Rachel Moreno",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c035",
+  "target_words": 998,
+  "label_sample": false
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0503",
+  "company": "Pioneer Alarm & Monitoring Co.",
+  "industry": "Security Systems",
+  "segment": "Mid-Market",
+  "tier": "Growth",
+  "arr": 43800.0,
+  "seats": 78,
+  "renewal_date": "2027-09-14",
+  "csm": "Ethan Cho",
+  "ticket_id": "tkt_01390",
+  "ticket_subject": "Exporting completed jobs to CSV",
+  "occurred_at": "2026-11-15",
+  "customer_people": [
+   {
+    "contact_id": "con_01705",
+    "name": "Alex Proctor",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01725",
+    "name": "William Paul",
+    "title": "Service Manager"
+   }
+  ],
+  "scenario": "healthy",
+  "risk_signals": [],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "neutral",
+  "next_steps": [
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Ethan Cho",
+    "due_date": "2026-11-20"
+   }
+  ],
+  "id": "conv_c036",
+  "target_words": 1025,
+  "label_sample": false
+ },
+ {
+  "kind": "support_ticket",
+  "call_type": "ticket_thread",
+  "account_id": "acc_0462",
+  "company": "Kemp & Cunningham Mechanical",
+  "industry": "HVAC & Plumbing",
+  "segment": "Enterprise",
+  "tier": "Scale",
+  "arr": 303800.0,
+  "seats": 439,
+  "renewal_date": "2027-10-17",
+  "csm": "Rachel Moreno",
+  "ticket_id": "tkt_01397",
+  "ticket_subject": "App down for all technicians",
+  "occurred_at": "2026-11-16",
+  "customer_people": [
+   {
+    "contact_id": "con_01486",
+    "name": "Stephen Reed",
+    "title": "Dispatch Manager"
+   },
+   {
+    "contact_id": "con_01321",
+    "name": "John Liu",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "scenario": "angry_not_at_risk",
+  "risk_signals": [],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "low",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Rachel Moreno",
+    "due_date": "2026-11-30"
+   },
+   {
+    "action": "Book an executive check-in",
+    "owner": "Rachel Moreno",
+    "due_date": null
+   }
+  ],
+  "id": "conv_c037",
+  "target_words": 1059,
+  "label_sample": true
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0140",
+  "company": "Summit Property Maintenance",
+  "industry": "Facilities Management",
+  "segment": "Mid-Market",
+  "tier": "Scale",
+  "arr": 326900.0,
+  "seats": 409,
+  "renewal_date": "2026-12-09",
+  "csm": "Ethan Cho",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-11-17",
+  "customer_people": [
+   {
+    "contact_id": "con_00411",
+    "name": "Tami Kim",
+    "title": "Chief Financial Officer"
+   },
+   {
+    "contact_id": "con_00450",
+    "name": "Francisco Moore",
+    "title": "Director of Field Operations"
+   }
+  ],
+  "scenario": "hidden_risk",
+  "risk_signals": [
+   "champion_leaving"
+  ],
+  "feedback": [],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "high",
+  "sentiment": "neutral",
+  "health_band": "green",
+  "next_steps": [
+   {
+    "action": "Confirm renewal decision date",
+    "owner": "Tami Kim",
+    "due_date": null
+   },
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Ethan Cho",
+    "due_date": "2026-12-01"
+   }
+  ],
+  "id": "conv_c038",
+  "target_words": 906,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0391",
+  "company": "Frontier Communications",
+  "industry": "Telecom Field Services",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 10100.0,
+  "seats": 23,
+  "renewal_date": "2027-02-02",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-11-17",
+  "customer_people": [
+   {
+    "contact_id": "con_01975",
+    "name": "Crystal Kelly",
+    "title": "Operations Manager"
+   },
+   {
+    "contact_id": "con_01264",
+    "name": "Robert Gross",
+    "title": "General Manager"
+   }
+  ],
+  "scenario": "sliding",
+  "risk_signals": [
+   "unresolved_product_issue",
+   "low_adoption"
+  ],
+  "feedback": [
+   "reporting"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": false,
+  "include_contact_details": false,
+  "churn_risk": "high",
+  "sentiment": "negative",
+  "next_steps": [
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-11-24"
+   },
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Run a dispatcher retraining session",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-11-27"
+   }
+  ],
+  "id": "conv_c039",
+  "target_words": 671,
+  "label_sample": false
+ },
+ {
+  "kind": "csm_call",
+  "call_type": "check_in",
+  "account_id": "acc_0034",
+  "company": "Walker & Strong Line Contractors",
+  "industry": "Utilities Contracting",
+  "segment": "SMB",
+  "tier": "Starter",
+  "arr": 11500.0,
+  "seats": 27,
+  "renewal_date": "2027-02-12",
+  "csm": "Jasmine Patel",
+  "ticket_id": null,
+  "ticket_subject": null,
+  "occurred_at": "2026-11-24",
+  "customer_people": [
+   {
+    "contact_id": "con_00076",
+    "name": "Amanda Gonzalez",
+    "title": "General Manager"
+   },
+   {
+    "contact_id": "con_00272",
+    "name": "Jennifer Castillo",
+    "title": "Operations Manager"
+   }
+  ],
+  "scenario": "expansion",
+  "risk_signals": [],
+  "feedback": [
+   "route_optimization"
+  ],
+  "competitors": [],
+  "objections": [],
+  "expansion_signal": true,
+  "include_contact_details": true,
+  "churn_risk": "low",
+  "sentiment": "positive",
+  "next_steps": [
+   {
+    "action": "Send the offline-sync fix timeline",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-11-29"
+   },
+   {
+    "action": "Share usage report with the ops lead",
+    "owner": "Jasmine Patel",
+    "due_date": null
+   },
+   {
+    "action": "Book an executive check-in",
+    "owner": "Jasmine Patel",
+    "due_date": "2026-12-04"
+   }
+  ],
+  "id": "conv_c040",
+  "target_words": 1149,
+  "label_sample": false
+ }
+]

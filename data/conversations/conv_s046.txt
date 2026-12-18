@@ -1,0 +1,61 @@
+Jessica Flores (Cedar Power Services Group): Hi Priya. I've got Frederick here with me, he's our IT director. He's the one with the questions this time.
+
+Frederick Frank (Cedar Power Services Group): Hi. Yeah, sorry, I missed the earlier calls. I'm catching up.
+
+Priya Raman (Routelark): No problem, Frederick. Glad to have you. Where do you want to start?
+
+Frederick Frank (Cedar Power Services Group): NetSuite. We run everything through it: work orders, job costing, billing to the co-ops. The proposal says the integration's included on Growth, but I want to understand how much of the work lands on my team.
+
+Priya Raman (Routelark): Sure. The connector syncs customers, jobs, and completed work orders into NetSuite. Our onboarding team handles the standard mapping. Anything custom on your side, custom fields or custom record types, needs to be mapped with your team's input.
+
+Frederick Frank (Cedar Power Services Group): Right, that's my worry. We have custom job costing records for storm work, because the co-ops reimburse storm restoration differently. That's not standard.
+
+Priya Raman (Routelark): That's helpful to know. It's doable, but it'd need some mapping work on your end.
+
+Frederick Frank (Cedar Power Services Group): How much? A week? A month?
+
+Priya Raman (Routelark): Honestly, I don't want to guess without seeing your setup.
+
+Frederick Frank (Cedar Power Services Group): And I'd need a number before anything is signed. I've got three people and they're doing a phone system migration right now. I can't commit them to an open-ended NetSuite project.
+
+Jessica Flores (Cedar Power Services Group): That's fair. Frederick's team got burned on the last integration.
+
+Frederick Frank (Cedar Power Services Group): Our old timesheet tool. Six weeks turned into five months.
+
+Priya Raman (Routelark): Understood. You'll get a real answer from me, not a sales answer.
+
+Jessica Flores (Cedar Power Services Group): While we're on it, can I bring up one thing on the board side? It's not a deal-breaker, more of a wish list item.
+
+Priya Raman (Routelark): Of course.
+
+Jessica Flores (Cedar Power Services Group): Time off. My linemen put in PTO requests on paper, and my dispatchers have to remember who's out. It'd be great if there were a time-off calendar right in the Dispatch Board, so when someone's on vacation their row is just blocked out automatically.
+
+Priya Raman (Routelark): Today you'd block the row manually with an unavailable event. But a real PTO calendar is a good idea, and I'll pass it to product.
+
+Jessica Flores (Cedar Power Services Group): Please do. With ninety-eight people, especially around hunting season, somebody always gets scheduled who's not there.
+
+Priya Raman (Routelark): Ha. I can imagine. So, on the decision side, who would sign off on this?
+
+Jessica Flores (Cedar Power Services Group): Our CFO, Martin Keane. He approves anything over fifty thousand a year. He's seen the proposal and he's been involved, he sat in on the demo, but he's going to want Frederick's read on the integration before he does anything.
+
+Frederick Frank (Cedar Power Services Group): Which is why I'm here.
+
+Priya Raman (Routelark): Makes sense. And timing?
+
+Jessica Flores (Cedar Power Services Group): We want a decision by the end of November and to be live by February, before spring construction season.
+
+Priya Raman (Routelark): Okay. That's tight but doable, if the integration scoping goes well.
+
+Frederick Frank (Cedar Power Services Group): That's the big if.
+
+Priya Raman (Routelark): So what would be most helpful as a next step from your side?
+
+Frederick Frank (Cedar Power Services Group): I'll loop Martin in. I'll write up where we are on the NetSuite question and get him on a call. He should hear the integration risk from me directly, not secondhand.
+
+Jessica Flores (Cedar Power Services Group): Good. That's the right order.
+
+Priya Raman (Routelark): Sounds good. I'll wait to hear from you on timing.
+
+Frederick Frank (Cedar Power Services Group): Fine. Thanks, Priya.
+
+Jessica Flores (Cedar Power Services Group): Thanks. Talk soon.

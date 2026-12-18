@@ -1,0 +1,73 @@
+Valerie Guzman (Pioneer Lift Services): There she is. Hi Sofia.
+
+Sofia Lindqvist (Routelark): Valerie, hi! How are you? I hear you just got back from the elevator expo.
+
+Valerie Guzman (Pioneer Lift Services): I did, and my feet still haven't forgiven me. Three days on a concrete floor looking at door operators. But it was good. I actually ran into Teresa there.
+
+Sofia Lindqvist (Routelark): Oh, nice. How's she doing?
+
+Valerie Guzman (Pioneer Lift Services): She's great. She asked if I'd seen your demo yet, and I said Wednesday the 18th, and she said, "You're going to like it." So, no pressure.
+
+Sofia Lindqvist (Routelark): Ha. I'll take it. How long have you been working with Teresa?
+
+Valerie Guzman (Pioneer Lift Services): Going on four years. She rebuilt our whole service operations model when we merged the two regions. When she tells me to look at something, I look at it. She doesn't push vendors, so when she said Routelark would fit how our mechanics actually work, I put it at the top of the list.
+
+Sofia Lindqvist (Routelark): That's really kind. Okay, so I want to make this about Pioneer specifically. Teresa gave me the outline, but correct me. 288 mechanics and adjusters across, is it four states?
+
+Valerie Guzman (Pioneer Lift Services): Five as of last month. We picked up a small shop in Tulsa.
+
+Sofia Lindqvist (Routelark): Five states. A mix of maintenance contracts, callbacks, entrapments, and modernization projects.
+
+Valerie Guzman (Pioneer Lift Services): Exactly. The callbacks and entrapments are what kill us. A maintenance route is planned, and then a hospital calls with a car stuck between floors, and everything shifts.
+
+Sofia Lindqvist (Routelark): So let me show you that exact scenario. Sharing my screen. This is the Dispatch Board. I've filtered to your Dallas region. Each row is a mechanic, each block is a job. Here's an entrapment call that just came in. I click it, and the map shows me the three closest certified mechanics with their current job and how far along they are. Danny's on a routine PM, eight minutes away. I drag the entrapment onto Danny, his PM goes back into the queue with the original due date, and Route Optimization reslots it tonight.
+
+Valerie Guzman (Pioneer Lift Services): Oh, that's clean. And Danny gets it how?
+
+Sofia Lindqvist (Routelark): Push notification on the mobile app. Here's his view. Building address, which car, the machine room access notes, the last three service visits, and the controller model. If he's down in a pit with no signal, the app keeps working and syncs once he's back up.
+
+Valerie Guzman (Pioneer Lift Services): The last three visits. Our mechanics will love that. Half of them call the office asking "what did we do here last time?"
+
+Sofia Lindqvist (Routelark): Then on Scale you get custom reporting, so you could build, say, callbacks per unit per month by region, which is something I know you need for the contract renewals.
+
+Valerie Guzman (Pioneer Lift Services): That's exactly it. Our building owners want to see callback rates. Right now we pull that by hand from three systems. What about single sign-on? Our IT guy will ask.
+
+Sofia Lindqvist (Routelark): SSO is included on Scale, and so is the API, which matters for you because of the modernization project tracking.
+
+Valerie Guzman (Pioneer Lift Services): Good. I'll be honest with you about where we are. We're also looking at Crewmetric. Teresa knows. She said it's smart to look at two. We've had one demo with them and we have a second one next week.
+
+Sofia Lindqvist (Routelark): Totally fair, and I'd expect nothing less. What matters most to you in comparing?
+
+Valerie Guzman (Pioneer Lift Services): How fast our dispatchers pick it up, and how well it talks to NetSuite. We bill everything out of NetSuite, maintenance contracts and time-and-material callbacks.
+
+Sofia Lindqvist (Routelark): Good, and NetSuite is included on Scale. Completed work orders go over with labor, parts, and the contract reference. I'd like to send you our integration guide so your finance team can see exactly what maps where.
+
+Valerie Guzman (Pioneer Lift Services): Yes, please. Our controller will want that before anything else.
+
+Sofia Lindqvist (Routelark): I'll get that to you by the 28th. And I'll send a revised proposal reflecting the five states and the Tulsa seats.
+
+Valerie Guzman (Pioneer Lift Services): Perfect. On numbers, so you know, we've set aside between two hundred and two hundred and thirty thousand a year for this. Your first proposal was right in there.
+
+Sofia Lindqvist (Routelark): Good. That helps a lot. Who's involved in making the final call?
+
+Valerie Guzman (Pioneer Lift Services): Our CEO, Raymond Ortiz, signs. He's been in two of our planning sessions on this already, and he'll want to see the final comparison. I'll be presenting it to him.
+
+Sofia Lindqvist (Routelark): Got it. And timing?
+
+Valerie Guzman (Pioneer Lift Services): We'd like to make the decision by mid-January and go live April 1st. That's our fiscal year start, and it's after the winter callback spike.
+
+Sofia Lindqvist (Routelark): April 1st works well with a Scale rollout. We'd typically do one region first, then the rest in waves.
+
+Valerie Guzman (Pioneer Lift Services): That's how I'd want it. Dallas first, they're the most organized.
+
+Sofia Lindqvist (Routelark): Love it. What's the best way to send the guide? Just your email?
+
+Valerie Guzman (Pioneer Lift Services): Send it to me and copy our controller. I'm valerie.guzman@pioneer.example.com, and she's at finance@pioneer.example.com.
+
+Sofia Lindqvist (Routelark): Got it, valerie dot guzman at pioneer dot example dot com. And finance at the same.
+
+Valerie Guzman (Pioneer Lift Services): That's it. This was great, Sofia. Honestly, I can see why Teresa likes you all.
+
+Sofia Lindqvist (Routelark): That's the best review I could ask for. Tell her I said hi next time.
+
+Valerie Guzman (Pioneer Lift Services): I will. Talk soon.

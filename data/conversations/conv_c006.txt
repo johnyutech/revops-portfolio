@@ -1,0 +1,65 @@
+Ethan Cho (Routelark): Hey Tracy. Melanie, good to meet you, I don't think we've been on a call together before.
+
+Melanie Brock (Morales Climate Services): We haven't. I asked to join.
+
+Tracy Hernandez (Morales Climate Services): Melanie's our operations manager. She's been, uh, hearing a lot about the app lately.
+
+Ethan Cho (Routelark): Okay. Let's get right into it, then. I take it this is about offline sync.
+
+Tracy Hernandez (Morales Climate Services): Yeah. It's still happening, Ethan. Same thing we talked about in May.
+
+Melanie Brock (Morales Climate Services): Can you explain it for me? I want to hear how Routelark describes it.
+
+Ethan Cho (Routelark): Sure. When a technician works somewhere without signal, a basement mechanical room or a rural property, the app is supposed to store the job notes, photos, and signature locally and upload them once the tech is back in coverage.
+
+Tracy Hernandez (Morales Climate Services): Supposed to. In practice, half the time it shows up three, four hours later. And sometimes it just doesn't show up.
+
+Melanie Brock (Morales Climate Services): Last Tuesday, one of our techs did a water heater replacement in a basement in Elm Grove. Took photos, got the homeowner's signature. None of it came through. The homeowner disputed the charge. We had nothing to show them.
+
+Ethan Cho (Routelark): That's a serious problem. I'm sorry.
+
+Melanie Brock (Morales Climate Services): We ate the cost. Twenty-two hundred dollars.
+
+Tracy Hernandez (Morales Climate Services): And it's not just that one. I've got a list. Eight jobs in the last month where photos or signatures went missing, and probably thirty where it came in hours late so the office thought the job wasn't done.
+
+Ethan Cho (Routelark): Can you send me that list? I want to attach it to the engineering ticket.
+
+Tracy Hernandez (Morales Climate Services): I sent a list in May. That's what I'm saying. We already did this.
+
+Ethan Cho (Routelark): You're right. You did.
+
+Tracy Hernandez (Morales Climate Services): So here's where we are. The techs don't trust it anymore. A lot of them went back to carrying paper tickets for signatures. They take photos on their own phones and text them to the office. Some of them won't even open the app until they're back in the truck.
+
+Melanie Brock (Morales Climate Services): Which means we're paying for sixty-two seats of an app our techs are working around.
+
+Ethan Cho (Routelark): I understand. And the dispatchers?
+
+Tracy Hernandez (Morales Climate Services): The board's still up. But since nobody trusts the job status, my dispatchers call the techs to ask if they're done. Like before we had Routelark.
+
+Ethan Cho (Routelark): Okay.
+
+Melanie Brock (Morales Climate Services): I want to be direct. Our owner, Luis Morales, is now asking about this. He's the one who heard from the homeowner in Elm Grove, because she called him personally. He is not happy. He asked me why we're paying for software that loses signatures.
+
+Ethan Cho (Routelark): That's fair for him to ask. I'd like to talk to him directly, if he's willing. Would that be useful?
+
+Melanie Brock (Morales Climate Services): I think he'd want to hear it from someone at Routelark, yes. But he's going to want a real answer about when this gets fixed. Not "we're looking into it."
+
+Ethan Cho (Routelark): Understood. Let me commit to two things. First, I'll get an executive check-in on the calendar with Luis and our VP of customer success by Wednesday the twenty-third. And second, I'll send you the timeline from engineering for the offline-sync fix, in writing, by that same Wednesday.
+
+Tracy Hernandez (Morales Climate Services): A real timeline.
+
+Ethan Cho (Routelark): A real timeline. If I don't have one, I'll tell you that, rather than send you something vague.
+
+Melanie Brock (Morales Climate Services): Okay.
+
+Ethan Cho (Routelark): One other thing. Your renewal is in late September. Tracy, could you find out when Luis plans to make that decision? Just so I know.
+
+Tracy Hernandez (Morales Climate Services): I'll ask him. I'll let you know.
+
+Ethan Cho (Routelark): Thank you. And again, I'm sorry. I know you've been patient.
+
+Tracy Hernandez (Morales Climate Services): We have been. For a while.
+
+Melanie Brock (Morales Climate Services): We'll wait to hear from you on Wednesday.
+
+Ethan Cho (Routelark): You will. Thanks, both of you.

@@ -1,0 +1,99 @@
+From: William Paul (Pioneer Alarm & Monitoring Co.) | 2026-11-10 09:22
+
+Hello,
+
+I'm trying to export a list of all completed jobs for October to a CSV so our billing team can reconcile against our monitoring contracts. I found the Export button on the Jobs view, but the file I get only has about 200 rows. We completed something like 1,400 jobs last month. Is there a limit on exports, or am I doing something wrong?
+
+Also, the export doesn't seem to include the technician's notes. Is there a way to get those in the file too?
+
+Thanks,
+William Paul
+Service Manager, Pioneer Alarm & Monitoring Co.
+
+From: Grace Lindgren (Routelark) | 2026-11-10 14:05
+
+Hi William,
+
+Thanks for reaching out. You're not doing anything wrong, it's just how the Jobs view works. The Export button on the Jobs view exports what's currently loaded on screen, which is the first 200 rows by default. To get the full month, there are two options:
+
+1. On the Jobs view, set your filter to Status = Completed and Date = October 1 to October 31, then scroll to the bottom and click "Load all" before exporting. That will give you everything that matches the filter.
+
+2. The better option for a full month is the Reports tab. Go to Reports > Completed Jobs, set the date range, and click "Export CSV." That export doesn't have a row limit, and it's built for exactly this kind of reconciliation.
+
+On technician notes: the default Completed Jobs report doesn't include them, but you can add the column. In the report, click "Columns" in the top right and check "Technician Notes." You can also add "Customer Signature Captured (Y/N)" and "Photos Count" if your billing team finds those useful.
+
+Let me know if that works.
+
+Best,
+Grace Lindgren
+Support Engineer, Routelark
+
+From: William Paul (Pioneer Alarm & Monitoring Co.) | 2026-11-11 08:40
+
+Grace,
+
+That worked. Option 2 got me all 1,412 jobs with notes. Thank you.
+
+Two follow-ups.
+
+First, is the date range on that report based on when the job was scheduled or when it was completed? We had a handful of overnight alarm calls that were dispatched late on October 31 and not closed out until early November 1. Our billing team counts those by completion date, so I want to make sure we're not double-counting or missing them between months.
+
+Second, can I schedule that report to run automatically at the beginning of each month and get emailed to our billing team? Doing it manually isn't a big deal, but if it can run on its own, that's one less thing to remember.
+
+William
+
+From: Grace Lindgren (Routelark) | 2026-11-11 11:15
+
+Hi William,
+
+Great to hear!
+
+On the dates: the Completed Jobs report filters on the completion timestamp by default, so those overnight calls from October 31 will land in your November export, which matches how your billing team counts them. If you ever need the scheduled date instead, there's a "Date based on" dropdown right next to the date range where you can switch it. You can also add a "Scheduled Date" column to the export if billing wants to see both side by side.
+
+Scheduled report emails are available on the Scale tier as part of custom reporting. On Growth, which you're on, you'd run the export manually each month. It takes about a minute once the columns are saved. I'd recommend saving the report with your column choices, so next month you just open it, set the date range, and export.
+
+I've copied Ethan, your Customer Success Manager, in case you want to talk about any of this further.
+
+Grace
+
+From: Ethan Cho (Routelark) | 2026-11-12 10:02
+
+Hi William,
+
+Thanks for looping me in, Grace.
+
+William, I'm glad the export worked. A monthly manual export is pretty common for Growth customers your size, and saving the report view should make it quick. If you ever want to see what Scale's scheduled reports would look like for your billing team, I'm happy to show you, no pressure.
+
+I also wanted to check in on something unrelated. Our engineering team is working on an improvement to how the Mobile App syncs after techs have been offline. A lot of your alarm installs and panel inspections are in basements and utility rooms, so I figured your team would want to know when it's coming, in case it changes anything they see on their phones. Would a timeline be useful?
+
+Ethan
+
+From: Alex Proctor (Pioneer Alarm & Monitoring Co.) | 2026-11-13 15:30
+
+Hi Ethan,
+
+Alex here, I'm the operations manager. William forwarded this to me.
+
+Yes, please send the timeline. We're doing our winter refresher training for the techs in early December and I'd like to be able to tell them if anything is changing on the app. If it's coming after December, I'll just skip it for now.
+
+On the scheduled reports, I think we're fine with the manual export for now. William's got it handled. I'll keep it in mind if our billing team gets bigger next year.
+
+Thanks,
+Alex Proctor
+Operations Manager, Pioneer Alarm & Monitoring Co.
+
+From: Ethan Cho (Routelark) | 2026-11-14 09:45
+
+Hi Alex,
+
+Makes sense. I'll send you the offline-sync update timeline by Friday, November 20, so you have it well before the December training.
+
+And understood on the reports, I'll leave that alone.
+
+Ethan
+
+From: William Paul (Pioneer Alarm & Monitoring Co.) | 2026-11-15 08:10
+
+Thanks, both. I've saved the report view. Closing this one out on my end.
+
+William

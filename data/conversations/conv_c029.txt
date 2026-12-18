@@ -1,0 +1,85 @@
+Ethan Cho (Routelark): Hi Sheri, hi Alicia. Good to see you both.
+
+Sheri Gillespie (Granite Property Maintenance): Hey Ethan. Good to see you too. Happy almost-Halloween.
+
+Alicia Hall (Granite Property Maintenance): My kids have already eaten half the candy. Don't ask.
+
+Ethan Cho (Routelark): Ha. That's the tradition, right? Okay, so this is our regular check-in. I've got some usage numbers to go through, and then I want to hear how things are going from your side.
+
+Sheri Gillespie (Granite Property Maintenance): Sounds good.
+
+Ethan Cho (Routelark): So on usage, things look great. Your seventy-two techs are closing out about ninety-four percent of jobs in the app. Dispatch is using the board every day, and your route optimization usage is up since the summer. The QuickBooks sync has been running clean, no errors in the last ninety days.
+
+Alicia Hall (Granite Property Maintenance): That matches what I see. Honestly, the QuickBooks piece alone has saved our bookkeeper a day a week.
+
+Sheri Gillespie (Granite Property Maintenance): And the techs like it. I don't hear complaints. The guys out at the apartment complexes on the east side use the photo checklists every single time now.
+
+Ethan Cho (Routelark): That's great to hear. How's the winter prep going? I imagine you're in the thick of it.
+
+Alicia Hall (Granite Property Maintenance): Boiler startups, gutter cleanouts, the usual. We've got about four hundred startup jobs on the board for the next three weeks, and so far nobody's double-booked, which is a first.
+
+Sheri Gillespie (Granite Property Maintenance): Last year we did it on a spreadsheet. Never again.
+
+Ethan Cho (Routelark): Ha. Glad to hear it.
+
+Sheri Gillespie (Granite Property Maintenance): So, Ethan, I want to be upfront with you about something, because you've been great to work with and I don't want you to hear it from someone else.
+
+Ethan Cho (Routelark): Sure. I appreciate that.
+
+Sheri Gillespie (Granite Property Maintenance): We're looking at Crewmetric. Right now, alongside you. We've had two demos with them and they're putting together a proposal.
+
+Ethan Cho (Routelark): Okay. Thank you for telling me. Can I ask what's driving it?
+
+Sheri Gillespie (Granite Property Maintenance): Honestly, it's not because we're unhappy. It's more of a process thing. Our new CFO, Martin, came in over the summer and he has a rule: every contract over a certain size gets competitively evaluated before renewal. It's not just you. He's doing it with our insurance broker, our fleet leasing, our uniforms, everything.
+
+Alicia Hall (Granite Property Maintenance): He did it with the uniform company last month. We switched. So it's not just a formality.
+
+Ethan Cho (Routelark): Got it. That's helpful context. And just so I understand, is there anything specific Crewmetric is showing you that we don't have?
+
+Sheri Gillespie (Granite Property Maintenance): Not really that I've seen. They had a nice demo. But I'm not going to pretend it's not a real evaluation. Martin wants to see the numbers side by side. If the numbers are close, I think we stay with you, because nobody wants to retrain seventy-two techs. But I can't promise anything.
+
+Ethan Cho (Routelark): Understood. I appreciate the honesty.
+
+Alicia Hall (Granite Property Maintenance): For what it's worth, I'm on team Routelark. Ha. I just don't get the final vote.
+
+Ethan Cho (Routelark): I'll take every vote I can get. What's the timeline on Martin's side? Your renewal's in May.
+
+Sheri Gillespie (Granite Property Maintenance): That's the thing. He wants to make the call early. Probably in the first quarter. But I don't know the exact date yet. He's working out the calendar with the finance team.
+
+Ethan Cho (Routelark): Would it help if I put together something for Martin? Like an ROI summary of the last year? The QuickBooks time savings, jobs per tech, that kind of thing?
+
+Sheri Gillespie (Granite Property Maintenance): Maybe down the road. He likes numbers.
+
+Alicia Hall (Granite Property Maintenance): He loves numbers. Charts, ideally.
+
+Sheri Gillespie (Granite Property Maintenance): But let's not get ahead of ourselves. The first thing is figuring out when he's actually deciding.
+
+Ethan Cho (Routelark): Agreed. I really need to understand when the decision's going to happen, so I'm not scrambling.
+
+Sheri Gillespie (Granite Property Maintenance): Okay. Let me talk to Martin this week, and I'll confirm the renewal decision date with you by November first.
+
+Ethan Cho (Routelark): Perfect. That works.
+
+Sheri Gillespie (Granite Property Maintenance): And again, I don't want this to feel like we're unhappy. We're not. The product works. It's just a new process, and Martin's going to make us look.
+
+Ethan Cho (Routelark): I totally understand. I'd rather know now than in April.
+
+Alicia Hall (Granite Property Maintenance): Can I ask one product question while we're on?
+
+Ethan Cho (Routelark): Of course.
+
+Alicia Hall (Granite Property Maintenance): Our dispatchers keep asking if they can color-code jobs by property management client on the board. Is that a thing?
+
+Ethan Cho (Routelark): Yep. It's in the board settings, under display. You can set colors by customer, job type, or priority.
+
+Alicia Hall (Granite Property Maintenance): Oh, great. They'll be thrilled. They've been doing it in their heads.
+
+Sheri Gillespie (Granite Property Maintenance): Alright, I think that's it from us.
+
+Ethan Cho (Routelark): Great. So to recap, Sheri, you'll confirm the renewal decision date by November first after you talk to Martin.
+
+Sheri Gillespie (Granite Property Maintenance): Yep. I'll email you.
+
+Ethan Cho (Routelark): Thanks, both of you. Enjoy the rest of the candy.
+
+Alicia Hall (Granite Property Maintenance): What's left of it. Bye, Ethan.

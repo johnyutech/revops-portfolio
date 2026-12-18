@@ -1,0 +1,53 @@
+Marcus Bell (Routelark): Sarah, Alicia, thanks for making time two days before Thanksgiving. I'll keep it tight.
+
+Alicia Collins (Perry Vertical Transport): Appreciated. I've got a hard stop at the half hour.
+
+Marcus Bell (Routelark): Understood. So this is a discovery call, I mostly want to listen. Sarah, maybe you can start with how dispatch works today across your regions.
+
+Sarah Thomas (Perry Vertical Transport): Sure. We've got about four hundred mechanics and helpers across six regions. Each region has its own dispatch desk, and honestly each one does it a little differently. Two of them use a scheduling tool that came with an old ERP add-on, the rest use spreadsheets and a shared calendar. It works, but I have no single view of what's happening across the company.
+
+Marcus Bell (Routelark): And when you say no single view, what does that cost you?
+
+Sarah Thomas (Perry Vertical Transport): Callbacks, mostly. When a building has a car down, we can't easily pull a mechanic from the neighboring region. We just don't see who's free. And reporting for our big property management clients is a monthly fire drill.
+
+Marcus Bell (Routelark): Got it. That's very much what Scale is designed around. One Dispatch Board across regions, custom reporting, SSO for your IT team, and API access.
+
+Alicia Collins (Perry Vertical Transport): Let me jump in on two things, since I've only got thirty minutes. The first is finance. We run NetSuite for everything. Billing, contracts, parts, payroll allocation. Any system we bring in has to talk to it cleanly. The last two integrations we did took over six months each and one of them we still babysit.
+
+Marcus Bell (Routelark): That's a really common concern. Our NetSuite connector is native, and for enterprise accounts we assign an integration specialist.
+
+Alicia Collins (Perry Vertical Transport): I've heard "native" before. Every vendor says native. I want to understand what the actual work is on our side, how many of our custom records you can map, and who maintains it when NetSuite changes. Until I see that, I'm not comfortable.
+
+Marcus Bell (Routelark): That's fair. I won't try to answer all of that on a discovery call.
+
+Alicia Collins (Perry Vertical Transport): Good. Second thing. Our customers are building managers. Office towers, hospitals, a few airports. When a mechanic is on the way, they want a text with the arrival time. Right now our dispatchers call them, and they hate waiting for the call. Does Routelark send customer-facing ETA texts?
+
+Marcus Bell (Routelark): Not today. Your dispatchers see the mechanic's live ETA on the board, but there's no automated text to the building manager.
+
+Alicia Collins (Perry Vertical Transport): Hm. That's a gap for us. I'm not saying it rules you out, but our account managers are going to push on it.
+
+Sarah Thomas (Perry Vertical Transport): It's come up in two contract renewals this year.
+
+Marcus Bell (Routelark): Understood. I'll note both. Can I ask about timing? What's driving this now?
+
+Sarah Thomas (Perry Vertical Transport): Our two biggest regional contracts renew in the summer. We want a decision by the end of the first quarter and to be live in at least the first two regions by June first.
+
+Marcus Bell (Routelark): That's helpful. And on the decision side, who's involved?
+
+Alicia Collins (Perry Vertical Transport): That would be me. I sign off on anything at this level. I'm the one who asked Sarah to run this evaluation, so I'm involved, but I can't sit in on every call. Sarah's running point.
+
+Sarah Thomas (Perry Vertical Transport): And I'll keep Alicia looped in. I'll send her a summary after every call, and I'll pull her into the next session when we get to the NetSuite piece, since that's her main concern.
+
+Alicia Collins (Perry Vertical Transport): Please do.
+
+Marcus Bell (Routelark): Great. Sarah, what's the best way to reach you directly?
+
+Sarah Thomas (Perry Vertical Transport): Email's easiest. Sarah dot thomas at perry dot example dot com. Or my desk line is 555-0162, but I'm rarely at my desk.
+
+Marcus Bell (Routelark): Sarah dot thomas at perry dot example dot com, 555-0162. Got it.
+
+Alicia Collins (Perry Vertical Transport): Okay, I've got to drop. Marcus, it was a good start. I'm not convinced yet on NetSuite or the texting piece, but I'm interested.
+
+Marcus Bell (Routelark): That's all I can ask. Thanks, Alicia.
+
+Sarah Thomas (Perry Vertical Transport): Thanks, Marcus. Talk soon.

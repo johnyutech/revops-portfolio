@@ -1,0 +1,53 @@
+Jennifer Fuller (Murphy Telecom Contractors): Owen, before you start, I just want to say Joshua's the reason we're on this call. He's the one with the questions. I'm already sold.
+
+Owen Gallagher (Routelark): Ha, good to know. Joshua, the floor is yours.
+
+Joshua Manning (Murphy Telecom Contractors): Thanks. So, look, I like the product. My crews like the product. Our splicers played with the Mobile App for two weeks and nobody complained, which for them is basically a standing ovation. My worry is the back end. We run NetSuite. We've got custom fields for every work order, our fiber builds are billed by footage, our tower jobs are billed by milestone. The last time we connected a field tool to NetSuite it took a consultant four months and it still double-posts invoices sometimes.
+
+Owen Gallagher (Routelark): Okay. That's a real concern, and I'd rather deal with it now than in month three. Can I ask how that last integration was built?
+
+Joshua Manning (Murphy Telecom Contractors): Custom scripts. Somebody's SuiteScript that nobody understands anymore.
+
+Owen Gallagher (Routelark): Right. So ours is different in a couple of ways. The NetSuite connector on Growth is native, it's configured, not coded. You map Routelark job types to NetSuite items, and you can map our custom job fields to your custom fields on the sales order or invoice. Footage-based billing we'd handle as a quantity on the line item. Milestone billing, we'd treat each milestone as its own billable job stage.
+
+Joshua Manning (Murphy Telecom Contractors): And who does the mapping? Us?
+
+Owen Gallagher (Routelark): Our onboarding team does it with you. There's a dedicated integration specialist for accounts your size, and the typical NetSuite setup is two to three weeks, including a test run in your sandbox before anything touches production.
+
+Joshua Manning (Murphy Telecom Contractors): We do have a sandbox. Okay. And the double-posting thing?
+
+Owen Gallagher (Routelark): Every job syncs with a unique external ID. If a sync retries, NetSuite sees the same ID and updates instead of creating. That's the exact failure mode it's designed to prevent.
+
+Joshua Manning (Murphy Telecom Contractors): Huh. Okay. That's honestly better than I expected. If it's mapping and not code, and you're doing it with us in the sandbox first, I'm comfortable.
+
+Jennifer Fuller (Murphy Telecom Contractors): See? I told you.
+
+Joshua Manning (Murphy Telecom Contractors): You did. I still had to ask.
+
+Owen Gallagher (Routelark): You should've. So Jennifer, on the business side, where are we on paper?
+
+Jennifer Fuller (Murphy Telecom Contractors): I'm the one who signs. Anything under a hundred K in annual software is mine, I don't need the CEO. And I'm obviously here, I'm involved, I'll be the one signing the order form.
+
+Owen Gallagher (Routelark): Great. And timing?
+
+Jennifer Fuller (Murphy Telecom Contractors): I want to sign by the end of the month and go live October first. We've got a big fiber-to-the-home build for the county starting in October, about four hundred drops, and I don't want to start that on our old system.
+
+Owen Gallagher (Routelark): October first is very doable if we kick off in early August.
+
+Jennifer Fuller (Murphy Telecom Contractors): That's what I was hoping.
+
+Joshua Manning (Murphy Telecom Contractors): One more practical question. Ninety-three seats. That's crews plus dispatch. Do the tower climbers need anything different on the app?
+
+Owen Gallagher (Routelark): Same app. A lot of telecom customers use the photo checklists for tower work, so they can require photos at certain steps before the job can close.
+
+Joshua Manning (Murphy Telecom Contractors): Oh, that's nice. Our safety guy will like that.
+
+Owen Gallagher (Routelark): So let me recap next steps. I'll schedule a technical deep-dive with you, Joshua, and our integration specialist by July twenty-eighth, where we'll walk through your actual NetSuite fields. I'll send a revised proposal by the twenty-first with the final seat count and the October start. And I'll share the QuickBooks and NetSuite integration guide today so you can look at the field mapping ahead of time.
+
+Joshua Manning (Murphy Telecom Contractors): Today would be great. I'll read it tonight.
+
+Jennifer Fuller (Murphy Telecom Contractors): And once I have the revised proposal, I'll sign it. Let's get this done.
+
+Owen Gallagher (Routelark): Love it. Thanks, both of you.
+
+Jennifer Fuller (Murphy Telecom Contractors): Thanks, Owen. Talk soon.

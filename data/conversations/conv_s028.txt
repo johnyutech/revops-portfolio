@@ -1,0 +1,65 @@
+Maya Okafor (Routelark): Karen, Hannah — hi! Thanks for having me. Are you both in the office today?
+
+Karen Gonzalez (Patriot Climate Services): We're both here. Hannah's eating a breakfast burrito, so she'll talk second.
+
+Hannah Wilson (Patriot Climate Services): It's a very good burrito.
+
+Maya Okafor (Routelark): No judgment. So before we start — how do you know Rob? He mentioned he's been working with you for a while.
+
+Karen Gonzalez (Patriot Climate Services): Rob's been our consultant for about three years. He helped us figure out our maintenance agreements, the whole membership program. When he said we needed to get off paper tickets and he thought Routelark was the right fit for a shop our size, we booked the demo that same week. We trust Rob.
+
+Hannah Wilson (Patriot Climate Services): Rob's never steered us wrong. So, no pressure, but you have a good reputation coming in.
+
+Maya Okafor (Routelark): Ha, I'll try to live up to it. Rob's great. Okay, so you've got twenty-seven techs, mostly HVAC with a plumbing crew, and you're dispatching off paper tickets and a group text. Let me show you the Dispatch Board.
+
+Karen Gonzalez (Patriot Climate Services): Show us.
+
+Maya Okafor (Routelark): This is a typical Tuesday. Technicians down the side, the day across the top. Here's an unassigned no-heat call — you just drag it onto whoever's free. If a tech runs long on a compressor job, you drag the next one to someone else, and both phones update.
+
+Hannah Wilson (Patriot Climate Services): Oh, that's nice. Right now I'm calling three guys to figure out who can take a call.
+
+Maya Okafor (Routelark): And on the tech side, the Mobile App. Job details, the customer's equipment history, and when they're done, photos, notes, and the customer signs on the phone. Works offline too, for crawl spaces and attics.
+
+Karen Gonzalez (Patriot Climate Services): Attics are where all our signal goes to die.
+
+Hannah Wilson (Patriot Climate Services): Okay, this looks great. My question is the back office. When a tech closes a job, how does the invoice get into QuickBooks?
+
+Maya Okafor (Routelark): Good question. So on Starter, there's no built-in QuickBooks sync — that comes with Growth. On Starter, you'd export completed jobs and import them into QuickBooks. On Growth, there's a connector, but it still needs setup — mapping your customers, your service items, your tax codes, and then testing a few billing cycles.
+
+Hannah Wilson (Patriot Climate Services): How much setup are we talking?
+
+Maya Okafor (Routelark): It depends on how clean your QuickBooks file is. For most shops, a few weeks of someone on your side working with our onboarding team — mapping items, checking invoices match.
+
+Karen Gonzalez (Patriot Climate Services): See, that's where I get nervous. Our "finance department" is Linda, part-time, three days a week. Our "IT" is Hannah's husband on Saturdays.
+
+Hannah Wilson (Patriot Climate Services): It's true. He's very good with printers.
+
+Karen Gonzalez (Patriot Climate Services): Linda is already behind on month-end most months. If I tell her she needs to spend a few weeks mapping service items and reconciling test invoices, she's going to quit. And exporting and importing by hand every week isn't really better than what we do now.
+
+Maya Okafor (Routelark): I understand. Our onboarding team does a lot of the heavy lifting, but I won't pretend it's zero work on your side.
+
+Hannah Wilson (Patriot Climate Services): I appreciate that you're honest. But it's kind of the whole reason we're doing this. If the jobs don't flow into QuickBooks without a project, we've just moved the paperwork from the truck to Linda's desk.
+
+Maya Okafor (Routelark): What's your timeline for getting something in place?
+
+Karen Gonzalez (Patriot Climate Services): We wanted to be running on something before the cooling season — so live by the end of April. Once May hits, we're slammed with AC calls and nobody has time to learn anything.
+
+Maya Okafor (Routelark): That makes sense. End of April.
+
+Hannah Wilson (Patriot Climate Services): And honestly, I'm not even sure who'd make the final call on this. Karen and I run operations, but the owner signs checks, and he usually asks Rob, and Rob's going to ask us. It goes in a circle.
+
+Karen Gonzalez (Patriot Climate Services): It really does go in a circle.
+
+Maya Okafor (Routelark): That's very common with family shops.
+
+Karen Gonzalez (Patriot Climate Services): Here's where we are, Maya, and I'm a little bummed about it. We love the board. The techs would love the app. But we don't have the people to take on the QuickBooks integration work, not by April, maybe not ever. That's the deal-breaker for us. Rob will understand it's not about the product.
+
+Hannah Wilson (Patriot Climate Services): Yeah. It's disappointing. I was excited coming into this.
+
+Maya Okafor (Routelark): I understand, and I'm disappointed too. You clearly know your operation. I'd rather you make the call that fits your team than sign something that buries Linda.
+
+Karen Gonzalez (Patriot Climate Services): Poor Linda.
+
+Maya Okafor (Routelark): Thank you both for your time, and say hi to Rob for me.
+
+Hannah Wilson (Patriot Climate Services): We will. Thanks, Maya.

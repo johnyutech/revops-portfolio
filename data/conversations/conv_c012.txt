@@ -1,0 +1,77 @@
+Sean Cortez (Scott Mechanical): Hey, Jasmine, it's Sean. Crystal's going to be a couple minutes late. She's on with a customer about a boiler.
+
+Jasmine Patel (Routelark): No problem. How are you, Sean? Spring yet?
+
+Sean Cortez (Scott Mechanical): It's March 25th and it snowed Monday, so, no. We're still doing no-heat calls.
+
+Jasmine Patel (Routelark): Oof. Busy, then.
+
+Sean Cortez (Scott Mechanical): Busy enough. Oh, here she is.
+
+Crystal Smith (Scott Mechanical): Hi, sorry, sorry. Old lady with a boiler that's older than she is. Hi Jasmine.
+
+Jasmine Patel (Routelark): Hi Crystal. Thanks for jumping on. So I want to keep this useful. Quick picture from our side, then I want to hear from you both. Over the last six weeks, logins to the Dispatch Board have dropped by more than half, and in the mobile app, maybe eight of your twenty-two techs are closing jobs in the app. In the fall it was basically everyone.
+
+Crystal Smith (Scott Mechanical): Yeah. That's about right.
+
+Sean Cortez (Scott Mechanical): Do you want to tell her or should I?
+
+Crystal Smith (Scott Mechanical): I'll tell her. Jasmine, it's the offline problem. The same one I emailed you about in January. It's not fixed.
+
+Jasmine Patel (Routelark): I know. I'm sorry. Tell me what it looks like for you this month.
+
+Crystal Smith (Scott Mechanical): A lot of our work is old houses. Basements with stone foundations. You lose signal the second you go down the stairs. So Tony or Marco does the job, takes before and after photos of the boiler, gets the homeowner to sign, closes it out. Comes back up. Nothing. Sometimes it shows up an hour later. Sometimes three. And last month, twice, it just never showed up at all. Gone.
+
+Sean Cortez (Scott Mechanical): And that's my problem, because I do the invoicing. If the job doesn't show up, I don't know it happened. I had a customer call me asking why she hadn't gotten a bill. I had no idea we'd even been there.
+
+Jasmine Patel (Routelark): That's awful. I'm sorry, Sean.
+
+Crystal Smith (Scott Mechanical): So the guys did what guys do. They stopped trusting it. They went back to the paper tickets in the truck. The yellow ones. Tony says "at least paper doesn't disappear." And honestly, I can't argue with him.
+
+Sean Cortez (Scott Mechanical): And I'm back to calling the guys at 4:30 every day asking "what did you do today?" Like it's 2019.
+
+Crystal Smith (Scott Mechanical): And our dispatching is back on the group text. Because if the techs aren't updating the app, the board's just wrong, so why look at it.
+
+Jasmine Patel (Routelark): I hear you. And I know in January I told you engineering was looking at it, and here we are two months later.
+
+Crystal Smith (Scott Mechanical): Yeah. That's the frustrating part. It's not like we didn't tell you.
+
+Jasmine Patel (Routelark): You did. Can I ask, the eight techs who are still using it, who are they?
+
+Crystal Smith (Scott Mechanical): The newer guys, mostly. The ones who do the commercial rooftop units. Rooftops have signal. So it works up there.
+
+Jasmine Patel (Routelark): That's useful. So the issue's really concentrated in the residential basement work.
+
+Crystal Smith (Scott Mechanical): Which is most of what we do.
+
+Jasmine Patel (Routelark): Okay. Let me tell you what I'd like to do, and then you tell me what's missing. First, I want to send you a usage report that breaks down by tech and by job type, so you can see exactly where it's working and where it isn't. Crystal, I'd send it to you as the ops lead.
+
+Crystal Smith (Scott Mechanical): Fine.
+
+Jasmine Patel (Routelark): Second, I owe you an actual timeline on the offline-sync fix. Not "engineering's aware." A real one. I'll send that over.
+
+Sean Cortez (Scott Mechanical): That would be nice. A date would be nice.
+
+Jasmine Patel (Routelark): I'll push for a date. And third, I'd like to book an executive check-in. Someone above me, with you two and ideally your owner, so they hear directly what this has cost you.
+
+Crystal Smith (Scott Mechanical): Rick would probably come to that. He's the one asking me about the bill.
+
+Sean Cortez (Scott Mechanical): He's asked twice this month.
+
+Jasmine Patel (Routelark): Understood.
+
+Crystal Smith (Scott Mechanical): I'll be honest, Jasmine. When we signed up last year, I was the one who pushed for this. I told Rick it would get us off paper. And now we're on paper, and we're paying for the app. I look kind of dumb.
+
+Jasmine Patel (Routelark): You don't look dumb. You made a good call on a problem that's ours to fix.
+
+Crystal Smith (Scott Mechanical): Maybe. But Rick doesn't see it that way. And the renewal's in June. Just so you know where my head is.
+
+Jasmine Patel (Routelark): I appreciate you telling me. I'll get those three things moving. The usage report, the timeline, and the executive check-in.
+
+Crystal Smith (Scott Mechanical): Okay.
+
+Sean Cortez (Scott Mechanical): Thanks, Jasmine.
+
+Crystal Smith (Scott Mechanical): I've got to call the boiler lady back. Talk later.
+
+Jasmine Patel (Routelark): Thanks, both. Stay warm.

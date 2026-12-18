@@ -230,3 +230,79 @@ Variations: `email_case` (same address, different casing), `plus_alias` (`name+t
 **Open deals with a close date in the past** (17)
 
 `opp_0284`, `opp_0301`, `opp_0303`, `opp_0314`, `opp_0322`, `opp_0327`, `opp_0335`, `opp_0347`, `opp_0367`, `opp_0373`<br>`opp_0376`, `opp_0381`, `opp_0397`, `opp_0399`, `opp_0406`, `opp_0408`, `opp_0412`
+
+<!-- week5:start -->
+## Week 5: planted conversation patterns
+
+Written by `src/generate_conversations.py` from `data/conversations/spec.json` (seeded). Claude wrote the prose from each spec; every fact below was decided before any transcript existed.
+
+**100 conversations:** 60 sales calls (32 lost, 13 won, 15 open; 14 partner-sourced, written warmer) and 40 support/CSM conversations (11 ticket threads on real ticket IDs, 29 check-in calls).
+
+### 1. Three recurring objections, varying by segment
+Lever (probability per sales call, lost deals also get their loss driver): SMB price 60% / integration 20% / SMS ETA 20%; Mid-Market price 25% / integration 55% / SMS ETA 30%; Enterprise price 15% / integration 35% / SMS ETA 60%
+
+| Segment | Calls | Price | Integration effort (QuickBooks/NetSuite) | Missing feature: customer SMS ETAs |
+|---|---|---|---|---|
+| SMB | 23 | 13/23 (57%) | 7/23 (30%) | 5/23 (22%) |
+| Mid-Market | 27 | 7/27 (26%) | 14/27 (52%) | 14/27 (52%) |
+| Enterprise | 10 | 2/10 (20%) | 4/10 (40%) | 5/10 (50%) |
+
+Objections in won deals are planted as raised and then resolved on the call.
+
+### 2. Two fictional competitors, mostly in lost deals
+`Truvane` (cheap, SMB; wins on price) and `Crewmetric` (Mid-Market/Enterprise; has customer SMS ETAs).
+
+| Competitor | Evaluated in lost deals | in won deals | in open deals | Win rate when evaluated |
+|---|---|---|---|---|
+| Truvane | 8 | 0 | 1 | 0/8 (0%) |
+| Crewmetric | 4 | 3 | 2 | 3/7 (43%) |
+
+**Hard cases (must not count as a live competitor):** `conv_s030` names Truvane as former; `conv_s051` names Crewmetric as incumbent
+
+### 3. Churn theme: mobile app offline sync
+Technicians lose or can't sync jobs, photos and signatures offline. Planted in conversations 60–90 days before a churn and in the accounts sliding now, and rarely elsewhere (the base rate).
+
+- Churned (60–90 days before) and sliding accounts: 14/20 (70%)
+- All other support/CSM conversations: 2/20 (10%)
+- IDs: `conv_c002`, `conv_c003`, `conv_c005`, `conv_c006`, `conv_c007`, `conv_c009`, `conv_c012`, `conv_c013`, `conv_c014`, `conv_c015`, `conv_c016`, `conv_c017`, `conv_c025`, `conv_c033`, `conv_c034`, `conv_c035`
+
+### 4. Risk the health score can't see
+Accounts that are **green on the Week 4 health score** but whose CSM call carries a renewal risk:
+
+| Conversation | Account | Signal | Planted churn risk |
+|---|---|---|---|
+| `conv_c028` | `acc_0298` Lopez & Hodge Plumbing & HVAC | budget_freeze | medium |
+| `conv_c029` | `acc_0248` Granite Property Maintenance | evaluating_competitor | high |
+| `conv_c030` | `acc_0404` Stone Building Services Inc. | budget_freeze | medium |
+| `conv_c031` | `acc_0127` Tyler Medical Systems Service LLC | champion_leaving | high |
+| `conv_c038` | `acc_0140` Summit Property Maintenance | champion_leaving | high |
+
+**Angry but not at risk** (outage thread, fixed, customer committed; planted low): `conv_c004`, `conv_c032`, `conv_c037`
+**Expansion signals:** `conv_c024`, `conv_c026`, `conv_c040`
+
+### 5. CRM loss reason vs what the call says
+
+| Conversation | Deal | CRM `loss_reason` | Driver in the call |
+|---|---|---|---|
+| `conv_s002` | `opp_0012` | _(blank)_ | missing_feature |
+| `conv_s016` | `opp_0188` | No Decision / Status Quo | competitor |
+| `conv_s025` | `opp_0230` | Price | integration_effort |
+| `conv_s026` | `opp_0226` | No Decision / Status Quo | competitor |
+| `conv_s027` | `opp_0271` | _(blank)_ | price |
+| `conv_s028` | `opp_0283` | _(blank)_ | integration_effort |
+| `conv_s036` | `opp_0333` | _(blank)_ | competitor |
+| `conv_s037` | `opp_0370` | Price | integration_effort |
+
+All lost deals by the driver in the call: competitor 12, missing_feature 6, price 5, no_decision 3, integration_effort 3, timing_budget 2, champion_left 1
+
+### 6. Control: a request that must NOT look like a loss driver
+The technician time-off calendar request is planted at the same 30% rate whatever the outcome.
+
+- won: 4/13 (31%)
+- lost: 10/32 (31%)
+- open: 4/15 (27%)
+
+### 7. Ground-truth sample for blind human labels
+20 conversations, weighted to the hard cases: `conv_c003`, `conv_c008`, `conv_c011`, `conv_c024`, `conv_c027`, `conv_c028`, `conv_c030`, `conv_c032`, `conv_c033`, `conv_c037`, `conv_s002`, `conv_s014`, `conv_s020`, `conv_s025`, `conv_s026`, `conv_s030`, `conv_s039`, `conv_s047`, `conv_s051`, `conv_s052`
+
+<!-- week5:end -->

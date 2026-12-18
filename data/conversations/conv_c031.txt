@@ -1,0 +1,83 @@
+Rachel Moreno (Routelark): Morning, Amy. Morning, Sarah. Thanks for getting on.
+
+Amy Nelson (Tyler Medical Systems Service LLC): Morning, Rachel.
+
+Sarah Wilkerson (Tyler Medical Systems Service LLC): Hi. Sorry, my camera's being weird, I'm just going to leave it off.
+
+Rachel Moreno (Routelark): Totally fine. So I've got a few things to walk through, and I want to save time at the end for anything on your side. Sound good?
+
+Amy Nelson (Tyler Medical Systems Service LLC): Sounds good.
+
+Rachel Moreno (Routelark): So, the headline is things look really healthy. You've got three hundred and nineteen of three hundred and twenty-seven seats active in the last thirty days. Custom reporting usage went up again, I think because of the uptime SLA reports Sarah's team built in the summer.
+
+Sarah Wilkerson (Tyler Medical Systems Service LLC): Yeah, those have saved us a ton of time. We used to spend the first week of every month building those by hand. Now they just show up.
+
+Rachel Moreno (Routelark): That's great to hear. And first-time fix rate on imaging calls is up from seventy-eight to eighty-three percent since you started using the parts notes on the Mobile App.
+
+Amy Nelson (Tyler Medical Systems Service LLC): That's a good number. I'll take that one to my next leadership meeting.
+
+Rachel Moreno (Routelark): Please do. Okay, one thing I did want to raise. I noticed the dispatch team in the Midwest region isn't using the board quite the same way as the other regions. They're creating a lot of jobs manually that could be using the recurring PM templates. It's not a problem exactly, just extra clicks.
+
+Sarah Wilkerson (Tyler Medical Systems Service LLC): That's because we hired three new dispatchers out there in September. They never got the full training. They learned from the guy who was leaving.
+
+Rachel Moreno (Routelark): That explains it. I'd be happy to run a quick retraining session with them. Maybe forty-five minutes, focused on PM templates and the team view.
+
+Sarah Wilkerson (Tyler Medical Systems Service LLC): That'd be great. Can we do it this week? They're getting slammed with year-end PM visits.
+
+Rachel Moreno (Routelark): How about Friday, the sixth?
+
+Sarah Wilkerson (Tyler Medical Systems Service LLC): Friday works. Morning, if possible.
+
+Rachel Moreno (Routelark): Friday morning it is. I'll send an invite.
+
+Amy Nelson (Tyler Medical Systems Service LLC): Rachel, before we go further, there's something I need to tell you. I wanted to do it on a call rather than email.
+
+Rachel Moreno (Routelark): Of course.
+
+Amy Nelson (Tyler Medical Systems Service LLC): I'm leaving Tyler. My last day is December nineteenth. I accepted a role at a hospital system out west. It was a family decision, my husband's parents are out there.
+
+Rachel Moreno (Routelark): Oh, wow. Congratulations, Amy. That's big news.
+
+Amy Nelson (Tyler Medical Systems Service LLC): Thank you. It's bittersweet. I've been here eleven years.
+
+Rachel Moreno (Routelark): Eleven years. They're going to feel that.
+
+Amy Nelson (Tyler Medical Systems Service LLC): Well, here's the part that matters for you. I'm the one who brought Routelark in. I ran the evaluation, I made the case to our CEO, I've been the one who goes to bat for it every budget cycle. And honestly, I don't know who's going to own it after I leave.
+
+Rachel Moreno (Routelark): Okay. Sarah, would that be you?
+
+Sarah Wilkerson (Tyler Medical Systems Service LLC): Maybe. That's the honest answer. They haven't decided how they're splitting up Amy's responsibilities. I might get her regions, or they might bring in someone from outside. If they hire from outside, that person's going to have their own opinions about everything.
+
+Amy Nelson (Tyler Medical Systems Service LLC): And the renewal is in February. So the timing isn't great. Whoever replaces me is going to be about six weeks into the job when the renewal comes up.
+
+Rachel Moreno (Routelark): That's helpful to know, and I appreciate you telling me now rather than in January.
+
+Amy Nelson (Tyler Medical Systems Service LLC): I didn't want you to find out from an out-of-office reply.
+
+Rachel Moreno (Routelark): Ha. I appreciate that. Is the CEO aware of how the team is using the product? I know you've been the voice for it.
+
+Amy Nelson (Tyler Medical Systems Service LLC): He knows it works. He doesn't know the details. He knows the uptime reports come out on time, and he knows our hospital clients stopped complaining about response times. But he doesn't know why. He's never seen the board.
+
+Sarah Wilkerson (Tyler Medical Systems Service LLC): I think that's the risk. If somebody new comes in and wants to put their own stamp on things, the first thing they'll look at is big contracts. And this is one of our bigger software contracts.
+
+Rachel Moreno (Routelark): That's fair. So, the thing I can do right now is put together a usage report that tells that story. Seats, jobs, first-time fix rate, the SLA reporting time savings. Something Sarah can hand to whoever ends up owning this, or that you can take to the CEO before you go.
+
+Amy Nelson (Tyler Medical Systems Service LLC): That would help. Send it to Sarah, she's the ops lead on our side for now.
+
+Sarah Wilkerson (Tyler Medical Systems Service LLC): Yeah, send it to me. I'll make sure it gets in front of the right people.
+
+Rachel Moreno (Routelark): Will do.
+
+Amy Nelson (Tyler Medical Systems Service LLC): I want this to land well, Rachel. I've been really happy with Routelark. I just can't promise what happens after I leave.
+
+Rachel Moreno (Routelark): I understand. And thank you, for all of it. You've been a great partner.
+
+Amy Nelson (Tyler Medical Systems Service LLC): Thanks. Okay, anything else on your list?
+
+Rachel Moreno (Routelark): No, that's it. Just to recap: I'll run the dispatcher retraining for the Midwest team this Friday the sixth, and I'll put together the usage report for Sarah.
+
+Sarah Wilkerson (Tyler Medical Systems Service LLC): Perfect.
+
+Amy Nelson (Tyler Medical Systems Service LLC): Thanks, Rachel.
+
+Rachel Moreno (Routelark): Thanks, both of you. Talk soon.

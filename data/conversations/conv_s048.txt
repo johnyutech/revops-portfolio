@@ -1,0 +1,61 @@
+Luis Fernandez (Routelark): Karen, Hannah, thanks for getting on. I know this is your busy season with the furnace start-ups.
+
+Karen Gonzalez (Patriot Climate Services): No-heat calls started last week. So yes. Let's be efficient.
+
+Luis Fernandez (Routelark): Fair enough. You've had the proposal for about a week — thirty seats on Starter, about thirteen-two a year. What questions came up?
+
+Hannah Wilson (Patriot Climate Services): A few. I'll go first. The price. Thirteen thousand is more than we figured for a shop with thirty techs. We added three guys since we last looked at this, so the number went up, and the owner noticed.
+
+Luis Fernandez (Routelark): I understand. Starter is forty a seat a month, so it moves directly with headcount. One thing we can look at is the seat count — do all thirty need a seat on day one?
+
+Karen Gonzalez (Patriot Climate Services): That's actually one of the things we need to nail down. A couple of the new guys are apprentices who ride with a senior tech. They might not need their own seat.
+
+Luis Fernandez (Routelark): That could take a couple of seats off.
+
+Hannah Wilson (Patriot Climate Services): Maybe. It's still more than we pictured, though. I'm not saying no. I'm saying it's a stretch.
+
+Luis Fernandez (Routelark): Understood. What else?
+
+Karen Gonzalez (Patriot Climate Services): QuickBooks. Our bookkeeper looked at what's involved. On Starter, it's export and import, right? And on Growth, it's the connector, but she'd have to set up the mapping either way. She's worried about the time. She's part-time and she's already behind.
+
+Luis Fernandez (Routelark): That's right — on Starter it's an export of completed jobs that she'd import into QuickBooks. It's a CSV, and most bookkeepers get into a rhythm with it, but I hear the concern. I can send over our QuickBooks integration guide so she can see the actual steps instead of guessing.
+
+Karen Gonzalez (Patriot Climate Services): That'd help. She's not going to be convinced by me telling her it's easy.
+
+Luis Fernandez (Routelark): Fair. And the third thing?
+
+Hannah Wilson (Patriot Climate Services): The text messages. Our customers keep asking for a text when the tech is on the way. Homeowners want to know when to take the dog out back, that kind of thing. You don't do that, right?
+
+Luis Fernandez (Routelark): Correct. We don't send customer-facing SMS arrival-time texts to end customers today. The ETA is visible on the Dispatch Board, so the office can call ahead, but there's no automatic text to the homeowner.
+
+Hannah Wilson (Patriot Climate Services): That's a big one for us. Our reviews online mention it. "Didn't know when the tech was coming." It's the number one complaint.
+
+Luis Fernandez (Routelark): It's on our roadmap, but I don't have a date for you.
+
+Hannah Wilson (Patriot Climate Services): Okay. I'm not going to pretend that doesn't bother me.
+
+Luis Fernandez (Routelark): That's fair. Who's going to make the final call on this?
+
+Karen Gonzalez (Patriot Climate Services): The owner, Mr. Delgado. He signs everything. He's been in the loop, he's read the proposal, but he hasn't been on a call with you yet. I think he needs to be.
+
+Luis Fernandez (Routelark): I'd welcome that. Can you get him on the next call?
+
+Karen Gonzalez (Patriot Climate Services): I'll loop him in by the tenth. He's out at a supplier show until then.
+
+Luis Fernandez (Routelark): Great. And timing — when are you looking to decide?
+
+Karen Gonzalez (Patriot Climate Services): We want a decision before the end of the year, and to go live in January, after the holiday rush slows down. February at the latest.
+
+Luis Fernandez (Routelark): That works for onboarding. So let me summarize next steps. I'll send the QuickBooks integration guide by the eighth, so your bookkeeper can review it. Karen, you'll loop in Mr. Delgado by the tenth. And can you confirm the technician seat count — how many of the apprentices need seats?
+
+Karen Gonzalez (Patriot Climate Services): I'll confirm the seat count by the thirteenth. I need to talk with our lead techs.
+
+Luis Fernandez (Routelark): Perfect. QuickBooks guide by November eighth from me, Mr. Delgado looped in by the tenth, seat count by the thirteenth.
+
+Hannah Wilson (Patriot Climate Services): And we'll see where we land. Honestly, we're still on the fence. Price, the QuickBooks work, the texts — none of that's settled.
+
+Luis Fernandez (Routelark): I understand. Let's get Mr. Delgado on the call and go from there.
+
+Karen Gonzalez (Patriot Climate Services): Sounds good. Thanks, Luis.
+
+Luis Fernandez (Routelark): Thanks, both of you. Stay warm out there.

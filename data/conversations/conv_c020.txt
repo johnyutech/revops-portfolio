@@ -1,0 +1,76 @@
+From: John Davis (Ironwood Mechanical) | 2026-09-22 07:58
+
+Subject: Jobs not syncing to mobile app
+
+Morning,
+
+Three of our techs on the North crew say jobs assigned to them yesterday afternoon aren't showing up in their mobile app. The jobs are on the Dispatch Board under their names. The other 300-odd techs seem fine. Names are Tyrell Banks, Gus Ferreira, and Amy Lindgren.
+
+They've force-closed and reopened the app. Can you take a look?
+
+John Davis
+Service Manager, Ironwood Mechanical
+
+From: Kevin Osei (Routelark) | 2026-09-22 09:31
+
+Hi John,
+
+Thanks for the names, that made this quick. All three techs were moved from the "North - Commercial" team to a new "North - Service" team yesterday at 2:14 PM. The new team was created without the mobile app permission turned on, so jobs assigned to anyone on it stay on the board but aren't pushed to their phones.
+
+I can't change team permissions from our side without an admin's OK. If you or another admin goes to Settings > Teams > North - Service and checks "Mobile access," the jobs should appear within a minute or two. Or reply here approving it and I'll do it for you.
+
+Kevin Osei
+Support Engineer, Routelark
+
+From: John Davis (Ironwood Mechanical) | 2026-09-22 10:05
+
+That's on us. Our new dispatch supervisor set that team up. I just checked the box. Tyrell says his jobs are there now. Waiting to hear from the other two.
+
+From: John Davis (Ironwood Mechanical) | 2026-09-22 11:20
+
+All three confirmed. Thanks Kevin, quick turnaround.
+
+From: Kevin Osei (Routelark) | 2026-09-22 11:34
+
+Glad that did it. I'll mark this resolved. One tip: the team template under Settings > Teams > Templates can be set with mobile access on by default, so new teams pick it up automatically.
+
+Kevin
+
+From: Rachel Moreno (Routelark) | 2026-09-23 14:10
+
+Hi John,
+
+Saw Kevin's ticket come through, glad it was a simple one. It did make me think, though. You've onboarded a few new dispatch staff this quarter with the North reorg, and a refresher might save you some of these settings surprises. I'd be happy to run a short dispatcher retraining session for the new folks, covering teams, permissions and templates.
+
+Also, since we're coming up on the end of Q3, I'd like to set up an executive check-in with you and Leah on the year so far. No agenda beyond a look at how things are going and what's ahead for 2027.
+
+Rachel Moreno
+Customer Success Manager, Routelark
+
+From: Leah Dillon (Ironwood Mechanical) | 2026-09-24 08:45
+
+Rachel,
+
+Happy to do the check-in. Have your coordinator reach out to my assistant for a time in October. I'd also like to see a usage summary beforehand, specifically seats in use versus seats licensed by region. I like having actual numbers in front of me rather than impressions, especially with the new North teams ramping up. From what John tells me, the field has been happy with it.
+
+Leah Dillon
+Chief Financial Officer, Ironwood Mechanical
+
+From: John Davis (Ironwood Mechanical) | 2026-09-25 09:12
+
+Rachel,
+
+Yes to the retraining. We have four new dispatchers between North and Central. Next week works if you can do it. Thursday or Friday mornings are best, before the afternoon rush.
+
+John
+
+From: Rachel Moreno (Routelark) | 2026-09-25 13:40
+
+Thanks both.
+
+John, I'll run the dispatcher retraining session by Friday, October 2nd. I'll send an invite for Thursday or Friday morning and include the team template setup Kevin mentioned.
+
+Leah, I'll book the executive check-in through your assistant, and I'll share the usage report, seats in use versus licensed by region, with John as ops lead by October 5th so you both have it before we meet.
+
+Rachel Moreno
+Customer Success Manager, Routelark

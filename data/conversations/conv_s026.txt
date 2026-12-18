@@ -1,0 +1,65 @@
+Marcus Bell (Routelark): Happy new year, Marissa. Thanks for jumping on, I know the second is a strange day to do a demo.
+
+Marissa Werner (Contreras Fire & Safety Co.): Happy new year. It's fine, I'd rather get this done before the quarter starts. Before you share your screen, though, can I say something?
+
+Marcus Bell (Routelark): Of course.
+
+Marissa Werner (Contreras Fire & Safety Co.): I watched the recording of the first session with my regional managers over the holidays. The product is good. The SSO, the reporting, the named CSM, all of that is what we need at our size. I'm not worried about whether it works.
+
+Marcus Bell (Routelark): Okay, I'm glad to hear that.
+
+Marissa Werner (Contreras Fire & Safety Co.): I'm worried about the number. Two hundred fifty-six thousand a year is a lot more than what we planned for.
+
+Marcus Bell (Routelark): Can you tell me what you planned for?
+
+Marissa Werner (Contreras Fire & Safety Co.): We budgeted somewhere between one eighty and two hundred thousand a year for the whole field service platform. That was approved in October. So you're fifty-plus thousand over the top of the range.
+
+Marcus Bell (Routelark): Understood. And just so I've got the full picture, are you looking at anyone else?
+
+Marissa Werner (Contreras Fire & Safety Co.): We are. We're running Truvane in parallel right now. Two of my regions did a hands-on session with them last month.
+
+Marcus Bell (Routelark): How's that going?
+
+Marissa Werner (Contreras Fire & Safety Co.): Honestly? It's not as polished. The dispatch screen is busier, and my Ohio dispatchers complained about it. But they came in at about one ninety for all three hundred sixty-four seats, with SSO included. That's inside my budget.
+
+Marcus Bell (Routelark): Okay. Let me at least show you the piece I think matters most at your scale, and then we can talk about the number honestly.
+
+Marissa Werner (Contreras Fire & Safety Co.): Sure, go ahead.
+
+Marcus Bell (Routelark): So this is the Dispatch Board filtered by region. Your inspection techs, your alarm install crews, your sprinkler guys, all on one view, color-coded by job type. A regional manager in Ohio only sees Ohio, you see everything. And custom reporting on Scale lets you build first-time-fix rate by region, which I know you said your board asks about.
+
+Marissa Werner (Contreras Fire & Safety Co.): They do ask about it. Every quarter. Can it break out annual fire inspections separately from service calls?
+
+Marcus Bell (Routelark): Yes, by job type, and you can schedule it to email out monthly.
+
+Marissa Werner (Contreras Fire & Safety Co.): See, that's nice. That's the stuff that makes this hard.
+
+Marcus Bell (Routelark): And on the tech side, the Mobile App handles inspection photos and the customer signature on site, offline if they're in a parking garage or a basement fire pump room.
+
+Marissa Werner (Contreras Fire & Safety Co.): Yeah, we saw that last time. Marcus, I'll be blunt with you. I don't need to be sold on the product. I need to know if you can get anywhere near two hundred.
+
+Marcus Bell (Routelark): Fair. Who makes the final call here? Is that you?
+
+Marissa Werner (Contreras Fire & Safety Co.): It's me and our CFO, Dennis. I own the decision, he approves anything over a hundred thousand. He's been in every pricing conversation, including the one with Truvane last week. He knows exactly where both of you are.
+
+Marcus Bell (Routelark): Okay. On a three-year term, I could probably bring the per-seat down some. I'd have to take it back to my team, but I don't think I can close a sixty-thousand-dollar gap.
+
+Marissa Werner (Contreras Fire & Safety Co.): That's what I figured. And Dennis isn't going to approve going above the budget when there's an option that fits inside it. He's already said that to me twice.
+
+Marcus Bell (Routelark): What's your timeline for deciding?
+
+Marissa Werner (Contreras Fire & Safety Co.): We decide by the end of January. We want to be live by April first, before inspection season really ramps. That's firm because of our state inspection contracts.
+
+Marcus Bell (Routelark): Understood.
+
+Marissa Werner (Contreras Fire & Safety Co.): So, look. I'm going to be honest, because you've been straightforward with us. We're going with Truvane. The board is clunkier and I'm a little disappointed about that, I liked yours. But the price is the reason. Truvane fits the budget, you don't, and I can't justify sixty thousand dollars a year for a nicer screen.
+
+Marcus Bell (Routelark): I appreciate you telling me directly.
+
+Marissa Werner (Contreras Fire & Safety Co.): I wish it were different. If you'd come in at two hundred, I think we'd be signing with you.
+
+Marcus Bell (Routelark): That's helpful to know, honestly. I'll share that with our pricing team.
+
+Marissa Werner (Contreras Fire & Safety Co.): Please do. Thanks for your time, Marcus. And for the demo, it really was good.
+
+Marcus Bell (Routelark): Thanks, Marissa. Best of luck with the rollout.

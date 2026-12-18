@@ -1,0 +1,87 @@
+Ethan Cho (Routelark): Hey Peter, hey Tyler. Can you hear me okay? I'm on my laptop mic today, my headset died.
+
+Tyler Livingston (Patriot Mechanical): You sound fine.
+
+Peter Trujillo (Patriot Mechanical): Little echoey, but fine.
+
+Ethan Cho (Routelark): Good enough. How's September going? I'd imagine you're coming off a big summer.
+
+Tyler Livingston (Patriot Mechanical): We had a record August. Ninety-plus degrees for three weeks straight, every rooftop unit in the county decided to quit at once. But we got through it.
+
+Peter Trujillo (Patriot Mechanical): Barely. I think I aged a year in August.
+
+Ethan Cho (Routelark): Ha. Well, I pulled your numbers before the call and the board was busy. You ran about thirty percent more jobs through Routelark in August than in May, and your average time from call to dispatch actually went down, from about forty minutes to under thirty.
+
+Tyler Livingston (Patriot Mechanical): That tracks. Peter's team has gotten really fast on the board.
+
+Peter Trujillo (Patriot Mechanical): The drag-and-drop thing is what did it. When a no-cool call comes in, my dispatchers just look for the closest truck and throw it on. Before, we'd be on the radio for five minutes figuring out who's where.
+
+Ethan Cho (Routelark): That's great to hear. And route optimization, are you using that for the maintenance agreements?
+
+Peter Trujillo (Patriot Mechanical): Every morning. We run all our maintenance agreement visits through it. The techs grumbled at first because it put them in different orders than they were used to, but now they like it. Less windshield time.
+
+Tyler Livingston (Patriot Mechanical): Fuel was down too. I saw that in the August numbers.
+
+Ethan Cho (Routelark): Love that. Okay, so that's the good stuff. What's not working? I'd rather hear it now than in April.
+
+Peter Trujillo (Patriot Mechanical): Yeah, there's one thing. It's the offline stuff on the app.
+
+Ethan Cho (Routelark): Okay, tell me.
+
+Peter Trujillo (Patriot Mechanical): So a lot of our commercial work is in basements. Boiler rooms, mechanical rooms under office buildings, parking garages. Zero signal. The tech does the job, takes photos, gets a signature from the building engineer, and closes it out. The app says it's saved. But then it doesn't show up in the office for hours. Sometimes it's the end of the day before we see it.
+
+Tyler Livingston (Patriot Mechanical): And a couple of times it just never showed up.
+
+Peter Trujillo (Patriot Mechanical): Right, twice last month. Once was a boiler inspection at a school, the photos never came through. The tech had to go back and redo the photos. The other one was a signature. Customer signed, the signature just vanished.
+
+Ethan Cho (Routelark): Okay. That's not what's supposed to happen. The app should hold everything locally and push it the moment the tech gets back into coverage.
+
+Peter Trujillo (Patriot Mechanical): I know. And most of the time it does. I don't want to make it sound worse than it is. Ninety-something percent of the time it's fine. But when it's not, it's a pain, because the office thinks the job isn't done, and we're calling the tech asking where he is when he's already two jobs down the road.
+
+Ethan Cho (Routelark): That's fair. Is there a pattern? Specific phones, specific techs?
+
+Peter Trujillo (Patriot Mechanical): I haven't dug into it that much. I think it's more the long basement jobs. If they're down there two, three hours and doing a lot of photos.
+
+Tyler Livingston (Patriot Mechanical): I'd add, it's not a huge deal for us yet, but we're bidding a big hospital maintenance contract. If we win it, a lot more of our work goes underground. So I'd like to know this is getting fixed before then.
+
+Ethan Cho (Routelark): Totally understood. So, honestly, you're not the only customer who's raised this. Engineering has an offline-sync fix in progress. I don't have the exact release date in front of me, and I don't want to guess. What I can do is get you the timeline in writing.
+
+Tyler Livingston (Patriot Mechanical): That'd be great.
+
+Ethan Cho (Routelark): I'll get that to you by next Tuesday, the twenty-second.
+
+Peter Trujillo (Patriot Mechanical): Perfect.
+
+Ethan Cho (Routelark): And in the meantime, if it happens again, if you can grab the job ID and the time the tech closed it out, that helps engineering a lot.
+
+Peter Trujillo (Patriot Mechanical): Sure, I can have my dispatchers do that.
+
+Ethan Cho (Routelark): Great. Anything else on the product side? The board, reporting, anything?
+
+Peter Trujillo (Patriot Mechanical): No, honestly the board's good. My dispatchers would riot if you took it away.
+
+Tyler Livingston (Patriot Mechanical): I had a question about adding seats, actually. If the hospital contract comes through, we'd add maybe ten or twelve techs in January. How does that work mid-contract?
+
+Ethan Cho (Routelark): Easy. You can add seats any time, and they're prorated to your renewal date. Just let me know and I'll set it up.
+
+Tyler Livingston (Patriot Mechanical): Okay, good.
+
+Ethan Cho (Routelark): Speaking of renewal, you're up in April. I know that's a ways off. I'm not trying to push anything, I just like to know the timing so there are no surprises for either of us. Do you know when you'd be making that call?
+
+Tyler Livingston (Patriot Mechanical): That'd be Peter's department for the calendar stuff. He handles our vendor renewals.
+
+Peter Trujillo (Patriot Mechanical): Yeah, I'll have to check with our controller on when she does budget planning. I'll get back to you by Friday with a date.
+
+Ethan Cho (Routelark): Friday the eighteenth works. Thanks, Peter.
+
+Peter Trujillo (Patriot Mechanical): No problem.
+
+Ethan Cho (Routelark): So, just to recap. I'll send the offline-sync fix timeline by the twenty-second. Peter, you'll confirm the renewal decision date by Friday. And if anything else comes up, you know where to find me.
+
+Tyler Livingston (Patriot Mechanical): Sounds good.
+
+Peter Trujillo (Patriot Mechanical): Thanks, Ethan.
+
+Ethan Cho (Routelark): Thanks, guys. Good luck on the hospital bid.
+
+Tyler Livingston (Patriot Mechanical): Thanks. We'll need it.

@@ -1,0 +1,81 @@
+Jasmine Patel (Routelark): Hi Heather, hi Ana. Thanks for getting on. Can you hear me okay?
+
+Heather Ho (Phillips & Nelson Utility Services): We can. We're both in the front office.
+
+Ana Whitaker (Phillips & Nelson Utility Services): Hi Jasmine.
+
+Jasmine Patel (Routelark): Hi. So I wanted to do a check-in since it's been a couple of months, and also, honestly, I noticed some things in the usage data I wanted to talk about. But first, how are you both? How's fall been?
+
+Heather Ho (Phillips & Nelson Utility Services): Busy. We've got the gas line replacement for the town, and the crews are out in the north end most days. A lot of rural stuff.
+
+Ana Whitaker (Phillips & Nelson Utility Services): And it gets dark at five now, so everything's rushed.
+
+Jasmine Patel (Routelark): Yeah. Okay, so the usage. Over the last six weeks, the number of jobs completed in the Mobile App has dropped by a lot, from around ninety a week down to about thirty. And the board activity is down too. Can you help me understand what's going on?
+
+Heather Ho (Phillips & Nelson Utility Services): Honestly? The guys stopped using the app.
+
+Jasmine Patel (Routelark): Okay. Can you tell me why?
+
+Heather Ho (Phillips & Nelson Utility Services): It's the same thing I've told you about. I think I told you in the summer, and I emailed support in August. When the crews are out where there's no signal, which is half the town's north end and pretty much every vault and basement, they close out the job in the app, take the photos, get the signature from the property owner, and then it just doesn't show up. Sometimes it comes through at nine at night. Sometimes it never comes through at all.
+
+Ana Whitaker (Phillips & Nelson Utility Services): We lost the photos on a meter relocation two weeks ago. The town inspector wanted the before-and-after and we didn't have them. Dwayne swore he took them. I believe him. They just weren't there.
+
+Jasmine Patel (Routelark): I'm really sorry. That's the offline sync issue.
+
+Heather Ho (Phillips & Nelson Utility Services): Right. And support told us in August they were looking into it. And here we are in November and it's still happening.
+
+Jasmine Patel (Routelark): I hear you. I know it's been raised before and it's not fixed. I'm not going to pretend otherwise.
+
+Heather Ho (Phillips & Nelson Utility Services): So the guys went back to paper. Not all of them. But most. They fill out the paper work order, take pictures on their own phones, and text them to Ana. Then Ana puts it all in at the end of the day.
+
+Ana Whitaker (Phillips & Nelson Utility Services): Which is exactly what we were doing before.
+
+Jasmine Patel (Routelark): And the dispatch side? Are you still using the board?
+
+Ana Whitaker (Phillips & Nelson Utility Services): Some. I use it to put the jobs out in the morning. But then if the guys aren't closing anything out in the app, the board is wrong by ten o'clock. So I've gone back to the whiteboard for the afternoons, because at least I know the whiteboard is what I wrote on it.
+
+Jasmine Patel (Routelark): That makes sense. If the app isn't reliable, the board can't be either.
+
+Heather Ho (Phillips & Nelson Utility Services): Exactly.
+
+Jasmine Patel (Routelark): Is anyone else on your side aware of this?
+
+Heather Ho (Phillips & Nelson Utility Services): Oh, yes. Mr. Nelson. Gary Nelson, one of the owners. He saw the bill for the year and asked me what we were getting for it. I told him the truth. He wasn't happy. He doesn't usually get involved with software, but he's been asking me about it every week now. He said, and I'm quoting, "Why are we paying for an app the guys don't use?"
+
+Ana Whitaker (Phillips & Nelson Utility Services): He came out to the yard last week and asked Dwayne about it directly. Dwayne told him the app eats his pictures.
+
+Jasmine Patel (Routelark): Oh no.
+
+Heather Ho (Phillips & Nelson Utility Services): Yeah. So it's not great.
+
+Jasmine Patel (Routelark): No. I appreciate you being honest with me. Let me tell you what I know on the sync issue, and then what I can do. Our product team is working on offline sync, and I know it's a priority, but I don't have a date I can give you today that I'd stand behind.
+
+Heather Ho (Phillips & Nelson Utility Services): Okay.
+
+Ana Whitaker (Phillips & Nelson Utility Services): That's kind of what we figured.
+
+Jasmine Patel (Routelark): What I can do right now is two things. First, I'd like to put together a usage report so you can see, week by week, where it dropped and which crews are still using the app. That might help when you talk to Mr. Nelson, so it's not just a feeling. Who should get that, Heather, you?
+
+Heather Ho (Phillips & Nelson Utility Services): Send it to me. I'm sort of the ops lead by default. I'll share it with Gary.
+
+Jasmine Patel (Routelark): Great. And second, I'd like to run a retraining session for whoever's dispatching. Not because you're doing it wrong, but there are a couple of settings on the board that might help Ana. For instance, there's a way to flag jobs that haven't synced so you know which ones to chase instead of the whole board looking wrong.
+
+Ana Whitaker (Phillips & Nelson Utility Services): I guess. If it helps. I'm not going to lie to you, I'm tired of chasing it.
+
+Jasmine Patel (Routelark): I understand. I'll make it short and practical, thirty minutes, whenever works for you.
+
+Ana Whitaker (Phillips & Nelson Utility Services): Okay.
+
+Heather Ho (Phillips & Nelson Utility Services): I'll be honest too, Jasmine. I like you, and I liked the product when we started. The first month was great. The board was great. But I'm the one who picked it, and now I've got Gary asking me why every week, and I don't have a good answer.
+
+Jasmine Patel (Routelark): I hear you. And I don't want you to be in that position.
+
+Heather Ho (Phillips & Nelson Utility Services): We'll see. Send the report and we'll do the session.
+
+Jasmine Patel (Routelark): I will. I'll send the usage report to you, Heather, and I'll reach out to Ana to set up the retraining session. And I'll keep pushing internally on the sync issue.
+
+Ana Whitaker (Phillips & Nelson Utility Services): Okay.
+
+Heather Ho (Phillips & Nelson Utility Services): Thanks, Jasmine. We've got to get back. The crews are calling in.
+
+Jasmine Patel (Routelark): Of course. Thank you both.

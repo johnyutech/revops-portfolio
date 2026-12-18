@@ -1,0 +1,101 @@
+From: Christopher Bradley (Evergreen Fire & Safety) | 2026-11-08 07:12
+
+Ticket tkt_01373 - Mobile app login errors across team
+
+Routelark support,
+
+Since about 6:30 this morning, our technicians cannot log in to the mobile app. Every one of them is getting "Authentication failed, please try again" and then it boots them back to the login screen. I've had calls from crews in all three of our districts. This is not one phone or one person.
+
+We have weekend crews out on fire alarm inspections at two hospitals and a distribution center, plus emergency sprinkler calls. They can't see their jobs, they can't pull up panel locations or last inspection reports, and they can't close anything out. Right now my dispatchers are reading job details to them over the phone one at a time. Our lead tech at St. Anne's, Marco Delgado, has been standing in a stairwell for twenty minutes waiting for someone to read him a device list off a screen, with the hospital's facilities manager standing next to him.
+
+We have 303 seats on your Scale plan. This needs someone on it now, not Monday.
+
+Christopher Bradley
+Director of Field Operations, Evergreen Fire & Safety
+
+From: Nadia Ferris (Routelark) | 2026-11-08 07:26
+
+Hi Christopher,
+
+Thank you for the detail, and I'm sorry. I'm Nadia, a support engineer on the weekend on-call team. I've confirmed this is not limited to your account. We're seeing authentication failures for mobile app logins on accounts that use SSO, starting at about 6:20 Eastern. Engineering has been paged and is actively working it.
+
+In the meantime, your dispatchers can still use the Dispatch Board in a desktop browser, which is not affected. If it helps, they can print a job sheet from the board for each crew, or text the job summary using the "share" option on any job.
+
+I'll update you every 30 minutes, or sooner if we have a fix.
+
+Nadia Ferris
+Routelark Support
+
+From: Calvin Peck (Evergreen Fire & Safety) | 2026-11-08 07:58
+
+Nadia,
+
+I'm the VP of Field Operations here. I want to be very direct. We are a life-safety company. When our techs are at a hospital on a Sunday doing a fire alarm inspection, they need their inspection checklists and the panel history, and they need to document every device they test. That's what we pay you for. Telling my dispatchers to print sheets is not a solution for 303 technicians spread across three districts.
+
+I also want to know why we found out about this from our own techs instead of from you. We have a named CSM. Rachel, I'm copying you here. Nobody reached out to us.
+
+This is unacceptable. I need to know when it'll be fixed and what happened.
+
+Calvin Peck
+VP of Field Operations, Evergreen Fire & Safety
+
+From: Rachel Moreno (Routelark) | 2026-11-08 08:15
+
+Calvin, Christopher,
+
+Rachel here. You're right, and I'm sorry. You should have heard from us before your techs did. I'm on with our engineering lead now and I'll stay on this thread until it's resolved.
+
+What we know: an update to our SSO login service went out overnight and it's rejecting valid sessions from the mobile app. Engineering is rolling it back now. Nadia will confirm the moment it's done.
+
+On the notification piece, I hear it. I know it doesn't help your crews this morning.
+
+Rachel Moreno
+Customer Success Manager, Routelark
+
+From: Nadia Ferris (Routelark) | 2026-11-08 08:47
+
+Hi all,
+
+The rollback is complete and mobile logins are working again. We've confirmed successful logins on several Evergreen Fire & Safety devices in the last five minutes.
+
+Your technicians may need to fully close and reopen the app. If anyone still sees an error, they can log out and back in once. No job data was lost. Any jobs that were assigned on the board during the outage will appear in the app as soon as they log in.
+
+We're keeping a close eye on it for the rest of the day.
+
+Nadia Ferris
+Routelark Support
+
+From: Christopher Bradley (Evergreen Fire & Safety) | 2026-11-08 09:20
+
+Confirmed on our end. All three district leads say their crews are back in. The hospital crews have their checklists back and are working through the panels now.
+
+Thanks for moving fast once it got going, Nadia. Two hours on a Sunday morning is a long time for us, but I appreciate that you stayed with it.
+
+One thing that came out of this. When my dispatchers had to work only from the board this morning, a lot of them didn't know how to do things they normally let the app handle, like reassigning a job to a different crew mid-route or printing a job sheet. Some of our newer dispatchers have only ever used the board in the most basic way. Rachel, can we get a session on that?
+
+Christopher Bradley
+Director of Field Operations, Evergreen Fire & Safety
+
+From: Rachel Moreno (Routelark) | 2026-11-08 09:41
+
+Christopher,
+
+Absolutely. I'll run a dispatcher retraining session for your team by November 18th. I'll cover reassignment, working from the board when crews are offline or out of the app, printing and sharing job sheets, and anything else your leads want. If it's easier, I can do it twice so all three districts can join without pulling everyone off the board at once.
+
+Calvin, I also hear you on finding out from your own techs first. That shouldn't happen to a customer like you.
+
+Rachel Moreno
+Customer Success Manager, Routelark
+
+From: Calvin Peck (Evergreen Fire & Safety) | 2026-11-08 10:05
+
+Rachel, Nadia,
+
+Thank you. I was angry this morning and I meant every word of it, but I want to be fair. You owned it, you fixed it, and you didn't hide behind a status page.
+
+For context, so you understand why I reacted the way I did: we're all-in on Routelark. We're rolling the platform out to our two new acquisitions in the first quarter, which will add another sixty or so technicians, and I've told our board this is our system for the long term. That's exactly why a morning like this scares me.
+
+Do the training with Christopher's team and we'll move on.
+
+Calvin Peck
+VP of Field Operations, Evergreen Fire & Safety

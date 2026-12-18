@@ -41,6 +41,9 @@ jobs:
       - name: Check the score and the page against independent SQL
         run: python src/validate_week4.py
 
+      - name: Reconcile the retention analysis and the numbers quoted in its memo
+        run: python src/validate_retention.py
+
       - name: Publish the dashboard if it changed
         run: |
           if git diff --quiet -- docs/dashboard/index.html; then

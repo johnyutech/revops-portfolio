@@ -18,6 +18,7 @@ from config import ROOT, require_env  # noqa: E402
 OUT = ROOT / "docs" / "retention"
 INK, MUTED, GRID, EMPTY = "#191919", "#666666", "#e6e6e6", "#f3f3f3"
 BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
+GRAY = "#b5bcc6"
 RAMP = LinearSegmentedColormap.from_list("blue", ["#e4f0fe", "#9dc8f7", "#338ced", "#1b64be", "#0e3d7e"])
 MONTHS = [0, 3, 6, 9, 12, 18, 24]
 SOURCE = "Synthetic data for a fictional company, Dec 2024 to Nov 2026."
@@ -123,7 +124,8 @@ def segments(conn):
     rows = {r["value"]: r for r in conn.execute("select * from v_retention_ttm where dimension = 'Segment'")}
     order = ["SMB", "Mid-Market", "Enterprise"]
     total = sum(float(r["churn_arr"]) for r in rows.values())
-    big = 1 - float(rows["SMB"]["churn_arr"]) / total
+    start = sum(float(r["start_arr"]) for r in rows.values())
+    smb_lost, smb_arr = float(rows["SMB"]["churn_arr"]) / total, float(rows["SMB"]["start_arr"]) / start
     fig, (a, b) = plt.subplots(1, 2, figsize=(14, 5.2), gridspec_kw={"wspace": 0.12})
     fig.subplots_adjust(left=0.16, right=0.97, top=0.70, bottom=0.21)
     nrr = [100 * float(rows[s]["end_arr"]) / float(rows[s]["start_arr"]) for s in order]
@@ -146,17 +148,45 @@ def segments(conn):
     a.set_xticks(range(0, 101, 20))
     a.set_yticks(range(3), [f"{s}\n{rows[s]['churned_customers']} of {rows[s]['start_customers']} customers left" for s in order], color=INK)
     b.set_yticks([])
-    frame(fig, f"SMB has the lowest NRR, but Mid-Market and Enterprise are {big:.0%} of the dollars lost",
+    frame(fig, f"SMB retains worst, but it is only {smb_arr:.0%} of ARR and {smb_lost:.0%} of the dollars lost",
           "Customers under contract on Dec 1, 2025, followed to Nov 30, 2026.",
           "Few customers left in each segment, so treat the ranking as directional.")
     fig.savefig(OUT / "nrr_by_segment.png", dpi=160)
+
+
+def loss_by_size(conn):
+    rows = conn.execute((ROOT / "analysis" / "retention" / "10_loss_by_size.sql").read_text()).fetchall()
+    fig, (a, b) = plt.subplots(1, 2, figsize=(14, 5.2), gridspec_kw={"wspace": 0.12})
+    fig.subplots_adjust(left=0.16, right=0.97, top=0.70, bottom=0.21)
+    for i, r in enumerate(rows):
+        for dy, v, color in ((-0.17, float(r["pct_of_start_arr"]), GRAY), (0.17, float(r["pct_of_arr_lost"]), BLUE)):
+            a.barh(i + dy, v, height=0.3, color=color, lw=0, zorder=3)
+            a.text(v + 0.8, i + dy, f"{v:.0f}%", va="center", fontweight="bold", color=INK)
+        v = float(r["arr_lost"]) / r["lost"] / 1e3
+        b.barh(i, v, height=0.42, color=BLUE, lw=0, zorder=3)
+        b.text(v + 4, i, f"${v:,.0f}k", va="center", fontweight="bold", color=INK)
+    a.set_yticks(range(len(rows)), [f"{r['size_band'][3:].replace('$', chr(92) + '$')}\n{r['lost']} of {r['customers']} customers left" for r in rows], color=INK)
+    b.set_yticks([])
+    a.set(xlim=(0, 72), ylim=(2.6, -0.6), xlabel="Share of total (%)")
+    b.set(xlim=(0, 380), ylim=(2.6, -0.6), xlabel="Average ARR per lost customer ($ thousands)")
+    for ax, title in ((a, "Share of starting ARR and of ARR lost"), (b, "What one lost customer costs")):
+        ax.set_title(title, loc="left", fontsize=11.5, fontweight="bold", pad=10)
+        ax.grid(axis="x", color=GRID, lw=0.8)
+        ax.set_axisbelow(True)
+        clean(ax)
+    a.legend(handles=[Patch(color=GRAY, label="Share of starting ARR"), Patch(color=BLUE, label="Share of ARR lost")],
+             loc="lower right", frameon=False)
+    frame(fig, "Large customers don't leave more often. Each one just costs far more",
+          "Customers under contract on Dec 1, 2025, by their ARR that day, followed to Nov 30, 2026.",
+          "Only three $250k+ customers left, so one more or fewer would move that share a lot.")
+    fig.savefig(OUT / "loss_by_size.png", dpi=160)
 
 
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     with psycopg.connect(require_env("SUPABASE_DB_URL"), row_factory=dict_row) as conn:
         conn.read_only = True
-        for draw in (cohort_heatmap, waterfall, segments):
+        for draw in (cohort_heatmap, waterfall, segments, loss_by_size):
             draw(conn)
     print(f"Wrote {', '.join(sorted(p.name for p in OUT.glob('*.png')))} to {OUT.relative_to(ROOT)}/")
 

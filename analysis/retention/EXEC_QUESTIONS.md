@@ -8,7 +8,7 @@ Company totals for context: $1.78M of ARR churned, GRR 91.8%, NRR 95.8%. Definit
 
 ### 1. Which segment has the worst NRR, and is it churn or contraction?
 **SMB, at 88.1%, and all of it is churn.** Mid-Market is 92.8% and Enterprise 98.2%. Contraction shows as zero everywhere because the data records no seat reductions.
-**So what:** SMB lost only $217k, against $660k in Mid-Market and $906k in Enterprise, so the worst rate isn't the biggest problem.
+**So what:** SMB lost only $217k, against $660k in Mid-Market and $906k in Enterprise. SMB is also only 6% of ARR, so its rate is the problem, not its dollars.
 Query: [q01_worst_segment.sql](exec/q01_worst_segment.sql)
 
 ### 2. Do partner-sourced customers retain better than other sources?
@@ -37,9 +37,9 @@ Query: [q05_csm_books.sql](exec/q05_csm_books.sql)
 Query: [q06_first_90_days.sql](exec/q06_first_90_days.sql)
 
 ### 7. Are we losing many small customers or a few big ones?
-**By count, small ones. By dollars, a few big ones.** Three of the 30 lost customers were 54% of churned ARR. Had we kept them, GRR would be 96.2%.
-**So what:** at this size, one large renewal moves company retention by more than a point, so plan those one account at a time.
-Query: [q07_concentration.sql](exec/q07_concentration.sql)
+**By count, small ones. By dollars, a few big ones.** Three of the 30 lost customers were 54% of churned ARR. Had we kept them, GRR would be 96.2%. But customers that size were also 60% of ARR, so they left slightly less than their share: 7.4% of their ARR was lost, against 17.4% for customers under $50k.
+**So what:** at this size, one large renewal moves company retention by more than a point, so plan those one account at a time. The reason is what each one costs, not how often they leave.
+Queries: [q07_concentration.sql](exec/q07_concentration.sql), [10_loss_by_size.sql](10_loss_by_size.sql)
 
 ### 8. Does churn risk drop after the first renewal?
 **No.** Customers left at 13% of first renewals, 18% of second and 13% of later ones. The differences are within chance.
@@ -47,12 +47,12 @@ Query: [q07_concentration.sql](exec/q07_concentration.sql)
 Query: [q08_risk_by_renewal_number.sql](exec/q08_risk_by_renewal_number.sql)
 
 ### 9. What is saving the at-risk accounts worth?
-**$1.68M is on the [action list](ACTION_LIST.md).** Keeping only its four $250k+ accounts protects $1.25M, or 4.9% of active ARR. Saving half of everything protects $839k (3.3%). These are scenarios, because the data has no history of save attempts.
+**$1.68M shows risk on the [renewal list](RENEWALS.md).** Keeping only its four $250k+ accounts protects $1.25M, or 4.9% of active ARR. Saving half of everything protects $839k (3.3%). These are scenarios, because the data has no history of save attempts.
 **So what:** four accounts are worth more than saving half the list. For scale, 14 renewals of $250k+ ($4.82M) come up in the next 120 days, and we lost 3 of 38 that size last year.
 Queries: [q09_value_of_saves.sql](exec/q09_value_of_saves.sql), [09_large_renewals.sql](09_large_renewals.sql)
 
 ### 10. Which healthy-looking renewals carry risk the health score can't see?
-**Five accounts worth $994k:** Summit ($327k), Lopez & Hodge ($328k), Tyler Medical ($261k), Granite ($47k) and Stone ($30k). All score 85 or higher. The risks are champions leaving, budget freezes and a competitive evaluation.
+**Five accounts worth $994k:** Summit ($327k), Lopez & Hodge ($329k), Tyler Medical ($261k), Granite ($47k) and Stone ($30k). All score 85 or higher. The risks are champions leaving, budget freezes and a competitive evaluation.
 **So what:** usage can't show that a sponsor is leaving, so every large renewal needs a person to ask.
 Query: [q10_conversation_only_risk.sql](exec/q10_conversation_only_risk.sql)
 

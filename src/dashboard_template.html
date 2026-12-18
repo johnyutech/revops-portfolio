@@ -407,38 +407,27 @@ function lines(host, months, series) {
   host.replaceChildren(svg);
 }
 
-// ---------- the renewal work queue ----------
-function nextStep(a) {   // rule-based suggestion, labelled as such on the page
-  const r = a.reason;
-  let s = r.startsWith("Active users down") ? "Usage review: who stopped logging in"
-        : r.startsWith("Only") ? "Seat review: re-onboard or right-size"
-        : r.startsWith("Feature adoption") ? "Enablement on unused features"
-        : r.startsWith("Support strain") ? "Clear open tickets first" : "Check in";
-  if (days(a.renewal, AS_OF) <= 45) s = "Exec call this week · " + s;
-  return s;
-}
+// ---------- the renewal list (same list as RENEWALS.md and the Slack alert) ----------
 function healthBadge(a) { const b = BAND[a.band]; return el("span", { class: "badge " + b.cls }, `${b.icon} ${b.name} ${a.score}`); }
 const shortDate = s => new Date(s + "T00:00:00Z").toLocaleString("en", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
-const csatCell = a => a.csat == null ? "none rated" : `${a.csat}/5 · ${a.csat_day.startsWith(String(YEAR)) ? shortDate(a.csat_day).replace(/, \d{4}$/, "") : shortDate(a.csat_day)}`;
+const WHY = { "red score": "Red score", "customer told us": "Customer told us", "size only": "Size only" };
 
-function renderQueue(accts, M) {
-  const inWin = accts.filter(a => a.renewal && a.renewal > AS_OF && a.renewal <= HORIZON);
-  const red = inWin.filter(a => a.band === "red")
-    .map(a => ({ a, pri: a.arr * (1 - a.score / 100) / Math.max(1, days(a.renewal, AS_OF)) }))
-    .sort((x, y) => y.pri - x.pri).map(x => x.a);
-  document.getElementById("queueSub").textContent =
-    `${plural(M.renewing_n, "account", "accounts")} (${money(M.renewing_arr)} ARR) renew in the next 120 days, by ${HORIZON}. ` +
-    (red.length ? `${red.length} of them are red. Work them top-down: sorted by ARR at risk per day left.` : "None of them are red.");
+function renderQueue(accts, M, seg) {
+  const list = D.queue.filter(q => seg === "All" || q.segment === seg);
+  const risk = list.filter(q => q.why !== "size only"), quiet = list.filter(q => q.why === "size only" && !q.talked);
+  document.getElementById("queueSub").textContent = !list.length ? "No renewal in this segment needs a person now." :
+    `${plural(list.length, "renewal", "renewals")} (${money(sum(list.map(q => q.arr)))} ARR), most urgent first. ${risk.length} show risk (${money(sum(risk.map(q => q.arr)))}).` +
+    (quiet.length ? ` ${quiet.length} are listed for size: no known problem, but no conversation on file.` : "");
   const Q = document.getElementById("queue");
-  if (!red.length) Q.replaceChildren(el("p", { class: "sub" }, "No red account renews in the next 120 days in this segment."));
+  if (!list.length) Q.replaceChildren();
   else {
-    const rows = red.map(a => [a.name, a.segment, money(a.arr), shortDate(a.renewal), `${days(a.renewal, AS_OF)}`, healthBadge(a), a.reason,
-                               `${a.high}`, csatCell(a), a.csm || "–", nextStep(a)]);
-    rows.push({ cls: "total", cells: [`Total · ${plural(red.length, "account", "accounts")}`, "", money(sum(red.map(a => a.arr))), "", "", "", "", `${sum(red.map(a => a.high))}`, "", "", ""] });
-    Q.replaceChildren(table(["Account", "Segment", "ARR", "Renews", "Days left", "Health", "Biggest drag on the score", "High/Urgent, 90d",
-                             "Last CSAT", "CSM", "Suggested next step (rule-based)"], rows, [2, 4, 7], [1, 3, 8, 9]));
+    const rows = list.map(q => [q.name, money(q.arr), shortDate(q.renewal), `${q.days}`, WHY[q.why], q.detail.replace(/\.? ?No conversation on file$/, ""), healthBadge(q), `${q.active} of ${q.seats}`,
+                                q.talked ? shortDate(q.talked) : "none on file", q.csm || "–", q.next, q.due ? shortDate(q.due).replace(/, \d{4}$/, "") : "–"]);
+    rows.push({ cls: "total", cells: [`Total · ${plural(list.length, "account", "accounts")}`, money(sum(list.map(q => q.arr))), "", "", "", "", "", "", "", "", "", ""] });
+    Q.replaceChildren(table(["Account", "ARR", "Renews", "Days left", "Listed for", "What we know", "Health", "Seats active", "Last conversation", "CSM",
+                             "Next step (recommended)", "Due"], rows, [1, 3], [2, 4, 7, 8, 9, 11]));
   }
-  const watch = accts.filter(a => a.band !== "green" && !red.includes(a)).sort((x, y) => x.score - y.score);
+  const watch = accts.filter(a => a.band !== "green" && !list.some(q => q.name === a.name)).sort((x, y) => x.score - y.score);
   const W = document.getElementById("watch"); W.replaceChildren();
   if (watch.length) {
     const d = el("details", { class: "tv" }); d.append(el("summary", {}, `Watch list: ${plural(watch.length, "more account", "more accounts")} below green, renewing later`));
@@ -447,7 +436,7 @@ function renderQueue(accts, M) {
       watch.map(a => [a.name, a.segment, money(a.arr), shortDate(a.renewal), `${days(a.renewal, AS_OF)}`, healthBadge(a), a.reason, a.csm || "–"]), [2, 4], [1, 3, 7]));
     d.append(w); W.append(d);
   }
-  return red;
+  return list;
 }
 
 // ---------- render ----------
@@ -463,9 +452,10 @@ function render() {
   const fullQ = M.grr_quarters.filter(q => !q.partial), lastQ = fullQ[fullQ.length - 1];
 
   // tiles
+  const atRisk = D.queue.filter(q => q.why !== "size only" && (seg === "All" || q.segment === seg));
   const tiles = [
-    ["hero", "Red ARR renewing in the next 120 days", money(M.red_arr),
-     `${plural(M.red_n, "red account", "red accounts")} of ${M.renewing_n} renewing (${money(M.renewing_arr)})`],
+    ["hero", "Renewal ARR showing risk", money(sum(atRisk.map(q => q.arr))),
+     `${plural(atRisk.length, "account", "accounts")}: ${atRisk.filter(q => q.why === "red score").length} with a red health score (${money(M.red_arr)}), ${atRisk.filter(q => q.why === "customer told us").length} that told us`],
     ["", "Active ARR", money(M.active_arr), `${M.active_n} active accounts`],
     ["", "Gross revenue retention, last 12 months", R.grr == null ? "–" : pct(R.grr, 1),
      R.grr == null ? "" : `${R.churned} of ${R.cohort} accounts churned (${pct(R.logo_churn, 1)}) · seat-based NRR proxy ${pct(R.nrr_seat_proxy, 1)}`],
@@ -477,15 +467,15 @@ function render() {
     t.append(el("div", { class: "label" }, label), el("div", { class: "value" }, value), el("div", { class: "note" }, note)); T.append(t); }
 
   // renewals
-  const red = renderQueue(accts, M);
+  const list = renderQueue(accts, M, seg), first = list[0];
 
   // this week
   const yr = y => M.grr_quarters.filter(q => q.quarter.startsWith(String(y)) && !q.partial);
   const grrOf = qs => { const up = sum(qs.map(q => q.up_arr)); return up ? 1 - sum(qs.map(q => q.churned_arr)) / up : null; };
   const prevYear = grrOf(yr(YEAR - 1));
   const bullets = [
-    red.length ? `${plural(red.length, "red account", "red accounts")} (${money(M.red_arr)} ARR) renew${red.length === 1 ? "s" : ""} in the next 120 days. Start with ${red[0].name}: ${money(red[0].arr)}, ${days(red[0].renewal, AS_OF)} days left, ${red[0].reason.charAt(0).toLowerCase() + red[0].reason.slice(1)}.`
-               : "No red account renews in the next 120 days.",
+    first ? `${plural(list.length, "renewal needs", "renewals need")} a person now (${money(sum(list.map(q => q.arr)))} ARR). Start with ${first.name}: ${money(first.arr)}, ${first.days} days left.`
+          : "No renewal in this segment needs a person now.",
     lastQ && prevYear != null ? `Renewal GRR was ${pct(lastQ.grr, 1)} in ${qLabel(lastQ.quarter)}, against ${pct(prevYear, 1)} across ${YEAR - 1}. ${plural(R.churned, "account", "accounts")} churned in the last 12 months.` : null,
     `${money(M.cleanup)} of ${money(M.open)} open pipeline (${M.cleanup_n} deals) needs cleanup: no activity for 30+ days, ${M.past_due_n} of them also past their close date. Fix it before the forecast call.`,
   ].filter(Boolean);
@@ -607,6 +597,7 @@ document.getElementById("asof").textContent = `Synthetic data as of ${AS_OF} · 
   const dl = el("dl");
   const defs = [
     ["Red ARR renewing in 120 days", `ARR of active accounts whose next renewal falls after ${AS_OF} and on or before ${HORIZON}, and whose health score is below 50.`],
+    ["Renewal list", "Red health score, or a risk the customer told us about (renewing within 180 days), or $250k+ renewing within 120 days. Sorted by ARR ÷ days left. Next steps and due dates are the analyst's recommendations."],
     ["Health score", "0–100 from the latest month: seat utilization (30), active users vs a quarter earlier (30), feature adoption (20), support strain over 90 days (20). Green 70+, yellow 50–69, red below 50."],
     ["Gross revenue retention, last 12 months", "Accounts under contract on Dec 1, 2025: 1 − ARR of those that churned by Nov 30, 2026 ÷ their ARR on Dec 1, 2025. ARR on a past date is rebuilt from seats (current ARR × seats then ÷ seats now), because the data keeps current ARR only."],
     ["Renewal GRR by quarter", "1 − churned ARR ÷ ARR that came up for renewal in the quarter (every contract anniversary). Churn only happens at renewal here."],
@@ -620,7 +611,7 @@ document.getElementById("asof").textContent = `Synthetic data as of ${AS_OF} · 
   f.append(el("p", {}, "This dataset plants a 3-month usage decline before every churn, and the score measures exactly that decline, so the checks below show it recovers the planted signal, not how it would perform on real customers. " +
     `It flags all 10 accounts planted as sliding and no other account. Of the ${P.red_months} account-months scored red that have 3 months of follow-up, ${P.churned_within} churned within 3 months ` +
     `(${pct(P.precision)}); real data would be far noisier. The thresholds were chosen after comparing the 10 sliding accounts with the rest of the base.`));
-  const src = el("p"); src.append("Built from the Supabase views v_deal_facts and v_account_health. Source and validators: ");
+  const src = el("p"); src.append("Built from the Supabase views v_deal_facts, v_account_health and v_upcoming_renewals. Source and validators: ");
   src.append(el("a", { href: "https://github.com/johnyutech/revops-portfolio" }, "github.com/johnyutech/revops-portfolio"));
   src.append(". The headline numbers are recomputed independently by src/validate_week4.py."); f.append(src);
 })();

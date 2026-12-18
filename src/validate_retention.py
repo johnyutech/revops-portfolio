@@ -6,12 +6,18 @@
   3. Tie-outs: per-account ARR vs the accounts table, churn vs churn dates, GRR/NRR vs the published dashboard
   4. Cuts and cohorts: every dimension adds up to the total, annual contracts hold 100% before month 12
   5. ANSWER_KEY.md: churned accounts, sliding accounts and conversation-only risk all match what was planted
-  6. Documents: the headline numbers in MEMO.md and EXEC_QUESTIONS.md are the ones the database gives today
+  6. Documents: the headline numbers in MEMO.md and EXEC_QUESTIONS.md are the ones the database gives today, and
+     RENEWALS.md is exactly what the data and the plan file produce
+  7. Renewal list: nobody who should be on it is missing, and the dashboard shows the same list
+
+--live skips 5 and 6, which grade the demo: they expect the planted accounts and the November memo, so they would fail
+the first time a real customer left. The weekly job uses --live; run everything before publishing the documents.
 
 Read-only. Exit code 1 if any check fails.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -23,6 +29,7 @@ from psycopg.rows import dict_row
 
 from config import AS_OF, ROOT, require_env
 from gtm_metrics import Account, trailing_retention
+from renewals import OUT as RENEWALS_MD, load_forecast, load_list, render
 from run_retention import QUERY_DIR, query_files
 
 RESULTS: list[bool] = []
@@ -49,7 +56,7 @@ def load_accounts(conn) -> dict[str, Account]:
     return accts
 
 
-def waterfall(conn, accts):
+def waterfall(conn, accts, live=False):
     section("2. Waterfall reconciliation by quarter")
     rows = conn.execute("select * from v_arr_waterfall_quarterly order by quarter_start").fetchall()
     starts = {r["quarter"]: r["start_customers"] for r in conn.execute("select * from v_retention_quarterly")}
@@ -76,7 +83,7 @@ def waterfall(conn, accts):
               f"{r['quarter']}: adds up, starts where the last quarter ended, matches the independent rebuild",
               f"{len(live)} customers at quarter end")
         prev = {"end": v["end_arr"], "n": len(live)}
-    check(len(rows) == 8 + 1, "all 9 quarters covered", f"{rows[0]['quarter']} to {rows[-1]['quarter']}")
+    check(live or len(rows) == 8 + 1, f"all {len(rows)} quarters covered", f"{rows[0]['quarter']} to {rows[-1]['quarter']}")
     return rows
 
 
@@ -132,12 +139,13 @@ def answer_key(conn, accts, ttm):
     planted = ids(KEY.split("**50 churned accounts:**")[1].split("\n")[0])
     found = {r["account_id"] for r in conn.execute("select account_id from arr_movements where movement_type = 'churn'")}
     check(found == planted, "churn movements are exactly the 50 planted churned accounts", f"{len(found & planted)}/50")
-    actions = conn.execute((QUERY_DIR / "08_action_list.sql").read_text()).fetchall()
-    red = {r["account_id"] for r in actions if r["found_by"] == "health score"}
+    actions = conn.execute((QUERY_DIR / "08_renewal_list.sql").read_text()).fetchall()
+    actions = [r for r in actions if r["why_listed"] != "size only"]
+    red = {r["account_id"] for r in actions if r["why_listed"] == "red score"}
     sliding = ids(KEY.split("10 active accounts are already sliding")[1].split("\n")[0])
-    check(red == sliding, "red accounts on the action list are the 10 planted sliding accounts", f"{len(red & sliding)}/10")
+    check(red == sliding, "red accounts on the renewal list are the 10 planted sliding accounts", f"{len(red & sliding)}/10")
     hidden = ids(KEY.split("### 4. Risk the health score can't see")[1].split("**Angry but not at risk**")[0])
-    talk = {r["account_id"] for r in actions if r["found_by"] == "conversation only"}
+    talk = {r["account_id"] for r in actions if r["why_listed"] == "customer told us"}
     check(talk == hidden, "conversation-only accounts are the 5 planted ones", f"{len(talk & hidden)}/5")
     return actions
 
@@ -148,6 +156,9 @@ def documents(conn, ttm, actions):
     lead = conn.execute((QUERY_DIR / "exec" / "q03_health_lead_time.sql").read_text()).fetchone()
     big = conn.execute((QUERY_DIR / "09_large_renewals.sql").read_text()).fetchall()
     seg = {r["value"]: r for r in conn.execute("select * from v_retention_ttm where dimension = 'Segment'")}
+    size = conn.execute((QUERY_DIR / "10_loss_by_size.sql").read_text()).fetchall()
+    year = conn.execute((QUERY_DIR / "13_year_over_year.sql").read_text()).fetchall()
+    fc, queue = load_forecast(conn), load_list(conn)
     risk = sum(float(r["arr"]) for r in actions)
     big_risk = [r for r in actions if float(r["arr"]) >= 250000]
     past = [r for r in big if r["period"] == "last 12 months"]
@@ -164,7 +175,17 @@ def documents(conn, ttm, actions):
             "$250k+ renewals lost": f"{sum(r['lost'] for r in past)} of {sum(r['renewals'] for r in past)}",
             "$250k+ ARR renewing in 120 days": m(sum(float(r["arr_up"]) for r in ahead))}
     per_segment = {f"{s} NRR": nrr(r) for s, r in seg.items()} | {f"{s} churned ARR": k(-r["churn_arr"]) for s, r in seg.items()}
-    for name, want in (("MEMO.md", both | per_segment), ("EXEC_QUESTIONS.md", both | per_segment)):
+    memo_only = {"GRR the year before": f"{year[0]['grr_pct']}%", "$250k+ share of ARR": f"{size[0]['pct_of_start_arr']:.0f}%",
+                 "$250k+ share of losses": f"{size[0]['pct_of_arr_lost']:.0f}%",
+                 **{f"{r['size_band']} loss rate": f"{r['pct_of_band_arr_lost']}%" for r in size},
+                 "renewal list ARR": m(sum(r["arr"] for r in queue)), "forecast": m(fc["Total"]["my_call"]),
+                 "forecast low": m(fc["Total"]["low_case"]), "forecast high": m(fc["Total"]["high_case"])}
+    back = conn.execute((QUERY_DIR / "12_forecast_backtest.sql").read_text()).fetchall()
+    check(RENEWALS_MD.exists() and RENEWALS_MD.read_text() == render(queue, fc, back),
+          "RENEWALS.md is what the data and the plan file produce today")
+    check(abs(float(year[1]["grr_pct"]) - 100 * float(ttm["grr"])) < 0.06, "year-over-year query agrees with the 12-month GRR",
+          f"{year[1]['grr_pct']}%")
+    for name, want in (("MEMO.md", both | per_segment | memo_only), ("EXEC_QUESTIONS.md", both | per_segment)):
         path = QUERY_DIR / name
         text = path.read_text() if path.exists() else ""
         missing = [f"{label} {v}" for label, v in want.items() if v not in text]
@@ -172,18 +193,46 @@ def documents(conn, ttm, actions):
               "missing: " + "; ".join(missing) if missing else "")
 
 
+def renewal_list(conn):
+    section("7. Renewal list")
+    queue = load_list(conn)
+    on = {r["account_id"] for r in queue}
+    # Rebuilt from the raw tables, without the view.
+    want = {r["id"] for r in conn.execute("""
+        select a.id from accounts a
+        join account_health h on h.account_id = a.id and h.month = (select max(month) from account_health)
+        where a.status = 'active' and a.renewal_date > %(d)s and ((a.arr >= 250000 and a.renewal_date <= %(d)s::date + 120)
+            or (h.band = 'red' and a.renewal_date <= %(d)s::date + 180))""", {"d": AS_OF})}
+    check(want <= on, "every red account and every $250k+ renewal due in 120 days is on the list",
+          f"{len(want)} required, {len(on)} listed" + (f"; missing {sorted(want - on)}" if want - on else ""))
+    html = (ROOT / "docs" / "dashboard" / "index.html").read_text()
+    page = json.loads(re.search(r"const D = (\{.*?\});\n", html, re.S).group(1))["queue"]
+    check([(q["name"], q["next"]) for q in page] == [(r["account_name"], r["next_step"]) for r in queue],
+          "the dashboard shows the same accounts, order and next steps", f"{len(page)} accounts")
+    total = load_forecast(conn)["Total"]
+    up = conn.execute("""select count(*) as n, sum(arr) as arr from accounts where status = 'active'
+        and renewal_date > %(d)s and renewal_date <= %(d)s::date + 120""", {"d": AS_OF}).fetchone()
+    check((total["renewals"], float(total["arr_up"])) == (up["n"], float(up["arr"])) and
+          total["low_case"] <= total["my_call"] <= total["high_case"],
+          "the forecast covers every renewal due in 120 days", f"{up['n']} renewals, ${float(up['arr']):,.0f}")
+
+
 def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--live", action="store_true", help="only checks that hold on live data (skip the answer key and documents)")
+    live = ap.parse_args().live
     with psycopg.connect(require_env("SUPABASE_DB_URL"), row_factory=dict_row) as conn:
         conn.read_only = True
         section("1. Saved queries")
         empty = [f.name for f in query_files() if not conn.execute(f.read_text()).fetchall()]
-        check(not empty, f"all {len(query_files())} queries run and return rows", ", ".join(empty))
+        check(live or not empty, f"all {len(query_files())} queries run" + ("" if live else " and return rows"), ", ".join(empty))
         accts = load_accounts(conn)
-        rows = waterfall(conn, accts)
+        rows = waterfall(conn, accts, live)
         ttm = tie_outs(conn, accts, rows)
         cuts_and_cohorts(conn, ttm)
-        actions = answer_key(conn, accts, ttm)
-        documents(conn, ttm, actions)
+        if not live:
+            documents(conn, ttm, answer_key(conn, accts, ttm))
+        renewal_list(conn)
     print(f"\n{sum(RESULTS)}/{len(RESULTS)} checks passed")
     sys.exit(0 if all(RESULTS) else 1)
 

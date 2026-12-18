@@ -11,6 +11,8 @@ A working revenue operations stack for a fictional B2B SaaS company, built as a 
 
 - **Week 5: [conversation intelligence](#week-5-conversation-intelligence).** 100 sales and CSM conversations, tied to real deals and accounts, are read into a strict schema and written back to HubSpot as fields, tasks and drafted follow-ups. It finds that 5 green-health accounts ($994k ARR) have renewal risk only visible in what the customer said, and that the CRM loss reason is wrong or blank on 9 of 32 lost deals. Accuracy is measured against the plan and against blind human labels.
 
+- **[Revenue Retention Analysis](#revenue-retention-analysis).** A [one-page memo](analysis/retention/MEMO.md) for a VP of Customer Success: three customers were 54% of the $1.78M ARR lost in 12 months, and 15 named renewals ($1.68M) need work now. Backed by SQL that reconciles every quarter.
+
 ## The company
 **Routelark** sells field-service scheduling and dispatch software to companies with technicians in the field (HVAC, facilities, medical equipment, telecom). It has three annual tiers (Starter, Growth, Scale), three sales segments (SMB, Mid-Market, Enterprise), 8 AEs and 3 CSMs. Full profile: [COMPANY.md](COMPANY.md).
 
@@ -246,7 +248,7 @@ It runs every Monday at 08:00 UTC from [.github/workflows/hygiene.yml](.github/w
 | Question | Answer |
 |---|---|
 | Which renewals need a call? | 10 red accounts, $684k ARR, renew by Mar 30, 2027; 2 more are on a yellow watch list |
-| Are we keeping revenue? | Gross revenue retention 91.8% over 12 months (30 of 213 accounts churned, 14.1% logo churn). By renewal quarter it slid from 97.4% across 2025 to 90.5% in Q3 2026 |
+| Are we keeping revenue? | Gross revenue retention 91.8% over 12 months (30 of 213 accounts churned, 14.1% logo churn). Of the ARR up for renewal, 97.4% was kept across 2025 and 90.5% in Q3 2026. That gap comes from a few large losses, not a proven trend (see [Revenue Retention Analysis](#revenue-retention-analysis)) |
 | How much pipeline can we trust? | $6.02M of $9.67M open. $3.65M in 31 deals has had no activity for 30+ days, and 17 of those are past their close date |
 | Who converts? | Priya Raman +29 pts and Derek Holloway −25 pts vs the rest of their segment, both outside chance; the Enterprise reps' gaps are within chance |
 | Why do we lose? | No Decision / Status Quo leads; 40 losses (13%) have no reason recorded |
@@ -377,13 +379,46 @@ python src/crm_writeback.py --dry-run              # print the HubSpot plan; dro
 python src/voc_digest.py --dry-run                 # print the Slack digest; it also runs every Monday in weekly_refresh.yml
 ```
 
+## Revenue Retention Analysis
+**We lost $1.78M of ARR in 12 months, and three customers were 54% of it.** SMB has the worst net retention (88.1%), but Mid-Market and Enterprise are 88% of the dollars lost. So the recommendation isn't to move CSMs to SMB. It's to start every $250k+ renewal 120 days out, beginning with 15 named accounts ($1.68M) that show risk now.
+
+**Start here: [the one-page memo](analysis/retention/MEMO.md)**, written for a VP of Customer Success.
+
+![SMB has the lowest NRR, but Mid-Market and Enterprise are 88% of the dollars lost](docs/retention/nrr_by_segment.png)
+
+| Output | What it is |
+|---|---|
+| [MEMO.md](analysis/retention/MEMO.md) | Finding, dollars, recommendation and caveats on one page |
+| [ACTION_LIST.md](analysis/retention/ACTION_LIST.md) | The 15 renewals to work now, with owner, next step and due date |
+| [EXEC_QUESTIONS.md](analysis/retention/EXEC_QUESTIONS.md) | Ten questions a CRO would ask, including the ones this data can't answer |
+| [analysis/retention/](analysis/retention/) | One SQL file per question, with the metric defined at the top |
+| [docs/retention/](docs/retention/) | [Cohort heatmap](docs/retention/cohort_heatmap.png), [ARR waterfall](docs/retention/arr_waterfall.png) and [NRR by segment](docs/retention/nrr_by_segment.png) |
+
+**How it's built:** the data holds only current ARR per account, so `supabase/migrations/0006_retention.sql` adds a view, `arr_movements`, that rebuilds opening, new, expansion and churned ARR from seat history and contract dates. Views for the waterfall, GRR/NRR, cohorts and cuts sit on top of it. No stored data was added or changed.
+
+**One definition of retention:** GRR (91.8%) and NRR (95.8%) use the same basis as the Week 4 dashboard. Using signed deal amounts where they exist would give 95.5% NRR, because price changes at renewal don't show in seats; [07_nrr_basis_bridge.sql](analysis/retention/07_nrr_basis_bridge.sql) explains the gap.
+
+**Checks** (`python src/validate_retention.py`, 25/25 pass): in all 9 quarters the waterfall adds up, starts where the last quarter ended and matches a separate rebuild from the raw tables. Ending ARR matches the accounts table for all 300 customers, GRR and NRR match the published dashboard, the accounts match `ANSWER_KEY.md`, and the headline numbers in the memo match the database.
+
+**Honest caveat:** this data has no contraction, assigns expansion at random and sets churn odds by segment only. [What looks unrealistic](analysis/retention/EXEC_QUESTIONS.md#what-looks-unrealistic-in-the-data) lists every limit I found.
+
+### Run it
+```bash
+python src/load_supabase.py            # applies all migrations, but also reloads the seed tables
+                                       # (to add only the views, run 0006_retention.sql in the Supabase SQL editor)
+python src/health_score.py             # needed after a reload: the action list reads the health score
+python src/run_retention.py            # print every query's result (or: run_retention.py q07)
+python src/build_retention_charts.py   # redraw docs/retention/*.png
+python src/validate_retention.py       # reconcile everything; exit code 1 if any check fails
+```
+
 ## Repo layout
 ```
 COMPANY.md       fictional company, pricing, ICP, segments
 ANSWER_KEY.md    planted patterns and mess, with record IDs (generated)
 data/            generated CSVs (committed for BI tools) + hubspot_subset.csv; conversations/ (transcripts, spec, labels)
 labeling/        blind labeling page and GUIDE.md (Week 5)
-supabase/        SQL migrations (0001 data model, 0002 lead routing, 0003 hygiene, 0004 analytics, 0005 conversations)
+supabase/        SQL migrations (0001 data model, 0002 lead routing, 0003 hygiene, 0004 analytics, 0005 conversations, 0006 retention)
 src/             generate_data.py, load_supabase.py, load_hubspot.py, validate.py, hubspot.py (API client)
                  build_workflow.py, setup_n8n.py, simulate_leads.py, validate_routing.py (Week 2)
                  hygiene_bot.py, hygiene/ (rules, checks, queue, digest), validate_hygiene.py (Week 3)
@@ -391,6 +426,8 @@ src/             generate_data.py, load_supabase.py, load_hubspot.py, validate.p
                  build_dashboard.py, dashboard_template.html, renewal_alert.py, export_tableau.py, validate_week4.py (Week 4)
                  conversations/ (spec, schema, prompt, redaction, metrics, write-back rules), generate_conversations.py,
                  extract_insights.py, label_tool.py, eval_extraction.py, insights_report.py, crm_writeback.py, voc_digest.py (Week 5)
+                 run_retention.py, build_retention_charts.py, validate_retention.py (revenue retention)
+analysis/        retention/ (memo, action list, executive questions, SQL)
 tests/           pytest unit tests for the hygiene, health score, GTM metric and conversation logic
 .github/         workflows/hygiene.yml (weekly hygiene run), weekly_refresh.yml (weekly health score, dashboard, renewal alert and VoC digest)
 tableau/         CSV extracts and BUILD_GUIDE.md for the Tableau Public version

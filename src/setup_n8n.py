@@ -66,7 +66,7 @@ def credentials() -> list[dict]:
 
 def main() -> None:
     if not N8N_BIN.exists():
-        raise SystemExit("n8n is not installed. See README > Week 2 > Run it.")
+        raise SystemExit("n8n is not installed. See docs/lead-routing.md > Run it.")
 
     print("1. HubSpot routing properties")
     hs = HubSpot(require_env("HUBSPOT_TOKEN"))

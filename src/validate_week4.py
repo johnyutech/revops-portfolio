@@ -5,10 +5,14 @@
   3. Backtest: churned accounts were red before they left, and how early
   4. Dashboard: the headline numbers on the published page, recomputed with plain SQL on the raw tables
 
+--live runs only the checks that hold on live data: every active account is scored, and the page matches SQL (4). The
+weekly job uses it. The rest grade the demo against what was planted, so a real new loss would fail them.
+
 Exit code 1 if any check fails.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -172,7 +176,24 @@ def dashboard(conn):
     check(abs(segs - m["red_arr"]) < 0.5, "segment filters add up to the All view (red ARR)", f"${segs:,.0f}")
 
 
+def every_account_scored(conn):
+    section("2. Health score")
+    n, scored, month, usage = conn.execute("""
+        select count(*), count(h.account_id), (select max(month) from account_health), (select max(month) from product_usage_monthly)
+        from accounts a left join account_health h on h.account_id = a.id and h.month = (select max(month) from account_health)
+        where a.status = 'active'""").fetchone()
+    check(scored == n and n > 0, "every active account has a score for the latest month", f"{scored}/{n}")
+    check(month == usage, "scores use the latest usage month", f"{month}")
+
+
 def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--live", action="store_true", help="only checks that hold on live data (skip the answer key)")
+    if ap.parse_args().live:
+        with psycopg.connect(require_env("SUPABASE_DB_URL")) as conn:
+            every_account_scored(conn)
+            dashboard(conn)
+        finish()
     with psycopg.connect(require_env("SUPABASE_DB_URL"), row_factory=dict_row) as conn:
         deals = conn.execute("select * from v_deal_facts").fetchall()
         print(f"Checking {len(deals)} deals and the health score against ANSWER_KEY.md")
@@ -183,6 +204,10 @@ def main():
         conn.row_factory = psycopg.rows.tuple_row
         backtest(conn)
         dashboard(conn)
+    finish()
+
+
+def finish():
     print(f"\n{sum(RESULTS)}/{len(RESULTS)} checks passed")
     sys.exit(0 if all(RESULTS) else 1)
 

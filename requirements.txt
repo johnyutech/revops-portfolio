@@ -5,3 +5,4 @@ requests>=2.32
 python-dotenv>=1.0
 pytest>=8.0
 pydantic>=2.7
+matplotlib>=3.9

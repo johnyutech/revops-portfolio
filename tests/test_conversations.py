@@ -147,6 +147,20 @@ def test_follow_up_draft_uses_real_facts():
         assert fact in draft
 
 
+def test_follow_up_draft_never_invents_a_complaint():
+    """A happy customer whose champion is leaving must not be told that things aren't working."""
+    conv = {"occurred_at": date(2026, 11, 3), "renewal_date": date(2027, 2, 14)}
+    ins = insight(product_feedback=[], risk_signals=["champion_leaving"])
+    ticket = [{"id": "tkt_1", "subject": "Adding a new technician seat", "created_at": date(2026, 11, 6)}]
+    draft = follow_up_email(conv, ins, "Amy Nelson", "Rachel Moreno", ticket, (269, 283))
+    assert "handover" in draft and "February 14, 2027" in draft
+    for wrong in ("working the way", "costing your team", "workaround", "fix", "283", "tkt_1"):
+        assert wrong not in draft
+    # feedback about a feature they like isn't a complaint either
+    liked = insight(risk_signals=["budget_freeze"], product_feedback=[{"theme": "route_optimization", "detail": "saves time", "quote": "x y z"}])
+    assert "route planning" not in follow_up_email(conv, liked, "Cynthia Robbins", "Rachel Moreno", [], None)
+
+
 def test_sentence_count_ignores_abbreviations_and_decimals():
     from conversations.schema import count_sentences
     assert count_sentences("Fowler Elevator Inc. is weighing a $32.7k deal. Price is open.") == 2

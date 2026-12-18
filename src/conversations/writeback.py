@@ -100,24 +100,51 @@ THEME_PHRASES = {
 }
 
 
+# What to say when the risk is the customer's situation, not our product: (subject, what we heard, what we'd like to do).
+SITUATION_PHRASES = {
+    "champion_leaving": ("the handover on your side", "there's a change coming in who leads Routelark on your team",
+                         "agree who we should work with next and what they need from us for a clean handover"),
+    "budget_freeze": ("your budget review", "every software contract is being reviewed this year",
+                      "put together the numbers you need for that review"),
+    "evaluating_competitor": ("your evaluation", "you're comparing options before the renewal",
+                              "go through what matters most in that comparison and share our results with you so far"),
+}
+USAGE_DROP = 0.2     # mention usage only when active users fell by at least this much; smaller moves are normal
+
+
 def follow_up_email(conv: dict, ins: dict, contact: str, csm: str, tickets: list[dict],
                     usage: tuple[int, int] | None) -> str:
-    """A draft for the CSM to edit and send. Built only from facts in the CRM and the conversation."""
+    """A draft for the CSM to edit and send. Built only from facts in the CRM and the conversation.
+
+    It must never suggest a problem the customer didn't raise: a product apology needs a product complaint."""
     first = contact.split()[0] if contact else "there"
-    themes = [f["theme"] for f in ins["product_feedback"] if f["theme"] in THEME_PHRASES]
-    subject, heard = THEME_PHRASES[themes[0]] if themes else ("our conversation", "things haven't been working the way you need")
-    lines = [f"Subject: Following up on {subject}", "", f"Hi {first},", "",
-             f"Thanks for the candid conversation on {conv['occurred_at']:%B %-d}. I heard that {heard}, "
-             "and I don't want that to keep costing your team time."]
-    if tickets:
+    signals = ins.get("risk_signals", [])
+    situation = next((SITUATION_PHRASES[s] for s in SITUATION_PHRASES if s in signals), None)
+    if "unresolved_product_issue" in signals or situation is None:
+        themes = [f["theme"] for f in ins["product_feedback"] if f["theme"] in THEME_PHRASES]
+        product = THEME_PHRASES[themes[0]] if themes else None
+    else:
+        product = None
+    thanks = f"Thanks for the candid conversation on {conv['occurred_at']:%B %-d}."
+    if product:
+        subject, heard = product
+        opening = f"{thanks} I heard that {heard}, and I don't want that to keep costing your team time."
+        ask = "you and our product lead to go through where this stands and what we can commit to"
+    elif situation:
+        subject, heard, goal = situation
+        opening = f"{thanks} You mentioned that {heard}, and I'd like to make that easier for you."
+        ask = f"you to {goal}"
+    else:
+        subject, opening, ask = "our conversation", thanks, "you to go through your questions and what you need from us"
+    lines = [f"Subject: Following up on {subject}", "", f"Hi {first},", "", opening]
+    if product and tickets:
         lines += ["", "Your recent tickets, so we're looking at the same list:"]
         lines += [f"- {t['subject']} (ticket {t['id']}, opened {t['created_at']:%b %-d})" for t in tickets[:3]]
-    if usage and usage[1] and usage[0] < usage[1]:
-        lines += ["", f"I can also see active technicians in Routelark went from {usage[1]} to {usage[0]} over the last quarter. "
-                      "That usually means crews are going back to workarounds, so fixing this comes first."]
-    lines += ["", f"Your renewal is on {conv['renewal_date']:%B %-d, %Y}. Before then I'd like to book 30 minutes with you "
-                  "and our product lead to walk through the fix and a timeline you can hold us to. Does Tuesday or Thursday "
-                  "next week work?", "", "Best,", csm]
+    if product and usage and usage[1] and usage[0] <= usage[1] * (1 - USAGE_DROP):
+        lines += ["", f"I can also see active technicians in Routelark went from {usage[1]} to {usage[0]} over the last quarter, "
+                      "so I'd like to hear how crews are working today."]
+    lines += ["", f"Your renewal is on {conv['renewal_date']:%B %-d, %Y}. Before then I'd like to book 30 minutes with {ask}. "
+                  "Does Tuesday or Thursday next week work?", "", "Best,", csm]
     return "\n".join(lines)
 
 

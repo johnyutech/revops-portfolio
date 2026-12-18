@@ -5,7 +5,9 @@
 **To:** VP of Customer Success  |  **Data as of:** November 30, 2026
 
 **Finding:** We lost $1.78M of ARR in 12 months, and three customers were 54% of it.
+
 **At stake:** Another $1.68M across 15 named accounts shows risk now and renews by mid-May.
+
 **Recommendation:** Keep CSM coverage where it is. Start every $250k+ renewal 120 days out with an executive sponsor check, beginning with Summit ($327k, renews December 9).
 
 ## What we found

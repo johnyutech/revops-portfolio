@@ -64,4 +64,7 @@ Usage and the health score are one type, so a usage drop is never counted twice.
 
 ## Changes after the first run
 
-None yet.
+- **The backtest ends at July 31, 2026, not August 31.** August 31 plus 120 days runs past the data's end date
+  (November 30), so August's outcomes aren't complete. A correction, not a change to any rule.
+- **No rule has changed.** The first run found that every one of the 24 false alarms in the backtest was the Support
+  signal alone near a renewal. I left the rule as written and report it in the results instead of tuning it away.

@@ -1,6 +1,6 @@
 from datetime import date
 
-from renewal_alert import MAX_LINES, money, render_alert
+from renewal_alert import MAX_LINES, MAX_NEW, money, render_alert
 from renewals import attach_plan, usd, why
 
 AS_OF = date(2026, 11, 30)
@@ -43,3 +43,13 @@ def test_a_large_account_is_never_called_healthy():
 def test_money():
     assert (money(684_400), money(8_100), money(2_360_000), money(500)) == ("$684k", "$8.1k", "$2.36M", "$500")
     assert (usd(0), usd(946_400), usd(6_607_500)) == ("$0", "$946k", "$6.61M")
+
+
+def test_accounts_new_to_call_now_get_one_capped_line():
+    rows = [acct("Acme", 388_000, date(2026, 12, 6))]
+    assert "Moved to Call now" not in render_alert(rows, AS_OF, new=[])
+    new = [(f"N{i}", "risk") for i in range(MAX_NEW + 2)]
+    text = render_alert(rows, AS_OF, new=new)
+    assert "N0 (risk)" in text and "and 2 more" in text and f"N{MAX_NEW} " not in text
+    assert text.index("Moved to Call now") < text.index("|Open the dashboard>")
+    assert "Moved to Call now" in render_alert([], AS_OF, new=new)

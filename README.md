@@ -22,6 +22,7 @@ A portfolio project for **sales analytics, customer success and GTM operations**
 |---|---|
 | [Retention analysis](docs/retention-analysis.md) | SQL for retention, a waterfall that reconciles every quarter, a renewal list and a forecast |
 | [Dashboard and health score](docs/dashboard-and-health-score.md) | One page for pipeline and renewals, plus a weekly Slack alert with the same list |
+| [Account signals](docs/account-signals.md) | One call list for every customer: risk, expansion or watch, with dated evidence, in HubSpot. Backtested on past churns |
 | [Conversation intelligence](docs/conversation-intelligence.md) | Turns 100 sales and customer calls into CRM fields, tasks and drafted emails |
 | [CRM hygiene bot](docs/hygiene-bot.md) | Fixes safe formatting problems in HubSpot and sends risky ones to a person |
 | [Lead routing](docs/lead-routing.md) | Scores new leads, assigns a rep and tells them in Slack |

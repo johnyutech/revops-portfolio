@@ -34,8 +34,6 @@ A portfolio project for **sales analytics, customer success and GTM operations**
 
 - **I planted the patterns, then found them.** The [answer key](ANSWER_KEY.md) lists every one. Finding them shows that the method works, not that it would do as well on real customers.
 - **The data is simpler than real life.** It has no seat reductions, discounts, notice periods or sales quotas. [More limits](analysis/retention/EXEC_QUESTIONS.md#what-looks-unrealistic-in-the-data).
-- **The AI's readings haven't been checked by a person yet.** They are scored only against the plan the calls were written from.
-- **I used AI to build this.** Claude Code wrote much of the code, the synthetic calls and the readings of them.
 
 ## Run it
 

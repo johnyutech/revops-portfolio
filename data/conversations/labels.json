@@ -1,0 +1,340 @@
+{
+ "labeler": "Claude (Opus 5.5), not a human. Read only the transcripts and labeling/GUIDE.md, but had seen a few planted facts earlier in the session.",
+ "created": "2026-12-22",
+ "labels": [
+  {
+   "id": "conv_c003",
+   "kind": "csm_call",
+   "objections": [],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": null,
+   "loss_driver": null,
+   "decision_maker_identified": null,
+   "churn_risk": "high",
+   "expansion_signal": false,
+   "product_feedback": [
+    "offline_sync"
+   ],
+   "notes": "Usage collapsed (4-5 of 17 techs still in app) over offline sync reported since December; renewal undecided."
+  },
+  {
+   "id": "conv_c008",
+   "kind": "csm_call",
+   "objections": [],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": null,
+   "loss_driver": null,
+   "decision_maker_identified": null,
+   "churn_risk": "high",
+   "expansion_signal": false,
+   "product_feedback": [
+    "integrations"
+   ],
+   "notes": "QuickBooks sync failing since July; GM on call, 'the clock's running' before February renewal."
+  },
+  {
+   "id": "conv_c011",
+   "kind": "support_ticket",
+   "objections": [],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": null,
+   "loss_driver": null,
+   "decision_maker_identified": null,
+   "churn_risk": "high",
+   "expansion_signal": false,
+   "product_feedback": [
+    "integrations",
+    "offline_sync"
+   ],
+   "notes": "Duplicates come from offline re-sync, so both themes. Team working around the app; renewal in June at risk."
+  },
+  {
+   "id": "conv_c024",
+   "kind": "csm_call",
+   "objections": [],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": null,
+   "loss_driver": null,
+   "decision_maker_identified": null,
+   "churn_risk": "low",
+   "expansion_signal": true,
+   "product_feedback": [],
+   "notes": "Adding ~60 technicians (acquisition + Tucson branch)."
+  },
+  {
+   "id": "conv_c027",
+   "kind": "csm_call",
+   "objections": [],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": null,
+   "loss_driver": null,
+   "decision_maker_identified": null,
+   "churn_risk": "low",
+   "expansion_signal": false,
+   "product_feedback": [],
+   "notes": "Dispatcher turnover, retraining; 'it's working'."
+  },
+  {
+   "id": "conv_c028",
+   "kind": "csm_call",
+   "objections": [
+    "timing_budget"
+   ],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": null,
+   "loss_driver": null,
+   "decision_maker_identified": null,
+   "churn_risk": "medium",
+   "expansion_signal": false,
+   "product_feedback": [],
+   "notes": "Software spend freeze, renewal re-justified; they like the product. Medium per guide example."
+  },
+  {
+   "id": "conv_c030",
+   "kind": "csm_call",
+   "objections": [
+    "timing_budget"
+   ],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": null,
+   "loss_driver": null,
+   "decision_maker_identified": null,
+   "churn_risk": "medium",
+   "expansion_signal": false,
+   "product_feedback": [],
+   "notes": "Spend freeze, 15-20% software cuts; ops wants to keep it."
+  },
+  {
+   "id": "conv_c032",
+   "kind": "support_ticket",
+   "objections": [],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": null,
+   "loss_driver": null,
+   "decision_maker_identified": null,
+   "churn_risk": "low",
+   "expansion_signal": true,
+   "product_feedback": [
+    "mobile_app_other"
+   ],
+   "notes": "Angry about SSO login outage, fixed in 2h; 'all-in', rolling out to ~60 more techs. Outage filed as mobile app (other), no closer theme."
+  },
+  {
+   "id": "conv_c033",
+   "kind": "support_ticket",
+   "objections": [],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": null,
+   "loss_driver": null,
+   "decision_maker_identified": null,
+   "churn_risk": "high",
+   "expansion_signal": false,
+   "product_feedback": [
+    "offline_sync"
+   ],
+   "notes": "Usage down three months over offline sync since June; GM undecided on December renewal. Seat add is a swap, not expansion."
+  },
+  {
+   "id": "conv_c037",
+   "kind": "support_ticket",
+   "objections": [],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": null,
+   "loss_driver": null,
+   "decision_maker_identified": null,
+   "churn_risk": "low",
+   "expansion_signal": true,
+   "product_feedback": [
+    "mobile_app_other"
+   ],
+   "notes": "Angry about full outage, fixed; rolling out ~60 more techs. Outage filed as mobile app (other), no closer theme."
+  },
+  {
+   "id": "conv_s002",
+   "kind": "sales_call",
+   "objections": [
+    "missing_feature",
+    "integration_effort"
+   ],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": "likely_loss",
+   "loss_driver": "missing_feature",
+   "decision_maker_identified": true,
+   "churn_risk": null,
+   "expansion_signal": false,
+   "product_feedback": [
+    "sms_eta_notifications",
+    "time_off_calendar"
+   ],
+   "notes": "SMS ETAs are in two hospital contracts: decisive. NetSuite effort secondary. COO Leonard Hayes signs."
+  },
+  {
+   "id": "conv_s014",
+   "kind": "sales_call",
+   "objections": [
+    "integration_effort"
+   ],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": "likely_win",
+   "loss_driver": null,
+   "decision_maker_identified": true,
+   "churn_risk": null,
+   "expansion_signal": false,
+   "product_feedback": [],
+   "notes": "NetSuite worry resolved on call; Jennifer signs."
+  },
+  {
+   "id": "conv_s020",
+   "kind": "sales_call",
+   "objections": [
+    "change_management",
+    "timing_budget"
+   ],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": "likely_loss",
+   "loss_driver": "no_decision",
+   "decision_maker_identified": true,
+   "churn_risk": null,
+   "expansion_signal": false,
+   "product_feedback": [],
+   "notes": "Staying on whiteboard and spreadsheet (status quo) because staff won't switch; won't pilot in heating season. Owner Walt Brennan signs."
+  },
+  {
+   "id": "conv_s025",
+   "kind": "sales_call",
+   "objections": [
+    "integration_effort",
+    "price"
+   ],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": "likely_loss",
+   "loss_driver": "integration_effort",
+   "decision_maker_identified": true,
+   "churn_risk": null,
+   "expansion_signal": false,
+   "product_feedback": [],
+   "notes": "Price over budget but 'it's not the money'. President Frank Delgado signs."
+  },
+  {
+   "id": "conv_s026",
+   "kind": "sales_call",
+   "objections": [
+    "price"
+   ],
+   "competitors_evaluating": [
+    "Truvane"
+   ],
+   "competitors_other": [],
+   "deal_outlook": "likely_loss",
+   "loss_driver": "competitor",
+   "decision_maker_identified": true,
+   "churn_risk": null,
+   "expansion_signal": false,
+   "product_feedback": [],
+   "notes": "Going with Truvane because of price; picked 'competitor' per the CRM picklist, price is the why. Marissa + CFO Dennis."
+  },
+  {
+   "id": "conv_s030",
+   "kind": "sales_call",
+   "objections": [
+    "integration_effort"
+   ],
+   "competitors_evaluating": [],
+   "competitors_other": [
+    "Truvane"
+   ],
+   "deal_outlook": "likely_win",
+   "loss_driver": null,
+   "decision_maker_identified": false,
+   "churn_risk": null,
+   "expansion_signal": false,
+   "product_feedback": [
+    "time_off_calendar"
+   ],
+   "notes": "Truvane is a former tool. QuickBooks worry resolved. Signer unknown ('might go through the new finance VP')."
+  },
+  {
+   "id": "conv_s039",
+   "kind": "sales_call",
+   "objections": [
+    "price"
+   ],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": "likely_loss",
+   "loss_driver": "price",
+   "decision_maker_identified": false,
+   "churn_risk": null,
+   "expansion_signal": false,
+   "product_feedback": [],
+   "notes": "$2.4k over budget. Approver 'depends on the day', so no decision maker named."
+  },
+  {
+   "id": "conv_s047",
+   "kind": "sales_call",
+   "objections": [
+    "missing_feature",
+    "price"
+   ],
+   "competitors_evaluating": [],
+   "competitors_other": [],
+   "deal_outlook": "open",
+   "loss_driver": null,
+   "decision_maker_identified": true,
+   "churn_risk": null,
+   "expansion_signal": false,
+   "product_feedback": [
+    "sms_eta_notifications"
+   ],
+   "notes": "SMS ETA gap and over budget; VP Ops Dwight Ellison signs, next call booked."
+  },
+  {
+   "id": "conv_s051",
+   "kind": "sales_call",
+   "objections": [
+    "integration_effort"
+   ],
+   "competitors_evaluating": [],
+   "competitors_other": [
+    "Crewmetric"
+   ],
+   "deal_outlook": "open",
+   "loss_driver": null,
+   "decision_maker_identified": true,
+   "churn_risk": null,
+   "expansion_signal": false,
+   "product_feedback": [],
+   "notes": "Crewmetric is the tool being replaced. NetSuite effort is the open question. Stacy signs, CFO approves."
+  },
+  {
+   "id": "conv_s052",
+   "kind": "sales_call",
+   "objections": [],
+   "competitors_evaluating": [
+    "Crewmetric"
+   ],
+   "competitors_other": [],
+   "deal_outlook": "open",
+   "loss_driver": null,
+   "decision_maker_identified": true,
+   "churn_risk": null,
+   "expansion_signal": false,
+   "product_feedback": [],
+   "notes": "Comparing with Crewmetric, second demo next week. CEO Raymond Ortiz signs."
+  }
+ ]
+}

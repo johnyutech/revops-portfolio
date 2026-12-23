@@ -155,11 +155,19 @@ def main() -> None:
     if labels:
         lid = sorted(i for i in labels if i in pred)
         human = {i: from_label(labels[i]) for i in lid}
-        out += section("1. AI vs blind human labels", score(lid, human, pred, kinds),
-                       "The headline. A person labeled these 20 without seeing the plan or the AI's answers "
-                       "(`labeling/GUIDE.md`). With n=20, one disagreement moves a rate by 5–10 points.")
-        out += section("2. Human vs the plan (did the writing carry the facts?)", score(lid, plan, human, kinds),
-                       "If the person can't find a planted fact either, the transcript is the problem, not the reader.")
+        labeler = json.loads(labels_path.read_text()).get("labeler", "")
+        if labeler.startswith("human"):
+            who, note = "blind human labels", ("The headline. A person labeled these 20 without seeing the plan or the "
+                                               "AI's answers (`labeling/GUIDE.md`).")
+        else:
+            who, note = "a second reader's labels (Claude, not a human)", (
+                f"Labeler: {labeler} This is a second, separate AI reading against `labeling/GUIDE.md`, not ground truth: "
+                "two Claude readers share blind spots, so agreement here is weaker evidence than human agreement would be. "
+                "Swap in human labels from `labeling/index.html` to make this the headline.")
+        out += section(f"1. AI vs {who}", score(lid, human, pred, kinds),
+                       note + " With n=20, one disagreement moves a rate by 5–10 points.")
+        out += section("2. Labeler vs the plan (did the writing carry the facts?)", score(lid, plan, human, kinds),
+                       "If the labeler can't find a planted fact either, the transcript is the problem, not the reader.")
     else:
         out += ["## 1. AI vs blind human labels", "", "_Waiting for `data/conversations/labels.json`._", ""]
     out += section("3. AI vs the plan (all conversations)", score(ids, plan, pred, kinds, score_support_objections=False),

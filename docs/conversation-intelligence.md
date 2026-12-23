@@ -16,7 +16,7 @@ flowchart LR
     I --> E[eval_extraction.py<br/>EVAL.md]
     I --> N[insights_report.py<br/>INSIGHTS.md]
     I --> D[voc_digest.py<br/>weekly Slack digest]
-    L[labeling/index.html<br/>20 blind human labels<br/>not done yet] -.-> E
+    L[labels.json<br/>20 labels by a second<br/>Claude reader, not human] -.-> E
 ```
 
 **What it found** ([INSIGHTS.md](../INSIGHTS.md), as of Nov 30, 2026):
@@ -66,7 +66,7 @@ Ethan Cho
 
 **Honest notes.**
 - **No API.** Claude Code subagents on my subscription wrote the transcripts and did the extraction, through files the scripts export and ingest. The pipeline is built the same way an API version would be (schema, retry, content-hash cache keyed by model and prompt version, run log), but there is no per-call cost. The run log records 540,974 subagent tokens for reading all 100 conversations.
-- **Same model family on both sides.** Claude wrote the conversations and Claude read them, so the scores are an upper bound. Real Gong or Zoom transcripts are messier. That's why the human labels matter, and why they're next.
+- **Same model family on both sides.** Claude wrote the conversations and Claude read them, so the scores are an upper bound. Real Gong or Zoom transcripts are messier. The 20 labels in [EVAL.md](../EVAL.md) are a second Claude reading, not a human one: it agreed with the extractor on every sales-call field and every churn-risk call, which says the reading is consistent, not that it's right. Human labels from `labeling/index.html` are still the real test.
 - **Small samples.** 32 lost deals and 8 head-to-heads with each competitor support directional conclusions only.
 - **The transcripts reuse phrases.** Five separately written conversations contain "sometimes it shows up four hours later". Real customers would describe the problem in more varied ways.
 
